@@ -14,7 +14,9 @@ Dada a importância da atividade de argumentar, foram criados diversos modelos a
 
 Os artefatos ACE gerados por esse projeto estão apresentados a seguir : 
 
-* Reunião 1 Versão 0.1
+***
+
+## Reunião 1 Versão 0.1
 ![](http://i65.tinypic.com/112d094.jpg)
 
 Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
@@ -28,7 +30,7 @@ Argumentos:
 * P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
 * P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
-* Reunião 1 Versão 0.2
+## Reunião 1 Versão 0.2
 ![](http://i64.tinypic.com/1he1ic.jpg)
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
