@@ -23,10 +23,13 @@ Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão d
 
 Argumentos:
 
-P1 : Vamos nos reunir na Quinta (Adrianne)
-P2 : Não é possível para mim, tenho comprimisso, vamos marcar na sexta (Pedro Kelvin)
-P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
-P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
+* P1 : Vamos nos reunir na Quinta (Adrianne)
+* P2 : Não é possível para mim, tenho comprimisso, vamos marcar na sexta (Pedro Kelvin)
+* P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
+* P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
 * Reunião 1 Versão 0.2
 ![](http://i64.tinypic.com/1he1ic.jpg)
+
+A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
+
