@@ -7,8 +7,26 @@
 
 
 ## Framework de Avaliação da Aceitabilidade (ACE)
+
+A argumentação é essencial para a existência da sociedade e isso é facilmente observável pois, todos os dias, existem uma variedade de pessoas participando de negociações e discussões. Deve-se salientar que o ato de argumentar marca a defesa de interesses e crenças, o que faz dele uma prática recorrente. Além do mais, simboliza o uso do raciocínio lógico na produção de conclusões a partir de opiniões e pontos de vistas diferenciados.
+
+Dada a importância da atividade de argumentar, foram criados diversos modelos ao longo do tempo a fim de melhorar esse processo, um exemplo é o IBIS, através da visualização dos argumentos por meio de uma estrutura que permite a tomada de decisões. Outro exemplo, foi o ACE, tratado nesse documento, por meio do qual obtém-se critérios para identificar ou aceitar argumentos. Nesse caso, toda a discussão é representada por um grafo, em que as proposições representam as informações, conflitos e regras de inferência ou preferência. 
+
+Os artefatos ACE gerados por esse projeto estão apresentados a seguir : 
+
 * Reunião 1 Versão 0.1
 ![](http://i65.tinypic.com/112d094.jpg)
+
+Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
+
+![](http://www.recortarfoto.net/imagen/770709bbcf3a07c0aff0c1a7595c50ff.jpg)
+
+Argumentos:
+
+P1 : Vamos nos reunir na Quinta (Adrianne)
+P2 : Não é possível para mim, tenho comprimisso, vamos marcar na sexta (Pedro Kelvin)
+P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
+P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
 * Reunião 1 Versão 0.2
 ![](http://i64.tinypic.com/1he1ic.jpg)
