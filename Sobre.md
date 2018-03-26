@@ -4,7 +4,7 @@ Este repositório contém todos os artefatos desenvolvidos na disciplina de Requ
 
 # Sobre o Projeto
 
-O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de elicitação de requisitos abrangendo as primeiras especulações da ideia com o uso de artefatos como RichPicturies ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
+O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de elicitação de requisitos abrangendo as primeiras especulações da ideia com o uso de artefatos como RichPictures ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
 
 # Matrícula Web
 ![Matrícula Web](https://upload.wikimedia.org/wikipedia/commons/c/c3/Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg)
