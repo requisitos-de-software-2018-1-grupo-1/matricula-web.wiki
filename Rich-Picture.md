@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
-16/03/2018 | 0.2 | Criação do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
+15/03/2018 | 0.1 | Criação do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
+16/03/2018 | 0.2 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
 16/03/2018 | 0.1 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
 
 ## Rich Picture
