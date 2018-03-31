@@ -35,3 +35,5 @@ Argumentos:
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
+![img](https://preview.ibb.co/bxvOaS/ace1versao2.png)
+
