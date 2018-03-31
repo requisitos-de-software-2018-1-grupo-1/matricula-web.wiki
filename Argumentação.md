@@ -21,7 +21,7 @@ Os artefatos ACE gerados por esse projeto estão apresentados a seguir :
 
 Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
 
-![](http://www.recortarfoto.net/imagen/770709bbcf3a07c0aff0c1a7595c50ff.jpg)
+![img](https://image.ibb.co/eOSuzn/ace1versao1_1.png)
 
 Argumentos:
 
