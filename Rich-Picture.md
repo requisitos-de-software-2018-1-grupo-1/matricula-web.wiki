@@ -2,6 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
+14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
+16/03/2018 | 0.2 | Criação do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
 16/03/2018 | 0.1 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
 
 ## Rich Picture
@@ -28,6 +30,24 @@ Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é 
 
 ### Rich Picture Geral 
 
+### Versão 1
+
+![img](https://preview.ibb.co/cm3XkS/richpicture_Geral_Versao1.jpg)
+
+### Versão 2
+
+![img](https://preview.ibb.co/egh89n/richpicture_Geral_Mao.jpg)
+
+Esse modelo ilustra o matrícula web em sua totalidade, reconhecendo personagens diferenciados como graduação, pós graduação e aluno especial que podem desempenhar ou realizar atividades específicas no sistema. De maneira geral, procurou-se ilustrar toda a logística demonstrando a relação da aplicação com sistemas externos reconhecidos ou não reconhecidos como SAA e SAEWEB que apresentam grande dúvida pra equipe por não ficar explícito de que maneira ocorre a interação. Por suposição do grupo, adotou-se que a secretaria desempenha um papel importante nessa relação, que através do processamento do sistema deixa algumas funções bem definidas.
+
+Os pontos centrais das atividades englobam os departamentos, os cursos, disciplinas, dados dos alunos e corpo docente, o que possibilita que o coordenador consiga gerenciar a lista de espera, assim como a matrícula confirmando, recusando, requisitando,trancando ou retirando matérias para os alunos. Os alunos de pós-graduação possuem, nesse rich picture ainda uma atividade obscura para a equipe possivelmente sendo capaz de gerenciar a sua matrícula pelo sistema. Nessa versão foi possível constatar o aluno especial, que pode realizar curso de verão ou participar no sistema como visitante.
+
+A graduação, de maneira geral pode visualizar seus dados por meio de relatórios como histórico, grade horária, quadro resumo, dados pessoais ou saldo do R.U, sendo essa última uma funcionalidade não tão antiga. De maneira geral, esse modelo expressa os desejos dos alunos, como preferência por professor, dúvidas sobre final da formação, trancamentos, vagas nas turmas ou matérias conseguidas por meio da realização da matrícula. 
+
 ### Rich Picture Matrícula de aluno
 
 ![img](https://preview.ibb.co/gDxY9n/richpicture_Aluno_Maos.jpg)
+
+O rich picture destinado a matrícula de aluno consiste em um rich picture que traduz o fluxo de matrícula, assim, como o esperado, o centro encontra-se no ator aluno. Além disso, ele se relaciona diretamente com o coordenador em casos de condição, reintegrados ou PNE e indireta ao necessitar da realização do ajuste de matrícula. Para o coordenador existem as tarefas de matrícula e adição à fila em caso de solicitação de matrícula em disciplinas sem vaga.
+
+O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitação de matrícula, representando como resultado o sucesso na matrícula ou insucesso que encaminha o processo à fila de espera. Além disso, mesmo após a obtenção do resultado é possível retirar ou adicionar disciplinas no ajuste de matrícula. Uma ação imediata disponível após o login é o trancamento geral ou exclusivo de uma disciplina.
