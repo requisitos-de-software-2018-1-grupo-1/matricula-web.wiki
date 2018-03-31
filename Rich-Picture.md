@@ -18,6 +18,14 @@ Estudando os rich pictures elaborados, percebeu-se que a atividade de realizaç�
 
 ### Rich Picture Modelo Inicial
 
+![img](https://preview.ibb.co/dbc0pn/richpicture_Modelo_Inicial_Mao.jpg)
+
+Nessa imagem temos quatro diferentes atores : A secretaria, coordenador, professor e aluno. Nessa modelagem foram representados os fatores levantados através de divagação dos membros do grupo a respeito das necessidades e problemas enfrentados anteriormente ao surgimento do matrícula web. O Coordenador sempre lotado de atividades relacionadas ao reajuste de matrículas, assim como o gerenciamento da lista de espera, o professor com preocupações a respeito do controle de menção e matrícula de alunos, sendo essa atividade posteriormente relacionada ao menção Web, sistema utilizado por eles para responder a essa demanda.
+
+Além disso, o aluno constantemente levado a se deslocar para realizar atividades simples como matrícula, consulta de oferta de disciplinas, reajustes, trancamento, relatórios como o quadro resumo, lista de espera ou grade horária. A secretaria, por sua vez sempre concentrando todas as atividades, atendendo ligações  e atendendo a demandas de uma grande quantidade de pessoas, responsável pelo controle de vagas, matrícula de alunos, gerência de grande quantidade de cursos e consequente responsabilidade na perda de arquivos. Em caso de atualização de informações sobre os alunos as atividade se davam manualmente, tanto para mudança de curso, matérias cursadas, status do aluno na universidade e seu rendimento.
+
+Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é a constante necessidade de divulgação de informações, como grade horária, fluxograma do curso, oferta de disciplinas, os quais antes de serem feitos pelo matrícula web se davam manualmente. O fluxo dessa atividade partia da solicitação à consequente impressão do documento.
+
 ### Rich Picture Geral 
 
 ### Rich Picture Matrícula de aluno
