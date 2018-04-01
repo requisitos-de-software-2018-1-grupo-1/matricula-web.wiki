@@ -11,3 +11,4 @@
 #### Elicitação de Requisitos
 * [Entrevistas](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Entrevistas)
 * [Questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Questionários)
+* [Storytelling](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Storytelling)
