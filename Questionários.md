@@ -1,0 +1,79 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira |
+
+## Questionário
+
+Consiste numa técnica de elicitação de requisitos capaz de lidar com um número elevado de pessoas e em locais com acesso dificultado. Dessa maneira, é utilizada em casos de indisponibilidade física ou quando se deseja levantar quesitos estatísticos envolvendo os interessados. Além disso, é uma técnica interessante para identificar problemas nas organizações e propor melhorias ao sistema. 
+
+Na elaboração de um questionário é preciso considerar metodologias de formulação de acordo ao perfil daqueles que irão responder as questões, a fim de ter cuidados com a linguagem e sondar perguntas específicas para traçar o perfil estudado. É importante ainda planejar o conteúdo e valorizar a simplicidade e clareza, prevendo as dúvidas que podem sugir. Um ponto principal é o cuidado com o tamanho do questionário para que não sejam longos nem cansativos
+
+É possível ainda utilizar perguntas discursivas em um questionário, quando é preciso analisar aspectos mais subjetivos, no entanto, essa é uma tarefa perigosa quando se tem um grande número de interessados. Isso por que a análise não será automatizada exigindo técnicas de análise de linguagens naturais que são complexas em sua essência.
+
+## Questionários elaborados
+
+Os questionários elaborados da equipe tiveram como objetivo básico validação de novas funcionalidades a serem incorporadas no sistema em estudo, o matrícula Web.
+
+1. Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
+
+![img](https://preview.ibb.co/kzucKn/questionarioruf1.jpg)
+
+Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi acrescentado na segunda página a seguir: 
+
+![img](https://preview.ibb.co/iKHEzn/questionarioruf2.jpg)
+
+De maneira geral o questionário se apresenta da seguinte maneira:
+
+Título : Validação da recarga do R.U através do matrícula Web
+
+Texto explicativo : Este questionário está sendo realizado como proposta da disciplina de Requisitos de Software na Universidade de Brasília, com o intuito de realizar uma sondagem a respeito de uma possível nova funcionalidade do sistema Matrícula Web. As suas respostas serão anônimas, não será armazenado qualquer tipo de dado pessoal. O questionário possui o total de 9 questões objetivas, você levará apenas 2 minutos para responder.
+
+Questões:
+
+1. Quanto você frequenta o R.U ? 
+
+1- Nunca 2- Raramente 3- Às vezes 4- Quase sempre 5- Todos os dias 
+
+2. Se você frequenta, quantas refeições vocês faz no R.U?
+
+1- Uma 2- Duas 3- Três
+
+3. Você possui auxílio alimentação?
+
+1- Sim 2-Não
+
+4. Caso não possua, quantas recargas você faz por mês?
+
+1- Zero  2- 1 à 5  3- 5 à 10  4- 10 à 15  5- Mais que 15
+
+5. Quantas vezes você utiliza o Matrícula Web para verificar seu saldo?
+
+1- Nunca 2- Raramente 3- Às vezes 4- Quase sempre 5- Todos os dias
+
+6. Vocẽ possui cartão de crédito? 
+
+1- Sim 2- Não
+
+7. Quanto você costuma utilizar seu cartão de crédito para comprar online? 
+
+1- Nunca 2- Raramente 3- Ás vezes 4-Quase sempre 5- Sempre
+
+8. Quanto facilitaria sua vida caso fosse possivel recarregar seu saldo pelo MW?
+
+1- Nada 2-Pouco 3- Muito
+
+9. Você possui vale alimentação?
+
+1- Sim 2- Não
+
+10. Você gostaria de usar seu vale alimentação para carregar a carteirinha do R.U?
+
+1- Sim 2- Não
+
+11. O que você gostaria de fazer/ver nessa funcionalidade?
+
+____________________________________________________________________________________
+
+Após revisão por todo o grupo, com as devidas correções, esse questionário foi lançado à público e está disponível no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
