@@ -1,0 +1,48 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+28/03/2018 | 0.1 | Criação da Análise de Protocolo | Victor Leite, Vinícius Cantuária |
+
+# Análise de Protocolo
+
+## Sobre a Técnica
+
+Análise de protocolo solicita ao sujeito que engaje em alguma tarefa e concorrentemente, em voz alta, explique o processo que realiza.
+
+Seria uma espécie de verbalizado direta de um processo cognitivo específico.
+
+Permite analisar algo sob um dado ponto de vista.
+
+Pode ser bastante útil, se bem aplicada, mas pode também causar timidez no orador.
+
+A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas, além do uso do áudio.
+
+## Aplicação da Técnica
+
+### Visualização  da Grade Horária
+
+Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
+![](http://i68.tinypic.com/zo9jzp.png)
+![](http://i68.tinypic.com/ht8ggo.png)
+
+Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
+![](http://i66.tinypic.com/29m0k6c.png)
+![](http://i66.tinypic.com/2evq4xk.png)
+
+Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
+![](http://i66.tinypic.com/2n1xr3t.png)
+
+Passo 4: "Eu clico em dados, ao lado do meu nome, e uma aba é aberta, mostrando algumas opções, dentre elas a opção 'Grade Horária'."
+![](http://i66.tinypic.com/330y6hs.png)
+
+Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde posso visualizar minha grade horária."
+![](http://i64.tinypic.com/nl27f5.png)
+
+Passo 6: "No final da página, observo a opção de imprimir a grade horária."
+![](http://i67.tinypic.com/rmuwja.png)
+
+***
+
+#### Referências
+  * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
