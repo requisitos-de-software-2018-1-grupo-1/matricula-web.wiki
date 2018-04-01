@@ -19,13 +19,13 @@ As entrevistas fechadas se baseiam basicamente em perguntas definidas a priori, 
 
 As questões iniciais dessa entrevista, são:
 
-* 1. Você me permite gravar esta entrevista em áudio?
-* 2. Todo dia tem fila para a recarga, já pensou se não fosse preciso pegá-la? 
-* 3. Você costuma recarregar a carteirinha aqui todos os dias ou coloca créditos para a semana ou mês? 
-* 4. Pelo menos agora você tem como ver seu saldo no MW antes de pegar essa fila, né? Você costuma usar esse recurso?
-* 5. Já que há essa opção, você acha que seria bom poder colocar recarga também por lá?
-* 6. Nas você tem costume de comprar coisas pela internet?
-* 7. O que mais você acha que o MW poderia fazer por você?
+1. Você me permite gravar esta entrevista em áudio?
+2. Todo dia tem fila para a recarga, já pensou se não fosse preciso pegá-la? 
+3. Você costuma recarregar a carteirinha aqui todos os dias ou coloca créditos para a semana ou mês? 
+4. Pelo menos agora você tem como ver seu saldo no MW antes de pegar essa fila, né? Você costuma usar esse recurso?
+5. Já que há essa opção, você acha que seria bom poder colocar recarga também por lá?
+6. Nas você tem costume de comprar coisas pela internet?
+7. O que mais você acha que o MW poderia fazer por você?
 
 Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como avaliado na figura acima, tornou-se um questionário. É importante lembrar que a entrevista trata de detalhes, então deve ser o mais direto possível e não tão abrangente quanto essa primeira versão. Entretanto, essa elaboração nos permitiu levantar questionamentos importantes relacionados ao matrícula web,, como por exemplo o motivo de ter o valor máximo de 32 créditos por semestre, esses questionamentos geraram as questões a seguir.
 
@@ -35,15 +35,15 @@ Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como
 
 As questões dessa entrevista são:
 
-* 1. Quando o matrícula web foi concebido?
-* 2. Quais eram as principais demandas para a criação/concepção do matrícula web?
-* 3. A partir de quanto tempo o aluno é excluído do banco de dados do sistema? (alunos não regulares)
-* 4. Quais são os sistemas com os quais o matrícula web é integrado? Como essa integração funciona?
-* 5. Qual é o papel da secretaria no sistema?
-* 6. Quais são os critérios para o trancamento geral?
-* 7. Quais são os critérios para o trancamento de disciplinas?
-* 8. Como é disponibilizada a relação de matérias e professores que compõe a oferta de disciplinas?
-* 9. Qual é o papel do coordenador no matrícula web (ex: limitação de créditos)?
+1. Quando o matrícula web foi concebido?
+2. Quais eram as principais demandas para a criação/concepção do matrícula web?
+3. A partir de quanto tempo o aluno é excluído do banco de dados do sistema? (alunos não regulares)
+4. Quais são os sistemas com os quais o matrícula web é integrado? Como essa integração funciona?
+5. Qual é o papel da secretaria no sistema?
+6. Quais são os critérios para o trancamento geral?
+7. Quais são os critérios para o trancamento de disciplinas?
+8. Como é disponibilizada a relação de matérias e professores que compõe a oferta de disciplinas?
+9. Qual é o papel do coordenador no matrícula web (ex: limitação de créditos)?
 
 As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, todos os componentes do grupo revisaram e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá posterior à essa postagem. 
 
