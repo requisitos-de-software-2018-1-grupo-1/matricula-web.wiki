@@ -1,0 +1,29 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira |
+30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
+
+## Entrevista
+
+Consiste em uma técnica de elicitação de requisitos para encontrar os requisitos ideais para o sistema, funciona basicamente com a produção de perguntas que quando respondidas auxiliam a encontrar novos requisitos. Entretanto, devido à possível subjetividade das respostas, é preciso que estas sejam filtradas para que se tornem úteis. Essa técnica pode ser realizada de duas diferentes formas : Entrevistas fechadas e abertas.
+
+As entrevistas fechadas se baseiam basicamente em perguntas definidas a priori, de modo que os entrevistados seguem as perguntas da maneira como elas foram especificadas. Por sua vez, as entrevistas abertas há apenas um roteiro pré definido de questões que podem ser modificadas ao longo da entrevista, a fim de obter uma maior compreensão das necessidades dos interessados. Dessa forma, a técnica se torna mais flexível de modo que as informações sejam mais subjetivas.
+
+É necessário salientar, entretanto que existe dificuldade para lidar com esse tipo de elicitação devido ao grande número de dados obtidos. Nessa atividade, foi construído um modelo de entrevista fechada. 
+
+## Entrevista versão 1 :  Geral 
+
+![img](https://preview.ibb.co/i3HuX7/entrevista_Geral1.jpg)
+
+Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como avaliado na figura acima, tornou-se um questionário. É importante lembrar que a entrevista trata de detalhes, então deve ser o mais direto possível e não tão abrangente quanto essa primeira versão. Entretanto, essa elaboração nos permitiu levantar questionamentos importantes relacionados ao matrícula web,, como por exemplo o motivo de ter o valor máximo de 32 créditos por semestre, esses questionamentos geraram o questionário a seguir.
+
+## Entrevista versão 2 : Desenvolvedores/mantenedores do matrícula web
+
+![img](https://preview.ibb.co/bBNgen/entrevista_Cpd2.jpg) 
+
+As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, todos os componentes do grupo revisaram e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá posterior à essa postagem. 
+
+
+
