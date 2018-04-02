@@ -8,8 +8,8 @@
 
 #### Pré-Rastreabilidade
 
-* [Argumentação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Argumentação)
 * [Rich Picture](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Rich-Picture)
+* [Argumentação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Argumentação)
 
 #### Elicitação de Requisitos
 
@@ -17,8 +17,8 @@
 
   * [Análise de Protocolo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Análise-de-Protocolo)
   * [Storytelling](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Storytelling)
-  * [Entrevistas](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Entrevistas)
-  * [Questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Questionários)
+  * [Entrevista](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Entrevista)
+  * [Questionário](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Questionário)
 
 * **Priorização**
 
