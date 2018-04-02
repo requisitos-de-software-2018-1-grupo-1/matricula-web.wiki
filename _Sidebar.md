@@ -16,9 +16,9 @@
 * **Técnicas**
 
   * [Análise de Protocolo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Análise-de-Protocolo)
+  * [Storytelling](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Storytelling)
   * [Entrevistas](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Entrevistas)
   * [Questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Questionários)
-  * [Storytelling](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Storytelling)
 
 * **Priorização**
 
