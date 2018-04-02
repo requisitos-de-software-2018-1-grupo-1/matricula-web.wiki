@@ -21,6 +21,8 @@ A validação da história por outros integrantes agrega valor na coleta de info
 
 ## Aplicação da Técnica
 
+### Pesquisar informações do curso
+
 João (Persona?) é um rapaz do terceiro ano do ensino médio que pretende cursar Engenharia de Software na Universidade de Brasília. Como ele não sabe exatamente como é o curso, decidiu pesquisar por informações. Encontrou uma plataforma chamada Matrícula Web, que possui a funcionalidade de exibir informações das disciplinas de qualquer curso da Universidade.
 
 Ao acessar a plataforma, e selecionar a categoria 'Graduação', pôde perceber que a funcionalidade de 'pesquisa' não requeria login, pois havia uma barra de pesquisa logo na página inicial, na parte superior, ao lado do período e botão 'Entrar'.
