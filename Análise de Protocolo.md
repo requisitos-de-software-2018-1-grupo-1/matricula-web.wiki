@@ -2,7 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-28/03/2018 | 0.1 | Criação da Análise de Protocolo | Victor Leite, Vinícius Cantuária |
+28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária |
+02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Visualização da Grade Horária | Vinícius Cantuária |
 
 # Análise de Protocolo
 
@@ -20,7 +21,9 @@ A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas,
 
 ## Aplicação da Técnica
 
-### Visualização  da Grade Horária
+### Visualização da Grade Horária
+
+##### Essa técnica foi aplicada pelo Victor Leite e Vinícius Cantuária através de uma vídeo conferência, com a narração e _prints_ feitos pelo Vinícius e a transcrição feita pelo Victor.
 
 Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
 ![](http://i68.tinypic.com/zo9jzp.png)
