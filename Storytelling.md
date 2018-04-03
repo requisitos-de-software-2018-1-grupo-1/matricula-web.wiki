@@ -2,7 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-28/03/2018 | 0.1 | Criação do Storytelling | Victor Leite, Vinícius Cantuária |
+28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária |
+02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária |
 
 # Storytelling
 
@@ -22,6 +23,8 @@ A validação da história por outros integrantes agrega valor na coleta de info
 ## Aplicação da Técnica
 
 ### Pesquisar informações do curso
+
+##### Essa técnica foi aplicada pelo Victor Leite e Vinícius Cantuária através de uma vídeo conferência.
 
 João (Persona?) é um rapaz do terceiro ano do ensino médio que pretende cursar Engenharia de Software na Universidade de Brasília. Como ele não sabe exatamente como é o curso, decidiu pesquisar por informações. Encontrou uma plataforma chamada Matrícula Web, que possui a funcionalidade de exibir informações das disciplinas de qualquer curso da Universidade.
 
