@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-01/04/2018 | 0.1 | Criação do MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
+28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária |
 
 # MoSCoW
 
@@ -19,7 +19,7 @@ Lembrando que essa categorização não é tomada com base exclusivamente na per
 A técnica é muito simples: para cada requisito ou tem do seu backlog, você deverá atribuir uma das quatro letras M, S, C ou W; e cada uma delas tem um significado diferente.
 
 | Prioridade | |
------- | ------
+-- | --
 | Must | Prioritários/Críticos para o negócio. |
 | Should | Importante, mas não são necessários (do ponto de vista estratégico) para entrega neste momento. |
 | Could |  Desejável, mas não são necessários (do ponto de vista estratégico) e podem melhorar a satisfação do cliente com algum esforço de desenvolvimento. |
@@ -27,7 +27,21 @@ A técnica é muito simples: para cada requisito ou tem do seu backlog, você de
 
 ## Aplicação da Técnica
 
+##### Requisitos identificados na Análise de Protocolo e Storytelling e analisados por Victor Leite e Vinícius Cantuária por meio de uma consenso.
 
+| Requisito | Must Have | Should Have | Could Have | Would Have |
+-- | -- | -- | -- | --
+| Login no sistema | X |  |  |  |
+| Confirmação de login por reCaptcha |  |  | X |  |
+| Mensagens e/ou informações em geral na página inicial |  | X |  |  |
+| Aba de opções de dados |  |  |  | X |
+| Visualizar grade horária | X |  |  |  |
+| Imprimir grade horária |  | X |  |  |
+| Barra de pesquisa na navbar |  |  | X |  |
+| Menu lateral fixo com as opções Curso e Oferta | X |  |  |  |
+| Tabela com informações básicas/gerais do curso | X |  |  |  |
+| Visualizar fluxo | X |  |  |  |
+| Visualizar currículo | X |  |  |  |
 
 ***
 
