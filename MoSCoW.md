@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária |
+28/03/2018 | 0.2 | Atualização do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Victor Leite |
 
 # MoSCoW
 
@@ -27,19 +28,17 @@ A técnica é muito simples: para cada requisito ou tem do seu backlog, você de
 
 ## Aplicação da Técnica
 
-##### Requisitos identificados na Análise de Protocolo e Storytelling e analisados por Victor Leite e Vinícius Cantuária por meio de uma consenso.
-
 | Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | --
 | Login no sistema | X |  |  |  |
-| Confirmação de login por reCaptcha |  |  | X |  |
+| Confirmação de login por reCaptcha |  |  |  | X |
 | Mensagens e/ou informações em geral na página inicial |  | X |  |  |
 | Aba de opções de dados |  |  |  | X |
-| Visualizar grade horária | X |  |  |  |
-| Imprimir grade horária |  | X |  |  |
+| Visualizar grade horária |  | X |  |  |
+| Imprimir grade horária |  |  |  | X |
 | Barra de pesquisa na navbar |  |  | X |  |
-| Menu lateral fixo com as opções Curso e Oferta | X |  |  |  |
-| Tabela com informações básicas/gerais do curso | X |  |  |  |
+| Menu lateral fixo com as opções Curso e Oferta |  | X |  |  |
+| Tabela com informações básicas/gerais do curso |  |  | X |  |
 | Visualizar fluxo | X |  |  |  |
 | Visualizar currículo | X |  |  |  |
 
