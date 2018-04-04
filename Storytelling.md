@@ -1,9 +1,10 @@
 ## Histórico de Revisões
 
-| Data | Versão | Descrição | Autor |
---------- | ------ | ------- | -------
-28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária |
-02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária |
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
+02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
+04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
 
 # Storytelling
 
@@ -22,7 +23,7 @@ A validação da história por outros integrantes agrega valor na coleta de info
 
 ## Aplicação da Técnica
 
-### Pesquisar informações do curso
+### Pesquisar Informações do Curso
 
 ##### Essa técnica foi aplicada pelo Victor Leite e Vinícius Cantuária através de uma vídeo conferência.
 
@@ -37,6 +38,16 @@ A nova página continha dois botões 'Fluxo' e 'Currículo', além de uma pequen
 Ao clicar no botão 'Fluxo', foi redirecionado para uma nova página que exibia várias tabelas contendo a lista de disciplinas (e outras informações) cursadas em cada semestre do fluxo regular de 10 períodos do curso.
 
 Voltando à pagina anterior e clicando em 'Currículo, visualizou a mesma tabela com informações básicas do curso, mas com algumas informações extras como: habilitação, currículo vigente, reconhecimento pelo MEC, duração e créditos por semestre. Logo abaixo, observou que mostravam uma lista de todas as disciplinas obrigatórias e optativas do curso.
+
+## Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar matérias dos cursos
+2 | O usuário deve ser capaz de selecionar um curso ou uma oferta à qualquer momento
+3 | O sistema deve exibir a tabela com informações básicas/gerais do curso selecionado
+4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
+5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 
 ***
 
