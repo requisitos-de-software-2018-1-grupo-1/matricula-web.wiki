@@ -16,7 +16,7 @@ Na elaboração de um questionário é preciso considerar metodologias de formul
 
 Os questionários elaborados da equipe tiveram como objetivo básico validação de novas funcionalidades a serem incorporadas no sistema em estudo, o matrícula Web.
 
-1. Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
+**1.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
 
 ![img](https://preview.ibb.co/kzucKn/questionarioruf1.jpg)
 
@@ -74,6 +74,11 @@ Questões:
 
 11. O que você gostaria de fazer/ver nessa funcionalidade?
 
+**2.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
+
+![img](https://imgur.com/a/8NZDU)
+
+
 ____________________________________________________________________________________
 
-* Após revisão por todo o grupo, com as devidas correções, esse questionário foi lançado à público e está disponível no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
+* Após revisão por todo o grupo, com as devidas correções, esses questionários foi lançado à público e está disponível no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
