@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira |
+04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
 
 ## Questionário
 
@@ -16,7 +17,7 @@ Na elaboração de um questionário é preciso considerar metodologias de formul
 
 Os questionários elaborados da equipe tiveram como objetivo básico validação de novas funcionalidades a serem incorporadas no sistema em estudo, o matrícula Web.
 
-**1.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
+### **1.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW ###
 
 ![img](https://preview.ibb.co/kzucKn/questionarioruf1.jpg)
 
@@ -77,6 +78,35 @@ Questões:
 **2.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
 
 ![img](https://imgur.com/uwPPICp)
+
+
+### **2.** Questionário voltado à validação de novas funcionalidades ###
+
+Título : Novas funcionalidades para o matrícula Web
+
+Texto explicativo : Olá, cursamos a matéria Requisitos de Software e precisamos da sua ajuda para o nosso trabalho. Dê a sua visão sobre algumas novas ideias de funcionalidades para o matrícula web.
+
+Questões: 
+
+1. Acha incômodo precisar do coordenador para entrar ou sair da fila de espera?
+      1- Sim  2- Não
+
+2. Gostaria de entrar ou sair da fila de espera pelo matricula web?
+      1- Entrar e sair  2- Somente entrar  3- Somente sair 4- Nenhum dos anteriores
+
+3. Seria interessante se você pudesse se candidatar a monitoria diretamente pelo matrícula web?
+      0- Desnecessário  2- Interessante  3- Necessário
+
+4. Acha que seria interessante poder imprimir documentos com certificado digital pelo matrícula web? (Não precisando ir a secretária.)
+      0- Desnecessário  2- Interessante  3- Necessário
+
+5. Já solicitou uma mudança de curso?
+      1- Sim   2- Não
+
+6. Acha que seria interessante poder solicitar a mudança diretamente pelo matrícula web?
+      0- Desnecessário  2- Interessante  3- Necessário
+
+7. Existe alguma funcionalidade, não mencionada, que você gostaria de adicionar?
 
 
 ____________________________________________________________________________________
