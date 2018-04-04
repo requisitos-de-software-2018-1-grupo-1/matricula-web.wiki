@@ -4,6 +4,7 @@
 --------- | ------ | ------- | -------
 28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária |
 28/03/2018 | 0.2 | Atualização do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Victor Leite |
+04/04/2018 | 0.3 | Adição de novos requisitos ao MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária |
 
 # MoSCoW
 
@@ -41,6 +42,13 @@ A técnica é muito simples: para cada requisito ou tem do seu backlog, você de
 | Tabela com informações básicas/gerais do curso |  |  | X |  |
 | Visualizar fluxo | X |  |  |  |
 | Visualizar currículo | X |  |  |  |
+| Matricular em disciplina | X |  |  |  |
+| Visualizar disciplinas ofertadas | X |  |  |  |
+| Visualizar menções |  | X |  |  |
+| Gerenciar dados pessoais |  |  |  | X |
+| Visualizar Saldo do RU |  |  |  | X |
+| Visualizar histórico escolar |  | X |  |  |
+| Trancar disciplina |  |  | X |  |
 
 ***
 
