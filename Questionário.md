@@ -76,7 +76,7 @@ Questões:
 
 **2.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
 
-![img](https://imgur.com/a/8NZDU)
+![img](https://imgur.com/uwPPICp)
 
 
 ____________________________________________________________________________________
