@@ -3,6 +3,7 @@
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 04/04/2018 | 0.1 | Criação de Observação Participativa do Matrícula Web | Vinícius Cantuária
+05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -22,7 +23,7 @@ Número | Requisito
 2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
 3 | O usuário deve ser capaz de pesquisar matérias dos cursos
 4 | O usuário deve ser capaz de visualizar os cursos de um campus específico à qualquer momento
-5 | O usuário deve ser capaz de selecionar um curso
+5 | O usuário deve ser capaz de selecionar um curso de um campus específico
 6 | O usuário deve ser capaz de visualizar informações básicas do curso selecionado
 7 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 8 | O usuário deve ser capaz de visualizar informações da disciplina selecionada
@@ -32,7 +33,7 @@ Número | Requisito
 12 | O usuário deve ser capaz de visualizar as disciplinas obrigatórias, optativas e enfáticas do curso selecionado
 13 | O usuário deve ser capaz de selecionar uma disciplina do curso selecionado
 14 | O usuário deve ser capaz de visualizar os departamentos de um campus específico à qualquer momento
-15 | O usuário deve ser capaz de selecionar um departamento
+15 | O usuário deve ser capaz de selecionar um departamento de um campus específico
 16 | O usuário deve ser capaz de visualizar as disciplinas do departamento selecionado
 17 | O usuário deve ser capaz de fazer _login_ no sistema
 18 | O usuário deve ser capaz de fazer _logout_ no sistema
@@ -48,9 +49,12 @@ Número | Requisito
 28 | O usuário deve ser capaz de imprimir seu histórico escolar
 29 | O usuário deve ser capaz de visualizar seu quadro resumo
 30 | O usuário deve ser capaz de imprimir seu quadro resumo
-31 | O usuário deve ser capaz de visualizar o resultado de matrículas nas matérias
-32 | O usuário deve ser capaz de trancar disciplinas em que está matriculado
-33 | O usuário deve ser capaz de fazer o trancamento geral
+31 | O sistema deve ofertar disciplinas ao usuário
+32 | O usuário deve ser capaz de se matricular em disciplinas
+33 | O usuário deve ser capaz de visualizar o resultado de matrículas nas matérias
+34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado
+35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado
+36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula
 
 ***
 
