@@ -15,11 +15,12 @@
 
 * **Técnicas**
 
+  * [Observação Participativa](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Observação-Participativa)
   * [Análise de Protocolo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Análise-de-Protocolo)
   * [Storytelling](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Storytelling)
   * [Entrevista](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Entrevista)
   * [Questionário](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Questionário)
 
-* **Priorização**
+* **[Priorização](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Priorização)**
 
   * [MoSCoW](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/MoSCoW)
