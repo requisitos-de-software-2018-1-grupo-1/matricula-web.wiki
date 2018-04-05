@@ -4,6 +4,7 @@
 --------- | ------ | ------- | -------
 29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira |
 04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
+04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
 
 ## Questionário
 
@@ -108,6 +109,16 @@ Questões:
 
 7. Existe alguma funcionalidade, não mencionada, que você gostaria de adicionar?
 
+# Resultados das pesquisas
+
+Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e com isso, foi possível coletar opiniões de um número razoável de pessoas.
+
+### Validação de novas funcionalidades
+
+![img](https://image.ibb.co/hr9qUx/git1.png)
+![img](https://image.ibb.co/chj2bc/git2.png)
+![img](https://image.ibb.co/cKmFwc/git3.png)
+![img](https://image.ibb.co/bA6thH/git4.png)
 
 ____________________________________________________________________________________
 
