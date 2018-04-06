@@ -24,3 +24,11 @@
 * **[Priorização](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Priorização)**
 
   * [MoSCoW](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/MoSCoW)
+
+
+#### Modelagem de Requisitos
+
+* **Inicial**
+
+  * [Cenário](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cenário)
+  * [Léxico](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Léxico)
