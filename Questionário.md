@@ -200,7 +200,10 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-![img](https://ibb.co/gEueBc)
+# Resultados das pesquisas
+
+O questionário em questão teve a participação de cerca de 88 pessoas, alunos e alunas da UNB. Esse questionário foi apresentado em um grupo da Universidade no facebook, seu resultado foi mostrado durante a apresentação do grupo na aula de Requisitos de Software. 
+
 ____________________________________________________________________________________
 
 * Após revisão por todo o grupo, com as devidas correções, esses questionários foi lançado à público e está disponível no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
