@@ -4,7 +4,7 @@
 
 ## Sobre o Repositório
 
-Este repositório contém todos os artefatos desenvolvidos na disciplina de Requisitos de Software, da Universidade de Brasília, Faculdade do Gama. Sua organização gira em torno principalmente da Wiki, que através do uso de abas disponibiliza em ordem cronológica tudo o que foi levantado, apresentando as diversas versões dos documentos. Dessa forma, para acompanhar o desenvolvimento do projeto, basta acessar os links à direita.
+Este repositório contém todos os artefatos desenvolvidos na disciplina de Requisitos de Software, da Universidade de Brasília, Faculdade do Gama. Sua organização gira em torno principalmente da Wiki, pois decorre da produção de documentação, não envolvendo desenvolvimento de código. Através do uso de abas é disponibilizado, em ordem cronológica, tudo o que foi levantado, apresentando as diversas versões produzidas ao longo dos módulos. Dessa forma, para acompanhar o desenvolvimento do projeto, basta acessar os links à direita.
 
 ## Sobre o Projeto
 
