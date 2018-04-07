@@ -5,6 +5,7 @@ Data | Versão | Descrição | Autor
 28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária
 02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Visualização da Grade Horária | Vinícius Cantuária
 04/04/2018 | 0.3 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
+05/04/2018 | 0.1 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
 
 # Análise de Protocolo
 
@@ -46,7 +47,7 @@ Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde 
 Passo 6: "No final da página, observo a opção de imprimir a grade horária."
 ![](http://i67.tinypic.com/rmuwja.png)
 
-## Resultado Obtido
+#### Resultado Obtido
 
 Número | Requisito
 -- | --
@@ -58,6 +59,12 @@ Número | Requisito
 6 | O usuário deve ser capaz de escolher uma opção de dados
 7 | O usuário deve ser capaz de visualizar sua grade horária
 8 | O usuário deve ser capaz de imprimir sua grade horária
+
+### Visualização do Histórico Escolar
+
+##### Essa técnica foi aplicada por Adrianne Alves e entregue como atividade individual, foi realizada por meio da fala em alto tom enquanto utilizava o sistema e transcrição direta disso. O resultado encontra-se no link abaixo.
+
+[Análise de Protocolo - Histórico Escolar](https://docs.google.com/spreadsheets/d/1pCFZfUh72qxw3tilwVj4VWEFURs7mZa0cFenYmec8zM/edit?usp=sharing)
 
 ***
 
