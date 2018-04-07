@@ -85,7 +85,7 @@ ID | Descrição | Identificador | Comentário
 7 | Ver dados de um curso* | Adrianne |	ver código, número de habilitações , informações sobre permanência, créditos e portaria de reconhecimento						
 8 | Ver fluxo de uma habilitação* | Adrianne | Ver fluxo de um curso : matérias por período, quantidade de créditos deste. Ver prioridade, tipo, departamento, código, nome, créditos de uma matéria, período de referência						
 9 | Ver currículo de um curso* | Adrianne | código do curso, habilitação, Nível, currículo vigente, reconhecimento pelo MEC, duração , créditos por período, permanência semestral, créditos totais, módulo livre.						
-10 | Listar disciplinas obrigatórias de um curso* | Adrianne |Ver lista de disciplinas obrigatórias ( por código, disciplina, créditos, area)						
+10 | Listar disciplinas obrigatórias de um curso* | Adrianne | Ver lista de disciplinas obrigatórias ( por código, disciplina, créditos, area)						
 11 | Listar disciplinas optativas de um curso* | Adrianne | Ver lista de disciplinas optativas ( por código, disciplina, créditos, area)						
 12 | Ver disciplinas equivalentes em um curso* | Adrianne | Ver as opções de diciplinas a serem cursadas levando em conta um determinado ciclo e área de conhecimento.						
 13 | Ver departamentos de um campus* | Adrianne | Ver número de departamentos existentes, código, sigla e denominação dos departamentos						
@@ -109,7 +109,7 @@ ID | Descrição | Identificador | Comentário
 26 | Listar disciplinas obrigatórias de um curso* | Adrianne | Ver lista de disciplinas obrigatórias ( código, disciplina, créditos, area)						
 27 | Listar disciplinas optativas de um curso* | Adrianne | Ver lista de disciplinas optativas ( por código, disciplina, créditos, area)						
 28 | Ver disciplinas equivalentes em um curso* | Adrianne | Ver as opções de diciplinas a serem cursadas levando em conta um determinado ciclo e área de conhecimento.						
-29 | ver dados/ementa/programa de uma disciplina* | Adrianne	órgão, código, denominação, nível, vigência, pré-requisitos						
+29 | ver dados/ementa/programa de uma disciplina* | Adrianne | órgão, código, denominação, nível, vigência, pré-requisitos						
 30 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor						
 31 | Ver disciplinas de um departamento * | Adrianne | Ver código e denominação das disciplinas de um departamento, além do número de disciplinas disponíveis						
 
@@ -121,8 +121,8 @@ ID | Descrição | Identificador | Comentário
 -- | -- | -- | -- 							
 32 | Ver informações gerais sobre pós graduação  | Adrianne | Texto com orientação a respeito da matrícula						
 33 | Visualizar saldo do RU | Adrianne							
-34 | Ver dados Pessoais	Adrianne | nome, mãe, pai, data de nascimento, Nacionalidade, UF nascimento, município, rg, cpf, nível, matrícula, status (bloqueado ou n), PNE, conclusão médio, tipo de escola médio, email, endereço(logradouro, cidade, UF, cep, telefone, celular, raça/cor.						
-35 | Ver grade horária	Adrianne | nome do aluno, numeromatrícula, grade (horario X dias )						
+34 | Ver dados Pessoais | Adrianne | nome, mãe, pai, data de nascimento, Nacionalidade, UF nascimento, município, rg, cpf, nível, matrícula, status (bloqueado ou n), PNE, conclusão médio, tipo de escola médio, email, endereço(logradouro, cidade, UF, cep, telefone, celular, raça/cor.						
+35 | Ver grade horária | Adrianne | nome do aluno, numeromatrícula, grade (horario X dias )						
 36 | Visualizar lista de disciplinas matriculadas | Adrianne | código,disciplina, turma, professor						
 37 | Visualizar histórico escolar | Adrianne | Disciplina (código, descrição,departamento), menção, crédito [ área concentrada (OBR, OPT), domínio conexo( OBR, OPT), módulo livre das disciplinas por período. 						
 38 | Ver dados de uma disciplina* | Adrianne | órgão, código, denominação, nível, vigência, pré-requisitos, programa/ementa da disciplina						
