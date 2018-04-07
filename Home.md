@@ -22,6 +22,8 @@ A principal motivação para a escolha dessa ferramenta é, além da maior facil
 
 ## Equipe de Requisitos
 
+Consiste em seis alunos da disciplina de Requisitos de Software, com diferentes perfis e em diferentes posições do fluxograma do curso. É possível contatá-los segundo os dados a seguir:
+
 | Membro | E-mail | GitHub |
 | :-----: | :----: | :----: |
 |Adrianne Alves da Silva | driah_as@hotmail.com | [drianne](https://github.com/drianne) |
