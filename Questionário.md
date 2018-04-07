@@ -129,8 +129,11 @@ Texto explicativo : No questionário abaixo dê sua opinião sobre o nível de i
 Questões: 
 
 1. Visualizar os cursos presentes nos quatro campus da Universidade para saber dados como limite de permanência e relação de créditos.
+
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 2. Pesquisar por disciplinas para ver informações sobre estas.
 
