@@ -40,6 +40,12 @@ Visualizar Saldo do RU |  |  |  | X
 Visualizar histórico escolar |  | X |  |
 Trancar disciplina |  |  | X |
 
+## Comentários
+
+A primeira versão do moscow apresentado pela equipe contou com uma validação posterior por meio de um questionário aplicado nos grupos da UnB, rede social do facebook. Com os resultados apresentados na página de [questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Question%C3%A1rio), atualizou-se o moscow. Uma curiosidade da observação do ponto de vista dos usuários do sistema é que eles consideram que todas as funcionalidades apresentadas são essenciais para a existência e correto funcionamento do sistema.  
+
+
+
 ***
 
 #### Referências
