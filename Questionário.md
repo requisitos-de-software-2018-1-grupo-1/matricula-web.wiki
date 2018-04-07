@@ -36,20 +36,18 @@ Questões:
 
 1. Quanto você frequenta o R.U ? 
 ---
-
-1- Nunca 
-2- Raramente 
-3- Às vezes 
-4- Quase sempre 
-5- Todos os dias 
-
+1. Nunca 
+2. Raramente 
+3. Às vezes 
+4. Quase sempre 
+5. Todos os dias 
 ---
 
 2. Se você frequenta, quantas refeições vocês faz no R.U?
 ---
-1- Uma 
-2- Duas 
-3- Três
+1-Uma 
+2-Duas 
+3-Três
 ---
 
 3. Você possui auxílio alimentação?
