@@ -130,8 +130,8 @@ Questões:
 
 1. Acha incômodo precisar do coordenador para entrar ou sair da fila de espera?
 ---
-1- Sim 
-2- Não
+o - Sim 
+o - Não
 ---
 
 2. Gostaria de entrar ou sair da fila de espera pelo matricula web?
