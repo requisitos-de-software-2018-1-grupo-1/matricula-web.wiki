@@ -4,6 +4,7 @@
 --------- | ------ | ------- | -------
 29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira |
 30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
+01/04/2018 | 0.1 | Entrevista Coordenador | Victor Leite |
 
 ## Entrevista
 
@@ -11,17 +12,17 @@ Consiste em uma técnica de elicitação de requisitos para encontrar os requisi
 
 As entrevistas fechadas se baseiam basicamente em perguntas definidas a priori, de modo que os entrevistados seguem as perguntas da maneira como elas foram especificadas. Por sua vez, as entrevistas abertas há apenas um roteiro pré definido de questões que podem ser modificadas ao longo da entrevista, a fim de obter uma maior compreensão das necessidades dos interessados. Dessa forma, a técnica se torna mais flexível de modo que as informações sejam mais subjetivas.
 
-É necessário salientar, entretanto que existe dificuldade para lidar com esse tipo de elicitação devido ao grande número de dados obtidos. Nessa atividade, foi construído um modelo de entrevista fechada. 
+É necessário salientar, entretanto que existe dificuldade para lidar com esse tipo de elicitação devido ao grande número de dados obtidos. Nessa atividade, foi construído um modelo de entrevista fechada.
 
-## Entrevista versão 1 :  Geral 
+## Entrevista versão 1 :  Geral
 
 ![img](https://preview.ibb.co/i3HuX7/entrevista_Geral1.jpg)
 
 As questões iniciais dessa entrevista, são:
 
 1. Você me permite gravar esta entrevista em áudio?
-2. Todo dia tem fila para a recarga, já pensou se não fosse preciso pegá-la? 
-3. Você costuma recarregar a carteirinha aqui todos os dias ou coloca créditos para a semana ou mês? 
+2. Todo dia tem fila para a recarga, já pensou se não fosse preciso pegá-la?
+3. Você costuma recarregar a carteirinha aqui todos os dias ou coloca créditos para a semana ou mês?
 4. Pelo menos agora você tem como ver seu saldo no MW antes de pegar essa fila, né? Você costuma usar esse recurso?
 5. Já que há essa opção, você acha que seria bom poder colocar recarga também por lá?
 6. Nas você tem costume de comprar coisas pela internet?
@@ -31,7 +32,7 @@ Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como
 
 ## Entrevista versão 2 : Desenvolvedores/mantenedores do matrícula web
 
-![img](https://preview.ibb.co/bBNgen/entrevista_Cpd2.jpg) 
+![img](https://preview.ibb.co/bBNgen/entrevista_Cpd2.jpg)
 
 As questões dessa entrevista são:
 
@@ -45,7 +46,16 @@ As questões dessa entrevista são:
 8. Como é disponibilizada a relação de matérias e professores que compõe a oferta de disciplinas?
 9. Qual é o papel do coordenador no matrícula web (ex: limitação de créditos)?
 
-As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, todos os componentes do grupo revisaram e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá posterior à essa postagem. 
+As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, todos os componentes do grupo revisaram e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá posterior à essa postagem.
 
+## Entrevista com Coordenador
 
+Entrevista fechada elaborada por Victor Leite, com o intuito de elicitar requisitos relacionados ao ator Coordenador.
 
+Propósito: Entender a participação do(a) coordenador(a) no MW, especialmente no processo de oferta de disciplinas.
+
+1. Quais são as permissões/features que só você, como coordenador, possui?
+2. Qual é a sua participação na oferta de disciplinas? Como esse processo acontece?
+3. Quais são as regras de negócio para a oferta de disciplinas? E para a oferta individual (pré-matrícula)?
+4. Quais são os critérios/informações importantes para que uma disciplina seja ofertada? E como você recebe as informações de quantidade de professores, salas disponíveis, etc?
+5. É você mesmo quem faz o “lançamento” da oferta de disciplinas? Se sim, você utiliza o MW pra isso, e como? Se não, qual sistema e como ele se integra ao MW (seu escopo)?
