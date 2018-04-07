@@ -16,6 +16,10 @@ O [Matrícula Web](http://www.matriculaweb.unb.br/), conhecido como MW, consiste
 
 ![Fluxograma Básico](https://i.imgur.com/altFgjn.png)
 
+### Motivação da escolha
+
+A principal motivação para a escolha dessa ferramenta é, além da maior facilidade para levantamento dos dados, visto que fazemos parte do universo de informações, a oportunidade de conhecer de uma forma melhor um sistema utilizado recorrentemente, no que diz respeito à nossa participação como aluno. É importante, nesse sentido, descobrir como a plataforma se relaciona com outras utilizadas no macrosistema ou como ocorrem processos que envolvem outros personagens da universidade. Espera-se que ao final da disciplina a equipe possua um conhecimento geral e mais profundo do funcionamento do ecossistema ao qual estamos inseridos.
+
 ## Equipe de Requisitos
 
 | Membro | E-mail | GitHub |
