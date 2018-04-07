@@ -129,66 +129,76 @@ Texto explicativo : No questionário abaixo dê sua opinião sobre o nível de i
 Questões: 
 
 1. Visualizar os cursos presentes nos quatro campus da Universidade para saber dados como limite de permanência e relação de créditos.
-
 ---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
 2. Pesquisar por disciplinas para ver informações sobre estas.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 3. Visualizar o fluxo de um curso a fim de ver as disciplinas que o compõe.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 4. Visualizar a ementa e demais informações de uma disciplina.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 5. Ver a oferta de uma disciplina para programar a minha grade horária.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 6. Visualizar fila de espera em determinada disciplina. 
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 7. Visualizar o currículo de um curso para ver todas as disciplinas obrigatórias e optativas.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 8. Visualizar a minha menção.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 9. Ter acesso aos meus dados pessoais para ter certeza de que estão corretos.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 10. Visualizar meu saldo no RU.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 11. Visualizar meu histórico escolar.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 12.  Trancar uma disciplina que não quero mais cursar.
-
+---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
+---
 
 ![img](https://ibb.co/gEueBc)
 ____________________________________________________________________________________
