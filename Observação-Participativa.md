@@ -16,7 +16,7 @@ Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferên
 
 O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
 
-## Observação participativa por Vinícius cantuária
+## Observação participativa por Vinícius Cantuária
 
 Número | Requisito
 -- | --
