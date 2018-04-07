@@ -10,6 +10,8 @@ Este repositório contém todos os artefatos desenvolvidos na disciplina de [Req
 
 O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de [elicitação de requisitos](http://www.okconcursos.com.br/apostilas/apostila-gratis/133-metodologia-de-desenvonvimento-de-sistemas/455-elicitacao-de-requisitos#.WsjyEJ-nG00) abrangendo as primeiras especulações da ideia com o uso de artefatos como [RichPictures](https://www.sswm.info/planning-and-programming/exploring-tools/preliminary-assessment-current-status/rich-pictures) ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
 
+É possível ver todo o material intermediário produzido armazenado no drive através do link : [artefatos](https://drive.google.com/drive/folders/1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO?usp=sharing)
+
 ## Sobre a Aplicação
 
 O [Matrícula Web](http://www.matriculaweb.unb.br/), conhecido como MW, consiste em um sistema da Universidade de Brasília - UnB responsável, principalmente, pela solicitação de matrícula nas disciplinas e visualização de informações referentes à situação do aluno, como grade horária e histórico escolar. O acesso ao software é básico, necessitando apenas do login e senha que em primeira instância, são fornecidos no ato do registro. O fluxograma básico de uso pelo estudante, conforme disponibilizado no GUIA do calouro 2018/1, está representado na imagem a seguir:
@@ -19,7 +21,7 @@ O [Matrícula Web](http://www.matriculaweb.unb.br/), conhecido como MW, consiste
 ### Motivação da escolha
 
 A principal motivação para a escolha dessa ferramenta é, além da maior facilidade para levantamento dos dados, visto que fazemos parte do universo de informações, a oportunidade de conhecer de uma forma melhor um sistema utilizado recorrentemente, no que diz respeito à nossa participação como aluno. É importante, nesse sentido, descobrir como a plataforma se relaciona com outras utilizadas no macrosistema ou como ocorrem processos que envolvem outros personagens da universidade. Espera-se que ao final da disciplina a equipe possua um conhecimento geral e mais profundo do funcionamento do ecossistema ao qual estamos inseridos.
-
+-
 ## Equipe de Requisitos
 
 Consiste em seis alunos da disciplina de Requisitos de Software, com diferentes perfis e em diferentes posições do fluxograma do curso. É possível contatá-los segundo os dados a seguir:
