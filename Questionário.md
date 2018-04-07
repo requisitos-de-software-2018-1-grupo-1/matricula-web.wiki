@@ -111,7 +111,7 @@ Questões:
 
 11. O que você gostaria de fazer/ver nessa funcionalidade?
 ---
-*Aqui um espaço para a escrita*
+Aqui um espaço para a escrita
 ---
 
 **2.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
@@ -170,7 +170,7 @@ Questões:
 
 7. Existe alguma funcionalidade, não mencionada, que você gostaria de adicionar?
 ---
-*Aqui um espaço para a escrita.*
+Aqui um espaço para a escrita.
 ---
 
 # Resultados das pesquisas
