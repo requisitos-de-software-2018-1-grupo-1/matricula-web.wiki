@@ -172,7 +172,7 @@ Questões:
 Aqui um espaço para a escrita.
 ---
 
-# Resultados das pesquisas
+### Resultados das pesquisas
 
 Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e com isso, foi possível coletar opiniões de um número razoável de pessoas.
 
@@ -263,7 +263,7 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-# Resultados das pesquisas
+### Resultados das pesquisas
 
 O questionário em questão teve a participação de cerca de 88 pessoas, alunos e alunas da UNB. Esse questionário foi apresentado em um grupo da Universidade no facebook, seu resultado foi mostrado durante a apresentação do grupo na aula de Requisitos de Software. 
 
