@@ -5,6 +5,7 @@
 29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira |
 04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
 04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
+07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin |
 
 ## Questionário
 
