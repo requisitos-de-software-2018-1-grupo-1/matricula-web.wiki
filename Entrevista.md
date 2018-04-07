@@ -72,3 +72,7 @@ Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especi
 3. Você utiliza o MW para realizar as matrículas? Se sim, que funcionalidade(s) você utiliza? Se não, que 4. sistema utiliza e como ele é integrado ao MW (seu escopo)?
 5. Que funcionalidade você mais utiliza? E como?
 6. Que processos hoje realizados “manualmente” por você, você gostaria que fosse realizado de forma automática e/ou pelos próprios alunos pelo MW?
+
+## RESULTADOS
+
+Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato com os atores listados mas até o momento não existem respostas. Foi enviado um email para a coordenação e para o atual coordenador de engenharia de software, além disso, procurou-se por meio de outras mídias, como whatsapp,  ex-coordenadores de curso, a fim de obter a visão destes. 
