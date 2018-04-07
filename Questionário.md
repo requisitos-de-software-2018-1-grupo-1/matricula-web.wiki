@@ -45,67 +45,67 @@ Questões:
 
 2. Se você frequenta, quantas refeições vocês faz no R.U?
 ---
-1-Uma 
-2-Duas 
-3-Três
+1. Uma 
+2. Duas 
+3. Três
 ---
 
 3. Você possui auxílio alimentação?
 ---
-1- Sim 
-2-Não
+1. Sim 
+2. Não
 ---
 
 4. Caso não possua, quantas recargas você faz por mês?
 ---
-1- Zero  
-2- 1 à 5  
-3- 5 à 10  
-4- 10 à 15  
-5- Mais que 15
+1. Zero  
+2. 1 à 5  
+3. 5 à 10  
+4. 10 à 15  
+5. Mais que 15
 ---
 
 5. Quantas vezes você utiliza o Matrícula Web para verificar seu saldo?
 ---
-1- Nunca 
-2- Raramente 
-3- Às vezes 
-4- Quase sempre 
-5- Todos os dias
+1. Nunca 
+2. Raramente 
+3. Às vezes 
+4. Quase sempre 
+5. Todos os dias
 ---
 
 6. Vocẽ possui cartão de crédito? 
 ---
-1- Sim 
-2- Não
+1. Sim 
+2. Não
 ---
 
 7. Quanto você costuma utilizar seu cartão de crédito para comprar online? 
 ---
-1- Nunca 
-2- Raramente 
-3- Ás vezes 
-4-Quase sempre 
-5- Sempre
+1. Nunca 
+2. Raramente 
+3. Ás vezes 
+4. Quase sempre 
+5. Sempre
 ---
 
 8. Quanto facilitaria sua vida caso fosse possivel recarregar seu saldo pelo MW?
 ---
-1- Nada 
-2-Pouco 
-3- Muito
+1. Nada 
+2. Pouco 
+3. Muito
 ---
 
 9. Você possui vale alimentação?
 ---
-1- Sim 
-2- Não
+1. Sim 
+2. Não
 ---
 
 10. Você gostaria de usar seu vale alimentação para carregar a carteirinha do R.U?
 ---
-1- Sim 
-2- Não
+1. Sim 
+2. Não
 ---
 
 11. O que você gostaria de fazer/ver nessa funcionalidade?
@@ -128,43 +128,43 @@ Questões:
 
 1. Acha incômodo precisar do coordenador para entrar ou sair da fila de espera?
 ---
-o - Sim 
-o - Não
+1. Sim 
+2. Não
 ---
 
 2. Gostaria de entrar ou sair da fila de espera pelo matricula web?
 ---
-1- Entrar e sair  
-2- Somente entrar  
-3- Somente sair 
-4- Nenhum dos anteriores
+1. Entrar e sair  
+2. Somente entrar  
+3. Somente sair 
+4. Nenhum dos anteriores
 ---
 
 3. Seria interessante se você pudesse se candidatar a monitoria diretamente pelo matrícula web?
 ---
-0- Desnecessário  
-2- Interessante  
-3- Necessário
+0. Desnecessário  
+2. Interessante  
+3. Necessário
 ---
 
 4. Acha que seria interessante poder imprimir documentos com certificado digital pelo matrícula web? (Não precisando ir a secretária.)
 ---
-0- Desnecessário 
-2- Interessante  
-3- Necessário
+0. Desnecessário 
+2. Interessante  
+3. Necessário
 ---
 
 5. Já solicitou uma mudança de curso?
 ---
-1- Sim   
-2- Não
+1. Sim   
+2. Não
 ---
 
 6. Acha que seria interessante poder solicitar a mudança diretamente pelo matrícula web?
 ---
-0- Desnecessário  
-2- Interessante  
-3- Necessário
+0. Desnecessário  
+2. Interessante  
+3. Necessário
 ---
 
 7. Existe alguma funcionalidade, não mencionada, que você gostaria de adicionar?
