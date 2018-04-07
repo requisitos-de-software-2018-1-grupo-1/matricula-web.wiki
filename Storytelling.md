@@ -5,6 +5,8 @@ Data | Versão | Descrição | Autor
 28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
 02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
 04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
+06/04/2018 | 0.1 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
+06/04/2018 | 0.1 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
 
 # Storytelling
 
@@ -39,7 +41,7 @@ Ao clicar no botão 'Fluxo', foi redirecionado para uma nova página que exibia 
 
 Voltando à pagina anterior e clicando em 'Currículo, visualizou a mesma tabela com informações básicas do curso, mas com algumas informações extras como: habilitação, currículo vigente, reconhecimento pelo MEC, duração e créditos por semestre. Logo abaixo, observou que mostravam uma lista de todas as disciplinas obrigatórias e optativas do curso.
 
-## Resultado Obtido
+#### Resultado Obtido
 
 Número | Requisito
 -- | --
@@ -48,6 +50,33 @@ Número | Requisito
 3 | O sistema deve exibir a tabela com informações básicas/gerais do curso selecionado
 4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
+
+### Ver cursos de graduação de um campus
+
+##### Essa técnica foi aplicada por Adrianne Alves como entrega individual da disciplina.A persona da história é a Marina.
+
+Marina é uma moça que está no segundo ano do ensino médio numa escola pública do
+Distrito Federal e ainda não sabe para qual o curso deseja utilizar a sua nota do enem no
+próximo ano. Sua mãe disse que não deixará que ela ela saia do Gama para fazer um
+curso superior, então Marina tem uma decisão a tomar : Deve estudar no Gama em uma
+universidade pública. Ela pesquisou e viu que a melhor universidade da região é a
+Universidade de Brasília, entretanto, está numa situação complicada pois nem mesmo
+sabe quais são os cursos oferecidos pela Faculdade do Gama.
+
+Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é
+Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da
+qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só
+demonstram as disciplinas ofertadas. Olhando mais um pouco, para sua sorte ela
+encontrou de cara uma aba chamada ‘curso’ e percebeu que ao clicar no símbolo ‘+’ ao
+lado aparecia exatamente o que ela procurava, o campus do Gama.
+
+Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar
+nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do
+campus ‘Gama’, como ela queria. Percebeu que havia um total de 6 cursos existentes no
+campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não
+sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com
+informações sobre a ‘modalidade’ e o ‘turno’.
+
 
 ***
 
