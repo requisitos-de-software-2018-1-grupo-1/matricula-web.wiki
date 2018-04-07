@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 -- | -- | -- | --
 04/04/2018 | 0.1 | Criação de Observação Participativa do Matrícula Web | Vinícius Cantuária
 05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
+05/04/2018 | 0.1 | Observação participativa comentada | Adrianne Alves da Silva
 
 ## Sobre a Técnica
 
@@ -15,11 +16,11 @@ Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferên
 
 O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
 
-## Resultado Obtido
+## Observação participativa por Vinícius cantuária
 
 Número | Requisito
 -- | --
-1 | O usuário deve ser capaz de escolhe o ensino superior
+1 | O usuário deve ser capaz de escolher o ensino superior
 2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
 3 | O usuário deve ser capaz de pesquisar matérias dos cursos
 4 | O usuário deve ser capaz de visualizar os cursos de um campus específico à qualquer momento
@@ -55,6 +56,111 @@ Número | Requisito
 34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula
+
+## Observação participativa por Adrianne Alves
+
+Esta observação foi realizada utilizando-se engenharia reversa e possui comentários a cerca das funcionalidades levantadas. Decidiu-se por uma divisão em módulos e subdivisão subsequente, de modo que só não foi possível introduzir a visão e uso do coordenador sobre a ferramenta. É preciso salientar que esta é uma listagem de requisitos por módulo, por esse motivo contempla funcionalidades identicas, essas marcadas com o asterisco (*).
+
+**Requisitos Funcionais**
+
+**Módulo Generalizado**		
+
+ID | Descrição | Identificador | Comentário
+-- | -- | -- | -- 								
+-1 | Ver relação de campus da Universidade | Adrianne							
+0 | Realizar Login | Adrianne							
+1 | Recuperar Senha | Adrianne							
+2 | Validar Login (captcha) | Adrianne							
+3 | Ver Semestre Atual | Adrianne
+
+**Módulo Visitante**
+
+**SubModulo - Graduação**
+
+ID | Descrição | Identificador | Comentário
+-- | -- | -- | -- 						
+4 | Pesquisar Disciplina* | Adrianne							
+5 | Ver relação de cursos de um campus* |  Adrianne | Ver quantidade, turno e modalidade						
+6 | Pesquisar Curso em um campus* | Adrianne | Buscar curso por código ou denominação, dentro de um campus						
+7 | Ver dados de um curso* | Adrianne |	ver código, número de habilitações , informações sobre permanência, créditos e portaria de reconhecimento						
+8 | Ver fluxo de uma habilitação* | Adrianne | Ver fluxo de um curso : matérias por período, quantidade de créditos deste. Ver prioridade, tipo, departamento, código, nome, créditos de uma matéria, período de referência						
+9 | Ver currículo de um curso* | Adrianne | código do curso, habilitação, Nível, currículo vigente, reconhecimento pelo MEC, duração , créditos por período, permanência semestral, créditos totais, módulo livre.						
+10 | Listar disciplinas obrigatórias de um curso* | Adrianne |Ver lista de disciplinas obrigatórias ( por código, disciplina, créditos, area)						
+11 | Listar disciplinas optativas de um curso* | Adrianne | Ver lista de disciplinas optativas ( por código, disciplina, créditos, area)						
+12 | Ver disciplinas equivalentes em um curso* | Adrianne | Ver as opções de diciplinas a serem cursadas levando em conta um determinado ciclo e área de conhecimento.						
+13 | Ver departamentos de um campus* | Adrianne | Ver número de departamentos existentes, código, sigla e denominação dos departamentos						
+14 | Pesquisar departamento de um campus* | Adrianne | Pesquisar por código e denominação						
+15 | Ver disciplinas de um departamento * | Adrianne | Ver código e denominação das disciplinas de um departamento, além do número de disciplinas disponíveis						
+16 | Buscar disciplina ofertada * | Adrianne | Por código ou denominação e por horário da aula						
+17 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor, reserva para um curso						
+18 | Ver alunos não atendidos por falta de vagas em uma disciplina* | Adrianne | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR,  se já se matriculou em outra turma e desistente						
+19 | Pesquisar aluno não atendido por falta de vaga* | Adrianne	| Busca por nome						
+20 | Ver orientações sobre o período de matrícula atual | Adrianne | Texto informativo a respeito das datas de matrícula						
+
+**SubModulo - Pós Graduação(Mestrado/Doutorado)**
+
+ID | Descrição | Identificador | Comentário 	
+-- | -- | -- | -- 						
+21 | Ver informações gerais sobre pós graduação | Adrianne | Texto informativo descrevendo o que são o mestrado e o doutorado						
+22 | Ver relação de cursos de pós graduação em um campus | Adrianne | Ver quantidade, turno e modalidade , código e denominação dos cursos						
+23 | Pesquisar Curso de pós graduação em um campus | Adrianne | Buscar curso por código ou denominação, dentro de um campus						
+24 | Ver dados de um curso de pós graduação | Adrianne | Ver código, número de áreas de concentração , informações sobre permanência, créditos e portaria de reconhecimento, classificação (Mestrado, Doutorado)						
+25 | Ver currículo de uma habilitação | Adrianne | Ver currículo de um curso :  número, nome, nível (mestrado/doutorado), vigência do currículo,  grau da formação, duração, créditos por período, permanência semestral, créditos exigidos						
+26 | Listar disciplinas obrigatórias de um curso* | Adrianne | Ver lista de disciplinas obrigatórias ( código, disciplina, créditos, area)						
+27 | Listar disciplinas optativas de um curso* | Adrianne | Ver lista de disciplinas optativas ( por código, disciplina, créditos, area)						
+28 | Ver disciplinas equivalentes em um curso* | Adrianne | Ver as opções de diciplinas a serem cursadas levando em conta um determinado ciclo e área de conhecimento.						
+29 | ver dados/ementa/programa de uma disciplina* | Adrianne	órgão, código, denominação, nível, vigência, pré-requisitos						
+30 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor						
+31 | Ver disciplinas de um departamento * | Adrianne | Ver código e denominação das disciplinas de um departamento, além do número de disciplinas disponíveis						
+
+**Módulo Logado**
+
+**SubModulo - Graduação**
+
+ID | Descrição | Identificador | Comentário
+-- | -- | -- | -- 							
+32 | Ver informações gerais sobre pós graduação  | Adrianne | Texto com orientação a respeito da matrícula						
+33 | Visualizar saldo do RU | Adrianne							
+34 | Ver dados Pessoais	Adrianne | nome, mãe, pai, data de nascimento, Nacionalidade, UF nascimento, município, rg, cpf, nível, matrícula, status (bloqueado ou n), PNE, conclusão médio, tipo de escola médio, email, endereço(logradouro, cidade, UF, cep, telefone, celular, raça/cor.						
+35 | Ver grade horária	Adrianne | nome do aluno, numeromatrícula, grade (horario X dias )						
+36 | Visualizar lista de disciplinas matriculadas | Adrianne | código,disciplina, turma, professor						
+37 | Visualizar histórico escolar | Adrianne | Disciplina (código, descrição,departamento), menção, crédito [ área concentrada (OBR, OPT), domínio conexo( OBR, OPT), módulo livre das disciplinas por período. 						
+38 | Ver dados de uma disciplina* | Adrianne | órgão, código, denominação, nível, vigência, pré-requisitos, programa/ementa da disciplina						
+39 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor, reserva para um curso						
+40 | Ver alunos não atendidos por falta de vagas em uma disciplina* | Adrianne | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR,  se já se matriculou em outra turma e desistente						
+41 | Pesquisar aluno não atendido por falta de vaga* | Adrianne | Busca por nome						
+42 | Ver total de cŕeditos | Adrianne | exigidos, obtidos, a obter						
+43 | Ver esquema de menções | Adrianne | SR, II , MI, MM , MS, SS						
+44 | Ver dados do aluno para simples conferência | Adrianne | nome, mãe, pai, data de nascimento, Nacionalidade, semestre de ingresso, forma de ingresso, matrícula, curso, habilitação, grau, portaria de reconhecimento						
+45 | Ver quadro resumo | Adrianne | disciplinas por periodo, créditos cursados e recomendados						
+46 | Ver contabilização de créditos | Adrianne | Créditos exigidos, obtidos, a obter e integralizado a respeito de atividade complementar, atividade de extensão, OPT - área de concentração, OPT - Domínio conexo, módulo livre e do curso.						
+47 | Ver contabilização de menções | Adrianne | SR, II , MI, MM , MS, SS,CC, TR, TJ, SC, EQ, DP, AP, débito acumulado, posição do fluxo, ira, tgm, permanência max e min, max e min crédito por período						
+48 | Sair do sistema | Adrianne | Deslogar, voltar ao estado de visitante do sistema						
+49 | Ver site geral da UnB | Adrianne | http://www.unb.br/graduacao?menu=439						
+50 | Ver relação de cursos de um campus* | Adrianne |  Ver quantidade, turno e modalidade						
+51 | Pesquisar Curso em um campus* | Adrianne | Buscar curso por código ou denominação, dentro de um campus						
+52 | Ver dados de um curso* | Adrianne | ver código, número de habilitações , informações sobre permanência, créditos e portaria de reconhecimento						
+53 | Ver fluxo de uma habilitação* | Adrianne | Ver fluxo de um curso : matérias por período, quantidade de créditos deste. Ver prioridade, tipo, departamento, código, nome, créditos de uma matéria						
+54 | 								
+55 | 								
+56 | Ver currículo de um curso* | Adrianne | código do curso, habilitação, Nível, currículo vigente, reconhecimento pelo MEC, duração , créditos por período, permanência semestral, créditos totais, módulo livre.						
+57 | Ver departamentos de um campus* | Adrianne | Ver número de departamentos existentes, código, sigla e denominação dos departamentos						
+58 | Pesquisar departamento de um campus* | Adrianne | Pesquisar por código e denominação						
+59 | Ver disciplinas de um departamento * | Adrianne | Ver código e denominação das disciplinas de um departamento, além do número de disciplinas disponíveis						
+60 | Ver dados/ementa/programa de uma disciplina* | Adrianne | órgão, código, denominação, nível, vigência, pré-requisitos						
+61 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor, reserva para um curso						
+62 | Ver alunos não atendidos por falta de vagas em uma disciplina* | Adrianne | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR,  se já se matriculou em outra turma e desistente						
+63 | Pesquisar aluno não atendido por falta de vaga* | Adrianne | Busca por nome						
+64 | Matricular em uma disciplina  | Adrianne | Adicionar disciplinas por código, definir prioridade e turma						
+65 | Gerenciar disciplinas ofertadas individualmente | Adrianne	 | Confirmar ou retirar disciplina, enviar matrícula 						
+66 | Ver oferta individual de disciplinas | Adrianne | ver nome, código e turma das disciplinas ofertadas de acordo ao perfil do aluno						
+67 | Confirmar lista de Espera | Adrianne							
+68 | Visualizar resultado da matrícula | Adrianne | Nome, código das disciplinas,turma, etapa e situação (matriculado, processando, não matriculado)						
+69 | Imprimir relatório | Adrianne | Imprimir resultado, histórico, quadro Resumo,						
+70 | Retirar Disciplina | Adrianne | Retirar matrícula de disciplinas durante perído de reajuste						
+71 | Trancar Disciplina | Adrianne | Trancar ou desistir da matrícula em uma disciplina após período de ajuste						
+72 | Trancar matrícula do semestre | Adrianne | Tranca assim que clicar na opção						
+73 | Solicitar Diploma | Adrianne | Precisa ser possível formando (semestre que está cursando)						
 
 ***
 
