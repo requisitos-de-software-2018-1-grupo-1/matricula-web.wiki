@@ -4,11 +4,11 @@
 
 ## Sobre o Repositório
 
-Este repositório contém todos os artefatos desenvolvidos na disciplina de Requisitos de Software, da Universidade de Brasília, Faculdade do Gama. Sua organização gira em torno principalmente da Wiki, pois decorre da produção de documentação, não envolvendo desenvolvimento de código. Através do uso de abas é disponibilizado, em ordem cronológica, tudo o que foi levantado, apresentando as diversas versões produzidas ao longo dos módulos. Dessa forma, para acompanhar o desenvolvimento do projeto, basta acessar os links à direita.
+Este repositório contém todos os artefatos desenvolvidos na disciplina de [Requisitos de Software](https://www.devmedia.com.br/introducao-a-requisitos-de-software/29580), da Universidade de Brasília, Faculdade do Gama. Sua organização gira em torno principalmente da [Wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki), pois decorre da produção de documentação, não envolvendo desenvolvimento de código. Através do uso de abas é disponibilizado, em ordem cronológica, tudo o que foi levantado, apresentando as diversas versões produzidas ao longo dos módulos. Dessa forma, para acompanhar o desenvolvimento do projeto, basta acessar os links à direita.
 
 ## Sobre o Projeto
 
-O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de elicitação de requisitos abrangendo as primeiras especulações da ideia com o uso de artefatos como RichPictures ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
+O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de [elicitação de requisitos](http://www.okconcursos.com.br/apostilas/apostila-gratis/133-metodologia-de-desenvonvimento-de-sistemas/455-elicitacao-de-requisitos#.WsjyEJ-nG00) abrangendo as primeiras especulações da ideia com o uso de artefatos como [RichPictures](https://www.sswm.info/planning-and-programming/exploring-tools/preliminary-assessment-current-status/rich-pictures) ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
 
 ## Sobre a Aplicação
 
