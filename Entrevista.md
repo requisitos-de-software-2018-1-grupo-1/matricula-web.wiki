@@ -5,6 +5,7 @@
 29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira |
 30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
 01/04/2018 | 0.1 | Entrevista Coordenador | Victor Leite |
+01/04/2018 | 0.1 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite |
 
 ## Entrevista
 
@@ -59,3 +60,15 @@ Propósito: Entender a participação do(a) coordenador(a) no MW, especialmente 
 3. Quais são as regras de negócio para a oferta de disciplinas? E para a oferta individual (pré-matrícula)?
 4. Quais são os critérios/informações importantes para que uma disciplina seja ofertada? E como você recebe as informações de quantidade de professores, salas disponíveis, etc?
 5. É você mesmo quem faz o “lançamento” da oferta de disciplinas? Se sim, você utiliza o MW pra isso, e como? Se não, qual sistema e como ele se integra ao MW (seu escopo)?
+
+## Entrevista com Funcionário SAA
+
+Entrevista fechada elaborada por Victor Leite, com o intuito de elicitar requisitos relacionados à figura da Secretaria da UnB.
+
+Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especialmente no processo de matrícula.
+
+1. Quais são as permissões/features que só você, como funcionário(a) do SAA, possui?
+2. Qual sua participação no processo de matrículas? Como esse processo acontece?
+3. Você utiliza o MW para realizar as matrículas? Se sim, que funcionalidade(s) você utiliza? Se não, que 4. sistema utiliza e como ele é integrado ao MW (seu escopo)?
+5. Que funcionalidade você mais utiliza? E como?
+6. Que processos hoje realizados “manualmente” por você, você gostaria que fosse realizado de forma automática e/ou pelos próprios alunos pelo MW?
