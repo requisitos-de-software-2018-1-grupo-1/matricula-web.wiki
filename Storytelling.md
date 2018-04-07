@@ -77,6 +77,27 @@ campus e que apesar de existir um campo de ‘busca’ não seria útil para ela
 sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com
 informações sobre a ‘modalidade’ e o ‘turno’.
 
+### Ver limite de permanência de um curso
+
+##### Essa técnica foi aplicada por Adrianne Alves como entrega individual da disciplina.A persona da história é a Marina.
+
+Marina conseguiu visualizar os cursos de graduação do campus do Gama, mas saiu da
+plataforma sem saber qual o tempo de duração de nenhum deles. Ela tinha ouvido dizer
+que engenharia durava 6 anos, mas não estava certa disso. Ela visitou novamente o
+matrícula web, foi em ‘Curso’ e selecionou o ‘Gama’.
+Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa,
+mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’.
+Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda
+assim não sabia ao certo que curso fazer. Clicou sobre o nome do curso de engenharia
+de energia, viu que na nova página havia um botão de ‘fluxo’ e outro de ‘currículo’, além
+de uma tabela com informações sobre créditos a serem cursados e quantidade de horas
+de extensão.
+Procurando na tabela de informações observou que havia ‘Limite de permanência
+mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade
+se encontrava essa informação. Ela não desistiu e clicou no botão ‘Fluxo’ que possuía
+lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e
+conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela
+concluiu o que significa 5 anos.
 
 ***
 
