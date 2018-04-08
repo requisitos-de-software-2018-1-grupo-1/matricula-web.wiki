@@ -32,3 +32,4 @@
 
   * [Cenário](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cenário)
   * [Léxico](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Léxico)
+  * [Cenário & Léxico](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rios-&-L%C3%A9xicos)
