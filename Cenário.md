@@ -477,6 +477,20 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O aluno seleciona a disciplina que deseja
 | | O aluno clica em CONFIRMAR
 
+| | Cenário 029 |
+| -- | -- |
+| **Título** | Confirmar lista de espera
+| **Objetivo** | Permanecer na lista de alunos que concorrem por uma vaga
+| **Contexto** | Aluno solicitou matricula em determinada disciplina mas após o período de matrícula ele não conseguiu ser matriculado pois as vagas acabaram.
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição** | O aluno precisa ter requisitado a disciplina no período de matrícula
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em CONFIRMAR LISTA
+| | O aluno seleciona a disciplina
+| | O aluno clica em PERMANECER NA LISTA
+
 ***
 
 #### Referências
