@@ -321,6 +321,22 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### M
 
+| Modulo Livre <a name="modulolivre"></a>|
+| -- |
+| **Noção:** |
+|  Créditos em disciplinas que não compõe nem as disciplinas obrigatórias nem as optativas de um determinado curso.
+| **Impacto:** |
+|  O aluno tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na graduação dele. 
+|  Possibilita que o aluno possa cursar disciplinas que não são do seu curso e mesmo assim adquirir aqueles créditos para sua graduação.
+
+| **Matrícula de Disciplinas** <a name="matriculadedisciplinas"></a> |
+| -- |
+| **Noção**
+| [Período](#periodo) para a realização de matrícula nas disciplinas pretendidas pelo aluno.
+| **Impacto**
+| O aluno pode ou não conseguir as matérias desejadas.
+
+
 | Matrícula <a name="matrícula"></a>|
 | -- |
 | **Noção:** |
