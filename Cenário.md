@@ -10,6 +10,7 @@ Data | Versão | Descrição | Autor |
 09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
 09/04/2018 | 0.6 | Formatação dos Cenários | Vinícius Cantuária
 09/04/2018 | 0.7 | Adição de 2 cenários | Victor Leite
+09/04/2018 | 0.8 | Adição de 3 cenários | Pedro Kelvin
 
 ## Sobre a Estratégia
 
