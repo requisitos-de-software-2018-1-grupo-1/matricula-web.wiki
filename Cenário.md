@@ -7,6 +7,8 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.2 | Formatação dos Cenários | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
 08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
+09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
+
 ## Sobre a Estratégia
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas, assim como elicitar a parte comportamental do software, sua dinâmica e/ou fluxo.
@@ -214,7 +216,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno entra no sistema e recebe a opção de redefinir sua senha
 | | Aluno pensa na senha que deseja e informa ao sistema
 
-
 | | Cenário 012 |
 | -- | -- |
 | **Título** |  Esqueci minha senha
@@ -268,7 +269,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Cenário 015 |
 | -- | -- |
 | **Título** |  Resolver captcha
-| **Objetivo** | Provar para o sistema que não é um robô. 
+| **Objetivo** | Provar para o sistema que não é um robô.
 | **Contexto** |  Aluno precisa realizar login mas antes precisa provar para o sistema que não é um robô.
 | **Atores** | Aluno
 | **Recursos** | Celular ou computador com internet, tempo
@@ -281,6 +282,148 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno marca as opções corretas(Fachadas de loja, carros, placas de transito, etc)
 | | Aluno clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
+
+| | Cenário 016 |
+| -- | -- |
+| **Título** | Selecionar Nível Superior
+| **Objetivo** | Visualizar cursos e matérias de um nível superior específico
+| **Contexto** | O visitante deseja ver alguma informação específica de um nível superior
+| **Atores** | Visitante
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** |
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** |
+| | Visitante seleciona o nível superior
+| | Uma nova página é carregada com cursos e matérias do nível superior selecionado
+
+| | Cenário 017 |
+| -- | -- |
+| **Título** | Visualizar Curso
+| **Objetivo** | Visualizar informações de um curso específico
+| **Contexto** | O visitante deseja ver alguma informação específica de um curso
+| **Atores** | Visitante
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** |
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
+| | Visitante seleciona o campus do curso procurado
+| | Visitante seleciona o curso procurado
+| | Uma nova página é carregada com informações básicas de grau, créditos e permanência do curso
+
+| | Cenário 018 |
+| -- | -- |
+| **Título** | Visualizar Disciplina por meio da Busca
+| **Objetivo** | Visualizar informações de uma disciplina específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Atores** | Visitante
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** |
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
+| | Visitante seleciona lupa no canto superior direito
+| | Visitante escreve o nome da disciplina procurada
+| | Visitante SELECIONA A DISCIPLINA
+| | Visitante seleciona o campus
+| | Visitante seleciona o nome da disciplina
+| | Uma nova página é carregada com informações da disciplina
+
+| | Cenário 019 |
+| -- | -- |
+| **Título** | Visualizar Disciplina por meio do Fluxo
+| **Objetivo** | Visualizar informações de uma disciplina específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Atores** | Visitante
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** |
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
+| | Visitante aperta em curso no canto esquerdo
+| | Visitante seleciona o campus
+| | Visitante seleciona o curso
+| | Uma nova página é carregada com informações básicas de grau, créditos e permanência do curso
+| | Visitante seleciona fluxo
+| | Visitante seleciona o nome da disciplina
+| | Uma nova página é carregada com informações da disciplina
+
+| | Cenário 020 |
+| -- | -- |
+| **Título** | Visualizar Disciplina por meio do Currículo
+| **Objetivo** | Visualizar informações de uma disciplina específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Atores** | Visitante
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** |
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
+| | Visitante aperta em curso no canto esquerdo
+| | Visitante seleciona o campus
+| | Visitante seleciona o curso
+| | Uma nova página é carregada com informações básicas de grau, créditos e permanência do curso
+| | Visitante seleciona currículo
+| | Visitante seleciona o nome da disciplina
+| | Uma nova página é carregada com informações da disciplina
+
+| | Cenário 021 |
+| -- | -- |
+| **Título** | Visualizar Disciplina por meio da Oferta
+| **Objetivo** | Visualizar informações de uma disciplina específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Atores** | Visitante
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** |
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
+| | Visitante aperta em oferta no canto esquerdo
+| | Visitante seleciona o campus
+| | Visitante seleciona o departamento
+| | Visitante seleciona a disciplina procurada
+| | Visitante seleciona o nome da disciplina
+| | Uma nova página é carregada com informações da disciplina
+
+| | Cenário 022 |
+| -- | -- |
+| **Título** | Realizar Login
+| **Objetivo** | Logar no matrícula web para acessar alguma área restrita
+| **Contexto** | O aluno deseja ver alguma informação restrita a cadastrados
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O aluno deve ser cadastrado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno SELECIONA O NÍVEL SUPERIOR
+| | Aluno aperto em "Entrar" no canto superior direito
+| | Aluno faz a autenticação com sua matrícula e senha
+| | Aluno RESOLVE reCAPTCHA
+| | Aluno entra na área restrita a cadastrados
+
+| | Cenário 023 |
+| -- | -- |
+| **Título** | Visualizar Histórico Escolar
+| **Objetivo** | Visualizar informações de seu histórico escolar
+| **Contexto** | O aluno deseja ver alguma informação em seu histórico escolar
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O aluno deve estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno SELECIONA O NÍVEL SUPERIOR
+| | Aluno REALIZA LOGIN
+| | Aluno clica em "Dados", ao lado de seu nome e matrícula
+| | Aluno seleciona "Histórico Escolar"
+| | Uma nova página é carregada com seu histórico escolar
+
+| | Cenário 024 |
+| -- | -- |
+| **Título** | Visualizar Quadro Resumo
+| **Objetivo** | Visualizar informações de seu quadro resumo
+| **Contexto** | O aluno deseja ver alguma informação em seu quadro resumo
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O aluno deve estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno SELECIONA O NÍVEL SUPERIOR
+| | Aluno REALIZA LOGIN
+| | Aluno clica em "Dados", ao lado de seu nome e matrícula
+| | Aluno seleciona "Quadro Resumo"
+| | Uma nova página é carregada com seu quadro resumo
 
 ***
 
