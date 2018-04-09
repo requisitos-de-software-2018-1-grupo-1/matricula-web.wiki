@@ -462,7 +462,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O aluno pode ou não conseguir as matérias desejadas.
 
 
-| Matrícula <a name="matrícula"></a>|
+| Matrícula <a name="matricula"></a>|
 | -- |
 | **Noção:** |
 |  Responsável por identificar um aluno na universidade |
