@@ -10,6 +10,7 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
 09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
 09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
+09/04/2018 | 0.8 | Adição de 15 Léxicos | Pedro Kelvin
 
 ## Sobre a Técnica
 
@@ -772,6 +773,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Informar ao aluno o seu rendimento final em determinada disciplina.
 | Aluno que recebe esta nota não está aprovado na disciplina em questão.
 | Impossibilita cursar disciplinas que têm como pré-requisito a atual.
+
+| SS <a name="ss"></a>|
+| -- |
+| **Noção**
+| Nota superior(8,9 a 10,0) em determinada [disciplina](#disciplinaobrigatorias).
+| **Impacto**
+| Informar ao aluno o seu rendimento final em determinada disciplina.
+| Aluno é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
+
 
 ### T
 
