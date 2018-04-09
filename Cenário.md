@@ -9,6 +9,7 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
 09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
 09/04/2018 | 0.6 | Formatação dos Cenários | Vinícius Cantuária
+09/04/2018 | 0.7 | Adição de 2 cenários | Victor Leite
 
 ## Sobre a Estratégia
 
@@ -420,6 +421,34 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno clica em "Dados", ao lado de seu nome e matrícula
 | | Aluno seleciona "Quadro Resumo"
 | | Uma nova página é carregada com seu quadro resumo
+
+| | Cenário 025 |
+| -- | -- |
+| **Título** | Pesquisar Disciplina
+| **Objetivo** | Encontrar uma disciplina específica.
+| **Contexto** | O aluno deseja visualizar as informações de oferta de alguma disciplina
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O aluno não precisa estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno clica no ícone de pesquisa, na barra superior da tela.
+| | Aluno digita uma palavra, para pesquisar a disciplina
+| | Uma nova página é carregada com uma lista de disciplinas que contém a palavra informada.
+
+| | Cenário 026 |
+| -- | -- |
+| **Título** | Visualizar Disciplina
+| **Objetivo** | Visualizar informações de uma disciplina
+| **Contexto** | O aluno deseja visualizar as informações de oferta de alguma disciplina
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O aluno não precisa estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno clica no ícone de pesquisa, na barra superior da tela.
+| | Aluno digita uma palavra, para pesquisar a disciplina
+| | Uma nova página é carregada com uma lista de disciplinas que contém a palavra informada.
+| | Aluno clica na disciplina que de que deseja visualizar informações de oferta.
+| | Um nova página é carregada com informações de oferta da disciplina, como turma(s), professor(es), horários, etc.
 
 ***
 

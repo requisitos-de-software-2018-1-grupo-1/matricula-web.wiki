@@ -95,6 +95,34 @@
 |                * Se disciplina desejada se encaixa em seu quadro horário, Aluno SOLICITA MATRÍCULA na disciplina.
 |                * Se disciplina não se encaixa em seu quadro horário, Aluno PROCURA POR DISCIPLINA que não esteja entre as listadas.
 
+| | Cenário 025 |
+| -- | -- |
+| **Título** | Pesquisar [Disciplina](#disciplina)
+| **Objetivo** | Encontrar uma [disciplina](#disciplina) específica.
+| **Contexto** | O [aluno](#aluno) deseja visualizar as informações de [oferta](#oferta) de alguma [disciplina](#disciplina)
+| **Atores** | [Aluno](#aluno)
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O [aluno](#aluno) não precisa estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | [Aluno](#aluno) clica no ícone de pesquisa, na barra superior da tela.
+| | [Aluno](#aluno) digita uma palavra, para pesquisar a [disciplina](#disciplina)
+| | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
+
+| | Cenário 026 |
+| -- | -- |
+| **Título** | Visualizar [Disciplina](#disciplina)
+| **Objetivo** | Visualizar informações de uma [disciplina](#disciplina)
+| **Contexto** | O [aluno](#aluno) deseja visualizar as informações de [oferta](#oferta) de alguma [disciplina](#disciplina)
+| **Atores** | [Aluno](#aluno)
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | O [aluno](#aluno) não precisa estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | [Aluno](#aluno) clica no ícone de pesquisa, na barra superior da tela.
+| | [Aluno](#aluno) digita uma palavra, para pesquisar a [disciplina](#disciplina)
+| | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
+| | [Aluno](#aluno) clica na [disciplina](#disciplina) que de que deseja visualizar informações de oferta.
+| | Um nova página é carregada com informações de oferta da [disciplina](#disciplina), como [turma(s)](#turma), [professor(es)](#professor), horários, etc.
+
 ## Léxicos
 
 | Trancar Disciplina <a name="trancardisciplina"></a>|
