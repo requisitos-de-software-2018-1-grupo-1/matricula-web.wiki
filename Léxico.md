@@ -5,6 +5,7 @@ Data | Versão | Descrição | Autor |
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/04/2018 | 0.1 | Adição de 15 Léxicos | Adrianne Alves
 08/04/2018 | 0.2 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
+08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
 
 ## Sobre a Técnica
 
@@ -25,9 +26,29 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### A
 
+| Autenticação <a name="autenticação"></a>|
+| -- |
+| **Noção:** |
+|  Responsável por verificar se a matrícula do usuário existe |
+| Verificar se a senha corresponde a matrícula do usuário
+| Analisar se o recaptcha foi inserido corretamente
+| **Impacto:** |
+| O usuário não poderá ter acesso ao sistema se a autenticação falhar
+| A autenticação exibe mensagens sobre possíveis erros
+
+
 ### B
 
 ### C
+| Campus <a name="campus"></a>|
+| -- |
+| **Noção:** |
+|  Conjunto de instituições de ensino |
+|  Área que compreende os edifícios e terrenos de uma universidade
+|  Dentro da UNB existem 4 campus
+| **Impacto:** |
+|  Cada campus possuí uma localidade diferente
+
 
 | Coordenador / Coordenadores <a name="coordenador"> |
 | -- |
@@ -57,7 +78,35 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | A [coordenação](#coordenacao) resolve problemas físicos enfrentados por professores e alunos na alocação de salas.
 | Os [coordenadores](#coordenador) conseguem comunicar entre si para gerenciar o espaço físico da universidade.
 
+| Currículo <a name="currículo"></a>|
+| -- |
+| **Noção:** |
+|  Exibe ao usuário o conjunto de disciplinas que compõe a formação do aluno de um determinado curso |
+|  Mostra a quantidade de créditos exigidos do curso, número de créditos por período e entre outras informações
+| **Impacto:** |
+| O usuário pode verificar todas as matérias do curso que ele deseja
+| Permite que o usuário planeje toda sua vida acadêmica
+
+
+| Curso <a name="curso"></a>|
+| -- |
+| **Noção:** |
+|  Uma divisão de disciplinas para diferentes áreas |
+|  É composto por um conjunto de disciplinas obrigatórias e optativas
+| **Impacto:** |
+|  É necessário escolher um curso para ingressar na UNB
+|  O curso definirá qual será a sua formação
+
+
 ### D
+
+| Departamento <a name="departamento"></a>|
+| -- |
+| **Noção:** |
+|  O Departamento é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
+| **Impacto:** |
+|  Cada departamento possui cursos de uma área específica
+
 
 ### E
 
@@ -74,7 +123,26 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### F
 
+| Fluxo <a name="fluxo"></a>|
+| -- |
+| **Noção:** |
+|  Apresenta as disciplinas que o aluno deve pegar em cada semestre |
+|  Indica as disciplinas que são optativas e obrigatórias
+| **Impacto:** |
+|  Dá uma visão ao aluno de quais matérias escolher em cada semestre, para conseguir sua formação em 5 anos
+
+
 ### G
+
+| Graduação <a name="graduação"></a>|
+| -- |
+| **Noção:** |
+|  Formação profissional de nível superior |
+| Indica o nível do curso
+| **Impacto:** |
+| Ao escolher a opção graduação, o sistema irá apresentar cursos e ofertas apenas do nível de graduação
+| É necessário para fazer a pós-graduação
+
 
 | Grau da formação <a name="grauformacao"> |
 | -- |
@@ -112,11 +180,51 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### L
 
+| Login <a name="login"></a>|
+| -- |
+| **Noção:** |
+|  Faz a requisição da matrícula, senha e da validação do recaptcha |
+| Responsável por permitir o acesso do usuário ao sistema
+| **Impacto:** |
+| O sistema identifica o usuário após o login
+| O usuário entra no sistema tendo acesso a todas suas informações
+
+
+| Logout <a name="logout"></a>|
+| -- |
+| **Noção:** |
+|  Funcionalidade responsável por permitir o usuário sair da sua conta |
+| **Impacto:** |
+| O usuário não poderá ver os seus dados sem antes logar no sistema novamente
+| O usuário volta a ter as opções de um visitante no sistema
+
+
 ### M
+
+| Matrícula <a name="matrícula"></a>|
+| -- |
+| **Noção:** |
+|  Responsável por identificar um aluno na universidade |
+|  A matrícula é composta por números, no qual, os 4 primeiros dígitos representam o ano e semestre de entrada
+| **Impacto:** |
+|  A matrícula é necessária para atribuir as menções para cada aluno
+|  A matrícula é usada para fazer o login no matrícula web
+
 
 ### N
 
 ### O
+| Oferta de disciplina <a name="oferta de disciplina"></a>|
+| -- |
+| **Noção:** |
+|  Mostra qual o professor que irá ministrar a disciplina |
+|  Apresenta o número de vagas ocupadas e disponíveis para uma disciplina
+|  Apresenta os horários que as disciplinas serão ministradas e a sala
+|  Identifica os alunos que não foram atendidos e exibe a fila com os nomes dos alunos e suas respectivas posições
+| **Impacto:** |
+| Permite que o aluno tenha uma visão da possibilidade de pegar uma matéria
+| Permite ao aluno acompanhar o número de vagas que estão sobrando na disciplina
+
 
 | Órgão <a name="orgao"> |
 | -- |
@@ -141,9 +249,30 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se aluno cursa disciplinas de semestres a frente, possui [posição de fluxo](#posicaoFluxo) superior ao número de semestres.
 | Se aluno está no primeiro semestre do curso não possui direito de escolher as disciplinas cursadas.
 
+| Pós-Graduação <a name="pós-graduação"></a>|
+| -- |
+| **Noção:** |
+|  O ensino de pós-graduação é destinado para indivíduos que já possuem diploma de graduação |
+| Nível que vem após a graduação
+| **Impacto:** |
+| Ao escolher a opção pós-graduação, o sistema irá apresentar cursos e ofertas apenas do nível de pós-graduação
+| Não é possível fazer uma pós-graduação sem antes fazer a graduação
+
+
 ### Q
 
 ### R
+
+| Recaptcha <a name="recaptcha"></a>|
+| -- |
+| **Noção:** |
+|  É composto por uma imagem com um texto e uma caixa de texto para o usuário escrever o que está na imagem |
+| Aumenta a segurança do sistema
+| Analisar se o recaptcha foi inserido corretamente
+| Responsável por identificar se o usuário que está tentando acessar o sistema é um humano ou um robô
+| **Impacto:** |
+| O usuário precisa inserir o texto corretamente no recaptcha para ter acesso a sua conta
+
 
 | Retirar disciplina <a name="retirardisciplina"> |
 | -- |
@@ -181,6 +310,25 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Os professores podem obter reserva de salas .
 | Monitores conseguem reservar salas para ministrar monitorias.
 | Alunos tem acesso à informações e documentos importantes de maneira rápida.
+
+| Semestre <a name="semestre"></a>|
+| -- |
+| **Noção:** |
+|  Identifica a quantidade de tempo que o aluno possui dentro da universidade |
+| Cada semestre dura cerca de x meses
+| **Impacto:** |
+| Um aluno pode ficar até 16 semestres na universidade
+
+
+| Senha <a name="senha"></a>|
+| -- |
+| **Noção:** |
+|  Chave que, juntamente com a matrícula, permite o acesso de um usuário ao sistema |
+|  Responsável por garantir segurança ao sistema
+| **Impacto:** |
+|  Se o usuário esquecer a senha, ele pode solicitar uma nova ao sistema
+|  Sem a senha não é possível logar no sistema
+
 
 | Solicitar Diploma <a name="solicitardiploma"></a>|
 | -- |
