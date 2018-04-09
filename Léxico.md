@@ -7,6 +7,7 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.2 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
 08/04/2018 | 0.4 | Adição de tags para os léxicos já colocados | Matheus Roberto
+08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
 
 ## Sobre a Técnica
 
@@ -41,6 +42,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 ### B
 
 ### C
+
+| Cadeias para a integralização curricular <a name="integralizaçãocurricular"> |
+| -- |
+| **Noção**
+| Quantidade de matérias do tronco comum que ainda faltam serem cursadas.
+| **Impacto**
+| O estudante só pode [solicitar diploma](#solicitardiploma) se já tiver cursado todas as matérias do tronco comum.
+
 | Campus <a name="campus"></a>|
 | -- |
 | **Noção:** |
@@ -78,6 +87,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Os alunos recorrem à [coordenação](#coordenacao) para tratar de assuntos relacionados ao [curso](#curso).
 | A [coordenação](#coordenacao) resolve problemas físicos enfrentados por professores e alunos na alocação de salas.
 | Os [coordenadores](#coordenador) conseguem comunicar entre si para gerenciar o espaço físico da universidade.
+
+| Co-Requisitos da disciplina <a name="corequisitos"> |
+| -- |
+| **Noção**
+| Indica que duas disciplinas devem ser cursadas no mesmo período.
+| **Impacto**
+| Impede a realização da função: [Matrícula em disciplina](#matricula).
 
 | Currículo <a name="currículo"></a>|
 | -- |
@@ -122,6 +138,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Define o escopo de uma disciplina.
 | Auxilia na decisão do aluno na escolha de uma disciplina optativa.
 
+| Etapa de matrícula <a name="etapamatricula"> |
+| -- |
+| **Noção**
+| Exibe ao usuário a data na qual deve realizar a função de [matrícula](#matricula).
+| **Impacto**
+| Dentro da data indicada: Libera a função de [matrícula em uma disciplina](#matricula).
+| Fora da data indicada: Bloqueia a opção de se [matricular em uma disciplina](#matricula).
+
+
 ### F
 
 | Fluxo <a name="fluxo"></a>|
@@ -132,6 +157,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto:** |
 |  Dá uma visão ao aluno de quais matérias escolher em cada [semestre](#semestre), para conseguir sua formação em 5 anos
 
+| Formando <a name="formando"> |
+| -- |
+| **Noção**
+| Estudante encontra-se em seu ultimo semestre.
+| Ocorre quando o estudante cumprirá todos os requisitos de créditos, permanência mínima e permanência máxima. Assim como finalizar todas as disciplinas obrigatórias neste semestre.
+| **Impacto**
+| Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
+
+| Formado <a name="formado"> |
+| -- |
+| **Noção**
+| Ocorre após o [formando](#formando) cumprir todos os requisitos de sua graduação.
+| **Impacto**
+| Quando o Estudante se forma, o sistema bloqueia seu acesso ao matrícula web imediatamente
 
 ### G
 
@@ -175,6 +214,16 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se aluno tiver menção MM terá a pontuação do seu [IRA](#IRA) reduzida.
 | Se aluno obtiver menção MI sua pontuação será reduzida em uma grande porcentagem.
 
+| Índice de Rendimento Acadêmico <a name="indicerendimentoacademico"> |
+| -- |
+| **Noção**
+| Conhecido também como [IRA](#IRA).
+| Conjunto de cálculos que resultam em um número entre 0 e 5.
+| **Impacto**
+| Caso seja zerado, indica que o aluno será desligado da universidade.
+| Interfere na tentativa de conseguir bolsas de projetos, entre outros fatores.
+| É afetado pelas [menções](#menções) que o estudante obtém.
+
 ### J
 
 ### K
@@ -211,8 +260,37 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 |  A [matrícula](#matrícula) é necessária para atribuir as menções para cada aluno
 |  A [matrícula](#matrícula) é usada para fazer o [login](#login) no [matrícula](#matrícula) web
 
+| Máx. Créd. Período <a name="maxcredperiodo"> |
+| -- |
+| **Noção**
+| Identifica a quantidade máxima de [créditos](#creditos) que um aluno pode pegar por [semestre](#semestre).
+| **Impacto**
+| O sistema impede de realizar a função de: [Matrícula em disciplina](#matricula), caso o estudante já tenha atingido o máximo.
+
+| Menção de aprovação <a name="mençãoaprovação"> |
+| -- |
+| **Noção**
+| Apresenta ao usuário seu rendimento em uma disciplina
+| Pode receber o valor de [SR](#SR), [II](#II), [MI](#MI), [MM](#MM), [MS](#MS) ou [SS](#SS)
+| **Impacto**
+| Aumenta ou diminui o [IRA](#IRA).
+| Caso o resultado seja[MM](#MM), [MS](#MS) ou [SS](#SS): A matéria entra como cursada, liberando outras que a tenham como [pré-requisito](#prerequisito), e também a quantidade de [créditos](#creditos) da disciplina é adicionada ao total do aluno.
+
+| Min. Créd. Período <a name="maxcredperiodo"> |
+| -- |
+| **Noção**
+| Identifica a quantidade mínima de [créditos](#creditos) que um aluno pode pegar por [semestre](#semestre).
+| **Impacto**
+| Caso o estudante não pegue pelo menos esta quantidade, entrará no ESTADO - condição por créditos.
 
 ### N
+
+| Nr.Per.Opção <a name="nrperopção"> |
+| -- |
+| **Noção**
+| Representa o [semestre](#semestre). de ingresso do aluno na faculdade.
+| **Impacto**
+| Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar.
 
 ### O
 | Oferta de disciplina <a name="oferta de disciplina"></a>|
@@ -259,6 +337,26 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Ao escolher a opção [pós-graduação](#pós-graduação), o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-[graduação](#graduação)
 | Não é possível fazer uma [pós-graduação](#pós-graduação) sem antes fazer a [graduação](#graduação)
 
+| Permanência mínima <a name="permanenciaminima"> |
+| -- |
+| **Noção**
+| Índica o mínimo de [semestre](#semestre) que um aluno deve fazer para se formar.
+| **Impacto**
+| O aluno precisa ter este mínimo para realizar a função: [Solicitar Diploma](#solicitardiploma).
+
+| Permanência máxima <a name="permanenciamaxima"> |
+| -- |
+| **Noção**
+| Índica o máximo de [semestre](#semestre) que um aluno pode permanecer em seu [curso](#curso).
+| **Impacto**
+| Caso o aluno exceda este valor será desligado.
+
+| Prioridade da disciplina <a name="permanenciamaxima"> |
+| -- |
+| **Noção**
+| Caso duas [disciplinas](#disciplinas) sejam ofertadas no mesmo horário o aluno pode definir uma lista de preferências no período de ajuste de qual deseja ser matriculado.
+| **Impacto**
+| O sistema tentará matricular o aluno de acordo com sua preferência, e uma vez que matriculado na [disciplina](#disciplinas) o sistema não tenta matricular na próxima.
 
 ### Q
 
@@ -374,6 +472,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se a [turma](#turma) de uma disciplina está cheia e não há outras, aluno não pode se matricular pelo reajuste.
 | Se não há salas disponíveis na universidade, a [coordenação](#coordenacao) não pode abrir uma [turma](#turma).
 | Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de alunos será reduzido.
+
+| Total de TGM <a name="totalTGM"></a>|
+| -- |
+| **Noção:** |
+|  Indica a quantidade de vezes que um aluno realizou a função de trancamento geral de matrícula.
+| **Impacto:** |
+|  Informar o aluno a quantidade de Trancamentos gerais de matrícula.
+
+| Total de TGJ <a name="totalTGJ"></a>|
+| -- |
+| **Noção:** |
+|  Apresenta a quantidade de vezes que o estudante trancou justificadamente seu [semestre](#semestre).
+| **Impacto:** |
+|  Informar o aluno a quantidade de Trancamentos gerais justificados.
 
 ### U
 
