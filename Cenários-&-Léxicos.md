@@ -271,3 +271,142 @@
 | *  Se aluno ultrapassa limite de permanência em semestres de um curso, é desvinculado da assistência social UnB
 | *  Se aluno cursa disciplinas de semestres a frente, possui [posição de fluxo](#posicaoFluxo) superior ao número de semestres.
 | *  Se aluno está no primeiro semestre do curso não possui direito de escolher as disciplinas cursadas.
+
+| **CC (Crédito Concedido)** <a name="credito-concedido"> |
+| -- |
+| **Noção**
+| Ocorre quando [créditos](#creditos) são concedidos por participação em projeto de extensão, empresa júnior, etc.
+| **Impacto**
+| Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, [créditos](#creditos) são concedidos.
+| Quando o [aluno](#aluno) comprova que participou de projeto de extensão, [créditos](#creditos) são concedidos.
+
+| **Ingresso na Opção** <a name="ingresso-opcao"></a>|
+| -- |
+| **Noção**
+| Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi inserido (escolheu) sua opção de curso.
+| Contém também a informação da modalidade em que o [aluno](#aluno) foi ingresso.
+| **Impacto**
+| Aluno escolhe sua opção de curso na [secretaria](#secretaria) e essa informação é salva como ingresso na opção.
+| Aluno visita sua página de [quadro resumo](#quadroresumo) e visualiza a informação ingresso na opção.
+| Funcionário da [secretaria](#secretaria) insere a informação ingresso na opção no MW após o aluno escolher sua opção de curso.
+
+
+| **Ingresso na UnB** <a name="ingresso-unb"></a>|
+| -- |
+| **Noção**
+| Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi matriculado (ingressou) na UnB.
+| **Impacto**
+| Aluno pode ver seu [semestre](#semestre) de ingresso na página de seu [histórico escolar](#historicoescolar).
+| O [Nr. Per. Opção](#nrperopcao) do aluno é calculado levando-se em consideração a sua informação de ingresso na UnB.
+| Alunos costumam chamar a informação Ingresso na UnB como "meu [semestre](#semestre)" na UnB.
+
+| **Atividade Complementar** <a name="atividade-complementar"></a>|
+| -- |
+| **Noção:** |
+| Modalidade de créditos recebidos por participação em cursos, atividades extra curriculares, etc.
+| **Impacto:** |
+| [Aluno](#aluno) realiza curso complementar extra classe e solicita concessão de [créditos](#creditos).
+| [Coordenador](#coordenador) avalia a atividade que o aluno realizou e aprova ou não a concessão de [créditos](#creditos).
+| Funcionário da [secretaria](#secretaria) insere os [créditos](#creditos) concedidos como atividade complementar no sistema.
+
+| **Atividade de Extensão** <a name="atividade-extensao"></a>|
+| -- |
+| **Noção:** |
+| Modalidade de créditos recebidos por participicação ou realização de projetos de extensão.
+| **Impacto:** |
+| [Aluno](#aluno) participa de projeto de extensão e solicita concessão de [créditos](#creditos).
+| [Coordenador](#coordenador) avalia a atividade que o aluno realizou e aprova ou não a concessão de [créditos](#creditos).
+| Funcionário da [secretaria](#secretaria) insere os [créditos](#creditos) concedidos como atividade de extensão no sistema.
+
+| OBR <a name="obr"></a>|
+| -- |
+| **Noção:** |
+| Sigla utiliza para representar a palavra "obrigatoria".
+| Utilizada geralmente para no contexto de [disciplinas](#disciplina).
+| **Impacto:** |
+| Aluno identifica a coluna de [créditos](#creditos) cursados por [disciplinas](#disciplina) [obrigatórias](#obrigatorias) vendo a que contém a sigla OBR.
+| Aluno visualiza as [disciplinas](#disciplina) obrigatórias cursadas e seus respectivos [créditos](#creditos) na página de [quadro resumo](#quadroresumo).
+
+| OPT <a name="opt"></a>|
+| -- |
+| **Noção:** |
+| Sigla utiliza para representar a palavra "optativa".
+| Utilizada geralmente para no contexto de [disciplinas](#disciplina).
+| **Impacto:** |
+| Aluno identifica a coluna de [créditos](#creditos) cursados por [disciplinas](#disciplina) [optativas](#optativa) vendo a que contém a sigla OPT.
+
+| OPT - Área Concentração <a name="opt-concentracao"></a>|
+| -- |
+| **Noção:** |
+| Informação de [disciplinas](#disciplina) [optativas](#optativa) do [curso](#curso) específico que o [aluno](#aluno) optou.
+| **Impacto:** |
+| [Aluno](#aluno) visualiza as informacoes da quantidade de [créditos](#creditos) relativos às [disciplinas](#disciplina) [optativas](#optativas) da área de concentração na página de [quadro resumo](#quadroresumo)
+| [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de [créditos](#creditos) da categoria OPT - Área Concentração.
+
+| TJ <a name="tj"></a>|
+| -- |
+| **Noção**
+| Sigla que representa a expressão "trancamento justificado".
+| Utilizada no contexto de [disciplinas](#disciplina), quando um aluno realizada o trancamento e o justifica.
+| **Impacto**
+| É permitido ao [aluno](#aluno) realizar N TJ.
+| Coordenador aprova ou não o pedido de TJ.
+
+| TR <a name="tr"></a>|
+| -- |
+| **Noção**
+| Sigla que representa a palavra "trancamento".
+| Utilizada no contexto de [disciplinas](#disciplina).
+| **Impacto**
+| Aluno possui X TR.
+| Aluno pode realizar até 2 TR gerais durante o período do [curso](#curso).
+
+| EQ <a name="eq"></a> |
+| -- |
+| **Noção**
+| Sigla que representa a expressão "[equivalência](#equivalenciadedisciplinas)".
+| Utilizada no contexto de [disciplinas](#disciplina), quando um aluno recebe [créditos](#creditos) por cursar uma [disciplina](#disciplina) semelhante.
+| **Impacto**
+| Aluno recebeu X [créditos](#creditos) por EQ.
+| Aluno visualiza informação de [créditos](#creditos) por EQ na página de [quadro resumo](#quadroresumo).
+| [Coordenador](#coordenador) aprova ou não concessão [créditos](#creditos) por EQ.
+
+| **Aluno** <a name="aluno"></a>|
+| -- |
+| **Noção**
+| Estudante que possui uma [matrícula](#matricula) na UnB.
+| Pode ser regular ou não.
+| Pode ser reintegrado, de gradução ou de pós-graduação.
+| **Impacto**
+| Aluno busca [disciplinas](#disciplina) do curso.
+| [Salas de aula](#sala) são utilizadas por alunos.
+| [Disciplinas](#disciplina) são ofertadas para alunos.
+| [Professores](#professor) ministram aulas para alunos.
+| **Sinônimos**
+| Estudante
+
+| Professor <a name="professor
+| **Noção**
+| Indivíduo responsável por ministrar [aulas](#aulas) aos alunos.
+| **Impacto**
+| Professor atribui [menção](#mencao) aos [alunos](#aluno), de acordo com sua participação na [disciplina](#disciplina).
+| Aluno busca professor para solucionar dúvidas.
+| MW mostra informação de professor, [turma](#turma) e [sala](#sala) na oferta de [disciplinas](#disciplina).
+
+| Sala de Aula <a name="sala"> |
+| -- |
+| **Noção**
+| Espaço físico onde os professores ministram aulas aos alunos.
+| Pode ser usado pelos alunos para estudos, atividades, etc.
+| **Impacto**
+| [Aluno](#aluno) vê a informação da sala de aula no MW na oferta da [disciplina](#disciplina).
+| [Professor](#professor) verifica quantos [alunos](#aluno) a sala de aula comporta.
+
+| Disciplina <a name="disciplina"></a>|
+| -- |
+| **Noção:** |
+| Matéria em que se estuda um assunto específico do [curso](#curso).
+| **Impacto:** |
+| [Aluno](#aluno) matricula-se em uma ou mais disciplinas pelo MW.
+| [Coordenador](#coordenador) prepara a oferta de [disciplinas](#disciplinas) pro semestre.
+| [Aluno](#aluno) realiza o [trancamento](#trancamento) de disciplinas no período especificado.

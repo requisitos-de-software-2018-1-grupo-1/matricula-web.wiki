@@ -77,7 +77,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Coordenador](#coordenador) avalia a atividade que o aluno realizou e aprova ou não a concessão de [créditos](#creditos).
 | Funcionário da [secretaria](#secretaria) insere os [créditos](#creditos) concedidos como atividade complementar no sistema.
 
- **Atividade de Extensão** <a name="atividade-extensao"></a>|
+| **Atividade de Extensão** <a name="atividade-extensao"></a>|
 | -- |
 | **Noção:** |
 | Modalidade de créditos recebidos por participicação ou realização de projetos de extensão.
@@ -227,7 +227,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Matéria em que se estuda um assunto específico do [curso](#curso).
 | **Impacto:** |
 | [Aluno](#aluno) matricula-se em uma ou mais disciplinas pelo MW.
-| [Coordenador](#coordenador) prepara a oferta de [disciplinas](#disciplinas) pro semestre.
+| [Coordenador](#coordenador) prepara a oferta de disciplinas pro semestre.
 | [Aluno](#aluno) realiza o [trancamento](#trancamento) de disciplinas no período especificado.
 
 
