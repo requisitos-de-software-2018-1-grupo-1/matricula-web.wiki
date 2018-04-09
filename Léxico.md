@@ -324,9 +324,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Modulo Livre <a name="modulolivre"></a>|
 | -- |
 | **Noção:** |
-|  Créditos em disciplinas que não compõe nem as disciplinas obrigatórias nem as optativas de um determinado curso.
+|  [Créditos]#creditosdadisciplina em disciplinas que não compõe nem as [disciplinas obrigatórias]#disciplinaobrigatorias nem as [optativas]#disciplinasoptativa de um determinado curso.
 | **Impacto:** |
-|  O aluno tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na graduação dele. 
+|  O aluno tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na [graduação]#graduação dele. 
 |  Possibilita que o aluno possa cursar disciplinas que não são do seu curso e mesmo assim adquirir aqueles créditos para sua graduação.
 
 | **Matrícula de Disciplinas** <a name="matriculadedisciplinas"></a> |
