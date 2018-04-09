@@ -8,6 +8,7 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
 08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
 09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
+09/04/2018 | 0.6 | Formatação dos Cenários | Vinícius Cantuária
 
 ## Sobre a Estratégia
 
@@ -44,7 +45,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno REALIZA LOGIN
 | | Aluno ACESSA MATRÍCULA VINCULADA
 | | Se disciplina encontra-se na lista, o Aluno CONFIRMA MATRÍCULA ou RECUSA MATRÍCULA na disciplina
-| | Se disciplina não foi ofertada na lista de matrícula vínculada, ALUNO ADICIONA DISCIPLINA
+| | Se disciplina não foi ofertada na lista de matrícula vinculada, ALUNO ADICIONA DISCIPLINA
 | | Aluno VERIFICA RESULTADO,
 | | Se solicitação de matrícula em disciplina não foi aceita por falta de vaga, ALUNO CONFIRMA LISTA DE ESPERA.
 | | Se aluno não foi chamado, aluno vai até o coordenador
@@ -66,12 +67,12 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno CHECA CUMPRIMENTO DE CRÉDITOS DE EXTENSÃO  
 | | Se cumprir com os requisitos, ALUNO SOLICITA DIPLOMA
 | | Se não cumprir requisitos, aluno procura a coordenação
-| | Se faltar carga horária, aluno prolonga um semestre para cumprir com o requisto
+| | Se faltar carga horária, aluno prolonga um semestre para cumprir com o requisito
 | | Se carga horária estiver completa, aluno abre um processo na secretaria
 
 | | Cenário 003 |
 | -- | -- |
-| **Título** |  Trancamento Geral de matrícula
+| **Título** | Trancamento Geral de matrícula
 | **Objetivo** | Desfazer vínculo com Universidade
 | **Contexto** |  Qualquer época do semestre, necessário apenas possuir vínculo de graduação ou pós graduação com a instituição
 | **Atores** | Aluno e Coordenação
@@ -87,12 +88,12 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 
 | | Cenário 004 |
 | -- | -- |
-| **Título** |  Almoçar no Restaurante Universitário
+| **Título** | Almoçar no Restaurante Universitário
 | **Objetivo** | Visualizar Saldo do Restaurante Universitário
-| **Contexto** |  Horário de alguma das três principais refeições ( café da manhã, almoço e janta) , é preciso possuir vínculo de graduação ou pós graduação com a instituição deensino
+| **Contexto** | Horário de alguma das três principais refeições (café da manhã, almoço e janta), é preciso possuir vínculo de graduação ou pós graduação com a instituição de ensino
 | **Atores** | Aluno
 | **Recursos** | Celular ou computador com internet, tempo
-| **Restrição** |  Internet precisa estar veloz
+| **Restrição** | Internet precisa estar veloz
 | **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia
 | **Episódios** | Aluno se recorda de alguma refeição cujo horário está chegando
 | | Aluno ENTRA NO MATRÍCULA WEB
@@ -102,12 +103,12 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 
 | | Cenário 005 |
 | -- | -- |
-| **Título** |  Decidir quais disciplinas adicionar no reajuste de matrícula
+| **Título** | Decidir quais disciplinas adicionar no reajuste de matrícula
 | **Objetivo** | Visualizar quadro Horário e oferta de disciplinas
-| **Contexto** |  Período de reajuste online de matrícula, necessário possuir vínculo com a universidade e não ter ultrapassado o número máximo de créditos permitido no semestre.
+| **Contexto** | Período de reajuste online de matrícula, necessário possuir vínculo com a universidade e não ter ultrapassado o número máximo de créditos permitido no semestre.
 | **Atores** | Aluno
 | **Recursos** | Celular ou computador com internet, tempo
-| **Restrição** |  Disciplinas desejadas não chocarem com o horário das disciplinas já matriculadas
+| **Restrição** | Disciplinas desejadas não chocarem com o horário das disciplinas já matriculadas
 | **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia, cancelamento de turmas e disciplinas.
 | **Episódios** | Aluno deseja ADICIONAR MATÉRIAS ao seu semestre
 | | Aluno não sabe que matéria adicionar
@@ -118,85 +119,80 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno descreve relação de matérias
 | | Aluno VISUALIZA QUADRO HORÁRIO
 | | Se disciplina desejada se encaixa em seu quadro horário, Aluno SOLICITA MATRÍCULA na disciplina.
-| | Se disciplina não se encaixa em seu quadro horário, Aluno PROCURA POR DISCIPLINA que não esteja entre as listadas.
+| | Se disciplina não se encaixa em seu quadro horário, Aluno PROCURA POR DISCIPLINA que não esteja entre as listadas
 
-| Cenário 006 |
-| -- |
-| **Título :**  Fazer logout do sistema
-| **Objetivo :** Sair da conta no sistema
-| **Contexto :**  O aluno se encontra logado no sistema e deseja se deslogar.
-| **Atores :** Aluno.
-| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e conta no sistema.
-| **Restrição :** O aluno estar logado no sistema.
-| **Episódios :**
-|                * Aluno entra no site do matrícula web
-|                * Aluno seleciona o nível em que ele se encontra (Graduação/Pós-graduação)
-|                * Aluno clica no botão entrar
-|                * Aluno coloca matrícula e senha válidas no login do matrícula web e valida o recaptcha
-|                * Aluno clica no botão sair e faz o logout do sistema
-
-
-| Cenário 007 |
-| -- |
-| **Título :**  Histórico escolar
-| **Objetivo :** Imprimir o histórico escolar
-| **Contexto :**  O aluno deseja realizar a impressão do seu histórico escolar.
-| **Atores :** Aluno.
-| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
-| **Restrição :** O aluno estar logado no sistema.
-| **Episódios :**
-|                * O aluno faz o login no sistema
-|                * O aluno clica em "DADOS"
-|                * O aluno clica em histórico escolar
-|                * O aluno vai até o final da página e clica em imprimir
+| | Cenário 006 |
+| -- | -- |
+| **Título** | Fazer logout do sistema
+| **Objetivo** | Sair da conta no sistema
+| **Contexto** |  O aluno se encontra logado no sistema e deseja se deslogar
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e conta no sistema.
+| **Restrição** | O aluno estar logado no sistema.
+| **Episódios** | Aluno entra no site do matrícula web
+| | Aluno seleciona o nível em que ele se encontra (Graduação/Pós-graduação)
+| | Aluno clica no botão entrar
+| | Aluno coloca matrícula e senha válidas no login do matrícula web e valida o reCAPTCHA
+| | Aluno clica no botão sair e faz o logout do sistema
 
 
-| Cenário 008 |
-| -- |
-| **Título :**  Visualizar IRA
-| **Objetivo :** Visualizar o Índice de Rendimento Acadêmico
-| **Contexto :**  O aluno deseja visualizar o seu índice de rendimento acadêmico para saber se pode participar de um projeto ou para dar monitoria.
-| **Atores :** Aluno.
-| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
-| **Restrição :** O aluno estar logado no sistema.
-| **Exceção :** O aluno deve ter cursado ao menos um semestre.
-| **Episódios :**
-|                * O aluno faz o login no sistema
-|                * O aluno clica em "DADOS"
-|                * O aluno clica em quadro de resumo
-|                * O aluno verifica o Índ. Rend. Acad.(IRA)
+| | Cenário 007 |
+| -- | -- |
+| **Título** | Histórico escolar
+| **Objetivo** | Imprimir o histórico escolar
+| **Contexto** |  O aluno deseja realizar a impressão do seu histórico escolar
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema
+| **Restrição** | O aluno estar logado no sistema
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em "DADOS"
+| | O aluno clica em histórico escolar
+| | O aluno vai até o final da página e clica em imprimir
 
 
-| Cenário 009 |
-| -- |
-| **Título :**  Retirar disciplina
-| **Objetivo :** Retirar disciplina matriculada
-| **Contexto :**  O aluno se matriculou em uma disciplina e deseja removê-la.
-| **Atores :** Aluno.
-| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
-| **Restrição :** O aluno estar logado no sistema.
-| **Exceção :** O aluno deve ter se matriculado em ao menos uma disciplina, o aluno deve ser regular e o aluno só poderá retirar a matrícula dentro do período de retirada de matrícula
-| **Episódios :**
-|                * O aluno faz o login no sistema
-|                * O aluno clica em matrícula
-|                * O aluno clica em retirar matrícula
-|                * O aluno seleciona a matéria que deseja retirar e clica em confirmar
+| | Cenário 008 |
+| -- | -- |
+| **Título** | Visualizar IRA
+| **Objetivo** | Visualizar o Índice de Rendimento Acadêmico
+| **Contexto** | O aluno deseja visualizar o seu índice de rendimento acadêmico para saber se pode participar de um projeto ou para dar monitoria
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição** | O aluno estar logado no sistema
+| **Exceção** | O aluno deve ter cursado ao menos um semestre
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em "DADOS"
+| | O aluno clica em quadro de resumo
+| | O aluno verifica o Índ. Rend. Acad.(IRA)
 
 
-| Cenário 010 |
-| -- |
-| **Título :**  Resultado da matrícula
-| **Objetivo :** Visualizar o resultado da matrícula
-| **Contexto :**  O aluno solicitou a matrícula em determinadas disciplinas no período de matrícula e após esse período ele deseja verificar se realmente foi matrículado.
-| **Atores :** Aluno.
-| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
-| **Restrição :** O aluno estar logado no sistema.
-| **Exceção :** O aluno deve ter solicitado a matrícula em alguma disciplina.
-| **Episódios :**
-|                * O aluno faz o login no sistema
-|                * O aluno clica em matrícula
-|                * O aluno clica em resultado
-|                * O aluno pode visualizar as matérias em que ele foi matrículado ou em que ele não conseguiu se matricular ou uma matéria que foi retirada
+| | Cenário 009 |
+| -- | -- |
+| **Título** | Retirar disciplina
+| **Objetivo** | Retirar disciplina matriculada
+| **Contexto** |  O aluno se matriculou em uma disciplina e deseja removê-la.
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema
+| **Restrição** | O aluno estar logado no sistema
+| **Exceção** | O aluno deve ter se matriculado em ao menos uma disciplina, o aluno deve ser regular e o aluno só poderá retirar a matrícula dentro do período de retirada de matrícula
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em matrícula
+| | O aluno clica em retirar matrícula
+| | O aluno seleciona a matéria que deseja retirar e clica em confirmar
+
+
+| | Cenário 010 |
+| -- | -- |
+| **Título** | Resultado da matrícula
+| **Objetivo** | Visualizar o resultado da matrícula
+| **Contexto** |  O aluno solicitou a matrícula em determinadas disciplinas no período de matrícula e após esse período ele deseja verificar se realmente foi matriculado
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema
+| **Restrição** | O aluno estar logado no sistema.
+| **Exceção** | O aluno deve ter solicitado a matrícula em alguma disciplina
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em matrícula
+| | O aluno clica em resultado
+| | O aluno pode visualizar as matérias em que ele foi matriculado ou em que ele não conseguiu se matricular ou uma matéria que foi retirada
 
 
 | | Cenário 011 |
@@ -212,7 +208,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno ABRE o Matricula Web
 | | Aluno Digita sua matricula
 | | Aluno digita a senha recebida pela secretaria
-| | Aluno resolve o recaptcha
+| | Aluno resolve o reCAPTCHA
 | | Aluno entra no sistema e recebe a opção de redefinir sua senha
 | | Aluno pensa na senha que deseja e informa ao sistema
 
@@ -239,7 +235,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** |  Aluno mudou de casa e precisa atualizar seus novos dados pessoais
 | **Atores** | Aluno
 | **Recursos** | Celular ou computador com internet, tempo
-| **Restrição** |  Só é possivel alterar endereço, telefone, celular e raça/cor
+| **Restrição** |  Só é possível alterar endereço, telefone, celular e raça/cor
 | **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia
 | **Episódios** | Aluno muda de endereço e deseja atualizar seus dados
 | | Aluno ENTRA NO MATRÍCULA WEB
@@ -268,7 +264,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 
 | | Cenário 015 |
 | -- | -- |
-| **Título** |  Resolver captcha
+| **Título** |  Resolver reCAPTCHA
 | **Objetivo** | Provar para o sistema que não é um robô.
 | **Contexto** |  Aluno precisa realizar login mas antes precisa provar para o sistema que não é um robô.
 | **Atores** | Aluno
@@ -278,7 +274,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Episódios** | Aluno precisa entrar no sistema rapidamente
 | | Aluno ENTRA NO MATRÍCULA WEB
 | | Aluno REALIZA LOGIN
-| | Aluno clica em "Resolver Captcha"
+| | Aluno clica em "Resolver reCAPTCHA"
 | | Aluno marca as opções corretas(Fachadas de loja, carros, placas de transito, etc)
 | | Aluno clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
@@ -292,7 +288,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** |
+| **Episódios** | Visitante abre o Matrícula Web
 | | Visitante seleciona o nível superior
 | | Uma nova página é carregada com cursos e matérias do nível superior selecionado
 
