@@ -11,6 +11,7 @@ Data | Versão | Descrição | Autor |
 09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
 09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
 09/04/2018 | 0.8 | Adição de 15 Léxicos | Pedro Kelvin
+09/04/2018 | 0.9 | Correção de 15 Léxicos | Adrianne Alves, Mateus de Oliveira e Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -55,9 +56,11 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Áreas de Concentração** <a name="areasdeconcentracao"></a>|
 | -- |
 | **Noção**
-| Tipo de disciplina com conhecimento específico.
+| Tipo de disciplina com conhecimento específico na sua área de graduação, tanto obrigatória quanto optativa.
 | **Impacto**
-| O aluno pode adquirir uma conhecimento para atuar em uma área específica.
+| Determinar o [currículo].
+| Determinar o [fluxo de matérias].
+| Limitar o escopo do [curso].
 
 | Autenticação <a name="autenticação"></a>|
 | -- |
@@ -155,7 +158,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção**
 | Quantidade de horas na semana para a realização das aulas de uma disciplina.
 | **Impacto**
-| Limitação da quantidade de matérias a ser realizadas pelo aluno por [período](#periodo).
+| Quantidade máxima de matérias a ser realizadas pelo aluno por [período](#periodo).
+| Quantidades de horas que a [disciplina] irá possuir.
+| Caso o [aluno] não atinja o [mínimo de créditos] por [período], ela pode entrar em risco de desligamento.
+| Caso o [aluno] não atinja o [mínimo de créditos] de [matérias obrigatórias], [optativas] e de extensão[]], ela não poderá se [formar].
 
 | **CC (Crédito Concedido)** <a name="credito-concedido"> |
 | -- |
@@ -214,6 +220,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Conjunto de informações pessoais do aluno.
 | **Impacto**
 | O endereço, telefone e raça/cor podem ser alterados.
+| Os dados pessoais precisam estar atualizados para fazer a [solicitação do diploma].
 
 | Departamento <a name="departamento"></a>|
 | -- |
@@ -231,20 +238,29 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Coordenador](#coordenador) prepara a oferta de disciplinas pro semestre.
 | [Aluno](#aluno) realiza o [trancamento](#trancamento) de disciplinas no período especificado.
 
-
 | **Disciplinas Obrigatórias** <a name="disciplinaobrigatorias"></a> |
 | -- |
 | **Noção**
-| Conjunto de disciplinas que o aluno é obrigado a cursar para se formar.
+| Conjunto de [disciplinas] que o [aluno] é obrigado a cursar para se [formar].
 | **Impacto**
-| O aluno não consegue se formar se essas disciplinas não forem cursadas.
+| O aluno não consegue se [formar] se essas [disciplinas] não forem cursadas.
+| Definem a grade básica do [quadro resumo].
+| As [disciplinas obrigatórias] cursadas são contabilizadas no [histórico escolar].
+| As [disciplinas obrigatórias] cursadas são contabilizadas no [quadro resumo].
+| Influencia na [prioridade] de [matrícula].
+| Influencia na [prioridade] da [lista de espera].
 
 | **Disciplinas Optativas** <a name="disciplinasoptativas"></a> |
 | -- |
 | **Noção**
-| Conjunto de disciplinas que o aluno pode cursar até se formar.
+| Conjunto de disciplinas de escolha do aluno que se relacionam com a área de estudo.
+| Conjunto de disciplinas não obrigatórias que o aluno pode cursar durante a graduação.
 | **Impacto**
-| O aluno consegue escolher uma área específica no curso.
+| Influencia na [prioridade] da [lista de espera].
+| Com [disciplinas optativas] pode se adquirir uma enfase.
+| As [disciplinas optativas] contribuem para a contagem de [créditos] necessários para a [obtenção de diploma].
+| As [disciplinas optativas] cursadas são contabilizadas no [histórico escolar].
+| As [disciplinas optativas] cursadas são contabilizadas no [quadro resumo].
 
 ### E
 
@@ -274,15 +290,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção**
 | Aproveitamento de créditos pelo aluno por ter cursado uma matéria similar de seu currículo.
 | **Impacto**
-| O aluno não precisa cursar a disciplina de seu currículo.
+| A [disciplina] que o [aluno] obteve equivalência pode ser retirada da [lista de disciplinas] a serem cursadas pelo [aluno] durante a [graduação].
+| A obtenção de equivalência das matérias cursadas são contabilizadas no [histórico escolar].
+| A obtenção de equivalência das matérias cursadas são contabilizadas no [quadro resumo].
 
-| Etapa de matrícula <a name="etapamatricula"> |
-| -- |
-| **Noção**
-| Exibe ao usuário a data na qual deve realizar a função de [matrícula](#matricula).
-| **Impacto**
-| Dentro da data indicada: Libera a função de [matrícula em uma disciplina](#matricula).
-| Fora da data indicada: Bloqueia a opção de se [matricular em uma disciplina](#matricula).
 
 
 ### F
@@ -323,9 +334,11 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Grade Horária** <a name="gradehoraria"></a> |
 | -- |
 | **Noção**
-| Horários das matérias que o aluno esta cursando.
+| Documento que comporta a relação de matérias, horários, salas e professores de uma aluno em um determinado [período].
 | **Impacto**
-| Mostra horário, turma e sala das matérias cursadas no semestre.
+| A grade horária auxilia o aluno na escolha das disciplinas a serem cursadas em um período.
+| Se uma disciplina possui choque de horário com outra disciplina, pode ser verificado pelo aluno.
+| A grade horária auxilia o aluno a encontrar a sala alocada para as turmas de suas disciplinas matriculadas.
 
 | Graduação <a name="graduação"></a>|
 | -- |
@@ -353,17 +366,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Habilitação** <a name="habilitacao"></a> |
 | -- |
 | **Noção**
-| Área na qual a aluno pode atuar após a obtenção do diploma.
+| Área na qual a [aluno] pode atuar após a obtenção do diploma.
 | **Impacto**
-| Restrição da área de atuação na vida profissional.
+| A habilitação restringe a área de atuação na vida profissional do [aluno].
+| A habilitação influência na composição do [currículo] de um [curso].
 
 | **Histórico Escolar** <a name="historicoescolar"></a> |
 | -- |
 | **Noção**
-| Conjunto de matérias cursadas pelo aluno discriminado por [Período](#periodo), Disciplina, Menção e Crédito.
-| Total de créditos exigidos para a formação do curso, obtidos e a obter pelo aluno.
+| Documento que relaciona o conjunto de matérias cursadas pelo aluno ao longo dos [períodos] discriminadas por Disciplina, Menção obtida e Créditos da disciplina.
+| Responsável por fornecer o total de créditos exigidos, obtidos e a obter para a formação do aluno em determinado curso.
 | **Impacto**
 | O aluno pode verificar rapidamente as disciplinas realizadas com suas menções e em qual [período](#periodo).
+| O histórico escolar produz uma linha do tempo que relaciona o desempenho do aluno ao longo dos semestres cursados.
+| Comprovação do conhecimento obtido em determinadas matérias.
 
 ### I
 
@@ -374,7 +390,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Informar ao aluno o seu rendimento final em determinada disciplina.
 | Aluno que recebe esta nota não está aprovado na disciplina em questão.
-| Impossibilita cursar disciplinas que têm como pré-requisito a atual. 
+| Impossibilita cursar disciplinas que têm como pré-requisito a atual.
 
 | IRA <a name="IRA"> |
 | -- |
@@ -461,16 +477,17 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção:** |
 |  [Créditos](#creditosdadisciplina) em disciplinas que não compõe nem as [disciplinas obrigatórias](#disciplinaobrigatorias) nem as [optativas](#disciplinasoptativas) de um determinado curso.
 | **Impacto:** |
-|  O aluno tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na [graduação](#graduação) dele. 
+|  O aluno tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na [graduação](#graduação) dele.
 |  Possibilita que o aluno possa cursar disciplinas que não são do seu curso e mesmo assim adquirir aqueles créditos para sua graduação.
 
-| **Matrícula de Disciplinas** <a name="matriculadedisciplinas"></a> |
+| **Matrícular em uma Disciplina** <a name="matriculanasdisciplinas"></a> |
 | -- |
 | **Noção**
-| [Período](#periodo) para a realização de matrícula nas disciplinas pretendidas pelo aluno.
+| Ato de adicionar [disciplinas] a sua [grade horária].
 | **Impacto**
 | O aluno pode ou não conseguir as matérias desejadas.
-
+| Se o aluno não está matriculado em uma disciplina, não é possível cursa-la.
+| A matrícula em uma disciplina interfere na lista de [resultados].
 
 | Matrícula <a name="matricula"></a>|
 | -- |
@@ -517,7 +534,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Nota média(5,0 a 6,9) em determinada [disciplina](#disciplinaobrigatorias).
 | **Impacto**
 | Informar ao aluno o seu rendimento final em determinada disciplina.
-| Aluno é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual. 
+| Aluno é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
 | MS <a name="ms"> |
 | -- |
@@ -600,18 +617,22 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Período** <a name="periodo"></a> |
 | -- |
 | **Noção**
-| Quantidade de tempo da ou para a realização de uma atividade ou disciplina.
-| Parte do dia.
+| Quantidade de tempo que compreendem a realização de uma atividade ou disciplina na universidade.
+| Diz respeito a parte do dia.
 | **Impacto**
 | Limitador para a realização de alguma atividade.
+| Se o [aluno] reprovar em uma [disciplina] em determinado período, o seu [IRA] é reduzido.
+| O final de um período marca o lançamento de [menções] por um professor.
 
 | **Permanência** <a name="permanencia"></a> |
 | -- |
 | **Noção**
-| Quantidade de semestres que o aluno pode ficar matriculado em um curso.
+| Quantidade de semestres que o [aluno] pode ficar matriculado em um curso.
 | **Impacto**
-| O aluno tem que ter uma permanência mínima para poder solicitar diploma.
-| Se exceder a permanência máxima, o aluno será desligado.
+| O aluno tem que ter uma [permanência mínima] para poder solicitar diploma.
+| Se exceder a [permanência máxima], o aluno será desligado.
+| A [permanência máxima] pode ser prolongada em no caso de uma [aluno] precisar de poucos créditos para [obter o diploma], por meio da abertura de um processo junto a [secretaria] ou [coordenador].
+| Em casos excepcionais, os alunos que possuirem os créditos totais obrigatórios antes da [permanência mínima], conseguem por meio do [coordenador] do curso e/ou processos administrativos [obter o diploma].
 
 | Posição de fluxo <a name="posicaoFluxo"> |
 | -- |
@@ -667,12 +688,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Quadro de Resumo** <a name="quadroresumo"></a> |
 | -- |
 | **Noção**
-| Conjunto de matérias cursadas, cursando ou a cursar pelo aluno;
-| Discriminação dos créditos obtidos pelo aluno;
-| Discriminação das menções obtidas pelo aluno;
-| Informações como: débito acumulado, posição no fluxo, IRA, quantidade de trancamento geral de matrícula e trancamento geral justificado, [permanência](#permanencia) mínima e máxima a ser cursado pelo aluno e quantidade mínima e máxima de créditos a ser cursado pelo aluno por período.
+| Conjunto de matérias cursadas, cursando ou a cursar pelo [aluno];
+| Discriminação dos créditos obtidos pelo [aluno];
+| Discriminação das menções obtidas pelo [aluno];
+| Responsável por disponibilizar informações gerais e condição do aluno na universidade.
 | **Impacto**
-| O aluno pode verificar rapidamente a sua situação na faculdade.
+| O [aluno] pode verificar rapidamente a sua situação na faculdade.
+| Comprovação do conhecimento obtido em determinadas matérias.
+| O quadro resumo possibilita o [aluno] consegue acompanhar o seu [débito acumulado].
+| O quadro resumo possibilita o [aluno] consegue acompanhar seu [posição no fluxo].
+| O quadro resumo possibilita o [aluno] consegue acompanhar o seu [IRA].
+| O quadro resumo possibilita o [aluno] consegue acompanhar o seu [quantidade de trancamento geral de matrícula].
+| O quadro resumo possibilita o [aluno] consegue acompanhar o seu [trancamento geral justificado].
+| O quadro resumo possibilita o [aluno] consegue acompanhar o seu [permanência] [mínima] e [máxima] a ser cursado pelo [[aluno]].
+| O quadro resumo possibilita o [aluno] consegue acompanhar quantidade mínima e máxima de créditos a ser cursado por [período].
 
 ### R
 
@@ -821,9 +850,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Trancamento Geral** <a name="trancamentogeral"></a> |
 | -- |
 | **Noção**
-| Solicitação feita pelo aluno no Matrícula Web para não cursar por um [período](#periodo).
+| Ato realizado pelo [aluno] para se afastar das atividades da universidade.
+| Solicitação feita pelo [aluno] no Matrícula Web para não cursar por um [período](#periodo).
 | **Impacto**
-| O aluno fica incapaz de realizar as atividades de um aluno regular por um [período](#periodo)
+| O [aluno] fica incapaz de realizar as atividades de um [aluno] regular por um [período](#periodo)
+| O trancamento geral remove a matrícula do [aluno] nas disciplinas.
+| Provoca a quebra de vínculo do [aluno] com a universidade.
+| Influência no calculo do [IRA].
+| É contabilizado no [quadro resumo].
 
 | Turma <a name="turma"> |
 | -- |
