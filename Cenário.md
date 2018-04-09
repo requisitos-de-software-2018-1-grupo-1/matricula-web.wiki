@@ -5,7 +5,7 @@ Data | Versão | Descrição | Autor |
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
 08/04/2018 | 0.2 | Formatação dos Cenários | Vinícius Cantuária
-
+08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
 ## Sobre a Estratégia
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas, assim como elicitar a parte comportamental do software, sua dinâmica e/ou fluxo.
@@ -116,6 +116,85 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno VISUALIZA QUADRO HORÁRIO
 | | Se disciplina desejada se encaixa em seu quadro horário, Aluno SOLICITA MATRÍCULA na disciplina.
 | | Se disciplina não se encaixa em seu quadro horário, Aluno PROCURA POR DISCIPLINA que não esteja entre as listadas.
+
+| Cenário 006 |
+| -- |
+| **Título :**  Fazer logout do sistema
+| **Objetivo :** Sair da conta no sistema
+| **Contexto :**  O aluno se encontra logado no sistema e deseja se deslogar.
+| **Atores :** Aluno.
+| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e conta no sistema.
+| **Restrição :** O aluno estar logado no sistema.
+| **Episódios :**
+|                * Aluno entra no site do matrícula web
+|                * Aluno seleciona o nível em que ele se encontra (Graduação/Pós-graduação)
+|                * Aluno clica no botão entrar
+|                * Aluno coloca matrícula e senha válidas no login do matrícula web e valida o recaptcha
+|                * Aluno clica no botão sair e faz o logout do sistema
+
+
+| Cenário 007 |
+| -- |
+| **Título :**  Histórico escolar
+| **Objetivo :** Imprimir o histórico escolar
+| **Contexto :**  O aluno deseja realizar a impressão do seu histórico escolar.
+| **Atores :** Aluno.
+| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição :** O aluno estar logado no sistema.
+| **Episódios :**
+|                * O aluno faz o login no sistema
+|                * O aluno clica em "DADOS"
+|                * O aluno clica em histórico escolar
+|                * O aluno vai até o final da página e clica em imprimir
+
+
+| Cenário 008 |
+| -- |
+| **Título :**  Visualizar IRA
+| **Objetivo :** Visualizar o Índice de Rendimento Acadêmico
+| **Contexto :**  O aluno deseja visualizar o seu índice de rendimento acadêmico para saber se pode participar de um projeto ou para dar monitoria.
+| **Atores :** Aluno.
+| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição :** O aluno estar logado no sistema.
+| **Exceção :** O aluno deve ter cursado ao menos um semestre.
+| **Episódios :**
+|                * O aluno faz o login no sistema
+|                * O aluno clica em "DADOS"
+|                * O aluno clica em quadro de resumo
+|                * O aluno verifica o Índ. Rend. Acad.(IRA)
+
+
+| Cenário 009 |
+| -- |
+| **Título :**  Retirar disciplina
+| **Objetivo :** Retirar disciplina matriculada
+| **Contexto :**  O aluno se matriculou em uma disciplina e deseja removê-la.
+| **Atores :** Aluno.
+| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição :** O aluno estar logado no sistema.
+| **Exceção :** O aluno deve ter se matriculado em ao menos uma disciplina, o aluno deve ser regular e o aluno só poderá retirar a matrícula dentro do período de retirada de matrícula
+| **Episódios :**
+|                * O aluno faz o login no sistema
+|                * O aluno clica em matrícula
+|                * O aluno clica em retirar matrícula
+|                * O aluno seleciona a matéria que deseja retirar e clica em confirmar
+
+
+| Cenário 010 |
+| -- |
+| **Título :**  Resultado da matrícula
+| **Objetivo :** Visualizar o resultado da matrícula
+| **Contexto :**  O aluno solicitou a matrícula em determinadas disciplinas no período de matrícula e após esse período ele deseja verificar se realmente foi matrículado.
+| **Atores :** Aluno.
+| **Recursos :** Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição :** O aluno estar logado no sistema.
+| **Exceção :** O aluno deve ter solicitado a matrícula em alguma disciplina.
+| **Episódios :**
+|                * O aluno faz o login no sistema
+|                * O aluno clica em matrícula
+|                * O aluno clica em resultado
+|                * O aluno pode visualizar as matérias em que ele foi matrículado ou em que ele não conseguiu se matricular ou uma matéria que foi retirada
+
 
 ***
 
