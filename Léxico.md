@@ -756,6 +756,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se aluno não se encontra no limite de permanência, não é possível solicitar o diploma.
 | Se [solicitação de diploma](#solicitardiploma) for concedida, aluno se torna aluno formado no sistema.
 
+| SR <a name="sr"></a>|
+| -- |
+| **Noção**
+| Sem rendimento (nota 0,0) em determinada [disciplina](#disciplinaobrigatorias).
+| **Impacto**
+| Informar ao aluno o seu rendimento final em determinada disciplina.
+| Aluno que recebe esta nota não está aprovado na disciplina em questão.
+| Impossibilita cursar disciplinas que têm como pré-requisito a atual.
+
 ### T
 
 | TJ <a name="tj"></a>|
