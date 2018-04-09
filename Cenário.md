@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor |
 07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
 08/04/2018 | 0.2 | Formatação dos Cenários | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
-08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Mateus de Oliveira
+08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
 ## Sobre a Estratégia
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas, assim como elicitar a parte comportamental do software, sua dinâmica e/ou fluxo.
