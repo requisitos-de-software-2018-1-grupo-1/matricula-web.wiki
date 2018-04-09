@@ -29,6 +29,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### A
 
+| **Aluno não atendido** <a name="alunonaoatendido"></a>|
+| -- |
+| **Noção**
+| Alunos que não conseguiram fazer sua [matrícula](#matricula) por falta de vaga
+| **Impacto**
+| Alunos são colocados imediatamente na [lista de espera](#listadeespera) quando não são atendidos.
+
 | **Áreas de Concentração** <a name="areasdeconcentracao"></a>|
 | -- |
 | **Noção**
@@ -110,6 +117,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Limitação da quantidade de matérias a ser realizadas pelo aluno por [período](#periodo).
 
+| **Créditos a obter** <a name="creditosaobter"></a>|
+| -- |
+| **Noção**
+| Quantidade de [créditos](#creditosdadisciplina) que faltam para se [formar](#formado).
+| **Impacto**
+| Contabilizar a quantidade de créditos que faltam para se formar.
+
 | **Créditos do RU** <a name="creditosdoru"></a>|
 | -- |
 | **Noção**
@@ -117,6 +131,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Quantidade de refeições que podem ser realizadas pelo aluno.
 | **Impacto**
 | Pode ser trocado por uma refeição por [período](#periodo).
+
+| **Créditos exigidos** <a name="creditosexigidos"></a>|
+| -- |
+| **Noção**
+| Número total de [créditos](#creditosdadisciplina) cursados até determinado momento.
+| Quantidade de refeições que podem ser realizadas pelo aluno.
+| **Impacto**
+| Todo os créditos nas [disciplinas](#disciplinaobrigatorias) que o aluno cursou até o final do semestre que se passou são contabilizados.
 
 | Currículo <a name="currículo"></a>|
 | -- |
