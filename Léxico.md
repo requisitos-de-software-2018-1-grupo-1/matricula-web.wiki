@@ -366,6 +366,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### I
 
+| II <a name="ii"> |
+| -- |
+| **Noção**
+| Nota inferior (0,1 a 2,9) em determinada [disciplina](#disciplinaobrigatorias).
+| **Impacto**
+| Informar ao aluno o seu rendimento final em determinada disciplina.
+| Aluno que recebe esta nota não está aprovado na disciplina em questão.
+| Impossibilita cursar disciplinas que têm como pré-requisito a atual. 
+
 | IRA <a name="IRA"> |
 | -- |
 | **Noção**
