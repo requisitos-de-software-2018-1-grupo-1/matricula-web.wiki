@@ -135,10 +135,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Créditos exigidos** <a name="creditosexigidos"></a>|
 | -- |
 | **Noção**
-| Número total de [créditos](#creditosdadisciplina) cursados até determinado momento.
-| Quantidade de refeições que podem ser realizadas pelo aluno.
+| Quantidade de [créditos](#creditosdadisciplina) exigidos para terminar o [curso](#curso).
 | **Impacto**
-| Todo os créditos nas [disciplinas](#disciplinaobrigatorias) que o aluno cursou até o final do semestre que se passou são contabilizados.
+| Delimita um número mínimo de créditos que um aluno precisa ter para se [formar](#formado)
 
 | Currículo <a name="currículo"></a>|
 | -- |
