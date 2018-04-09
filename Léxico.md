@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor |
 07/04/2018 | 0.1 | Adição de 15 Léxicos | Adrianne Alves
 08/04/2018 | 0.2 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
-08/04/2018 | 0.4 | Adição de 15 Léxicos | Mateus de Oliveira
+08/04/2018 | 0.4 | Adição de tags para os léxicos já colocados | Matheus Roberto
 
 ## Sobre a Técnica
 
@@ -30,97 +30,83 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Autenticação <a name="autenticação"></a>|
 | -- |
 | **Noção:** |
-|  Responsável por verificar se a matrícula do usuário existe |
-| Verificar se a senha corresponde a matrícula do usuário
-| Analisar se o recaptcha foi inserido corretamente
+|  Responsável por verificar se a [matrícula](#matrícula) do usuário existe |
+| Verificar se a [senha](#senha) corresponde a [matrícula](#matrícula) do usuário
+| Analisar se o [recaptcha](#recaptcha) foi inserido corretamente
 | **Impacto:** |
-| O usuário não poderá ter acesso ao sistema se a autenticação falhar
-| A autenticação exibe mensagens sobre possíveis erros
+| O usuário não poderá ter acesso ao sistema se a [autenticação](#autenticação) falhar
+| A [autenticação](#autenticação) exibe mensagens sobre possíveis erros
 
 
 ### B
 
 ### C
-
-| Cadeias para a integralização curricular <a name="integralizaçãocurricular"> |
-| -- |
-| **Noção**
-| Quantidade de matérias do tronco comum que ainda faltam serem cursadas.
-| **Impacto**
-| O estudante só pode [solicitar diploma](#solicitardiploma) se já tiver cursado todas as matérias do tronco comum.
-
 | Campus <a name="campus"></a>|
 | -- |
 | **Noção:** |
 |  Conjunto de instituições de ensino |
 |  Área que compreende os edifícios e terrenos de uma universidade
-|  Dentro da UNB existem 4 campus
+|  Dentro da UNB existem 4 [campus](#campus)
 | **Impacto:** |
-|  Cada campus possuí uma localidade diferente
+|  Cada [campus](#campus) possuí uma localidade diferente
+
 
 | Coordenador / Coordenadores <a name="coordenador"> |
 | -- |
 | **Noção**
-| Pessoa que representa um curso em uma instituição
-| Responsável por gerenciar processos que envolvem alunos de um determinado curso.
-| Gerencia alocação de professores de um curso.
+| Pessoa que representa um [curso](#curso) em uma instituição
+| Responsável por gerenciar processos que envolvem alunos de um determinado [curso](#curso).
+| Gerencia alocação de professores de um [curso](#curso).
 | Responsável pela relação entre professores, alunos  e disciplinas.
 | **Impacto**
 | O [coordenador](#coordenador) possibilita o trancamento de disciplinas fora do período.
 | O [coordenador](#coordenador) autoriza o aproveitamento de disciplinas.
 | Validar compatibilidade entre disciplinas .
-| [Coordenador](#coordenador) oferece orientação sobre especialização de graduação aos alunos.
-| Aluno tem processos de transferência e trancamento de matrícula justificado analizados pelo [Coordenador](#coordenador).
-| O [coordenador](#coordenador) realiza o controle de professores para um curso.
+| [Coordenador](#coordenador) oferece orientação sobre especialização de [graduação](#graduação) aos alunos.
+| Aluno tem processos de transferência e trancamento de [matrícula](#matrícula) justificado analizados pelo [Coordenador](#coordenador).
+| O [coordenador](#coordenador) realiza o controle de professores para um [curso](#curso).
 
 | Coordenação <a name="coordenacao"> |
 | -- |
 | **Noção**
-| Departamento que abrange os [coordenadores](#coordenador) dos cursos de um campus .
+| Departamento que abrange os [coordenadores](#coordenador) dos [cursos](#curso) de um [campus](#campus) .
 | Responsável pela análise e despacho de processos de alunos.
 | Realiza a comunicação entre alunos e processos administrativos da [secretaria](#secretaria)
 | **Impacto**
-| A [coordenação](#coordenacao) permite que os sistemas dos cursos de uma universidade permaneçam em harmonia.
+| A [coordenação](#coordenacao) permite que os sistemas dos [cursos](#curso) de uma universidade permaneçam em harmonia.
 | Os professores recorrem à [coordenação](#coordenacao) para tratar de assuntos ligados às disciplinas que leciona.
-| Os alunos recorrem à [coordenação](#coordenacao) para tratar de assuntos relacionados ao curso.
+| Os alunos recorrem à [coordenação](#coordenacao) para tratar de assuntos relacionados ao [curso](#curso).
 | A [coordenação](#coordenacao) resolve problemas físicos enfrentados por professores e alunos na alocação de salas.
 | Os [coordenadores](#coordenador) conseguem comunicar entre si para gerenciar o espaço físico da universidade.
-
-| Co-Requisitos da disciplina <a name="corequisitos"> |
-| -- |
-| **Noção**
-| Indica que duas disciplinas devem ser cursadas no mesmo período.
-| **Impacto**
-| Impede a realização da função: [Matrícula em disciplina](#matricula).
 
 | Currículo <a name="currículo"></a>|
 | -- |
 | **Noção:** |
-|  Exibe ao usuário o conjunto de disciplinas que compõe a formação do aluno de um determinado curso |
-|  Mostra a quantidade de créditos exigidos do curso, número de créditos por período e entre outras informações
+|  Exibe ao usuário o conjunto de disciplinas que compõe a formação do aluno de um determinado [curso](#curso) |
+|  Mostra a quantidade de créditos exigidos do [curso](#curso), número de créditos por período e entre outras informações
 | **Impacto:** |
-| O usuário pode verificar todas as matérias do curso que ele deseja
+| O usuário pode verificar todas as matérias do [curso](#curso) que ele deseja
 | Permite que o usuário planeje toda sua vida acadêmica
 
 
 | Curso <a name="curso"></a>|
 | -- |
-| **Noção:** |
+| **Noção:** | 
 |  Uma divisão de disciplinas para diferentes áreas |
 |  É composto por um conjunto de disciplinas obrigatórias e optativas
 | **Impacto:** |
-|  É necessário escolher um curso para ingressar na UNB
-|  O curso definirá qual será a sua formação
+|  É necessário escolher um [curso](#curso) para ingressar na UNB
+|  O [curso](#curso) definirá qual será a sua formação
 
 
 ### D
 
 | Departamento <a name="departamento"></a>|
-| -- |
+| -- | 
 | **Noção:** |
-|  O Departamento é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
+|  O [departamento](#departamento) é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
 | **Impacto:** |
-|  Cada departamento possui cursos de uma área específica
+|  Cada [departamento](#departamento) possui [cursos](#curso) de uma área específica
 
 
 ### E
@@ -129,67 +115,45 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Documento que define o que é ministrado em uma disciplina.
-| Responsável por orientar a listagem de referências bibliográficas de um curso por um professor.
+| Responsável por orientar a listagem de referências bibliográficas de um [curso](#curso) por um professor.
 | Documentação gerada pelo professor de uma disciplina.
 | **Impacto**
-| Determina o fluxo de conteúdos das aulas de uma disciplina.
+| Determina o [fluxo](#fluxo) de conteúdos das aulas de uma disciplina.
 | Define o escopo de uma disciplina.
 | Auxilia na decisão do aluno na escolha de uma disciplina optativa.
-
-| Etapa de matrícula <a name="etapamatricula"> |
-| -- |
-| **Noção**
-| Exibe ao usuário a data na qual deve realizar a função de [matrícula](#matricula).
-| **Impacto**
-| Dentro da data indicada: Libera a função de [matrícula em uma disciplina](#matricula).
-| Fora da data indicada: Bloqueia a opção de se [matricular em uma disciplina](#matricula).
 
 ### F
 
 | Fluxo <a name="fluxo"></a>|
-| -- |
+| -- | 
 | **Noção:** |
-|  Apresenta as disciplinas que o aluno deve pegar em cada semestre |
+|  Apresenta as disciplinas que o aluno deve pegar em cada [semestre](#semestre) |
 |  Indica as disciplinas que são optativas e obrigatórias
 | **Impacto:** |
-|  Dá uma visão ao aluno de quais matérias escolher em cada semestre, para conseguir sua formação em 5 anos
+|  Dá uma visão ao aluno de quais matérias escolher em cada [semestre](#semestre), para conseguir sua formação em 5 anos
 
-| Formando <a name="formando"> |
-| -- |
-| **Noção**
-| Estudante encontra-se em seu ultimo semestre.
-| Ocorre quando o estudante cumprirá todos os requisitos de créditos, permanência mínima e permanência máxima. Assim como finalizar todas as disciplinas obrigatórias neste semestre.
-| **Impacto**
-| Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
-
-| Formado <a name="formado"> |
-| -- |
-| **Noção**
-| Ocorre após o [formando](#formando) cumprir todos os requisitos de sua graduação.
-| **Impacto**
-| Quando o Estudante se forma, o sistema bloqueia seu acesso ao matrícula web imediatamente
 
 ### G
 
 | Graduação <a name="graduação"></a>|
 | -- |
-| **Noção:** |
+| **Noção:** | 
 |  Formação profissional de nível superior |
-| Indica o nível do curso
+| Indica o nível do [curso](#curso)
 | **Impacto:** |
-| Ao escolher a opção graduação, o sistema irá apresentar cursos e ofertas apenas do nível de graduação
-| É necessário para fazer a pós-graduação
+| Ao escolher a opção [graduação](#graduação), o sistema irá apresentar [cursos](#curso)cursos e ofertas apenas do nível de [graduação](#graduação)
+| É necessário para fazer a [pós-graduação](#pós-graduação)
 
 
 | Grau da formação <a name="grauformacao"> |
 | -- |
 | **Noção**
 | Nível de estudo em uma instituição.
-| Responsável por diferir Graduação, Mestrado e Doutorado entre as instituições de ensino.
+| Responsável por diferir [Graduação](#graduação), Mestrado e Doutorado entre as instituições de ensino.
 | Possui códigos de acordo à instituição
 | **Impacto**
 | [O grau da formação](#grauformacao) determina o tempo de estudo de um aluno.
-| Produz diferentes limites de permanência em semestres.
+| Produz diferentes limites de permanência em [semestres](#semestre).
 | Diferencia número de créditos obrigatórios para uma formação.
 | [O grau da formação](#grauformacao) define áreas de concentração de estudo.
 
@@ -201,25 +165,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Índice de Rendimento Acadêmico
-| Número calculado por meio de uma fórmula que relaciona aspectos da graduação de um aluno
+| Número calculado por meio de uma fórmula que relaciona aspectos da [graduação](#graduação) de um aluno
 | Define, no meio acadêmico, o rendimento de um aluno através das horas cursadas.
 | Relaciona aspectos de trancamento, meção e equivalência das disciplinas constantes no histórico escolar.
 | **Impacto**
 | Se aluno possui [IRA](#IRA) abaixo de 3,0 não pode participar de programas de pesquisa como o PIBIC.
 | Aluno pode possuir [IRA](#IRA) máximo de 5 pontos.
-| Se aluno [trancar matéria](#trancardisciplina)  durante o semestre, o [IRA](#IRA) terá a sua pontuação reduzida em aproximadamente 0,2.
+| Se aluno [trancar matéria](#trancardisciplina)  durante o [semestre](#semestre), o [IRA](#IRA) terá a sua pontuação reduzida em aproximadamente 0,2.
 | Se aluno tiver menção MM terá a pontuação do seu [IRA](#IRA) reduzida.
 | Se aluno obtiver menção MI sua pontuação será reduzida em uma grande porcentagem.
-
-| Índice de Rendimento Acadêmico <a name="indicerendimentoacademico"> |
-| -- |
-| **Noção**
-| Conhecido também como [IRA](#IRA).
-| Conjunto de cálculos que resultam em um número entre 0 e 5.
-| **Impacto**
-| Caso seja zerado, indica que o aluno será desligado da universidade.
-| Interfere na tentativa de conseguir bolsas de projetos, entre outros fatores.
-| É afetado pelas [menções](#menções) que o estudante obtém.
 
 ### J
 
@@ -229,16 +183,16 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Login <a name="login"></a>|
 | -- |
-| **Noção:** |
-|  Faz a requisição da matrícula, senha e da validação do recaptcha |
+| **Noção:** | 
+|  Faz a requisição da [matrícula](#matrícula), [senha](#senha) e da validação do [recaptcha](#recaptcha) |
 | Responsável por permitir o acesso do usuário ao sistema
 | **Impacto:** |
-| O sistema identifica o usuário após o login
+| O sistema identifica o usuário após o [login](#login)
 | O usuário entra no sistema tendo acesso a todas suas informações
 
 
 | Logout <a name="logout"></a>|
-| -- |
+| -- | 
 | **Noção:** |
 |  Funcionalidade responsável por permitir o usuário sair da sua conta |
 | **Impacto:** |
@@ -252,46 +206,17 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção:** |
 |  Responsável por identificar um aluno na universidade |
-|  A matrícula é composta por números, no qual, os 4 primeiros dígitos representam o ano e semestre de entrada
+|  A [matrícula](#matrícula) é composta por números, no qual, os 4 primeiros dígitos representam o ano e [semestre](#semestre) de entrada
 | **Impacto:** |
-|  A matrícula é necessária para atribuir as menções para cada aluno
-|  A matrícula é usada para fazer o login no matrícula web
+|  A [matrícula](#matrícula) é necessária para atribuir as menções para cada aluno
+|  A [matrícula](#matrícula) é usada para fazer o [login](#login) no [matrícula](#matrícula) web
 
-| Máx. Créd. Período <a name="maxcredperiodo"> |
-| -- |
-| **Noção**
-| Identifica a quantidade máxima de [créditos](#creditos) que um aluno pode pegar por [semestre](#semestre).
-| **Impacto**
-| O sistema impede de realizar a função de: [Matrícula em disciplina](#matricula), caso o estudante já tenha atingido o máximo.
-
-| Menção de aprovação <a name="mençãoaprovação"> |
-| -- |
-| **Noção**
-| Apresenta ao usuário seu rendimento em uma disciplina
-| Pode receber o valor de [SR](#SR), [II](#II), [MI](#MI), [MM](#MM), [MS](#MS) ou [SS](#SS)
-| **Impacto**
-| Aumenta ou diminui o [IRA](#IRA).
-| Caso o resultado seja[MM](#MM), [MS](#MS) ou [SS](#SS): A matéria entra como cursada, liberando outras que a tenham como [pré-requisito](#prerequisito), e também a quantidade de [créditos](#creditos) da disciplina é adicionada ao total do aluno.
-
-| Min. Créd. Período <a name="maxcredperiodo"> |
-| -- |
-| **Noção**
-| Identifica a quantidade mínima de [créditos](#creditos) que um aluno pode pegar por [semestre](#semestre).
-| **Impacto**
-| Caso o estudante não pegue pelo menos esta quantidade, entrará no ESTADO - condição por créditos.
 
 ### N
 
-| Nr.Per.Opção <a name="nrperopção"> |
-| -- |
-| **Noção**
-| Representa o [semestre](#semestre). de ingresso do aluno na faculdade.
-| **Impacto**
-| Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar.
-
 ### O
 | Oferta de disciplina <a name="oferta de disciplina"></a>|
-| -- |
+| -- | 
 | **Noção:** |
 |  Mostra qual o professor que irá ministrar a disciplina |
 |  Apresenta o número de vagas ocupadas e disponíveis para uma disciplina
@@ -317,50 +242,22 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Posição de fluxo <a name="posicaoFluxo"> |
 | -- |
 | **Noção**
-| Lugar em que o aluno se encontra na ordem cronológica do curso.
-| Responsável por controlar o progresso de um aluno em um curso.
-| Define status de um aluno em um curso .
+| Lugar em que o aluno se encontra na ordem cronológica do [curso](#curso).
+| Responsável por controlar o progresso de um aluno em um [curso](#curso).
+| Define status de um aluno em um [curso](#curso).
 | **Impacto**
-| Se aluno ultrapassa limite de permanência em semestres de um curso, é desvinculado da assistência social UnB
-| Se aluno cursa disciplinas de semestres a frente, possui [posição de fluxo](#posicaoFluxo) superior ao número de semestres.
-| Se aluno está no primeiro semestre do curso não possui direito de escolher as disciplinas cursadas.
+| Se aluno ultrapassa limite de permanência em [semestres](#semestre) de um [curso](#curso), é desvinculado da assistência social UnB
+| Se aluno cursa disciplinas de [semestres](#semestre) a frente, possui [posição de fluxo](#posicaoFluxo) superior ao número de [semestres](#semestre).
+| Se aluno está no primeiro [semestre](#semestre) do [curso](#curso) não possui direito de escolher as disciplinas cursadas.
 
 | Pós-Graduação <a name="pós-graduação"></a>|
-| -- |
+| -- | 
 | **Noção:** |
-|  O ensino de pós-graduação é destinado para indivíduos que já possuem diploma de graduação |
-| Nível que vem após a graduação
+|  O ensino de [pós-graduação](#pós-graduação) é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
+| Nível que vem após a [graduação](#graduação)
 | **Impacto:** |
-| Ao escolher a opção pós-graduação, o sistema irá apresentar cursos e ofertas apenas do nível de pós-graduação
-| Não é possível fazer uma pós-graduação sem antes fazer a graduação
-
-| Permanência mínima <a name="permanenciaminima"></a>|
-| -- |
-| **Noção:** |
-|  Índica o mínimo de [semestres](#semestres) que um aluno deve fazer para se formar.
-| **Impacto:** |
-| O aluno precisa ter este mínimo para realizar a função: [Solicitar Diploma](#solicitardiploma).
-
-| Permanência máxima <a name="permanenciamaxima"></a>|
-| -- |
-| **Noção:** |
-|  Índica o máximo de [semestres](#semestres) que um aluno pode permanecer em seu [curso](#curso).
-| **Impacto:** |
-| Caso o aluno exceda este valor será desligado.
-
-| Pré-requisito da disciplina <a name="prerequisito"></a>|
-| -- |
-| **Noção:** |
-|  Indica quais [disciplinas](#disciplinas) que o estudante deve cursar para poder ser matriculado nesta.
-| **Impacto:** |
-| Impede a realização da função: [Matrícula em disciplina](#matriculadisciplina) caso este pré-requisito não seja atendido
-
-| Prioridade da disciplina<a name="prioridadedisciplina"></a>|
-| -- |
-| **Noção:** |
-|  Caso duas [disciplinas](#disciplinas) sejam ofertadas no mesmo horário o aluno pode definir uma lista de preferências no período de [ajuste](#ajuste) de qual deseja ser matriculado.
-| **Impacto:** |
-| O sistema tentará matricular o aluno de acordo com sua preferência, e uma vez que matriculado na disciplina o sistema não tenta matricular na próxima.
+| Ao escolher a opção [pós-graduação](#pós-graduação), o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-[graduação](#graduação)
+| Não é possível fazer uma [pós-graduação](#pós-graduação) sem antes fazer a [graduação](#graduação)
 
 
 ### Q
@@ -372,24 +269,24 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção:** |
 |  É composto por uma imagem com um texto e uma caixa de texto para o usuário escrever o que está na imagem |
 | Aumenta a segurança do sistema
-| Analisar se o recaptcha foi inserido corretamente
+| Analisar se o [recaptcha](#recaptcha) foi inserido corretamente
 | Responsável por identificar se o usuário que está tentando acessar o sistema é um humano ou um robô
 | **Impacto:** |
-| O usuário precisa inserir o texto corretamente no recaptcha para ter acesso a sua conta
+| O usuário precisa inserir o texto corretamente no [recaptcha](#recaptcha) para ter acesso a sua conta
 
 
 | Retirar disciplina <a name="retirardisciplina"> |
 | -- |
 | **Noção**
-| Ato de remover uma disciplina da matrícula .
-| Ocorre durante o período de matrícula quando o aluno resolve remover disciplina da lista de disciplinas matriculadas.
-| Aluno verifica lista de disciplinas em matrícula vinculada.
+| Ato de remover uma disciplina da [matrícula](#matrícula) .
+| Ocorre durante o período de [matrícula](#matrícula) quando o aluno resolve remover disciplina da lista de disciplinas matriculadas.
+| Aluno verifica lista de disciplinas em [matrícula](#matrícula) vinculada.
 | Aluno resolve remover disciplina.
 | **Impacto**
-| A disciplina não consta entre as disciplinas disponíveis por matrícula vinculada
-| Se a disciplina não consta  na lista de matrícula vinculada, não é possível removê-la.
-| Se aluno retira a disciplina ofertada na matrícula vínculada, pode escolher outra [turma](#turma).
-| Se aluno retira a disciplina, o número de créditos no semestre é reduzido.
+| A disciplina não consta entre as disciplinas disponíveis por [matrícula](#matrícula) vinculada
+| Se a disciplina não consta  na lista de [matrícula](#matrícula) vinculada, não é possível removê-la.
+| Se aluno retira a disciplina ofertada na [matrícula](#matrícula) vínculada, pode escolher outra [turma](#turma).
+| Se aluno retira a disciplina, o número de créditos no [semestre](#semestre) é reduzido.
 
 ### S
 
@@ -401,7 +298,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Fornece informações sobre transporte da universidade.
 | Divulga resultados de processos seletivos de monitoria
 | Fornece cronograma de atividades da universidade
-| Fornece documentos à graduação e pós graduação como declaração de aluno regular
+| Fornece documentos à [graduação](#graduação) e [pós-graduação](#pós-graduação) como declaração de aluno regular
 | Responde a questões relacionadas a aproveitamento de créditos e situação de alunos
 | Disponibiliza serviços de processo administrativo como aproveitamento de disciplinas
 | Realiza acompanhamento de processos como trancamento justificado
@@ -417,33 +314,33 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Semestre <a name="semestre"></a>|
 | -- |
-| **Noção:** |
+| **Noção:** | 
 |  Identifica a quantidade de tempo que o aluno possui dentro da universidade |
-| Cada semestre dura cerca de x meses
+| Cada [semestre](#semestre) dura cerca de x meses
 | **Impacto:** |
-| Um aluno pode ficar até 16 semestres na universidade
+| Um aluno pode ficar até 16 [semestres](#semestre) na universidade
 
 
 | Senha <a name="senha"></a>|
 | -- |
 | **Noção:** |
-|  Chave que, juntamente com a matrícula, permite o acesso de um usuário ao sistema |
+|  Chave que, juntamente com a [matrícula](#matrícula), permite o acesso de um usuário ao sistema |
 |  Responsável por garantir segurança ao sistema
 | **Impacto:** |
-|  Se o usuário esquecer a senha, ele pode solicitar uma nova ao sistema
-|  Sem a senha não é possível logar no sistema
+|  Se o usuário esquecer a [senha](#senha), ele pode solicitar uma nova ao sistema
+|  Sem a [senha](#senha) não é possível logar no sistema
 
 
 | Solicitar Diploma <a name="solicitardiploma"></a>|
 | -- |
 | **Noção**
-| Tarefa realizada pelo sistema do matrícula web.
+| Tarefa realizada pelo sistema do [matrícula](#matrícula) web.
 | Acontece quando aluno entra no sistema e faz o pedido ao sistema.
 | Aluno é provável formando .
 | Aluno visita o sistema Matrícula Web.
 | Aluno realiza [pedido de diploma](#solicitardiploma).
 | **Impacto**
-| Aluno deve estar no semestre relativo ao limite de permanência do seu curso.
+| Aluno deve estar no [semestre](#semestre) relativo ao limite de permanência do seu [curso](#curso).
 | Se aluno não se encontra no limite de permanência, não é possível solicitar o diploma.
 | Se [solicitação de diploma](#solicitardiploma) for concedida, aluno se torna aluno formado no sistema.
 
@@ -453,7 +350,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Tarefa realizada pelo sistema matrícula web
-| Ocorre quando o aluno resolve interromper curso de disciplina, entra no matrícula web e solicita a tarefa ao sistema
+| Ocorre quando o aluno resolve interromper [curso](#curso) de disciplina, entra no matrícula web e solicita a tarefa ao sistema
 | Aluno verifica se está matriculado na disciplina
 | Aluno visita opção [trancar matrícula](#trancardisciplina) no sistema
 | Aluno Seleciona a disciplina que deseja [retirar](#retirardisciplina) da sua grade horária
@@ -468,29 +365,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Unidade formada pelo grupo de alunos e professor de uma disciplina
-| Disciplina encontra-se no currículo de um curso
+| Disciplina encontra-se no [currículo](#currículo) de um [curso](#curso)
 | Professor é designado para uma disciplina
-| Alunos de um curso geram demanda por uma disciplina
+| Alunos de um [curso](#curso) geram demanda por uma disciplina
 | **Impacto**
 | Não há [turmas](#turma) para uma disciplina.
 | Se não há [turma](#turma) para uma disciplina alunos não podem se matricular nela
 | Se a [turma](#turma) de uma disciplina está cheia e não há outras, aluno não pode se matricular pelo reajuste.
 | Se não há salas disponíveis na universidade, a [coordenação](#coordenacao) não pode abrir uma [turma](#turma).
 | Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de alunos será reduzido.
-
-| Total de TGM <a name="totalTGM"></a>|
-| -- |
-| **Noção:** |
-|  Indica a quantidade de vezes que um aluno realizou a função de trancamento geral de matrícula.
-| **Impacto:** |
-|  Informar o aluno a quantidade de Trancamentos gerais de matrícula.
-
-| Total de TGJ <a name="totalTGJ"></a>|
-| -- |
-| **Noção:** |
-|  Apresenta a quantidade de vezes que o estudante trancou justificadamente seu semestre.
-| **Impacto:** |
-|  Informar o aluno a quantidade de Trancamentos gerais justificados.
 
 ### U
 
@@ -499,14 +382,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Virgência do Currículo |
 | -- |
 | **Noção**
-| Período durante o qual as definições do curso/currículo são aceitas ou utilizadas
-| Conjunto de professores identificam necessidade de atualizar disciplinas de um curso
+| Período durante o qual as definições do [curso](#curso)curso/[currículo](#currículo) são aceitas ou utilizadas
+| Conjunto de professores identificam necessidade de atualizar disciplinas de um [curso](#curso)
 | Professores e [coordenadores](#coordenador) se unem para elaborar uma nova composição de currículo
-| Conselho de professores definem uma versão estável do currículo de um curso
+| Conselho de professores definem uma versão estável do currículo de um [curso](#curso)
 | Currículo é aceito e aprovado pelo MEC
 | **Impacto** |
-| Quando o currículo de um curso está vigente uma nova lista de disciplinas obrigatórias e optativas fica disponível
-| O currículo vigente gera uma nova Oferta de disciplinas e professores alocados
+| Quando o currículo de um [curso](#curso) está vigente uma nova lista de disciplinas obrigatórias e optativas fica disponível
+| O currículo vigente gera uma nova [oferta de disciplinas](#oferta de disciplina) e professores alocados
 
 ### W
 
