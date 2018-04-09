@@ -314,6 +314,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 |  Lista com todos os alunos que estão aguardando por uma vaga em uma [disciplina](#disciplinaobrigatorias) com limite excedido.
 | **Impacto:** |
 |  Alunos são alocados em ordem de acordo com a prioridade de cada um e devem esperar até que surja uma vaga na disciplina.
+
 | Login <a name="login"></a>|
 | -- |
 | **Noção:** |
