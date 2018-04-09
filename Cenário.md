@@ -6,6 +6,7 @@ Data | Versão | Descrição | Autor |
 07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
 08/04/2018 | 0.2 | Formatação dos Cenários | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
+08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Mateus de Oliveira
 ## Sobre a Estratégia
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas, assim como elicitar a parte comportamental do software, sua dinâmica e/ou fluxo.
@@ -195,6 +196,91 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 |                * O aluno clica em resultado
 |                * O aluno pode visualizar as matérias em que ele foi matrículado ou em que ele não conseguiu se matricular ou uma matéria que foi retirada
 
+
+| | Cenário 011 |
+| -- | -- |
+| **Título** |  Fazer primeiro Login no sistema
+| **Objetivo** | Logar pela primeira vez no matrícula web para definir sua senha
+| **Contexto** |  Estudante passou no vestibular e acaba de receber sua matrícula e senha para logar no sistema
+| **Atores** | Aluno e Funcionário da secretaria
+| **Recursos** | Celular ou computador com internet, tempo, matricula e senha
+| **Restrição** |  Aluno precisa ter pego sua matricula e senha presencialmente
+| **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia
+| **Episódios** | Aluno leva os documentos presencialmente e recebe sua matricula e senha do sistema.
+| | Aluno ABRE o Matricula Web
+| | Aluno Digita sua matricula
+| | Aluno digita a senha recebida pela secretaria
+| | Aluno resolve o recaptcha
+| | Aluno entra no sistema e recebe a opção de redefinir sua senha
+| | Aluno pensa na senha que deseja e informa ao sistema
+
+
+| | Cenário 012 |
+| -- | -- |
+| **Título** |  Esqueci minha senha
+| **Objetivo** | Recuperar a senha do matricula web
+| **Contexto** |  Aluno deseja entrar no matricula web mas esqueceu sua senha
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador com internet, tempo, dados pessoais
+| **Restrição** |  O aluno precisa lembrar seus dados pessoais
+| **Exceção** | Queda do sistema matrícula Web, falta de internet, falta de energia ou dados pessoais errados cadastrados no sistema
+| **Episódios** | Aluno deseja solicitar sua senha
+| | Aluno ENTRA NO MATRÍCULA WEB
+| | Aluno aperta em "Esqueceu sua senha?"
+| | Aluno é redirecionado para o endereço https://aluno.unb.br/solicitar-senha
+| | Aluno informa seus dados pessoais corretamente
+| | Aluno pode visualizar sua senha
+
+| | Cenário 013 |
+| -- | -- |
+| **Título** |  Editar dados pessoais
+| **Objetivo** | Atualizar dados pessoais no matricula web
+| **Contexto** |  Aluno mudou de casa e precisa atualizar seus novos dados pessoais
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador com internet, tempo
+| **Restrição** |  Só é possivel alterar endereço, telefone, celular e raça/cor
+| **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia
+| **Episódios** | Aluno muda de endereço e deseja atualizar seus dados
+| | Aluno ENTRA NO MATRÍCULA WEB
+| | Aluno REALIZA LOGIN
+| | Aluno seleciona a opção "Dados Pessoais"
+| | Aluno entra com seus novos dados atualizados
+| | Aluno ENVIA seu requerimento
+| | Sistema atualiza os dados do aluno
+
+| | Cenário 014 |
+| -- | -- |
+| **Título** |  Imprimir quadro resumo
+| **Objetivo** | Realizar impressão do quadro resumo
+| **Contexto** |  Aluno recebe uma proposta de estágio que pede seu quadro resumo impresso
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador com internet, tempo e impressora
+| **Restrição** |  Impressora precisa de tinta e papel
+| **Exceção** | Queda do sistema matrícula Web, falta de internet, falta de energia, falta de tinta, falta de papel
+| **Episódios** | Aluno deseja realizar a impressão de seu quadro resumo
+| | Aluno ENTRA NO MATRÍCULA WEB
+| | Aluno REALIZA LOGIN
+| | Aluno clica na opção de "Dados"
+| | Aluno seleciona o menu "Quadro Resumo"
+| | Aluno seleciona a opção "Imprimir"
+| | Janela de impressão é aberta
+
+| | Cenário 015 |
+| -- | -- |
+| **Título** |  Resolver captcha
+| **Objetivo** | Provar para o sistema que não é um robô. 
+| **Contexto** |  Aluno precisa realizar login mas antes precisa provar para o sistema que não é um robô.
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador com internet, tempo
+| **Restrição** |  Não ser um robô
+| **Exceção** | Queda do sistema matrícula Web, falta de internet, falta de energia ou erros internos
+| **Episódios** | Aluno precisa entrar no sistema rapidamente
+| | Aluno ENTRA NO MATRÍCULA WEB
+| | Aluno REALIZA LOGIN
+| | Aluno clica em "Resolver Captcha"
+| | Aluno marca as opções corretas(Fachadas de loja, carros, placas de transito, etc)
+| | Aluno clica em "Verificar"
+| | Sistema processa as informações e caso correto permite o login
 
 ***
 
