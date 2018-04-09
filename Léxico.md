@@ -110,19 +110,19 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Impede a realização da função: [Matrícula em disciplina](#matricula).
 
-| **Créditos da Disciplina** <a name="creditosdadisciplina"></a> |
-| -- |
-| **Noção**
-| Quantidade de horas na semana para a realização das aulas de uma disciplina.
-| **Impacto**
-| Limitação da quantidade de matérias a ser realizadas pelo aluno por [período](#periodo).
-
 | **Créditos a obter** <a name="creditosaobter"></a>|
 | -- |
 | **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) que faltam para se [formar](#formado).
 | **Impacto**
 | Contabilizar a quantidade de créditos que faltam para se formar.
+
+| **Créditos da Disciplina** <a name="creditosdadisciplina"></a> |
+| -- |
+| **Noção**
+| Quantidade de horas na semana para a realização das aulas de uma disciplina.
+| **Impacto**
+| Limitação da quantidade de matérias a ser realizadas pelo aluno por [período](#periodo).
 
 | **Créditos do RU** <a name="creditosdoru"></a>|
 | -- |
@@ -135,9 +135,17 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Créditos exigidos** <a name="creditosexigidos"></a>|
 | -- |
 | **Noção**
+| Número total de [créditos](#creditosdadisciplina) cursados até determinado momento.
+| **Impacto**
+| Todo os créditos nas [disciplinas](#disciplinaobrigatorias) que o aluno cursou até o final do semestre que se passou são contabilizados.
+
+| **Créditos obtidos** <a name="creditosobtidos"></a>|
+| -- |
+| **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) exigidos para terminar o [curso](#curso).
 | **Impacto**
 | Delimita um número mínimo de créditos que um aluno precisa ter para se [formar](#formado)
+
 
 | Currículo <a name="currículo"></a>|
 | -- |
