@@ -8,6 +8,7 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
 08/04/2018 | 0.4 | Adição de tags para os léxicos já colocados | Matheus Roberto
 08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
+09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -27,6 +28,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
 ### A
+
+| **Áreas de Concentração** <a name="areasdeconcentracao"></a>|
+| -- |
+| **Noção**
+| Tipo de disciplina com conhecimento específico.
+| **Impacto**
+| O aluno pode adquirir uma conhecimento para atuar em uma área específica.
 
 | Autenticação <a name="autenticação"></a>|
 | -- |
@@ -95,6 +103,21 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Impede a realização da função: [Matrícula em disciplina](#matricula).
 
+| **Créditos da Disciplina** <a name="creditosdadisciplina"></a> |
+| -- |
+| **Noção**
+| Quantidade de horas na semana para a realização das aulas de uma disciplina.
+| **Impacto**
+| Limitação da quantidade de matérias a ser realizadas pelo aluno por [período](#periodo).
+
+| **Créditos do RU** <a name="creditosdoru"></a>|
+| -- |
+| **Noção**
+| Quantidade de dinheiro que o aluno tem no Restaurante Universitário;
+| Quantidade de refeições que podem ser realizadas pelo aluno.
+| **Impacto**
+| Pode ser trocado por uma refeição por [período](#periodo).
+
 | Currículo <a name="currículo"></a>|
 | -- |
 | **Noção:** |
@@ -104,10 +127,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O usuário pode verificar todas as matérias do [curso](#curso) que ele deseja
 | Permite que o usuário planeje toda sua vida acadêmica
 
-
 | Curso <a name="curso"></a>|
 | -- |
-| **Noção:** | 
+| **Noção:** |
 |  Uma divisão de disciplinas para diferentes áreas |
 |  É composto por um conjunto de disciplinas obrigatórias e optativas
 | **Impacto:** |
@@ -117,13 +139,33 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### D
 
+| **Dados Pessoais** <a name="dadospessoais"></a> |
+| -- |
+| **Noção**
+| Conjunto de informações pessoais do aluno.
+| **Impacto**
+| O endereço, telefone e raça/cor podem ser alterados.
+
 | Departamento <a name="departamento"></a>|
-| -- | 
+| -- |
 | **Noção:** |
 |  O [departamento](#departamento) é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
 | **Impacto:** |
 |  Cada [departamento](#departamento) possui [cursos](#curso) de uma área específica
 
+| **Disciplinas Obrigatórias** <a name="disciplinaobrigatorias"></a> |
+| -- |
+| **Noção**
+| Conjunto de disciplinas que o aluno é obrigado a cursar para se formar.
+| **Impacto**
+| O aluno não consegue se formar se essas disciplinas não forem cursadas.
+
+| **Disciplinas Optativas** <a name="disciplinasoptativas"></a> |
+| -- |
+| **Noção**
+| Conjunto de disciplinas que o aluno pode cursar até se formar.
+| **Impacto**
+| O aluno consegue escolher uma área específica no curso.
 
 ### E
 
@@ -138,6 +180,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Define o escopo de uma disciplina.
 | Auxilia na decisão do aluno na escolha de uma disciplina optativa.
 
+| **Equivalência de Disciplinas** <a name="equivalenciadedisciplinas"></a> |
+| -- |
+| **Noção**
+| Aproveitamento de créditos pelo aluno por ter cursado uma matéria similar de seu currículo.
+| **Impacto**
+| O aluno não precisa cursar a disciplina de seu currículo.
+
 | Etapa de matrícula <a name="etapamatricula"> |
 | -- |
 | **Noção**
@@ -150,7 +199,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 ### F
 
 | Fluxo <a name="fluxo"></a>|
-| -- | 
+| -- |
 | **Noção:** |
 |  Apresenta as disciplinas que o aluno deve pegar em cada [semestre](#semestre) |
 |  Indica as disciplinas que são optativas e obrigatórias
@@ -174,15 +223,21 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### G
 
+| **Grade Horária** <a name="gradehoraria"></a> |
+| -- |
+| **Noção**
+| Horários das matérias que o aluno esta cursando.
+| **Impacto**
+| Mostra horário, turma e sala das matérias cursadas no semestre.
+
 | Graduação <a name="graduação"></a>|
 | -- |
-| **Noção:** | 
+| **Noção:** |
 |  Formação profissional de nível superior |
 | Indica o nível do [curso](#curso)
 | **Impacto:** |
 | Ao escolher a opção [graduação](#graduação), o sistema irá apresentar [cursos](#curso)cursos e ofertas apenas do nível de [graduação](#graduação)
 | É necessário para fazer a [pós-graduação](#pós-graduação)
-
 
 | Grau da formação <a name="grauformacao"> |
 | -- |
@@ -197,6 +252,21 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [O grau da formação](#grauformacao) define áreas de concentração de estudo.
 
 ### H
+
+| **Habilitação** <a name="habilitacao"></a> |
+| -- |
+| **Noção**
+| Área na qual a aluno pode atuar após a obtenção do diploma.
+| **Impacto**
+| Restrição da área de atuação na vida profissional.
+
+| **Histórico Escolar** <a name="historicoescolar"></a> |
+| -- |
+| **Noção**
+| Conjunto de matérias cursadas pelo aluno discriminado por [Período](#periodo), Disciplina, Menção e Crédito.
+| Total de créditos exigidos para a formação do curso, obtidos e a obter pelo aluno.
+| **Impacto**
+| O aluno pode verificar rapidamente as disciplinas realizadas com suas menções e em qual [período](#periodo).
 
 ### I
 
@@ -232,7 +302,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Login <a name="login"></a>|
 | -- |
-| **Noção:** | 
+| **Noção:** |
 |  Faz a requisição da [matrícula](#matrícula), [senha](#senha) e da validação do [recaptcha](#recaptcha) |
 | Responsável por permitir o acesso do usuário ao sistema
 | **Impacto:** |
@@ -241,7 +311,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 
 | Logout <a name="logout"></a>|
-| -- | 
+| -- |
 | **Noção:** |
 |  Funcionalidade responsável por permitir o usuário sair da sua conta |
 | **Impacto:** |
@@ -259,6 +329,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto:** |
 |  A [matrícula](#matrícula) é necessária para atribuir as menções para cada aluno
 |  A [matrícula](#matrícula) é usada para fazer o [login](#login) no [matrícula](#matrícula) web
+
+| **Matrícula de Disciplinas** <a name="matriculadedisciplinas"></a> |
+| -- |
+| **Noção**
+| [Período](#periodo) para a realização de matrícula nas disciplinas pretendidas pelo aluno.
+| **Impacto**
+| O aluno pode ou não conseguir as matérias desejadas.
 
 | Máx. Créd. Período <a name="maxcredperiodo"> |
 | -- |
@@ -293,8 +370,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar.
 
 ### O
+
 | Oferta de disciplina <a name="oferta de disciplina"></a>|
-| -- | 
+| -- |
 | **Noção:** |
 |  Mostra qual o professor que irá ministrar a disciplina |
 |  Apresenta o número de vagas ocupadas e disponíveis para uma disciplina
@@ -317,6 +395,22 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### P
 
+| **Período** <a name="periodo"></a> |
+| -- |
+| **Noção**
+| Quantidade de tempo da ou para a realização de uma atividade ou disciplina.
+| Parte do dia.
+| **Impacto**
+| Limitador para a realização de alguma atividade.
+
+| **Permanência** <a name="permanencia"></a> |
+| -- |
+| **Noção**
+| Quantidade de semestres que o aluno pode ficar matriculado em um curso.
+| **Impacto**
+| O aluno tem que ter uma permanência mínima para poder solicitar diploma.
+| Se exceder a permanência máxima, o aluno será desligado.
+
 | Posição de fluxo <a name="posicaoFluxo"> |
 | -- |
 | **Noção**
@@ -329,7 +423,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se aluno está no primeiro [semestre](#semestre) do [curso](#curso) não possui direito de escolher as disciplinas cursadas.
 
 | Pós-Graduação <a name="pós-graduação"></a>|
-| -- | 
+| -- |
 | **Noção:** |
 |  O ensino de [pós-graduação](#pós-graduação) é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
 | Nível que vem após a [graduação](#graduação)
@@ -359,6 +453,16 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O sistema tentará matricular o aluno de acordo com sua preferência, e uma vez que matriculado na [disciplina](#disciplinas) o sistema não tenta matricular na próxima.
 
 ### Q
+
+| **Quadro de Resumo** <a name="quadroresumo"></a> |
+| -- |
+| **Noção**
+| Conjunto de matérias cursadas, cursando ou a cursar pelo aluno;
+| Discriminação dos créditos obtidos pelo aluno;
+| Discriminação das menções obtidas pelo aluno;
+| Informações como: débito acumulado, posição no fluxo, IRA, quantidade de trancamento geral de matrícula e trancamento geral justificado, [permanência](#permanencia) mínima e máxima a ser cursado pelo aluno e quantidade mínima e máxima de créditos a ser cursado pelo aluno por período.
+| **Impacto**
+| O aluno pode verificar rapidamente a sua situação na faculdade.
 
 ### R
 
@@ -412,7 +516,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Semestre <a name="semestre"></a>|
 | -- |
-| **Noção:** | 
+| **Noção:** |
 |  Identifica a quantidade de tempo que o aluno possui dentro da universidade |
 | Cada [semestre](#semestre) dura cerca de x meses
 | **Impacto:** |
@@ -458,6 +562,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Conta no número de Trancamentos.
 | Reduz o valor do [IRA](#IRA) (Cerca de 0,2 pontos).
 | Produz horário vago na grade horária.
+
+| **Trancamento Geral** <a name="trancamentogeral"></a> |
+| -- |
+| **Noção**
+| Solicitação feita pelo aluno no Matrícula Web para não cursar por um [período](#periodo).
+| **Impacto**
+| O aluno fica incapaz de realizar as atividades de um aluno regular por um [período](#periodo)
 
 | Turma <a name="turma"> |
 | -- |
