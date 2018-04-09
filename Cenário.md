@@ -442,13 +442,40 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O aluno deseja visualizar as informações de oferta de alguma disciplina
 | **Atores** | Aluno
 | **Recursos** | Celular ou computador, acesso a internet
-| **Restrição** | O aluno não precisa estar logado no sistema
+| **Restrição** | O aluno precisa estar logado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Aluno clica no ícone de pesquisa, na barra superior da tela.
 | | Aluno digita uma palavra, para pesquisar a disciplina
 | | Uma nova página é carregada com uma lista de disciplinas que contém a palavra informada.
 | | Aluno clica na disciplina que de que deseja visualizar informações de oferta.
 | | Um nova página é carregada com informações de oferta da disciplina, como turma(s), professor(es), horários, etc.
+
+| | Cenário 027 |
+| -- | -- |
+| **Título** | Visualizar Dados
+| **Objetivo** | Visualizar os dados pessoais do aluno
+| **Contexto** | Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, endereço, etc. 
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição** | O aluno precisa estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em DADOS
+| | O aluno clica DADOS PESSOAIS
+
+| | Cenário 028 |
+| -- | -- |
+| **Título** | Trancar disciplina
+| **Objetivo** | Se desmatricular de uma disciplina que está cursando
+| **Contexto** | Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la. 
+| **Atores** | Aluno
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
+| **Restrição** | O aluno precisa estar matriculado na disciplina
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | O aluno faz o login no sistema
+| | O aluno clica em TRANCAR DISCIPLINAS
+| | O aluno seleciona a disciplina que deseja
+| | O aluno clica em CONFIRMAR
 
 ***
 
