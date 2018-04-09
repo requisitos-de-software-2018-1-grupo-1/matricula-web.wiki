@@ -198,6 +198,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### F
 
+| Falta de Vagas <a name="faltadevagas"></a>|
+| -- |
+| **Noção:** |
+| Falta de vaga em determinada. 
+| Ocorre quando todas as vagas de uma determinada [disciplina](#disciplinaobrigatorias) estão ocupadas.
+| **Impacto:** |
+|  Aluno tem que permanecer na [lista de espera](#listadeespera) após a determinada turma não ter mais vaga.
+
 | Fluxo <a name="fluxo"></a>|
 | -- |
 | **Noção:** |
@@ -300,6 +308,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### L
 
+| Lista de Espera <a name="listadeespera"></a>|
+| -- |
+| **Noção:** |
+|  Lista com todos os alunos que estão aguardando por uma vaga em uma [disciplina](#disciplinaobrigatorias) com limite excedido.
+| **Impacto:** |
+|  Alunos são alocados em ordem de acordo com a prioridade de cada um e devem esperar até que surja uma vaga na disciplina.
 | Login <a name="login"></a>|
 | -- |
 | **Noção:** |
@@ -384,6 +398,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Representa o [semestre](#semestre). de ingresso do aluno na faculdade.
 | **Impacto**
 | Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar.
+
+| Número de Vagas <a name="numerodevagas"> |
+| -- |
+| **Noção**
+| Quantidade de vagas disponíveis em determinada [disciplina](#disciplinaobrigatorias).
+| **Impacto**
+| Restringe a quantidade de alunos que podem cursar uma determinada disciplina, não podendo exceder aquele limite.
 
 ### O
 
@@ -617,6 +638,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 ### U
 
 ### V
+
+| Vagas reservadas <a name="vagasreservadas"></a> |
+| -- |
+| **Noção**
+| Vagas em [disciplinas](#disciplinaobrigatorias) reservadas para alunos de [curso](#curso) específico.
+| **Impacto** |
+| Limita a quantidade de alunos que poderão cursar determinada disciplina.
+| Impede que alunos de outros cursos os quais a vaga não é reservada curse a disciplina.
 
 | Virgência do Currículo |
 | -- |
