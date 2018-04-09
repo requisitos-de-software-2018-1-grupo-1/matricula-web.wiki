@@ -201,7 +201,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Falta de Vagas <a name="faltadevagas"></a>|
 | -- |
 | **Noção:** |
-| Falta de vaga em determinada. 
+| Falta de vaga em determinada [disciplina](#disciplinaobrigatorias).
 | Ocorre quando todas as vagas de uma determinada [disciplina](#disciplinaobrigatorias) estão ocupadas.
 | **Impacto:** |
 |  Aluno tem que permanecer na [lista de espera](#listadeespera) após a determinada turma não ter mais vaga.
