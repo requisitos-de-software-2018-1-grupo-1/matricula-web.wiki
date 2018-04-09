@@ -501,6 +501,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Caso o estudante não pegue pelo menos esta quantidade, entrará no ESTADO - condição por créditos.
 
+| MM <a name="mm"> |
+| -- |
+| **Noção**
+| Nota média(5,0 a 6,9) em determinada [disciplina](#disciplinaobrigatorias).
+| **Impacto**
+| Informar ao aluno o seu rendimento final em determinada disciplina.
+| Aluno é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual. 
+
 ### N
 
 | Nr.Per.Opção <a name="nrperopcao"> |
