@@ -518,6 +518,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Informar ao aluno o seu rendimento final em determinada disciplina.
 | Aluno é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual. 
 
+| MS <a name="ms"> |
+| -- |
+| **Noção**
+| Nota média(7,0 a 8,9) em determinada [disciplina](#disciplinaobrigatorias).
+| **Impacto**
+| Informar ao aluno o seu rendimento final em determinada disciplina.
+| Aluno é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
+
 ### N
 
 | Nr.Per.Opção <a name="nrperopcao"> |
