@@ -11,6 +11,7 @@ Data | Versão | Descrição | Autor |
 09/04/2018 | 0.6 | Formatação dos Cenários | Vinícius Cantuária
 09/04/2018 | 0.7 | Adição de 2 cenários | Victor Leite
 09/04/2018 | 0.8 | Adição de 3 cenários | Pedro Kelvin
+10/04/2018 | 0.9 | Adição de tags em alguns Cenários | Vinícius Cantuária
 
 ## Sobre a Estratégia
 
@@ -137,7 +138,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno coloca matrícula e senha válidas no login do matrícula web e valida o reCAPTCHA
 | | Aluno clica no botão sair e faz o logout do sistema
 
-
 | | Cenário 007 |
 | -- | -- |
 | **Título** | Histórico escolar
@@ -150,7 +150,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O aluno clica em "DADOS"
 | | O aluno clica em histórico escolar
 | | O aluno vai até o final da página e clica em imprimir
-
 
 | | Cenário 008 |
 | -- | -- |
@@ -166,7 +165,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O aluno clica em quadro de resumo
 | | O aluno verifica o Índ. Rend. Acad.(IRA)
 
-
 | | Cenário 009 |
 | -- | -- |
 | **Título** | Retirar disciplina
@@ -181,7 +179,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O aluno clica em retirar matrícula
 | | O aluno seleciona a matéria que deseja retirar e clica em confirmar
 
-
 | | Cenário 010 |
 | -- | -- |
 | **Título** | Resultado da matrícula
@@ -195,7 +192,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O aluno clica em matrícula
 | | O aluno clica em resultado
 | | O aluno pode visualizar as matérias em que ele foi matriculado ou em que ele não conseguiu se matricular ou uma matéria que foi retirada
-
 
 | | Cenário 011 |
 | -- | -- |
@@ -266,7 +262,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 
 | | Cenário 015 |
 | -- | -- |
-| **Título** |  Resolver reCAPTCHA
+| **Título** |  Resolver reCAPTCHA <a name="resolverrecaptcha"></a>
 | **Objetivo** | Provar para o sistema que não é um robô.
 | **Contexto** |  Aluno precisa realizar login mas antes precisa provar para o sistema que não é um robô.
 | **Atores** | Aluno
@@ -283,8 +279,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 
 | | Cenário 016 |
 | -- | -- |
-| **Título** | Selecionar Nível Superior
-| **Objetivo** | Visualizar cursos e matérias de um nível superior específico
+| **Título** | Selecionar Nível Superior <a name="selecionarnivelsuperior"></a>
+| **Objetivo** | Visualizar [cursos](Léxico#curso) e [matérias](Léxico#disciplina) de um nível superior específico
 | **Contexto** | O visitante deseja ver alguma informação específica de um nível superior
 | **Atores** | Visitante
 | **Recursos** | Celular ou computador, acesso a internet
@@ -292,136 +288,136 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante abre o Matrícula Web
 | | Visitante seleciona o nível superior
-| | Uma nova página é carregada com cursos e matérias do nível superior selecionado
+| | Uma nova página é carregada com [cursos](Léxico#curso) e [matérias](Léxico#disciplina) do nível superior selecionado
 
 | | Cenário 017 |
 | -- | -- |
 | **Título** | Visualizar Curso
-| **Objetivo** | Visualizar informações de um curso específico
-| **Contexto** | O visitante deseja ver alguma informação específica de um curso
+| **Objetivo** | Visualizar informações de um [curso](Léxico#curso) específico
+| **Contexto** | O visitante deseja ver alguma informação específica de um [curso](Léxico#curso)
 | **Atores** | Visitante
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
-| | Visitante seleciona o campus do curso procurado
-| | Visitante seleciona o curso procurado
-| | Uma nova página é carregada com informações básicas de grau, créditos e permanência do curso
+| **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | Visitante seleciona o [campus](Léxico#campus) do [curso](Léxico#curso) procurado
+| | Visitante seleciona o [curso](Léxico#curso) procurado
+| | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
 
 | | Cenário 018 |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio da Busca
-| **Objetivo** | Visualizar informações de uma disciplina específica
-| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
+| **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | Visitante seleciona lupa no canto superior direito
-| | Visitante escreve o nome da disciplina procurada
-| | Visitante SELECIONA A DISCIPLINA
-| | Visitante seleciona o campus
-| | Visitante seleciona o nome da disciplina
-| | Uma nova página é carregada com informações da disciplina
+| | Visitante escreve o nome da [disciplina](Léxico#disciplina) procurada
+| | Visitante seleciona a [disciplina](Léxico#disciplina)
+| | Visitante seleciona o [campus](Léxico#campus)
+| | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
+| | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
 | | Cenário 019 |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio do Fluxo
-| **Objetivo** | Visualizar informações de uma disciplina específica
-| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
-| | Visitante aperta em curso no canto esquerdo
-| | Visitante seleciona o campus
-| | Visitante seleciona o curso
-| | Uma nova página é carregada com informações básicas de grau, créditos e permanência do curso
-| | Visitante seleciona fluxo
-| | Visitante seleciona o nome da disciplina
-| | Uma nova página é carregada com informações da disciplina
+| **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | Visitante aperta em [curso](Léxico#curso) no canto esquerdo
+| | Visitante seleciona o [campus](Léxico#campus)
+| | Visitante seleciona o [curso](Léxico#curso)
+| | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
+| | Visitante seleciona [fluxo](Léxico#fluxo)
+| | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
+| | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
 | | Cenário 020 |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio do Currículo
-| **Objetivo** | Visualizar informações de uma disciplina específica
-| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
-| | Visitante aperta em curso no canto esquerdo
-| | Visitante seleciona o campus
-| | Visitante seleciona o curso
-| | Uma nova página é carregada com informações básicas de grau, créditos e permanência do curso
-| | Visitante seleciona currículo
-| | Visitante seleciona o nome da disciplina
-| | Uma nova página é carregada com informações da disciplina
+| **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | Visitante aperta em [curso](Léxico#curso) no canto esquerdo
+| | Visitante seleciona o [campus](Léxico#campus)
+| | Visitante seleciona o [curso](Léxico#curso)
+| | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
+| | Visitante seleciona [currículo](Léxico#curriculo)
+| | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
+| | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
 | | Cenário 021 |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio da Oferta
-| **Objetivo** | Visualizar informações de uma disciplina específica
-| **Contexto** | O visitante deseja ver alguma informação específica de uma disciplina
+| **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
+| **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Visitante SELECIONA O NÍVEL SUPERIOR
-| | Visitante aperta em oferta no canto esquerdo
-| | Visitante seleciona o campus
-| | Visitante seleciona o departamento
-| | Visitante seleciona a disciplina procurada
-| | Visitante seleciona o nome da disciplina
-| | Uma nova página é carregada com informações da disciplina
+| **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | Visitante aperta em [oferta](Léxico#ofertadedisciplina) no canto esquerdo
+| | Visitante seleciona o [campus](Léxico#campus)
+| | Visitante seleciona o [departamento](Léxico#departamento)
+| | Visitante seleciona a [disciplina](Léxico#disciplina) procurada
+| | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
+| | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
 | | Cenário 022 |
 | -- | -- |
-| **Título** | Realizar Login
+| **Título** | Realizar Login <a name="realizarlogin"></a>
 | **Objetivo** | Logar no matrícula web para acessar alguma área restrita
 | **Contexto** | O aluno deseja ver alguma informação restrita a cadastrados
-| **Atores** | Aluno
+| **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** | O aluno deve ser cadastrado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Aluno SELECIONA O NÍVEL SUPERIOR
-| | Aluno aperto em "Entrar" no canto superior direito
-| | Aluno faz a autenticação com sua matrícula e senha
-| | Aluno RESOLVE reCAPTCHA
-| | Aluno entra na área restrita a cadastrados
+| **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | [Aluno](Léxico#aluno) aperto em "Entrar" no canto superior direito
+| | [Aluno](Léxico#aluno) faz a [autenticação](Léxico#autenticacao) com sua [matrícula](Léxico#matricula) e [senha](Léxico#senha)
+| | [Aluno](Léxico#aluno) [RESOLVE reCAPTCHA](#resolverrecaptcha)
+| | [Aluno](Léxico#aluno) entra na área restrita a cadastrados
 
 | | Cenário 023 |
 | -- | -- |
 | **Título** | Visualizar Histórico Escolar
-| **Objetivo** | Visualizar informações de seu histórico escolar
-| **Contexto** | O aluno deseja ver alguma informação em seu histórico escolar
-| **Atores** | Aluno
+| **Objetivo** | Visualizar informações de seu [histórico escolar](Léxico#historicoescolar)
+| **Contexto** | O aluno deseja ver alguma informação em seu [histórico escolar](Léxico#historicoescolar)
+| **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** | O aluno deve estar logado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Aluno SELECIONA O NÍVEL SUPERIOR
-| | Aluno REALIZA LOGIN
-| | Aluno clica em "Dados", ao lado de seu nome e matrícula
-| | Aluno seleciona "Histórico Escolar"
-| | Uma nova página é carregada com seu histórico escolar
+| **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
+| | [Aluno](Léxico#aluno) clica em "Dados", ao lado de seu nome e [matrícula](Léxico#matricula)
+| | [Aluno](Léxico#aluno) seleciona "[Histórico Escolar](Léxico#historicoescolar)"
+| | Uma nova página é carregada com seu [histórico escolar](Léxico#historicoescolar)
 
 | | Cenário 024 |
 | -- | -- |
 | **Título** | Visualizar Quadro Resumo
-| **Objetivo** | Visualizar informações de seu quadro resumo
-| **Contexto** | O aluno deseja ver alguma informação em seu quadro resumo
-| **Atores** | Aluno
+| **Objetivo** | Visualizar informações de seu [quadro resumo](Léxico#quadroresumo)
+| **Contexto** | O aluno deseja ver alguma informação em seu [quadro resumo](Léxico#quadroresumo)
+| **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Celular ou computador, acesso a internet
 | **Restrição** | O aluno deve estar logado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | Aluno SELECIONA O NÍVEL SUPERIOR
-| | Aluno REALIZA LOGIN
-| | Aluno clica em "Dados", ao lado de seu nome e matrícula
-| | Aluno seleciona "Quadro Resumo"
-| | Uma nova página é carregada com seu quadro resumo
+| **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
+| | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
+| | [Aluno](Léxico#aluno) clica em "Dados", ao lado de seu nome e [matrícula](Léxico#matricula)
+| | [Aluno](Léxico#aluno) seleciona "[Quadro Resumo](Léxico#quadroresumo)"
+| | Uma nova página é carregada com seu [quadro resumo](Léxico#quadroresumo)
 
 | | Cenário 025 |
 | -- | -- |
@@ -455,7 +451,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | -- | -- |
 | **Título** | Visualizar Dados
 | **Objetivo** | Visualizar os dados pessoais do aluno
-| **Contexto** | Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, endereço, etc. 
+| **Contexto** | Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, endereço, etc.
 | **Atores** | Aluno
 | **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
 | **Restrição** | O aluno precisa estar logado no sistema
@@ -468,7 +464,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | -- | -- |
 | **Título** | Trancar disciplina
 | **Objetivo** | Se desmatricular de uma disciplina que está cursando
-| **Contexto** | Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la. 
+| **Contexto** | Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
 | **Atores** | Aluno
 | **Recursos** | Computador, internet, acesso ao sistema do matrícula web e uma conta no sistema.
 | **Restrição** | O aluno precisa estar matriculado na disciplina
