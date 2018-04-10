@@ -38,7 +38,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | -- | -- |
 | **Título** | Cursar Disciplina
 | **Objetivo** | Se matricular em uma disciplina
-| **Contexto** | Período de matrícula da UnB, necessário possuir vínculo de graduação ou pós graduação com a instituição além de ter vaga na disciplina de interesse,
+| **Contexto** | Período de matrícula da UnB, necessário possuir vínculo de graduação ou pós graduação com a instituição além de ter vaga na disciplina de interesse.
 | **Atores** | Aluno e Coordenador do curso.
 | **Recursos** | Vaga na disciplina, disponibilidade de horário no quadro horário do aluno, computador, internet, tempo.
 | **Restrição** | Disciplina possuir horário agradável para o aluno.
@@ -52,7 +52,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno VERIFICA RESULTADO,
 | | Se solicitação de matrícula em disciplina não foi aceita por falta de vaga, ALUNO CONFIRMA LISTA DE ESPERA.
 | | Se aluno não foi chamado, aluno vai até o coordenador
-| | Se aluno ainda há vaga em alguma turma da disciplina, COORDENADOR MATRICULA ALUNO
+| | Se ainda há vaga em alguma turma da disciplina, COORDENADOR MATRICULA ALUNO
 
 | | Cenário 002 |
 | -- | -- |
@@ -85,9 +85,17 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Episódios** | Aluno decide se afastar da universidade
 | | Aluno ENTRA NO MATRÍCULA WEB
 | | Aluno REALIZA LOGIN
-| | Aluno TRANCAMENTO GERAL
+| | Aluno visita a aba TRANCAMENTO GERAL
 | | Aluno reflete sobre a decisão
 | | Aluno clica no botão 'Trancamento Geral'
+| | Aluno se arrepende da decisão
+| | Aluno se direciona à secretaria
+| | Aluno solicita desfazer trancamento Geral
+| | Funcionário da secretaria visita disciplinas em que o aluno estava matriculado
+| | Funcionário da secretaria desfaz trancamento Geral
+| | Funcionário tenta matricular aluno nas disciplinas em que estava matriculado
+| | Se Funcionário conseguir matricular o aluno, aluno possui estado anterior do período em curso
+| | Se Funcionário não conseguir matricular aluno, aluno possui novo quadro horário para o período em curso.
 
 | | Cenário 004 |
 | -- | -- |
@@ -102,7 +110,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Aluno ENTRA NO MATRÍCULA WEB
 | | Aluno REALIZA LOGIN
 | | Aluno visualiza "Saldo do RU"
-| | Se possui saldo acima de 2,50 o aluno poderá consumir uma refeição, senão é preciso que se dirija ao caixa para recarregar *
+| | Se possui saldo acima de 2,50 o aluno poderá consumir uma refeição, senão é preciso que se dirija ao caixa para recarregar
 
 | | Cenário 005 |
 | -- | -- |
