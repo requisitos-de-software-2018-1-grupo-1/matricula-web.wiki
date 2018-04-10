@@ -5,7 +5,7 @@
 | **Título** | Cursar [disciplina](#disciplina)
 | **Objetivo** | Se matricular em uma [disciplina](#disciplina)
 | **Contexto** | Período de matrícula da UnB, necessário possuir vínculo de graduação ou pós graduação com a instituição além de ter vaga na [disciplina](#disciplina) de interesse.
-| **Atores** | [Aluno](#aluno) e Coordenador do curso.
+| **Atores** | [Aluno](#aluno) e [Coordenador](#coordenador) do curso.
 | **Recursos** | Vaga na [disciplina](#disciplina), disponibilidade de horário no quadro horário do [aluno](#aluno), computador, internet, tempo.
 | **Restrição** | [Disciplina](#disciplina)possuir horário agradável para o [aluno](#aluno).
 | **Exceção** | Choque de horário entre a [disciplina](#disciplina) ofertada e outra presente no quadro horário do [aluno](#aluno).
@@ -17,34 +17,34 @@
 | | Se [disciplina](#disciplina) não foi ofertada na lista de matrícula vinculada, ALUNO ADICIONA [DISCIPLINA](#disciplina)
 | | Aluno VERIFICA RESULTADO,
 | | Se solicitação de matrícula em [disciplina](#disciplina) não foi aceita por falta de vaga, ALUNO CONFIRMA LISTA DE ESPERA.
-| | Se aluno não foi chamado, aluno vai até o coordenador
-| | Se ainda há vaga em alguma turma da [disciplina](#disciplina), COORDENADOR MATRICULA ALUNO
+| | Se aluno não foi chamado, aluno vai até o [coordenador](#coordenador)
+| | Se ainda há vaga em alguma [turmas](#turma) da [disciplina](#disciplina), [COODENADOR](#coordenador) MATRICULA ALUNO
 
 | | Cenário 002 |
 | -- | -- |
-| **Título** | Solicitar Diploma
+| **Título** | [Solicitar Diploma](#solicitardiploma)
 | **Objetivo** | Obter Diploma de conclusão de curso
 | **Contexto** | [Aluno](#aluno) apresentou e recebeu resultado da matéria de Trabalho de Conclusão de Curso II no fim de semestre , necessário ter cursado todas as [disciplinas](#disciplina) obrigatórias e  cumprir os créditos exigidos para conclusão.
-| **Atores** | [Aluno](#aluno) e secretaria da UnB.
+| **Atores** | [Aluno](#aluno) e [secretaria](#secretaria) da UnB.
 | **Recursos** | total de créditos cursados, tempo
 | **Restrição** | Sistema deve processar rapidamente o pedido.
-| **Exceção** | Falta horas complementares ou créditos de extensão
+| **Exceção** | Falta horas [complementares](#atividade-complementar) ou créditos de [extensão](#atividade-extensao)
 | **Episódios** | [Aluno](#aluno) ACESSA MATRÍCULA WEB
 | | [Aluno](#aluno) REALIZA LOGIN
 | | [Aluno](#aluno) CHECA CUMPRIMENTO DE CARGA HORÁRIA OBRIGATÓRIA
 | | [Aluno](#aluno) CHECA CUMPRIMENTO DE CARGA HORÁRIA OPTATIVA
 | | [Aluno](#aluno) CHECA CUMPRIMENTO DE CRÉDITOS DE EXTENSÃO  
 | | Se cumprir com os requisitos, [ALUNO](#aluno) SOLICITA DIPLOMA
-| | Se não cumprir requisitos, [ALUNO](#aluno) procura a coordenação
+| | Se não cumprir requisitos, [ALUNO](#aluno) procura a [coordenação](#coordenacao)
 | | Se faltar carga horária, [ALUNO](#aluno) prolonga um semestre para cumprir com o requisito
-| | Se carga horária estiver completa, aluno abre um processo na secretaria
+| | Se carga horária estiver completa, aluno abre um processo na [secretaria](#secretaria)
 
 | | Cenário 003 |
 | -- | -- |
 | **Título** | Trancamento Geral de matrícula
 | **Objetivo** | Desfazer vínculo com Universidade
 | **Contexto** |  Qualquer época do semestre, necessário apenas possuir vínculo de graduação ou pós graduação com a instituição
-| **Atores** | [Aluno](#aluno) e Coordenação
+| **Atores** | [Aluno](#aluno) e [Coordenação](#coordenacao)
 | **Recursos** | Computador, Internet, tempo
 | **Restrição** | Não identificado
 | **Exceção** | Queda do sistema, falta de internet, falta de energia
@@ -55,10 +55,10 @@
 | | [Aluno](#aluno) reflete sobre a decisão
 | | [Aluno](#aluno) clica no botão 'Trancamento Geral'
 | | [Aluno](#aluno) se arrepende da decisão
-| | [Aluno](#aluno) se direciona à secretaria
+| | [Aluno](#aluno) se direciona à [secretaria](#secretaria)
 | | [Aluno](#aluno) solicita desfazer trancamento Geral
-| | Funcionário da secretaria visita [disciplinas](#disciplina) em que o [aluno](#aluno) estava matriculado
-| | Funcionário da secretaria desfaz trancamento Geral
+| | Funcionário da [secretaria](#secretaria) visita [disciplinas](#disciplina) em que o [aluno](#aluno) estava matriculado
+| | Funcionário da [secretaria](#secretaria) desfaz trancamento Geral
 | | Funcionário tenta matricular [aluno](#aluno) nas [disciplinas](#disciplina) em que estava matriculado
 | | Se Funcionário conseguir matricular o [aluno](#aluno), [aluno](#aluno) possui estado anterior do período em curso
 | | Se Funcionário não conseguir matricular [aluno](#aluno), [aluno](#aluno) possui novo quadro horário para o período em curso.
@@ -86,7 +86,7 @@
 | **Atores** | [Aluno](#aluno)
 | **Recursos** | Celular ou computador com internet, tempo
 | **Restrição** |[Disciplinas](#disciplina) desejadas não chocarem com o horário das [disciplinas](#disciplina) já matriculadas
-| **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia, cancelamento de turmas e [disciplinas](#disciplina).
+| **Exceção** | Queda do sistema matrícula Web, falta de internet ou falta de energia, cancelamento de [turmas](#turma) e [disciplinas](#disciplina).
 | **Episódios** | [Aluno](#aluno) deseja ADICIONAR MATÉRIAS ao seu semestre
 | | [Aluno](#aluno) não sabe que matéria adicionar
 | | [Aluno](#aluno) ENTRA NO MATRÍCULA WEB
@@ -306,10 +306,10 @@
 | **CC (Crédito Concedido)** <a name="credito-concedido"> |
 | -- |
 | **Noção**
-| Ocorre quando [créditos](#creditos) são concedidos por participação em projeto de extensão, empresa júnior, etc.
+| Ocorre quando [créditos](#creditos) são concedidos por participação em projeto de [extensão](#atividade-extensao), empresa júnior, etc.
 | **Impacto**
 | Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, [créditos](#creditos) são concedidos.
-| Quando o [aluno](#aluno) comprova que participou de projeto de extensão, [créditos](#creditos) são concedidos.
+| Quando o [aluno](#aluno) comprova que participou de projeto de [extensão](#atividade-extensao), [créditos](#creditos) são concedidos.
 
 | **Ingresso na Opção** <a name="ingresso-opcao"></a>|
 | -- |
@@ -366,13 +366,13 @@
 | **Impacto:** |
 | Aluno identifica a coluna de [créditos](#creditos) cursados por [disciplinas](#disciplina) [optativas](#optativa) vendo a que contém a sigla OPT.
 
-| OPT - Área Concentração <a name="opt-concentracao"></a>|
+| [OPT](#opt) - Área Concentração <a name="opt-concentracao"></a>|
 | -- |
 | **Noção:** |
 | Informação de [disciplinas](#disciplina) [optativas](#optativa) do [curso](#curso) específico que o [aluno](#aluno) optou.
 | **Impacto:** |
 | [Aluno](#aluno) visualiza as informacoes da quantidade de [créditos](#creditos) relativos às [disciplinas](#disciplina) [optativas](#optativas) da área de concentração na página de [quadro resumo](#quadroresumo)
-| [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de [créditos](#creditos) da categoria OPT - Área Concentração.
+| [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de [créditos](#creditos) da categoria [OPT](#opt) - Área Concentração.
 
 | TJ <a name="tj"></a>|
 | -- |
@@ -381,7 +381,7 @@
 | Utilizada no contexto de [disciplinas](#disciplina), quando um [aluno](#aluno) realizada o trancamento e o justifica.
 | **Impacto**
 | É permitido ao [aluno](#aluno) realizar N TJ.
-| Coordenador aprova ou não o pedido de TJ.
+| [Coordenador](#coordenador) aprova ou não o pedido de TJ.
 
 | TR <a name="tr"></a>|
 | -- |
