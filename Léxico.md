@@ -15,6 +15,7 @@ Data | Versão | Descrição | Autor |
 10/04/2018 | 0.1.0 | Adição de tags em alguns Léxicos | Vinícius Cantuária
 10/04/2018 | 0.1.1 | Correção de algumas tags | Vinícius Cantuária
 10/04/2018 | 0.1.2 | Adição de tags em alguns Léxicos | Matheus Roberto
+10/04/2018 | 0.1.3 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
 
 ## Sobre a Técnica
 
@@ -316,8 +317,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Formando <a name="formando"> |
 | -- |
 | **Noção**
-| Estudante encontra-se em seu ultimo semestre.
-| Ocorre quando o estudante cumprirá todos os requisitos de créditos, permanência mínima e permanência máxima. Assim como finalizar todas as disciplinas obrigatórias neste semestre.
+| Estudante encontra-se em seu ultimo [semestre](#semestre).
+| Ocorre quando o estudante cumprirá todos os requisitos de créditos, [permanência mínima](#permanenciaMinima) e [permanência máxima](#permanenciamaxima). Assim como finalizar todas as [disciplinas obrigatórias](disciplinaobrigatorias) neste [semestre](#semestre).
+| Estuda
 | **Impacto**
 | Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
 
