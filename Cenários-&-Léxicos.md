@@ -417,6 +417,7 @@
 | Estudante
 
 | Professor <a name="professor">
+| -- |
 | **Noção**
 | Indivíduo responsável por ministrar [aulas](#aulas) aos alunos.
 | **Impacto**
