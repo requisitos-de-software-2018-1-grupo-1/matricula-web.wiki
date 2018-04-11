@@ -673,6 +673,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O sistema tentará matricular o [aluno](#aluno) de acordo com sua preferência, e uma vez que matriculado na [disciplina](#disciplina) o sistema não tenta matricular na próxima.
 
 | Professor <a name="professor"> |
+| -- |
 | **Noção**
 | Indivíduo responsável por ministrar [aulas](#aulas) aos [alunos](#aluno).
 | **Impacto**
