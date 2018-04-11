@@ -4,6 +4,8 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/04/2018 | 0.1 | Adição de 15 Léxicos | Adrianne Alves
+08/04/2018 | 0.2 | Melhora de alguns entre os 15 léxicos adicionados | Adrianne Alves
+08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
 08/04/2018 | 0.2 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
 08/04/2018 | 0.4 | Adição de tags para os léxicos já colocados | Matheus Roberto
