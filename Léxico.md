@@ -19,6 +19,7 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.14 | Correção de léxicos | Victor Leite
 11/04/2018 | 0.15 | Correção e melhoria do léxico 'Aluno' | Victor Leite
 11/04/2018 | 0.16 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
+11/04/2018 | 0.17 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -90,18 +91,18 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção** |
 | Modalidade de créditos recebidos por participação em cursos, atividades extra curriculares, etc.
 | **Impacto** |
-| [Aluno](#aluno) realiza curso complementar extra classe e solicita concessão de [créditos](#creditos).
-| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de [créditos](#creditos).
-| Funcionário da [secretaria](#secretaria) insere os [créditos](#creditos) concedidos como atividade complementar no sistema.
+| [Aluno](#aluno) realiza curso complementar extra classe e solicita concessão de créditos.
+| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
+| Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade complementar no sistema.
 
 | **Atividade de Extensão** <a name="atividadedeextensao"></a>|
 | -- |
 | **Noção** |
 | Modalidade de créditos recebidos por participicação ou realização de projetos de extensão.
 | **Impacto** |
-| [Aluno](#aluno) participa de projeto de extensão e solicita concessão de [créditos](#creditos).
-| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de [créditos](#creditos).
-| Funcionário da [secretaria](#secretaria) insere os [créditos](#creditos) concedidos como atividade de extensão no sistema.
+| [Aluno](#aluno) participa de projeto de extensão e solicita concessão de créditos.
+| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
+| Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade de extensão no sistema.
 
 ### B
 
@@ -178,10 +179,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **CC (Crédito Concedido)** <a name="creditoconcedido"> |
 | -- |
 | **Noção**
-| Ocorre quando [créditos](#creditos) são concedidos por participação em projeto de extensão, empresa júnior, etc.
+| Ocorre quando créditos são concedidos por participação em projeto de extensão, empresa júnior, etc.
 | **Impacto**
-| Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, [créditos](#creditos) são concedidos.
-| Quando o [aluno](#aluno) comprova que participou de projeto de extensão, [créditos](#creditos) são concedidos.
+| Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, créditos são concedidos.
+| Quando o [aluno](#aluno) comprova que participou de projeto de extensão, créditos são concedidos.
 
 | **Créditos do RU** <a name="creditosdoru"></a>|
 | -- |
@@ -196,7 +197,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) exigidos para terminar o [curso](#curso).
 | **Impacto**
-| Delimita um número mínimo de créditos que um[aluno](#aluno)precisa ter para se [formar](#formado)
+| Delimita um número mínimo de créditos que um [aluno](#aluno) precisa ter para se [formar](#formado)
 
 | **Créditos obtidos** <a name="creditosobtidos"></a>|
 | -- |
@@ -295,11 +296,11 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Sigla que representa a expressão "[equivalência](#equivalenciadedisciplinas)".
-| Utilizada no contexto de [disciplinas](#disciplina), quando um [aluno](#aluno) recebe [créditos](#creditos) por cursar uma [disciplina](#disciplina) semelhante.
+| Utilizada no contexto de [disciplinas](#disciplina), quando um [aluno](#aluno) recebe créditos por cursar uma [disciplina](#disciplina) semelhante.
 | **Impacto**
-| [Aluno](#aluno) recebeu X [créditos](#creditos) por EQ.
-| [Aluno](#aluno) visualiza informação de [créditos](#creditos) por EQ na página de [quadro resumo](#quadroresumo).
-| [Coordenador](#coordenador) aprova ou não concessão [créditos](#creditos) por EQ.
+| [Aluno](#aluno) recebeu X créditos por EQ.
+| [Aluno](#aluno) visualiza informação de créditos por EQ na página de [quadro resumo](#quadroresumo).
+| [Coordenador](#coordenador) aprova ou não concessão créditos por EQ.
 
 | **Equivalência de Disciplinas** <a name="equivalenciadedisciplinas"></a> |
 | -- |
@@ -523,7 +524,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Máx. Créd. Período <a name="maxcredperiodo"> |
 | -- |
 | **Noção**
-| Identifica a quantidade máxima de [créditos](#creditos) que um [aluno](#aluno) pode pegar por [semestre](#semestre).
+| Identifica a quantidade máxima de créditos que um [aluno](#aluno) pode pegar por [semestre](#semestre).
 | **Impacto**
 | O sistema impede de realizar a função de: [Matrícula em disciplina](#matricula), caso o estudante já tenha atingido o máximo.
 
@@ -534,12 +535,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Pode receber o valor de [SR](#SR), [II](#II), [MI](#MI), [MM](#MM), [MS](#MS) ou [SS](#SS)
 | **Impacto**
 | Aumenta ou diminui o [IRA](#IRA).
-| Caso o resultado seja[MM](#MM), [MS](#MS) ou [SS](#SS): A matéria entra como cursada, liberando outras que a tenham como [pré-requisito](#prerequisito), e também a quantidade de [créditos](#creditos) da disciplina é adicionada ao total do aluno.
+| Caso o resultado seja[MM](#MM), [MS](#MS) ou [SS](#SS): A matéria entra como cursada, liberando outras que a tenham como [pré-requisito](#prerequisito), e também a quantidade de créditos da disciplina é adicionada ao total do aluno.
 
 | Min. Créd. Período <a name="maxcredperiodo"> |
 | -- |
 | **Noção**
-| Identifica a quantidade mínima de [créditos](#creditos) que um [aluno](#aluno) pode pegar por [semestre](#semestre).
+| Identifica a quantidade mínima de créditos que um [aluno](#aluno) pode pegar por [semestre](#semestre).
 | **Impacto**
 | Caso o estudante não pegue pelo menos esta quantidade, entrará no ESTADO - condição por créditos.
 
@@ -594,8 +595,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Sigla utiliza para representar a palavra "obrigatoria".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
 | **Impacto** |
-| [Aluno](#aluno) identifica a coluna de [créditos](#creditos) cursados por [disciplinas](#disciplina) [obrigatórias](#obrigatorias) vendo a que contém a sigla OBR.
-| [Aluno](#aluno) visualiza as [disciplinas](#disciplina) obrigatórias cursadas e seus respectivos [créditos](#creditos) na página de [quadro resumo](#quadroresumo).
+| [Aluno](#aluno) identifica a coluna de créditos cursados por [disciplinas](#disciplina) [obrigatórias](#obrigatorias) vendo a que contém a sigla OBR.
+| [Aluno](#aluno) visualiza as [disciplinas](#disciplina) obrigatórias cursadas e seus respectivos créditos na página de [quadro resumo](#quadroresumo).
 
 | OPT <a name="opt"></a>|
 | -- |
@@ -603,15 +604,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Sigla utiliza para representar a palavra "optativa".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
 | **Impacto** |
-| [Aluno](#aluno) identifica a coluna de [créditos](#creditos) cursados por [disciplinas](#disciplina) [optativas](#optativa) vendo a que contém a sigla OPT.
+| [Aluno](#aluno) identifica a coluna de créditos cursados por [disciplinas](#disciplina) [optativas](#optativa) vendo a que contém a sigla OPT.
 
 | OPT - Área Concentração <a name="optareaconcentracao"></a>|
 | -- |
 | **Noção** |
 | Informação de [disciplinas](#disciplina) [optativas](#optativa) do [curso](#curso) específico que o [aluno](#aluno) optou.
 | **Impacto** |
-| [Aluno](#aluno) visualiza as informacoes da quantidade de [créditos](#creditos) relativos às [disciplinas](#disciplina) [optativas](#optativas) da área de concentração na página de [quadro resumo](#quadroresumo)
-| [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de [créditos](#creditos) da categoria OPT - Área Concentração.
+| [Aluno](#aluno) visualiza as informacoes da quantidade de créditos relativos às [disciplinas](#disciplina) [optativas](#optativas) da área de concentração na página de [quadro resumo](#quadroresumo)
+| [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de créditos da categoria OPT - Área Concentração.
 
 | Órgão <a name="orgao"> |
 | -- |
@@ -656,14 +657,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se [aluno](#aluno) cursa disciplinas de [semestres](#semestre) a frente, possui posição de fluxo superior ao número de [semestres](#semestre).
 | Se [aluno](#aluno) está no primeiro [semestre](#semestre) do [curso](#curso) não possui direito de escolher as disciplinas cursadas.
 
-| Pós-Graduação <a name="pós-graduação"></a>|
+| Pós-Graduação <a name="posgraduacao"></a>|
 | -- |
 | **Noção** |
-|  O ensino de [pós-graduação](#pós-graduação) é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
+|  O ensino de pós-graduação é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
 | Nível que vem após a [graduação](#graduação)
 | **Impacto** |
-| Ao escolher a opção [pós-graduação](#pós-graduação), o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-[graduação](#graduação)
-| Não é possível fazer uma [pós-graduação](#pós-graduação) sem antes fazer a [graduação](#graduação)
+| Ao escolher a opção pós-graduação o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-graduação
+| Não é possível fazer uma pós-graduação sem antes fazer a [graduação](#graduação)
 
 | Permanência mínima <a name="permanenciaminima"> |
 | -- |
@@ -869,20 +870,6 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Influência no calculo do [IRA](#IRA).
 | É contabilizado no [quadro resumo](#quadroresumo).
 
-| **Turma** <a name="turma"> |
-| -- |
-| **Noção**
-| Unidade formada pelo grupo de [alunos](#aluno) e professor de uma disciplina
-| Disciplina encontra-se no [currículo](#curriculo) de um [curso](#curso)
-| Professor é designado para uma disciplina
-|[Alunos](#aluno) de um [curso](#curso) geram demanda por uma disciplina
-| **Impacto**
-| Não há [turmas](#turma) para uma disciplina.
-| Se não há [turma](#turma) para uma disciplina [alunos](#aluno) não podem se matricular nela
-| Se a [turma](#turma) de uma disciplina está cheia e não há outras, [aluno](#aluno) não pode se matricular pelo reajuste.
-| Se não há salas disponíveis na universidade, a [coordenação](#coordenacao) não pode abrir uma [turma](#turma).
-| Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de [alunos](#aluno) será reduzido.
-
 | **Total de TGM** <a name="totalTGM"></a>|
 | -- |
 | **Noção** |
@@ -896,6 +883,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 |  Apresenta a quantidade de vezes que o estudante trancou justificadamente seu [semestre](#semestre).
 | **Impacto** |
 |  Informar o [aluno](#aluno) a quantidade de Trancamentos gerais justificados.
+
+| **Turma** <a name="turma"> |
+| -- |
+| **Noção**
+| Unidade formada pelo grupo de [alunos](#aluno) e professor de uma disciplina
+| Disciplina encontra-se no [currículo](#curriculo) de um [curso](#curso)
+| Professor é designado para uma disciplina
+|[Alunos](#aluno) de um [curso](#curso) geram demanda por uma disciplina
+| **Impacto**
+| Não há [turmas](#turma) para uma disciplina.
+| Se não há [turma](#turma) para uma disciplina [alunos](#aluno) não podem se matricular nela
+| Se a [turma](#turma) de uma disciplina está cheia e não há outras, [aluno](#aluno) não pode se matricular pelo reajuste.
+| Se não há salas disponíveis na universidade, a [coordenação](#coordenacao) não pode abrir uma [turma](#turma).
+| Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de [alunos](#aluno) será reduzido.
 
 ### U
 
