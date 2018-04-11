@@ -4,6 +4,8 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
+08/04/2018 | 0.2 | Melhora dos 5 cenários adicionados | Adrianne Alves
+08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
 08/04/2018 | 0.2 | Formatação dos Cenários | Vinícius Cantuária
 08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
 08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
