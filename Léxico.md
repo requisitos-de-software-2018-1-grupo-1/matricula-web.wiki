@@ -18,6 +18,7 @@ Data | Versão | Descrição | Autor |
 10/04/2018 | 0.13 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
 11/04/2018 | 0.14 | Correção de léxicos | Victor Leite
 11/04/2018 | 0.15 | Correção e melhoria do léxico 'Aluno' | Victor Leite
+11/04/2018 | 0.16 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
 
 ## Sobre a Técnica
 
@@ -242,11 +243,16 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Disciplina <a name="disciplina"></a>|
 | -- |
 | **Noção** |
-| Matéria em que se estuda um assunto específico do [curso](#curso).
+| Matéria em que se estuda um assunto mais específico de um [curso](#curso).
+| Estudo de um assunto do [curso](#curso) pelo período de um [semestre](#semestre).
+| Fração/parte de algum curso da UnB que compõe o currículo do mesmo.
 | **Impacto** |
 | [Aluno](#aluno) matricula-se em uma ou mais disciplinas pelo MW.
-| [Coordenador](#coordenador) prepara a oferta de disciplinas pro semestre.
+| [Coordenador](#coordenador) prepara a oferta de disciplinas pro [semestre](#semestre).
 | [Aluno](#aluno) realiza o [trancamento](#trancamento) de disciplinas no período especificado.
+| Um ou mais [professores](#professor) é responsável pela disciplina.
+| [Aluno](#aluno) pode ser aprovado ou reprovado em disciplina.
+| A reprovação de um [aluno](#aluno) por 3 vezes em uma disciplina o desliga automaticamente da UnB.
 
 | **Disciplinas Obrigatórias** <a name="disciplinaobrigatorias"></a> |
 | -- |
