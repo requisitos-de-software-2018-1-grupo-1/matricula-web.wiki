@@ -20,6 +20,7 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.15 | Correção e melhoria do léxico 'Aluno' | Victor Leite
 11/04/2018 | 0.16 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
 11/04/2018 | 0.17 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
+11/04/2018 | 0.18 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -708,13 +709,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | O [aluno](#aluno) pode verificar rapidamente a sua situação na faculdade.
 | Comprovação do conhecimento obtido em determinadas matérias.
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar o seu débito acumulado.
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar seu posição no [fluxo](#fluxo).
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar o seu [IRA](#IRA).
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar o seu quantidade de [trancamento geral de matrícula](#totalTGM).
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar o seu [trancamento geral justificado](#totalTGJ).
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar o seu [permanência mínima](#permanenciaminima) e [máxima](#permanenciamaxima) a ser cursado pelo [aluno](#aluno).
-| O quadro resumo possibilita o [aluno](#aluno) consegue acompanhar quantidade mínima e máxima de créditos a ser cursado por [período](#periodo).
+| O quadro resumo possibilita o [aluno](#aluno) acompanhar os seus débitos acumulados.
+| O quadro resumo possibilita o [aluno](#aluno) acompanhar sua posição no [fluxo](#fluxo).
+| O quadro resumo possibilita o [aluno](#aluno) saber qual é o seu [IRA](#IRA).
+| O quadro resumo possibilita o [aluno](#aluno) saber a quantidade de [trancamento geral de matrícula](#totalTGM) feito.
+| O quadro resumo possibilita o [aluno](#aluno) saber a quantidade de [trancamento geral justificado](#totalTGJ) feito.
+| O quadro resumo possibilita o [aluno](#aluno) saber a [permanência mínima](#permanenciaminima) e [máxima](#permanenciamaxima) que ele pode ficar no [curso](Léxico#curso).
+| O quadro resumo possibilita o [aluno](#aluno) saber a quantidade mínima e máxima de créditos a ser cursado por [semestre](#semestre).
 
 ### R
 
