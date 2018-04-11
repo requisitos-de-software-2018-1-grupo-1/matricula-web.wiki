@@ -16,6 +16,7 @@ Data | Versão | Descrição | Autor |
 10/04/2018 | 0.1.1 | Correção de algumas tags | Vinícius Cantuária
 10/04/2018 | 0.1.2 | Adição de tags em alguns Léxicos | Matheus Roberto
 10/04/2018 | 0.1.3 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
+10/04/2018 | 0.1.4 | Correção de léxicos | Victor Leite
 
 ## Sobre a Técnica
 
