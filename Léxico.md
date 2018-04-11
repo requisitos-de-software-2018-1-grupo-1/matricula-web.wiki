@@ -10,7 +10,7 @@ Data | Versão | Descrição | Autor |
 08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
 09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
 09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
-09/04/2018 | 0.8 | Adição de 15 Léxicos | Pedro Kelvin
+09/04/2018 | 0.8 | Adição de 15 Léxicos e tags | Pedro Kelvin
 09/04/2018 | 0.9 | Correção de 15 Léxicos | Adrianne Alves, Mateus de Oliveira e Vinícius Cantuária
 10/04/2018 | 0.1.0 | Adição de tags em alguns Léxicos | Vinícius Cantuária
 10/04/2018 | 0.1.1 | Correção de algumas tags | Vinícius Cantuária
@@ -392,6 +392,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) que recebe esta nota não está aprovado na disciplina em questão.
 | Impossibilita cursar disciplinas que têm como pré-requisito a atual.
+| Diminui o [IRA](#IRA) do aluno.
 
 | IRA <a name="IRA"> |
 | -- |
@@ -791,10 +792,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Sem rendimento (nota 0,0) em determinada [disciplina](#disciplinaobrigatorias).
+| Excedido o limite de faltas em determinada disciplina.
 | **Impacto**
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) que recebe esta nota não está aprovado na disciplina em questão.
-| Impossibilita cursar disciplinas que têm como pré-requisito a atual.
+| Impossibilita cursar disciplinas que têm como pré-requisito a que recebe esta [menção](#mencao).
+| Diminui o [IRA](#IRA) do aluno.
 
 | SS <a name="ss"></a>|
 | -- |
