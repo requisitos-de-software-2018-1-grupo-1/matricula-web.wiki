@@ -12,6 +12,7 @@ Data | Versão | Descrição | Autor |
 09/04/2018 | 0.7 | Adição de 2 cenários | Victor Leite
 09/04/2018 | 0.8 | Adição de 3 cenários | Pedro Kelvin
 10/04/2018 | 0.9 | Adição de tags em alguns Cenários | Vinícius Cantuária
+10/04/2018 | 0.10 | Adição de tags em alguns Cenários | Mateus de Oliveira
 
 ## Sobre a Estratégia
 
@@ -220,19 +221,19 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 
 | | Cenário 012 |
 | -- | -- |
-| **Título** |  Esqueci minha senha
-| **Objetivo** | Recuperar a senha do matricula web
-| **Contexto** |  Aluno deseja entrar no matricula web mas esqueceu sua senha
-| **Atores** | Aluno
+| **Título** |  Esqueci minha [senha](senha)
+| **Objetivo** | Recuperar a [senha](senha) do matricula web
+| **Contexto** |  [Aluno](#aluno) deseja entrar no matricula web mas esqueceu sua [senha](senha)
+| **Atores** | [Aluno](#aluno)
 | **Recursos** | Celular ou computador com internet, tempo, dados pessoais
 | **Restrição** |  O aluno precisa lembrar seus dados pessoais
 | **Exceção** | Queda do sistema matrícula Web, falta de internet, falta de energia ou dados pessoais errados cadastrados no sistema
-| **Episódios** | Aluno deseja solicitar sua senha
-| | Aluno ENTRA NO MATRÍCULA WEB
-| | Aluno aperta em "Esqueceu sua senha?"
-| | Aluno é redirecionado para o endereço https://aluno.unb.br/solicitar-senha
-| | Aluno informa seus dados pessoais corretamente
-| | Aluno pode visualizar sua senha
+| **Episódios** | [Aluno](#aluno) deseja solicitar sua [senha](senha)
+| | [Aluno](#aluno) ENTRA NO MATRÍCULA WEB
+| | [Aluno](#aluno) aperta em "Esqueceu sua [senha](senha)?"
+| | [Aluno](#aluno) é redirecionado para o endereço https://aluno.unb.br/solicitar-senha
+| | [Aluno](#aluno) informa seus dados pessoais corretamente
+| | [Aluno](#aluno) pode visualizar sua [senha](senha)
 
 | | Cenário 013 |
 | -- | -- |
