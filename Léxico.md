@@ -12,11 +12,12 @@ Data | Versão | Descrição | Autor |
 09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
 09/04/2018 | 0.8 | Adição de 15 Léxicos e tags | Pedro Kelvin
 09/04/2018 | 0.9 | Correção de 15 Léxicos | Adrianne Alves, Mateus de Oliveira e Vinícius Cantuária
-10/04/2018 | 0.1.0 | Adição de tags em alguns Léxicos | Vinícius Cantuária
-10/04/2018 | 0.1.1 | Correção de algumas tags | Vinícius Cantuária
-10/04/2018 | 0.1.2 | Adição de tags em alguns Léxicos | Matheus Roberto
-10/04/2018 | 0.1.3 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
-10/04/2018 | 0.1.4 | Correção de léxicos | Victor Leite
+10/04/2018 | 0.10 | Adição de tags em alguns Léxicos | Vinícius Cantuária
+10/04/2018 | 0.11 | Correção de algumas tags | Vinícius Cantuária
+10/04/2018 | 0.12 | Adição de tags em alguns Léxicos | Matheus Roberto
+10/04/2018 | 0.13 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
+11/04/2018 | 0.14 | Correção de léxicos | Victor Leite
+11/04/2018 | 0.15 | Correção e melhoria do léxico 'Aluno' | Victor Leite
 
 ## Sobre a Técnica
 
@@ -40,14 +41,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Aluno** <a name="aluno"></a>|
 | -- |
 | **Noção**
-| Estudante que possui uma [matrícula](#matricula) na UnB.
-| Pode ser regular ou não.
-| Pode ser reintegrado, de gradução ou de pós-graduação.
+| Indivíduo que possui uma [matrícula](#matricula) na UnB.
+| Indivíduo membro da comunidade acadêmica da UnB, mais especificamente do corpo discente.
+| Indivíduo que foi aprovado no vestibular, PAS, SiSu, etc, e realizou devidamente sua matrícula na UnB.
 | **Impacto**
+| Aluno pode ser de graduação ou de pós-graduação.
+| Aluno pode ser reintegrado, em condição de desligamento e/ou PNE.
 | Aluno busca [disciplinas](#disciplina) do curso.
 | [Salas de aula](#sala) são utilizadas por alunos.
 | [Disciplinas](#disciplina) são ofertadas para alunos.
 | [Professores](#professor) ministram aulas para alunos.
+| [Coordenador](#coordenador) auxilia aluno no processo de matrícula, e no decorrer do curso.
+| Aluno pode cursar um [curso](#curso) de cada vez, ou cursar [curso](#curso) com dupla-habilitação.
+| Aluno pode [matricular-se](#matricular) em no mínimo 16 [créditos](#creditos) e no máximo em 32 [créditos](#creditos) por [semestre](#semestre).
+| Aluno pode realizar até 2 [trancamentos gerais](#trancamento-geral) no período de seu [curso](#curso).
 | **Sinônimos**
 | Estudante
 
