@@ -126,6 +126,25 @@
 | | [Aluno](#aluno) clica na [disciplina](#disciplina) que de que deseja visualizar informações de oferta.
 | | Um nova página é carregada com informações de oferta da [disciplina](#disciplina), como [turma(s)](#turma), [professor(es)](#professor), horários, etc.
 
+| | Cenário 030 |
+| -- | -- |
+| **Título** | Solicitar revisão de [menção](#mencao)
+| **Objetivo** | Solicitar que o colegiado revise a [menção](#mencao) que foi atribuída pelo [professor](#professor) ao [aluno](#aluno) em uma determinada [disciplina](#disciplina)
+| **Contexto** | [Aluno](#aluno) recebeu uma menção que a seu ver não foi correta ou justa e deseja que sua menção seja revisada por um outro grupo de [professor](#professor)
+| **Atores** | MW, [Aluno](#aluno), [Professor](#professor), Colegiado
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web, registros de notas e avaliações
+| **Restrição** | O [aluno](#aluno) precisa ter cursado a [disciplina](#disciplina) e ter tal registro no matrícula web, bem como sua menção final
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Pré-condição** | Estar logado no sistema
+| **Episódios** | O aluno clica no menu 'DADOS'
+| | O [aluno](#aluno) clica na opção 'Histórico Escolar' para VISUALIZAR SEU HISTÓRICO
+| | O [aluno](#aluno) visualiza a menção recebida na [disciplina](#disciplina) X
+| | O [aluno](#aluno) clica no botão 'Solicitar Revisão de [Menção](#mencao)'
+| | [Aluno](#aluno) preenche os devidos formulários e anexa os devidos documentos/evidências
+| | [Aluno](#aluno) clica no botão 'Enviar'
+| | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
+| | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao coordenador e aos membros do colegiado
+
 ## Léxicos
 
 | Trancar Disciplina <a name="trancardisciplina"></a>|
@@ -442,3 +461,5 @@
 | [Aluno](#aluno) matricula-se em uma ou mais disciplinas pelo MW.
 | [Coordenador](#coordenador) prepara a oferta de [disciplinas](#disciplinas) pro semestre.
 | [Aluno](#aluno) realiza o [trancamento](#trancamento) de disciplinas no período especificado.
+
+
