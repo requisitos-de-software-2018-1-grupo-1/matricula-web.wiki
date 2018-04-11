@@ -15,6 +15,7 @@ Data | Versão | Descrição | Autor |
 10/04/2018 | 0.10 | Adição de tags em alguns Cenários | Mateus de Oliveira
 11/04/2018 | 0.11 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
 11/04/2018 | 0.12 | Adição e correção de tags em alguns Cenários | Vinícius Cantuária
+11/04/2018 | 0.13 | Correção de alguns Cenários | Vinícius Cantuária
 
 ## Sobre a Estratégia
 
@@ -293,8 +294,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Selecionar Nível Superior <a name="selecionarnivelsuperior"></a>
 | **Objetivo** | Visualizar [cursos](Léxico#curso) e [matérias](Léxico#disciplina) de um nível superior específico
 | **Contexto** | O visitante deseja ver alguma informação específica de um nível superior
-| **Atores** | Visitante
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | Visitante e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante abre o Matrícula Web
@@ -306,8 +307,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Visualizar Curso
 | **Objetivo** | Visualizar informações de um [curso](Léxico#curso) específico
 | **Contexto** | O visitante deseja ver alguma informação específica de um [curso](Léxico#curso)
-| **Atores** | Visitante
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | Visitante e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -320,8 +321,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Visualizar Disciplina por meio da Busca
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
-| **Atores** | Visitante
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | Visitante e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -337,8 +338,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Visualizar Disciplina por meio do Fluxo
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
-| **Atores** | Visitante
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | Visitante e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -355,8 +356,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Visualizar Disciplina por meio do Currículo
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
-| **Atores** | Visitante
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | Visitante e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -373,8 +374,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Visualizar Disciplina por meio da Oferta
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
-| **Atores** | Visitante
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | Visitante e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** |
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -390,8 +391,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Realizar Login <a name="realizarlogin"></a>
 | **Objetivo** | Logar no Matrícula Web para acessar alguma área restrita
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação restrita a cadastrados
-| **Atores** | [Aluno](Léxico#aluno)
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | [Aluno](Léxico#aluno) e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** | O [aluno](Léxico#aluno) deve ser cadastrado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -405,8 +406,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Título** | Visualizar Histórico Escolar
 | **Objetivo** | Visualizar informações de seu [histórico escolar](Léxico#historicoescolar)
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação em seu [histórico escolar](Léxico#historicoescolar)
-| **Atores** | [Aluno](Léxico#aluno)
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | [Aluno](Léxico#aluno) e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** | O [aluno](Léxico#aluno) deve estar logado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
@@ -418,10 +419,10 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Cenário 024 |
 | -- | -- |
 | **Título** | Visualizar Quadro Resumo
-| **Objetivo** | Visualizar informações de seu [quadro resumo](Léxico#quadroresumo)
+| **Objetivo** | Visualizar sua condição na universidade
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação em seu [quadro resumo](Léxico#quadroresumo)
-| **Atores** | [Aluno](Léxico#aluno)
-| **Recursos** | Celular ou computador, acesso a internet
+| **Atores** | [Aluno](Léxico#aluno) e sistema
+| **Recursos** | Celular ou computador e acesso a internet
 | **Restrição** | O [aluno](Léxico#aluno) deve estar logado no sistema
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
