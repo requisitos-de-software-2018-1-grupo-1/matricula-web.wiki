@@ -24,6 +24,7 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.19 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
 11/04/2018 | 0.20 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
 12/04/2018 | 0.21 | Correção da ordem dos Léxicos | Vinícius Cantuária
+12/04/2018 | 0.22 | Correção de Léxicos | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -194,7 +195,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Quantidade de dinheiro que o [aluno](#aluno) tem no Restaurante Universitário;
 | Quantidade de refeições que podem ser realizadas pelo [aluno](#aluno).
 | **Impacto**
-| Pode ser trocado por uma refeição por [período](#periodo).
+| Pode ser trocado por uma refeição por [turno](#turno).
 
 | Créditos exigidos <a name="creditosexigidos"></a>|
 | -- |
@@ -503,16 +504,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção**
 | Ato de adicionar [disciplinas](#disciplina) a sua [grade horária].
 | **Impacto**
-| O [aluno](#aluno) pode ou não conseguir as matérias desejadas.
+| O [aluno](#aluno) pode ou não conseguir as [matérias](#disciplina) desejadas.
 | Se o [aluno](#aluno) não está matriculado em uma [disciplina](#disciplina), não é possível cursa-la.
 | A matrícula em uma [disciplina](#disciplina) interfere na lista de resultados.
-
-| Matrícula de Disciplinas <a name="matriculadedisciplinas"></a> |
-| -- |
-| **Noção**
-| [Período](#periodo) para a realização de matrícula nas disciplinas pretendidas pelo aluno.
-| **Impacto**
-| O [aluno](#aluno) pode ou não conseguir as matérias desejadas.
 
 | Máx. Créd. Período <a name="maxcredperiodo"> |
 | -- |
@@ -631,11 +625,19 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Noção**
 | Quantidade de tempo que compreendem a realização de uma atividade ou [disciplina](#disciplina) na universidade.
-| Diz respeito a parte do dia.
 | **Impacto**
 | Limitador para a realização de alguma atividade.
 | Se o [aluno](#aluno) reprovar em uma [disciplina](#disciplina) em determinado período, o seu [IRA](#IRA) é reduzido.
 | O final de um período marca o lançamento de [menções](#mencao) por um [professor](#professor).
+
+| Período de Matrícula <a name="periododematricula"></a> |
+| -- |
+| **Noção**
+| [Período](#periodo) para a realização de matrícula nas [disciplinas](#disciplina) pretendidas pelo aluno.
+| **Impacto**
+| O [aluno](#aluno) pode ou não conseguir as [matérias](#disciplina) desejadas.
+| O [aluno](#aluno) pode ter o tempo para se [formar](#formado) alterado.
+| O [aluno](#aluno) pode entrar em condição por [créditos](#creditosdadisciplina) se não atingir o número mínimo de créditos em dois [semestres](#semestre).
 
 | Permanência <a name="permanencia"></a> |
 | -- |
@@ -898,6 +900,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se a [turma](#turma) de uma disciplina está cheia e não há outras, [aluno](#aluno) não pode se matricular pelo reajuste.
 | Se não há salas disponíveis na universidade, a [coordenação](#coordenacao) não pode abrir uma [turma](#turma).
 | Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de [alunos](#aluno) será reduzido.
+
+| Turno <a name="turno"> |
+| -- |
+| **Noção**
+| Diz respeito a parte do dia.
+| **Impacto**
+| O [aluno](#aluno) só pode fazer uma refeição por turno.
 
 ### U
 
