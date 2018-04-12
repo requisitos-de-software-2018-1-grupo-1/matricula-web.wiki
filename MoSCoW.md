@@ -5,7 +5,8 @@ Data | Versão | Descrição | Autor
 28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária
 28/03/2018 | 0.2 | Atualização do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Victor Leite
 04/04/2018 | 0.3 | Adição de novos requisitos ao MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-06/04/2018 | 0.1 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
+06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
+12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
 
 ## Sobre a Técnica
 
@@ -126,6 +127,43 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 48 | Trancar Disciplina | X |  |  |  | Nível de matrícula, é importante para as regras de negócio			
 49 | Trancar matrícula do semestre | X |  |  |  | Define basicamente a existência do usuário nas demais funcionalidades, é muito importante 			
 50 | Solicitar Diploma |  |  |  | X | A atividade poderia ser realizada direto na secretaria, uma vez que não é recorrente, mas agrega valor ao cliente			
+
+
+## Versão seguindo as abas do matrícula web
+Produzido pelo integrante Matheus Roberto como entrega individual da disciplina. Se tratando de uma entrega individual, a classificação de prioridades foi de julgamento pessoal. 
+
+| Prioridade | ID | Descrição | Comentários |
+| -- | -- | -- | -- |
+| Would | 1 | Como usuário, gostaria de visualizar notícias sobre a unb para ficar por dentro das novidades |   |
+| Should | 2 | Como usuário, gostaria de visualizar os cursos de todos os campus para escolher o que mais me agrada |   |
+| Should | 3 | Como usuário, gostaria de visualizar informações sobre um determinado curso para ter uma noção sobre o curso |   |
+| Must | 4 | Como usuário, gostaria de visualizar o fluxo de um determinado curso para verificar quais as disciplinas que preciso fazer em cada semestre |   |
+| Should | 5 | Como usuário, gostaria de visualizar o currículo de um determinado curso para verificar todas as disciplinas do meu curso |   |
+| Must | 6 | Como usuário, gostaria de visualizar a oferta de disciplinas de um determinado campus para verificar o número de vagas de uma determiada disciplina |   |
+| Would | 7 | Como usuário, gostaria de filtrar as disciplinas ofertadas por um horário específico para facilitar a minha escolha por uma disciplina |   |
+| Must | 8 | Como usuário, gostaria de me matricular em uma disciplina para conseguir assistir as aulas que necessito para me formar |   |
+| Should | 9 | Como usuário, gostaria de me matricular no período de ajuste em uma disciplina que ainda tem vaga para conseguir me matricular | Matrícula vinculada |
+| Should | 10 | Como usuário, gostaria de visualizar a oferta individual para saber se me ofertaram as disciplinas que eu gostaria de cursar |   |
+| Should | 11 | Como usuário, gostaria de visualizar o resultado para saber se eu conseguir me matricular nas disciplinas solicitadas |   |
+| Could | 12 | Como usuário, gostaria de retirar minha matrícula para conseguir remover uma disciplina que me matriculei e não tenho mais interesse |   |
+| Could | 13 | Como usuário, gostaria de trancar disciplina para conseguir remover uma disciplina depois que o período de retirada de disciplina acabar |   |
+| Could | 14 | Como usuário, gostaria de realizar o trancamento geral para não cursar nenhuma disciplina nesse semestre |   |
+| Would | 15 | Como usuário, gostaria de solicitar o diploma para ter um certificado da minha formação |   |
+| Would | 16 | Como usuário, gostaria de visualizar o meu saldo do restaurante universitário para verificar se preciso colocar crédito |   |
+| Could | 17 | Como usuário, gostaria de visualizar meus dados pessoais para ver se tudo está correto |   |
+| Could | 18 | Como usuário, gostaria de editar os meus dados pessoais para conseguir mudar o meu telefone ou endereço quando precisar |   |
+| Sould | 19 | Como usuário, gostaria de visualizar a grade horária para saber todas as disciplinas, e os seus respectivos horários, que eu estou pegando |   |
+| Could | 20 | Como usuário, gostaria de visualizar a descrição de uma disciplina para ver quais os conteúdos serão tratados nela |   |
+| Should | 21 | Como usuário, gostaria de visualizar o histórico escolar para conseguir comprovar as matérias que já cursei | Outras informações do histórico: Menções nas disciplinas cursadas, número de créditos obtidos e a obter, informações pessoais, data do ingresso e entre outros |
+| Should | 22 | Como usuário, gostaria de visualizar o quadro de resumo para verificar quais matérias eu ainda preciso cursar | Outras informações do quadro de resumo: Posição no fluxo, IRA, número de créditos obtidos e a obter, modulo livre, número de menções e entre outros. |
+| Would | 23 | Como usuário, gostaria de uma barra de busca por disciplinas de um determinado curso para facilitar a minha pesquisa sobre as ofertas | Barra de busca |
+| Could | 24 | Como usuário, gostaria de selecionar o nível que eu me encontro para não precisar ver informações desnecessárias | Graduação e pós-Graduação |
+| Would | 25 | Como usuário, gostaria de visualizar o período atual para deixar claro de qual semestre o sistema está tratando |   | |
+
+Uma animação foi produzida com o intuito de facilitar e deixar mais interessante a visualização da tabela do MoSCoW
+
+![](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
+[Animação](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
 
 ***
 
