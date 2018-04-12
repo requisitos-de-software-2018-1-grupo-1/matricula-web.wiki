@@ -6,23 +6,24 @@ Data | Versão | Descrição | Autor |
 07/04/2018 | 0.1 | Adição de 15 Léxicos | Adrianne Alves
 08/04/2018 | 0.2 | Melhora de alguns entre os 15 léxicos adicionados | Adrianne Alves
 08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
-08/04/2018 | 0.2 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
-08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
-08/04/2018 | 0.4 | Adição de tags para os léxicos já colocados | Matheus Roberto
-08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
-09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
-09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
-09/04/2018 | 0.8 | Adição de 15 Léxicos e tags | Pedro Kelvin
-09/04/2018 | 0.9 | Correção de 15 Léxicos | Adrianne Alves, Mateus de Oliveira e Vinícius Cantuária
-10/04/2018 | 0.10 | Adição de tags em alguns Léxicos | Vinícius Cantuária
-10/04/2018 | 0.11 | Correção de algumas tags | Vinícius Cantuária
-10/04/2018 | 0.12 | Adição de tags em alguns Léxicos | Matheus Roberto
-10/04/2018 | 0.13 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
-11/04/2018 | 0.14 | Correção de léxicos | Victor Leite
-11/04/2018 | 0.15 | Correção e melhoria do léxico 'Aluno' | Victor Leite
-11/04/2018 | 0.16 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
-11/04/2018 | 0.17 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
-11/04/2018 | 0.18 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
+08/04/2018 | 0.4 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
+08/04/2018 | 0.5 | Adição de 15 Léxicos | Matheus Roberto
+08/04/2018 | 0.6 | Adição de tags para os léxicos já colocados | Matheus Roberto
+08/04/2018 | 0.7 | Adição de 16 Léxicos | Mateus de Oliveira
+09/04/2018 | 0.8 | Adição de 15 Léxicos | Vinícius Cantuária
+09/04/2018 | 0.9 | Adição de 18 Léxicos | Victor Leite
+09/04/2018 | 0.10 | Adição de 15 Léxicos e tags | Pedro Kelvin
+09/04/2018 | 0.11 | Correção de 15 Léxicos | Vinícius Cantuária
+10/04/2018 | 0.12 | Adição de tags em alguns Léxicos | Vinícius Cantuária
+10/04/2018 | 0.13 | Correção de algumas tags | Vinícius Cantuária
+10/04/2018 | 0.14 | Adição de tags em alguns Léxicos | Matheus Roberto
+10/04/2018 | 0.15 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
+11/04/2018 | 0.16 | Correção de léxicos | Victor Leite
+11/04/2018 | 0.17 | Correção e melhoria do léxico 'Aluno' | Victor Leite
+11/04/2018 | 0.18 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
+11/04/2018 | 0.19 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
+11/04/2018 | 0.20 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
+12/04/2018 | 0.21 | Correção da ordem dos Léxicos | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -43,7 +44,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### A
 
-| **Aluno** <a name="aluno"></a>|
+| Aluno <a name="aluno"></a>|
 | -- |
 | **Noção**
 | Indivíduo que possui uma [matrícula](#matricula) na UnB.
@@ -63,14 +64,42 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Sinônimos**
 | Estudante
 
-| **Aluno não atendido** <a name="alunonaoatendido"></a>|
+| Aluno não atendido <a name="alunonaoatendido"></a>|
 | -- |
 | **Noção**
 |[Alunos](#aluno) que não conseguiram fazer sua [matrícula](#matricula) por falta de vaga
 | **Impacto**
 |[Alunos](#aluno) são colocados imediatamente na [lista de espera](#listadeespera) quando não são atendidos.
 
-| **Áreas de Concentração** <a name="areasdeconcentracao"></a>|
+| Atividade Complementar <a name="atividadecomplementar"></a>|
+| -- |
+| **Noção**
+| Modalidade de créditos recebidos por participação em cursos, atividades extra curriculares, etc.
+| **Impacto**
+| [Aluno](#aluno) realiza curso complementar extra classe e solicita concessão de créditos.
+| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
+| Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade complementar no sistema.
+
+| Atividade de Extensão <a name="atividadedeextensao"></a>|
+| -- |
+| **Noção**
+| Modalidade de créditos recebidos por participicação ou realização de projetos de extensão.
+| **Impacto**
+| [Aluno](#aluno) participa de projeto de extensão e solicita concessão de créditos.
+| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
+| Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade de extensão no sistema.
+
+| Autenticação <a name="autenticacao"></a>|
+| -- |
+| **Noção**
+| Responsável por verificar se a [matrícula](#matricula) do usuário existe |
+| Verificar se a [senha](#senha) corresponde a [matrícula](#matricula) do usuário
+| Analisar se o [recaptcha](#recaptcha) foi inserido corretamente
+| **Impacto**
+| O usuário não poderá ter acesso ao sistema se a autenticação falhar
+| A autenticação exibe mensagens sobre possíveis erros
+
+| Áreas de Concentração <a name="areasdeconcentracao"></a>|
 | -- |
 | **Noção**
 | Tipo de [disciplinas](#disciplina) com conhecimento específico na sua área de graduação, tanto [obrigatória](#disciplinaobrigatorias) quanto [optativa](#disciplinasoptativas).
@@ -78,34 +107,6 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Determinar o [currículo](#curriculo).
 | Determinar o [fluxo de matérias](#fluxo).
 | Limitar o escopo do [curso](#curso).
-
-| Autenticação <a name="autenticacao"></a>|
-| -- |
-| **Noção** |
-|  Responsável por verificar se a [matrícula](#matricula) do usuário existe |
-| Verificar se a [senha](#senha) corresponde a [matrícula](#matricula) do usuário
-| Analisar se o [recaptcha](#recaptcha) foi inserido corretamente
-| **Impacto** |
-| O usuário não poderá ter acesso ao sistema se a autenticação falhar
-| A autenticação exibe mensagens sobre possíveis erros
-
-| **Atividade Complementar** <a name="atividadecomplementar"></a>|
-| -- |
-| **Noção** |
-| Modalidade de créditos recebidos por participação em cursos, atividades extra curriculares, etc.
-| **Impacto** |
-| [Aluno](#aluno) realiza curso complementar extra classe e solicita concessão de créditos.
-| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
-| Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade complementar no sistema.
-
-| **Atividade de Extensão** <a name="atividadedeextensao"></a>|
-| -- |
-| **Noção** |
-| Modalidade de créditos recebidos por participicação ou realização de projetos de extensão.
-| **Impacto** |
-| [Aluno](#aluno) participa de projeto de extensão e solicita concessão de créditos.
-| [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
-| Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade de extensão no sistema.
 
 ### B
 
@@ -120,12 +121,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Campus <a name="campus"></a>|
 | -- |
-| **Noção** |
-|  Conjunto de instituições de ensino |
-|  Área que compreende os edifícios e terrenos de uma universidade
-|  Dentro da UNB existem 4 campus
-| **Impacto** |
-|  Cada campus possuí uma localidade diferente
+| **Noção**
+| Conjunto de instituições de ensino
+| Área que compreende os edifícios e terrenos de uma universidade
+| Dentro da UNB existem 4 campus
+| **Impacto**
+| Cada campus possuí uma localidade diferente
+
+| CC (Crédito Concedido) <a name="creditoconcedido"> |
+| -- |
+| **Noção**
+| Ocorre quando créditos são concedidos por participação em projeto de extensão, empresa júnior, etc.
+| **Impacto**
+| Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, créditos são concedidos.
+| Quando o [aluno](#aluno) comprova que participou de projeto de extensão, créditos são concedidos.
 
 | Coordenador / Coordenadores <a name="coordenador"> |
 | -- |
@@ -145,7 +154,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Coordenação <a name="coordenacao"> |
 | -- |
 | **Noção**
-| Departamento que abrange os [coordenadores](#coordenador) dos [cursos](#curso) de um [campus](#campus) .
+| Departamento que abrange os [coordenadores](#coordenador) dos [cursos](#curso) de um [campus](#campus).
 | Responsável pela análise e despacho de processos de [alunos](#aluno).
 | Realiza a comunicação entre [alunos](#aluno) e processos administrativos da [secretaria](#secretaria)
 | **Impacto**
@@ -162,14 +171,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Impede a realização da função: [Matrícula em disciplina](#matricula).
 
-| **Créditos a obter** <a name="creditosaobter"></a>|
+| Créditos a obter <a name="creditosaobter"></a>|
 | -- |
 | **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) que faltam para se [formar](#formado).
 | **Impacto**
 | Contabilizar a quantidade de créditos que faltam para se formar.
 
-| **Créditos da Disciplina** <a name="creditosdadisciplina"></a> |
+| Créditos da Disciplina <a name="creditosdadisciplina"></a> |
 | -- |
 | **Noção**
 | Quantidade de horas na semana para a realização das aulas de uma [disciplina](#disciplina).
@@ -179,15 +188,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Caso o [aluno](#aluno) não atinja o [mínimo de créditos](#creditosdadisciplina) por [período](#periodo), ela pode entrar em risco de desligamento.
 | Caso o [aluno](#aluno) não atinja o [mínimo de créditos](#creditosdadisciplina) de [matérias obrigatórias](#disciplinaobrigatorias), [optativas](#disciplinasoptativas) e de extensão, ela não poderá se [formar](#formado).
 
-| **CC (Crédito Concedido)** <a name="creditoconcedido"> |
-| -- |
-| **Noção**
-| Ocorre quando créditos são concedidos por participação em projeto de extensão, empresa júnior, etc.
-| **Impacto**
-| Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, créditos são concedidos.
-| Quando o [aluno](#aluno) comprova que participou de projeto de extensão, créditos são concedidos.
-
-| **Créditos do RU** <a name="creditosdoru"></a>|
+| Créditos do RU <a name="creditosdoru"></a>|
 | -- |
 | **Noção**
 | Quantidade de dinheiro que o [aluno](#aluno) tem no Restaurante Universitário;
@@ -195,14 +196,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Pode ser trocado por uma refeição por [período](#periodo).
 
-| **Créditos exigidos** <a name="creditosexigidos"></a>|
+| Créditos exigidos <a name="creditosexigidos"></a>|
 | -- |
 | **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) exigidos para terminar o [curso](#curso).
 | **Impacto**
 | Delimita um número mínimo de créditos que um [aluno](#aluno) precisa ter para se [formar](#formado)
 
-| **Créditos obtidos** <a name="creditosobtidos"></a>|
+| Créditos obtidos <a name="creditosobtidos"></a>|
 | -- |
 | **Noção**
 | Número total de [créditos](#creditosdadisciplina) cursados até determinado momento.
@@ -211,25 +212,25 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Currículo <a name="curriculo"></a>|
 | -- |
-| **Noção** |
-|  Exibe ao usuário o conjunto de disciplinas que compõe a formação do [aluno](#aluno) de um determinado [curso](#curso) |
-|  Mostra a quantidade de créditos exigidos do [curso](#curso), número de créditos por período e entre outras informações
-| **Impacto** |
+| **Noção**
+| Exibe ao usuário o conjunto de disciplinas que compõe a formação do [aluno](#aluno) de um determinado [curso](#curso)
+| Mostra a quantidade de créditos exigidos do [curso](#curso), número de créditos por período e entre outras informações
+| **Impacto**
 | O usuário pode verificar todas as matérias do [curso](#curso) que ele deseja
 | Permite que o usuário planeje toda sua vida acadêmica
 
 | Curso <a name="curso"></a>|
 | -- |
-| **Noção** |
-|  Uma divisão de disciplinas para diferentes áreas |
-|  É composto por um conjunto de disciplinas obrigatórias e optativas
-| **Impacto** |
-|  É necessário escolher um curso para ingressar na UNB
-|  O curso definirá qual será a sua formação
+| **Noção**
+| Uma divisão de disciplinas para diferentes áreas
+| É composto por um conjunto de disciplinas obrigatórias e optativas
+| **Impacto**
+| É necessário escolher um curso para ingressar na UNB
+| O curso definirá qual será a sua formação
 
 ### D
 
-| **Dados Pessoais** <a name="dadospessoais"></a> |
+| Dados Pessoais <a name="dadospessoais"></a> |
 | -- |
 | **Noção**
 | Conjunto de informações pessoais do [aluno](#aluno).
@@ -239,18 +240,18 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Departamento <a name="departamento"></a>|
 | -- |
-| **Noção** |
-|  O departamento é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
-| **Impacto** |
-|  Cada departamento possui [cursos](#curso) de uma área específica
+| **Noção**
+| O departamento é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
+| **Impacto**
+| Cada departamento possui [cursos](#curso) de uma área específica
 
 | Disciplina <a name="disciplina"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Matéria em que se estuda um assunto mais específico de um [curso](#curso).
 | Estudo de um assunto do [curso](#curso) pelo período de um [semestre](#semestre).
 | Fração/parte de algum curso da UnB que compõe o currículo do mesmo.
-| **Impacto** |
+| **Impacto**
 | [Aluno](#aluno) matricula-se em uma ou mais disciplinas pelo MW.
 | [Coordenador](#coordenador) prepara a oferta de disciplinas pro [semestre](#semestre).
 | [Aluno](#aluno) realiza o [trancamento](#trancamento) de disciplinas no período especificado.
@@ -258,7 +259,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Aluno](#aluno) pode ser aprovado ou reprovado em disciplina.
 | A reprovação de um [aluno](#aluno) por 3 vezes em uma disciplina o desliga automaticamente da UnB.
 
-| **Disciplinas Obrigatórias** <a name="disciplinaobrigatorias"></a> |
+| Disciplinas Obrigatórias <a name="disciplinaobrigatorias"></a> |
 | -- |
 | **Noção**
 | Conjunto de [disciplinas](#disciplina) que o [aluno](#aluno) é obrigado a cursar para se [formar](#formado).
@@ -270,7 +271,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Influencia na [prioridade](#prioridadedadisciplina) de [matrícula](#matricula).
 | Influencia na [prioridade](#prioridadedadisciplina) da [lista de espera](#listadeespera).
 
-| **Disciplinas Optativas** <a name="disciplinasoptativas"></a> |
+| Disciplinas Optativas <a name="disciplinasoptativas"></a> |
 | -- |
 | **Noção**
 | Conjunto de [disciplinas](#disciplina) de escolha do [aluno](#aluno) que se relacionam com a área de estudo.
@@ -305,7 +306,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Aluno](#aluno) visualiza informação de créditos por EQ na página de [quadro resumo](#quadroresumo).
 | [Coordenador](#coordenador) aprova ou não concessão créditos por EQ.
 
-| **Equivalência de Disciplinas** <a name="equivalenciadedisciplinas"></a> |
+| Equivalência de Disciplinas <a name="equivalenciadedisciplinas"></a> |
 | -- |
 | **Noção**
 | Aproveitamento de créditos pelo [aluno](#aluno) por ter cursado uma matéria similar de seu [currículo](#curriculo).
@@ -318,19 +319,26 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Falta de Vagas <a name="faltadevagas"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Falta de vaga em determinada [disciplina](#disciplinaobrigatorias).
 | Ocorre quando todas as vagas de uma determinada [disciplina](#disciplinaobrigatorias) estão ocupadas.
-| **Impacto** |
-|  [Aluno](#aluno) tem que permanecer na [lista de espera](#listadeespera) após a determinada turma não ter mais vaga.
+| **Impacto**
+| [Aluno](#aluno) tem que permanecer na [lista de espera](#listadeespera) após a determinada turma não ter mais vaga.
 
 | Fluxo <a name="fluxo"></a>|
 | -- |
-| **Noção** |
-|  Apresenta as disciplinas que o [aluno](#aluno) deve pegar em cada [semestre](#semestre) |
-|  Indica as disciplinas que são optativas e obrigatórias
-| **Impacto** |
-|  Dá uma visão ao [aluno](#aluno) de quais matérias escolher em cada [semestre](#semestre), para conseguir sua formação em 5 anos
+| **Noção**
+| Apresenta as disciplinas que o [aluno](#aluno) deve pegar em cada [semestre](#semestre)
+| Indica as disciplinas que são optativas e obrigatórias
+| **Impacto**
+| Dá uma visão ao [aluno](#aluno) de quais matérias escolher em cada [semestre](#semestre), para conseguir sua formação em 5 anos
+
+| Formado <a name="formado"> |
+| -- |
+| **Noção**
+| Ocorre após o [formando](#formando) cumprir todos os requisitos de sua graduação.
+| **Impacto**
+| Quando o Estudante se forma, o sistema bloqueia seu acesso ao matrícula web imediatamente
 
 | Formando <a name="formando"> |
 | -- |
@@ -341,16 +349,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
 
-| Formado <a name="formado"> |
-| -- |
-| **Noção**
-| Ocorre após o [formando](#formando) cumprir todos os requisitos de sua graduação.
-| **Impacto**
-| Quando o Estudante se forma, o sistema bloqueia seu acesso ao matrícula web imediatamente
-
 ### G
 
-| **Grade Horária** <a name="gradehoraria"></a> |
+| Grade Horária <a name="gradehoraria"></a> |
 | -- |
 | **Noção**
 | Documento que comporta a relação de [matérias](#disciplina), horários, salas e [professores](#professor) de uma [aluno](#aluno) em um determinado [período](#periodo).
@@ -361,10 +362,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Graduação <a name="graduacao"></a>|
 | -- |
-| **Noção** |
-|  Formação profissional de nível superior |
+| **Noção**
+| Formação profissional de nível superior
 | Indica o nível do [curso](#curso)
-| **Impacto** |
+| **Impacto**
 | Ao escolher a opção graduação, o sistema irá apresentar [cursos](#curso)cursos e ofertas apenas do nível de graduação
 | É necessário para fazer a [pós-graduação](#pós-graduação)
 
@@ -382,7 +383,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### H
 
-| **Habilitação** <a name="habilitacao"></a> |
+| Habilitação <a name="habilitacao"></a> |
 | -- |
 | **Noção**
 | Área na qual a [aluno](#aluno) pode atuar após a [obtenção do diploma](#solicitardiploma).
@@ -390,7 +391,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | A habilitação restringe a área de atuação na vida profissional do [aluno](#aluno).
 | A habilitação influência na composição do [currículo](#curriculo) de um [curso](#curso).
 
-| **Histórico Escolar** <a name="historicoescolar"></a> |
+| Histórico Escolar <a name="historicoescolar"></a> |
 | -- |
 | **Noção**
 | Documento que relaciona o [conjunto de matérias](#curriculo) cursadas pelo [aluno](#aluno) ao longo dos [períodos](#periodo) discriminadas por [Disciplina](#disciplina), [Menção](#mencao) obtida e [Créditos da disciplina](#creditosdadisciplina).
@@ -411,6 +412,25 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 |[Aluno](#aluno) que recebe esta nota não está aprovado na disciplina em questão.
 | Impossibilita cursar disciplinas que têm como pré-requisito a atual.
 | Diminui o [IRA](#IRA) do aluno.
+
+| Ingresso na Opção <a name="ingressonaopcao"></a>|
+| -- |
+| **Noção**
+| Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi inserido (escolheu) sua opção de curso.
+| Contém também a informação da modalidade em que o [aluno](#aluno) foi ingresso.
+| **Impacto**
+|[Aluno](#aluno) escolhe sua opção de curso na [secretaria](#secretaria) e essa informação é salva como ingresso na opção.
+|[Aluno](#aluno) visita sua página de [quadro resumo](#quadroresumo) e visualiza a informação ingresso na opção.
+| Funcionário da [secretaria](#secretaria) insere a informação ingresso na opção no MW após o [aluno](#aluno) escolher sua opção de curso.
+
+| Ingresso na UnB <a name="ingressonaunb"></a>|
+| -- |
+| **Noção**
+| Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi matriculado (ingressou) na UnB.
+| **Impacto**
+|[Aluno](#aluno) pode ver seu [semestre](#semestre) de ingresso na página de seu [histórico escolar](#historicoescolar).
+| O [Nr. Per. Opção](#nrperopcao) do [aluno](#aluno) é calculado levando-se em consideração a sua informação de ingresso na UnB.
+|[Alunos](#aluno) costumam chamar a informação Ingresso na UnB como "meu [semestre](#semestre)" na UnB.
 
 | IRA <a name="IRA"> |
 | -- |
@@ -436,27 +456,6 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Interfere na tentativa de conseguir bolsas de projetos, entre outros fatores.
 | É afetado pelas [menções](#menções) que o estudante obtém.
 
-
-| **Ingresso na Opção** <a name="ingressonaopcao"></a>|
-| -- |
-| **Noção**
-| Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi inserido (escolheu) sua opção de curso.
-| Contém também a informação da modalidade em que o [aluno](#aluno) foi ingresso.
-| **Impacto**
-|[Aluno](#aluno) escolhe sua opção de curso na [secretaria](#secretaria) e essa informação é salva como ingresso na opção.
-|[Aluno](#aluno) visita sua página de [quadro resumo](#quadroresumo) e visualiza a informação ingresso na opção.
-| Funcionário da [secretaria](#secretaria) insere a informação ingresso na opção no MW após o [aluno](#aluno) escolher sua opção de curso.
-
-
-| **Ingresso na UnB** <a name="ingressonaunb"></a>|
-| -- |
-| **Noção**
-| Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi matriculado (ingressou) na UnB.
-| **Impacto**
-|[Aluno](#aluno) pode ver seu [semestre](#semestre) de ingresso na página de seu [histórico escolar](#historicoescolar).
-| O [Nr. Per. Opção](#nrperopcao) do [aluno](#aluno) é calculado levando-se em consideração a sua informação de ingresso na UnB.
-|[Alunos](#aluno) costumam chamar a informação Ingresso na UnB como "meu [semestre](#semestre)" na UnB.
-
 ### J
 
 ### K
@@ -465,49 +464,41 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Lista de Espera <a name="listadeespera"></a>|
 | -- |
-| **Noção** |
-|  Lista com todos os [alunos](#aluno) que estão aguardando por uma vaga em uma [disciplina](#disciplinaobrigatorias) com limite excedido.
-| **Impacto** |
-| [Alunos](#aluno) são alocados em ordem de acordo com a prioridade de cada um e devem esperar até que surja uma vaga na disciplina.
+| **Noção**
+| Lista com todos os [alunos](#aluno) que estão aguardando por uma vaga em uma [disciplina](#disciplinaobrigatorias) com limite excedido
+| **Impacto**
+| [Alunos](#aluno) são alocados em ordem de acordo com a prioridade de cada um e devem esperar até que surja uma vaga na disciplina
 
 | Login <a name="login"></a>|
 | -- |
-| **Noção** |
-|  Faz a requisição da [matrícula](#matricula), [senha](#senha) e da validação do [recaptcha](#recaptcha) |
+| **Noção**
+| Faz a requisição da [matrícula](#matricula), [senha](#senha) e da validação do [recaptcha](#recaptcha)
 | Responsável por permitir o acesso do usuário ao sistema
-| **Impacto** |
+| **Impacto**
 | O sistema identifica o usuário após o [login](#login)
 | O usuário entra no sistema tendo acesso a todas suas informações
 
 
 | Logout <a name="logout"></a>|
 | -- |
-| **Noção** |
-|  Funcionalidade responsável por permitir o usuário sair da sua conta |
-| **Impacto** |
+| **Noção**
+| Funcionalidade responsável por permitir o usuário sair da sua conta
+| **Impacto**
 | O usuário não poderá ver os seus dados sem antes logar no sistema novamente
 | O usuário volta a ter as opções de um visitante no sistema
 
 ### M
 
-| Modulo Livre <a name="modulolivre"></a>|
-| -- |
-| **Noção** |
-|  [Créditos](#creditosdadisciplina) em disciplinas que não compõe nem as [disciplinas obrigatórias](#disciplinaobrigatorias) nem as [optativas](#disciplinasoptativas) de um determinado curso.
-| **Impacto** |
-|  O [aluno](#aluno) tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na [graduação](#graduação) dele.
-|  Possibilita que o [aluno](#aluno) possa cursar disciplinas que não são do seu curso e mesmo assim adquirir aqueles créditos para sua graduação.
-
 | Matrícula <a name="matricula"></a>|
 | -- |
-| **Noção** |
-|  Responsável por identificar um [aluno](#aluno) na universidade |
-|  A matrícula é composta por números, no qual, os 4 primeiros dígitos representam o ano e [semestre](#semestre) de entrada
-| **Impacto** |
-|  A matrícula é necessária para atribuir as menções para cada aluno
-|  A matrícula é usada para fazer o [login](#login) no matrícula web
+| **Noção**
+| Responsável por identificar um [aluno](#aluno) na universidade |
+| A matrícula é composta por números, no qual, os 4 primeiros dígitos representam o ano e [semestre](#semestre) de entrada
+| **Impacto**
+| A matrícula é necessária para atribuir as menções para cada aluno
+| A matrícula é usada para fazer o [login](#login) no matrícula web
 
-| **Matricular em uma Disciplina** <a name="matriculanasdisciplinas"></a> |
+| Matricular em uma Disciplina <a name="matriculanasdisciplinas"></a> |
 | -- |
 | **Noção**
 | Ato de adicionar [disciplinas](#disciplina) a sua [grade horária].
@@ -516,8 +507,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se o [aluno](#aluno) não está matriculado em uma [disciplina](#disciplina), não é possível cursa-la.
 | A matrícula em uma [disciplina](#disciplina) interfere na lista de resultados.
 
-
-| **Matrícula de Disciplinas** <a name="matriculadedisciplinas"></a> |
+| Matrícula de Disciplinas <a name="matriculadedisciplinas"></a> |
 | -- |
 | **Noção**
 | [Período](#periodo) para a realização de matrícula nas disciplinas pretendidas pelo aluno.
@@ -555,6 +545,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
+| Modulo Livre <a name="modulolivre"></a>|
+| -- |
+| **Noção**
+| [Créditos](#creditosdadisciplina) em disciplinas que não compõe nem as [disciplinas obrigatórias](#disciplinaobrigatorias) nem as [optativas](#disciplinasoptativas) de um determinado curso
+| **Impacto**
+| O [aluno](#aluno) tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na [graduação](#graduação) dele
+| Possibilita que o [aluno](#aluno) possa cursar disciplinas que não são do seu curso e mesmo assim adquirir aqueles créditos para sua graduação
+
 | MS <a name="ms"> |
 | -- |
 | **Noção**
@@ -568,52 +566,52 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Nr.Per.Opção <a name="nrperopcao"> |
 | -- |
 | **Noção**
-| Representa o [semestre](#semestre). de ingresso do [aluno](#aluno) na faculdade.
+| Representa o [semestre](#semestre). de ingresso do [aluno](#aluno) na faculdade
 | **Impacto**
-| Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar.
+| Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar
 
 | Número de Vagas <a name="numerodevagas"> |
 | -- |
 | **Noção**
-| Quantidade de vagas disponíveis em determinada [disciplina](#disciplinaobrigatorias).
+| Quantidade de vagas disponíveis em determinada [disciplina](#disciplinaobrigatorias)
 | **Impacto**
-| Restringe a quantidade de [alunos](#aluno) que podem cursar uma determinada disciplina, não podendo exceder aquele limite.
+| Restringe a quantidade de [alunos](#aluno) que podem cursar uma determinada disciplina, não podendo exceder aquele limite
 
 ### O
 
-| Oferta de disciplina <a name="ofertadedisciplina"></a>|
-| -- |
-| **Noção** |
-|  Mostra qual o professor que irá ministrar a disciplina |
-|  Apresenta o número de vagas ocupadas e disponíveis para uma disciplina
-|  Apresenta os horários que as disciplinas serão ministradas e a sala
-|  Identifica os [alunos](#aluno) que não foram atendidos e exibe a fila com os nomes dos [alunos](#aluno) e suas respectivas posições
-| **Impacto** |
-| Permite que o [aluno](#aluno) tenha uma visão da possibilidade de pegar uma matéria
-| Permite ao [aluno](#aluno) acompanhar o número de vagas que estão sobrando na disciplina
-
 | OBR <a name="obr"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Sigla utiliza para representar a palavra "obrigatoria".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
-| **Impacto** |
+| **Impacto**
 | [Aluno](#aluno) identifica a coluna de créditos cursados por [disciplinas](#disciplina) [obrigatórias](#obrigatorias) vendo a que contém a sigla OBR.
 | [Aluno](#aluno) visualiza as [disciplinas](#disciplina) obrigatórias cursadas e seus respectivos créditos na página de [quadro resumo](#quadroresumo).
 
+| Oferta de disciplina <a name="ofertadedisciplina"></a>|
+| -- |
+| **Noção**
+| Mostra qual o professor que irá ministrar a disciplina |
+| Apresenta o número de vagas ocupadas e disponíveis para uma disciplina
+| Apresenta os horários que as disciplinas serão ministradas e a sala
+| Identifica os [alunos](#aluno) que não foram atendidos e exibe a fila com os nomes dos [alunos](#aluno) e suas respectivas posições
+| **Impacto**
+| Permite que o [aluno](#aluno) tenha uma visão da possibilidade de pegar uma matéria
+| Permite ao [aluno](#aluno) acompanhar o número de vagas que estão sobrando na disciplina
+
 | OPT <a name="opt"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Sigla utiliza para representar a palavra "optativa".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
-| **Impacto** |
+| **Impacto**
 | [Aluno](#aluno) identifica a coluna de créditos cursados por [disciplinas](#disciplina) [optativas](#optativa) vendo a que contém a sigla OPT.
 
 | OPT - Área Concentração <a name="optareaconcentracao"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Informação de [disciplinas](#disciplina) [optativas](#optativa) do [curso](#curso) específico que o [aluno](#aluno) optou.
-| **Impacto** |
+| **Impacto**
 | [Aluno](#aluno) visualiza as informacoes da quantidade de créditos relativos às [disciplinas](#disciplina) [optativas](#optativas) da área de concentração na página de [quadro resumo](#quadroresumo)
 | [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de créditos da categoria OPT - Área Concentração.
 
@@ -629,7 +627,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### P
 
-| **Período** <a name="periodo"></a> |
+| Período <a name="periodo"></a> |
 | -- |
 | **Noção**
 | Quantidade de tempo que compreendem a realização de uma atividade ou [disciplina](#disciplina) na universidade.
@@ -639,7 +637,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se o [aluno](#aluno) reprovar em uma [disciplina](#disciplina) em determinado período, o seu [IRA](#IRA) é reduzido.
 | O final de um período marca o lançamento de [menções](#mencao) por um [professor](#professor).
 
-| **Permanência** <a name="permanencia"></a> |
+| Permanência <a name="permanencia"></a> |
 | -- |
 | **Noção**
 | Quantidade de semestres que o [aluno](#aluno) pode ficar [matriculado](#matricula) em um [curso](#curso).
@@ -648,26 +646,6 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se exceder a [permanência máxima](#permanenciamaxima), o [aluno](#aluno) será desligado.
 | A [permanência máxima](#permanenciamaxima) pode ser prolongada em no caso de uma [aluno](#aluno) precisar de poucos créditos para [obter o diploma](#solicitardiploma), por meio da abertura de um processo junto a [secretaria](#secretaria) ou [coordenador](#coordenador).
 | Em casos excepcionais, os [alunos](#aluno) que possuirem os créditos totais obrigatórios antes da [permanência mínima], conseguem por meio do [coordenador](#coordenador) do [curso](#curso) e/ou processos administrativos [obter o diploma](#solicitardiploma).
-
-| Posição de fluxo <a name="posicaodefluxo"> |
-| -- |
-| **Noção**
-| Lugar em que o[aluno](#aluno) se encontra na ordem cronológica do [curso](#curso).
-| Responsável por controlar o progresso de um [aluno](#aluno) em um [curso](#curso).
-| Define status de um [aluno](#aluno) em um [curso](#curso).
-| **Impacto**
-| Se [aluno](#aluno) ultrapassa limite de permanência em [semestres](#semestre) de um [curso](#curso), é desvinculado da assistência social UnB
-| Se [aluno](#aluno) cursa disciplinas de [semestres](#semestre) a frente, possui posição de fluxo superior ao número de [semestres](#semestre).
-| Se [aluno](#aluno) está no primeiro [semestre](#semestre) do [curso](#curso) não possui direito de escolher as disciplinas cursadas.
-
-| Pós-Graduação <a name="posgraduacao"></a>|
-| -- |
-| **Noção** |
-|  O ensino de pós-graduação é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
-| Nível que vem após a [graduação](#graduação)
-| **Impacto** |
-| Ao escolher a opção pós-graduação o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-graduação
-| Não é possível fazer uma pós-graduação sem antes fazer a [graduação](#graduação)
 
 | Permanência mínima <a name="permanenciaminima"> |
 | -- |
@@ -682,6 +660,17 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Índica o máximo de [semestre](#semestre) que um [aluno](#aluno) pode permanecer em seu [curso](#curso).
 | **Impacto**
 | Caso o [aluno](#aluno) exceda este valor será desligado.
+
+| Posição de fluxo <a name="posicaodefluxo"> |
+| -- |
+| **Noção**
+| Lugar em que o[aluno](#aluno) se encontra na ordem cronológica do [curso](#curso).
+| Responsável por controlar o progresso de um [aluno](#aluno) em um [curso](#curso).
+| Define status de um [aluno](#aluno) em um [curso](#curso).
+| **Impacto**
+| Se [aluno](#aluno) ultrapassa limite de permanência em [semestres](#semestre) de um [curso](#curso), é desvinculado da assistência social UnB
+| Se [aluno](#aluno) cursa disciplinas de [semestres](#semestre) a frente, possui posição de fluxo superior ao número de [semestres](#semestre).
+| Se [aluno](#aluno) está no primeiro [semestre](#semestre) do [curso](#curso) não possui direito de escolher as disciplinas cursadas.
 
 | Prioridade da disciplina <a name="prioridadedadisciplina"> |
 | -- |
@@ -699,9 +688,18 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Aluno](#aluno) busca professor para solucionar dúvidas.
 | MW mostra informação de professor, [turma](#turma) e [sala](#sala) na oferta de [disciplinas](#disciplina).
 
+| Pós-Graduação <a name="posgraduacao"></a>|
+| -- |
+| **Noção**
+| O ensino de pós-graduação é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
+| Nível que vem após a [graduação](#graduação)
+| **Impacto**
+| Ao escolher a opção pós-graduação o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-graduação
+| Não é possível fazer uma pós-graduação sem antes fazer a [graduação](#graduação)
+
 ### Q
 
-| **Quadro de Resumo** <a name="quadroresumo"></a> |
+| Quadro de Resumo <a name="quadroresumo"></a> |
 | -- |
 | **Noção**
 | Conjunto de [matérias cursadas](#curriculo), cursando ou a cursar pelo [aluno](#aluno);
@@ -723,12 +721,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | ReCAPTCHA <a name="recaptcha"></a>|
 | -- |
-| **Noção** |
-|  É composto por uma imagem com um texto e uma caixa de texto para o usuário escrever o que está na imagem |
+| **Noção**
+| É composto por uma imagem com um texto e uma caixa de texto para o usuário escrever o que está na imagem |
 | Aumenta a segurança do sistema
 | Analisar se o reCAPTCHA foi inserido corretamente
 | Responsável por identificar se o usuário que está tentando acessar o sistema é um humano ou um robô
-| **Impacto** |
+| **Impacto**
 | O usuário precisa inserir o texto corretamente no reCAPTCHA para ter acesso a sua conta
 
 | Retirar disciplina <a name="retirardisciplina"> |
@@ -779,18 +777,18 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Semestre <a name="semestre"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Identifica a quantidade de tempo que o [aluno](#aluno) possui dentro da universidade |
 | Cada semestre dura cerca de x meses
-| **Impacto** |
+| **Impacto**
 | Um [aluno](#aluno) pode ficar até 16 semestres na universidade
 
 | Senha <a name="senha"></a>|
 | -- |
-| **Noção** |
+| **Noção**
 | Chave que, juntamente com a [matrícula](#matricula), permite o acesso de um usuário ao sistema |
 | Responsável por garantir segurança ao sistema
-| **Impacto** |
+| **Impacto**
 | Se o usuário esquecer a senha, ele pode solicitar uma nova ao sistema
 | Sem a senha não é possível logar no sistema
 
@@ -837,6 +835,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | É permitido ao [aluno](#aluno) realizar N TJ.
 | Coordenador aprova ou não o pedido de TJ.
 
+| Total de TGJ <a name="totalTGJ"></a>|
+| -- |
+| **Noção**
+| Apresenta a quantidade de vezes que o estudante trancou justificadamente seu [semestre](#semestre).
+| **Impacto**
+| Informar o [aluno](#aluno) a quantidade de Trancamentos gerais justificados.
+
+| Total de TGM <a name="totalTGM"></a>|
+| -- |
+| **Noção**
+| Indica a quantidade de vezes que um [aluno](#aluno) realizou a função de trancamento geral de [matrícula](#matricula).
+| **Impacto**
+| Informar o [aluno](#aluno) a quantidade de Trancamentos gerais de [matrícula](#matricula).
+
 | TR <a name="tr"></a>|
 | -- |
 | **Noção**
@@ -845,6 +857,18 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | [Aluno](#aluno) possui X TR.
 | [Aluno](#aluno) pode realizar até 2 TR gerais durante o período do [curso](#curso).
+
+| Trancamento Geral <a name="trancamentogeral"></a> |
+| -- |
+| **Noção**
+| Ato realizado pelo [aluno](#aluno) para se afastar das atividades da universidade.
+| Solicitação feita pelo [aluno](#aluno) no Matrícula Web para não cursar por um [período](#periodo).
+| **Impacto**
+| O [aluno](#aluno) fica incapaz de realizar as atividades de um [aluno](#aluno) regular por um [período](#periodo).
+| O trancamento geral remove a [matrícula](#matricula) do [aluno](#aluno) nas disciplinas.
+| Provoca a quebra de vínculo do [aluno](#aluno) com a universidade.
+| Influência no calculo do [IRA](#IRA).
+| É contabilizado no [quadro resumo](#quadroresumo).
 
 | Trancar Disciplina <a name="trancardisciplina"></a>|
 | -- |
@@ -861,33 +885,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Reduz o valor do [IRA](#IRA) (Cerca de 0,2 pontos).
 | Produz horário vago na grade horária.
 
-| **Trancamento Geral** <a name="trancamentogeral"></a> |
-| -- |
-| **Noção**
-| Ato realizado pelo [aluno](#aluno) para se afastar das atividades da universidade.
-| Solicitação feita pelo [aluno](#aluno) no Matrícula Web para não cursar por um [período](#periodo).
-| **Impacto**
-| O [aluno](#aluno) fica incapaz de realizar as atividades de um [aluno](#aluno) regular por um [período](#periodo).
-| O trancamento geral remove a [matrícula](#matricula) do [aluno](#aluno) nas disciplinas.
-| Provoca a quebra de vínculo do [aluno](#aluno) com a universidade.
-| Influência no calculo do [IRA](#IRA).
-| É contabilizado no [quadro resumo](#quadroresumo).
-
-| **Total de TGM** <a name="totalTGM"></a>|
-| -- |
-| **Noção** |
-|  Indica a quantidade de vezes que um [aluno](#aluno) realizou a função de trancamento geral de [matrícula](#matricula).
-| **Impacto** |
-|  Informar o [aluno](#aluno) a quantidade de Trancamentos gerais de [matrícula](#matricula).
-
-| **Total de TGJ** <a name="totalTGJ"></a>|
-| -- |
-| **Noção** |
-|  Apresenta a quantidade de vezes que o estudante trancou justificadamente seu [semestre](#semestre).
-| **Impacto** |
-|  Informar o [aluno](#aluno) a quantidade de Trancamentos gerais justificados.
-
-| **Turma** <a name="turma"> |
+| Turma <a name="turma"> |
 | -- |
 | **Noção**
 | Unidade formada pelo grupo de [alunos](#aluno) e professor de uma disciplina
@@ -905,15 +903,15 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ### V
 
-| **Vagas Reservadas** <a name="vagasreservadas"></a> |
+| Vagas Reservadas <a name="vagasreservadas"></a> |
 | -- |
 | **Noção**
 | Vagas em [disciplinas](#disciplinaobrigatorias) reservadas para [alunos](#aluno) de [curso](#curso) específico.
-| **Impacto** |
+| **Impacto**
 | Limita a quantidade de [alunos](#aluno) que poderão cursar determinada disciplina.
 | Impede que [alunos](#aluno) de outros cursos os quais a vaga não é reservada curse a disciplina.
 
-| **Virgência do Currículo** <a name="vigenciadocurriculo"></a> |
+| Vigência do Currículo <a name="vigenciadocurriculo"></a> |
 | -- |
 | **Noção**
 | Período durante o qual as definições do [curso](#curso)curso/[currículo](#curriculo) são aceitas ou utilizadas
@@ -921,7 +919,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Professores e [coordenadores](#coordenador) se unem para elaborar uma nova composição de currículo
 | Conselho de professores definem uma versão estável do currículo de um [curso](#curso)
 | Currículo é aceito e aprovado pelo MEC
-| **Impacto** |
+| **Impacto**
 | Quando o currículo de um [curso](#curso) está vigente uma nova lista de disciplinas obrigatórias e optativas fica disponível
 | O currículo vigente gera uma nova [oferta de disciplinas](#oferta de disciplina) e professores alocados
 
