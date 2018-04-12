@@ -6,18 +6,19 @@ Data | Versão | Descrição | Autor |
 07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
 08/04/2018 | 0.2 | Melhora dos 5 cenários adicionados | Adrianne Alves
 08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
-08/04/2018 | 0.2 | Formatação dos Cenários | Vinícius Cantuária
-08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
-08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
-09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
-09/04/2018 | 0.6 | Formatação dos Cenários | Vinícius Cantuária
-09/04/2018 | 0.7 | Adição de 2 cenários | Victor Leite
-09/04/2018 | 0.8 | Adição de 3 cenários | Pedro Kelvin
-10/04/2018 | 0.9 | Adição de tags em alguns Cenários | Vinícius Cantuária
-10/04/2018 | 0.10 | Adição de tags em alguns Cenários | Mateus de Oliveira
-11/04/2018 | 0.11 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
-11/04/2018 | 0.12 | Adição e correção de tags em alguns Cenários | Vinícius Cantuária
-11/04/2018 | 0.13 | Correção de alguns Cenários | Vinícius Cantuária
+08/04/2018 | 0.4 | Formatação dos Cenários | Vinícius Cantuária
+08/04/2018 | 0.5 | Adição de 5 diferentes Cenários | Matheus Roberto
+08/04/2018 | 0.6 | Adição de 5 diferentes Cenários | Mateus de Oliveira
+09/04/2018 | 0.7 | Adição de 9 diferentes Cenários | Vinícius Cantuária
+09/04/2018 | 0.8 | Formatação dos Cenários | Vinícius Cantuária
+09/04/2018 | 0.9 | Adição de 2 cenários | Victor Leite
+09/04/2018 | 0.10 | Adição de 3 cenários | Pedro Kelvin
+10/04/2018 | 0.11 | Adição de tags em alguns Cenários | Vinícius Cantuária
+10/04/2018 | 0.12 | Adição de tags em alguns Cenários | Mateus de Oliveira
+11/04/2018 | 0.13 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
+11/04/2018 | 0.14 | Adição e correção de tags em alguns Cenários | Vinícius Cantuária
+11/04/2018 | 0.15 | Correção de alguns Cenários | Vinícius Cantuária
+12/04/2018 | 0.16 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
 
 ## Sobre a Estratégia
 
@@ -27,6 +28,7 @@ Faz uso de algumas abstrações específicas. São elas:
 
 * Título
 * Metas/Objetivos
+* Pré-Condição
 * Contexto
 * Ator(es)
 * Recursos
@@ -138,6 +140,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Se [disciplina](#disciplina) desejada se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) SOLICITA MATRÍCULA na [disciplina](#disciplina).
 | | Se [disciplina](#disciplina) não se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) PROCURA POR DISCIPLINA que não esteja entre as listadas
 
+### Cenários produzidos por Matheus Roberto
+
 | | Cenário 006 |
 | -- | -- |
 | **Título** | Fazer logout do sistema
@@ -206,6 +210,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O [aluno](Léxico#aluno) clica em matrícula
 | | O [aluno](Léxico#aluno) clica em resultado
 | | O [aluno](Léxico#aluno) pode visualizar as matérias em que ele foi matriculado ou em que ele não conseguiu se [matrícula](Léxico#matriculanasdisciplinas) ou uma matéria que foi retirada
+
+### Cenários produzidos por Mateus de Oliveira
 
 | | Cenário 011 |
 | -- | -- |
@@ -291,6 +297,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | [Aluno](Léxico#aluno) clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
 
+### Cenários produzidos por Vinícius
+
 | | Cenário 016 |
 | -- | -- |
 | **Título** | Selecionar Nível Superior <a name="selecionarnivelsuperior"></a>
@@ -298,7 +306,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O visitante deseja ver alguma informação específica de um nível superior
 | **Atores** | Visitante e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** |
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante abre o Matrícula Web
 | | Visitante seleciona o nível superior
@@ -311,7 +319,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O visitante deseja ver alguma informação específica de um [curso](Léxico#curso)
 | **Atores** | Visitante e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** |
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | Visitante seleciona o [campus](Léxico#campus) do [curso](Léxico#curso) procurado
@@ -325,7 +333,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** |
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | Visitante seleciona lupa no canto superior direito
@@ -342,7 +350,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** |
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | Visitante aperta em [curso](Léxico#curso) no canto esquerdo
@@ -360,7 +368,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** |
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | Visitante aperta em [curso](Léxico#curso) no canto esquerdo
@@ -378,7 +386,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** |
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | Visitante [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | Visitante aperta em [oferta](Léxico#ofertadedisciplina) no canto esquerdo
@@ -392,10 +400,11 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | -- | -- |
 | **Título** | Realizar Login <a name="realizarlogin"></a>
 | **Objetivo** | Logar no Matrícula Web para acessar alguma área restrita
+| **Pré-Condição** | O [aluno](Léxico#aluno) deve ser cadastrado no sistema
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação restrita a cadastrados
 | **Atores** | [Aluno](Léxico#aluno) e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** | O [aluno](Léxico#aluno) deve ser cadastrado no sistema
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | [Aluno](Léxico#aluno) aperto em "Entrar" no canto superior direito
@@ -407,10 +416,11 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | -- | -- |
 | **Título** | Visualizar Histórico Escolar
 | **Objetivo** | Visualizar informações de seu [histórico escolar](Léxico#historicoescolar)
+| **Pré-Condição** | O [aluno](Léxico#aluno) deve estar logado no sistema
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação em seu [histórico escolar](Léxico#historicoescolar)
 | **Atores** | [Aluno](Léxico#aluno) e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** | O [aluno](Léxico#aluno) deve estar logado no sistema
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
@@ -422,16 +432,19 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | -- | -- |
 | **Título** | Visualizar Quadro Resumo
 | **Objetivo** | Visualizar sua condição na universidade
+| **Pré-Condição** | O [aluno](Léxico#aluno) deve estar logado no sistema
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação em seu [quadro resumo](Léxico#quadroresumo)
 | **Atores** | [Aluno](Léxico#aluno) e sistema
 | **Recursos** | Celular ou computador e acesso a internet
-| **Restrição** | O [aluno](Léxico#aluno) deve estar logado no sistema
+| **Restrição** | Matrícula Web ficar lento
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) [SELECIONA O NÍVEL SUPERIOR](#selecionarnivelsuperior)
 | | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
 | | [Aluno](Léxico#aluno) clica em "Dados", ao lado de seu nome e [matrícula](Léxico#matricula)
 | | [Aluno](Léxico#aluno) seleciona "[Quadro Resumo](Léxico#quadroresumo)"
 | | Uma nova página é carregada com seu [quadro resumo](Léxico#quadroresumo)
+
+### Cenários produzidos por Victor
 
 | | Cenário 025 |
 | -- | -- |
@@ -460,6 +473,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
 | | [Aluno](Léxico#aluno) clica na [disciplina](#disciplina) que de que deseja visualizar informações de oferta.
 | | Um nova página é carregada com informações de oferta da [disciplina](#disciplina), como [turma](Léxico#turma)(s), [professor](Léxico#professor)(es), horários, etc.
+
+### Cenários produzidos por Pedro
 
 | | Cenário 027 |
 | -- | -- |
@@ -501,6 +516,8 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O [aluno](Léxico#aluno) clica em CONFIRMAR LISTA
 | | O [aluno](Léxico#aluno) seleciona a [disciplina](#disciplina)
 | | O [aluno](Léxico#aluno) clica em PERMANECER NA LISTA
+
+### Cenários produzidos por Victor
 
 | | Cenário 030 |
 | -- | -- |
