@@ -7,6 +7,7 @@ Data | Versão | Descrição | Autor
 04/04/2018 | 0.3 | Adição de novos requisitos ao MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
 12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
+12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -20,6 +21,10 @@ Could |  Desejável, mas não são necessários (do ponto de vista estratégico)
 Would | Menos crítico, com menos retorno sobre o investimento ou não adequados para serem realizados.
 
 ## Aplicação da Técnica
+
+##### Comentários
+
+A primeira versão do MoSCoW apresentado pela equipe contou com uma validação posterior por meio de um questionário aplicado nos grupos da UnB, rede social do facebook. Com os resultados apresentados na página de [questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Question%C3%A1rio), atualizou-se o MoSCoW. Uma curiosidade da observação do ponto de vista dos usuários do sistema é que eles consideram que todas as funcionalidades apresentadas são essenciais para a existência e correto funcionamento do sistema.  
 
 Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | --
@@ -42,11 +47,11 @@ Visualizar Saldo do RU |  |  |  | X
 Visualizar histórico escolar |  | X |  |
 Trancar disciplina |  |  | X |
 
-### Comentários
+***
 
-A primeira versão do moscow apresentado pela equipe contou com uma validação posterior por meio de um questionário aplicado nos grupos da UnB, rede social do facebook. Com os resultados apresentados na página de [questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Question%C3%A1rio), atualizou-se o moscow. Uma curiosidade da observação do ponto de vista dos usuários do sistema é que eles consideram que todas as funcionalidades apresentadas são essenciais para a existência e correto funcionamento do sistema.  
+### MoSCoW produzidos por Adrianne
 
-## Versão modular
+#### Versão modular
 
 Produzida pela integrante Adrianne Alves como entrega individual da disciplina. É preciso salientar que a classificação de prioridades foi de julgamento pessoal, mas justificado. Entretanto, não possui validação com usuário como o modelo anterior, para gerar um modelo mais estável será preciso mesclar ambos os modelos, mas validar as prioridades com toda a equipe.
 
@@ -128,9 +133,11 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 49 | Trancar matrícula do semestre | X |  |  |  | Define basicamente a existência do usuário nas demais funcionalidades, é muito importante 			
 50 | Solicitar Diploma |  |  |  | X | A atividade poderia ser realizada direto na secretaria, uma vez que não é recorrente, mas agrega valor ao cliente			
 
+### MoSCoW produzidos por Matheus Roberto
 
-## Versão seguindo as abas do matrícula web
-Produzido pelo integrante Matheus Roberto como entrega individual da disciplina. Se tratando de uma entrega individual, a classificação de prioridades foi de julgamento pessoal. 
+#### Versão seguindo as abas do Matrícula Web
+
+Produzido pelo integrante Matheus Roberto como entrega individual da disciplina. Se tratando de uma entrega individual, a classificação de prioridades foi de julgamento pessoal.
 
 | Prioridade | ID | Descrição | Comentários |
 | -- | -- | -- | -- |
@@ -164,6 +171,53 @@ Uma animação foi produzida com o intuito de facilitar e deixar mais interessan
 
 ![](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
 [Animação](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
+
+### MoSCoW produzidos por Vinícius
+
+O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
+
+A prioridade foi escolhida através da introspecção.
+
+#### Resultado Obtido
+
+ID | Requisito | Must Have | Should Have | Could Have | Would Have |
+-- | -- | -- | -- | -- | --
+1 | O usuário deve ser capaz de escolhe o ensino superior | | | X |
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria | | X | |
+3 | O usuário deve ser capaz de pesquisar matérias dos cursos | | | X |
+4 | O usuário deve ser capaz de visualizar os cursos de um campus específico à qualquer momento | | | X |
+5 | O usuário deve ser capaz de selecionar um curso de um campus específico | | X | |
+6 | O usuário deve ser capaz de visualizar informações básicas do curso selecionado | | X | |
+7 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado | X | | |
+8 | O usuário deve ser capaz de visualizar informações da disciplina selecionada | X | | |
+9 | O usuário deve ser capaz de visualizar as ofertas da disciplina selecionada | X | | |
+10 | O usuário deve ser capaz de visualizar o currículo do curso selecionado | X | | |
+11 | O usuário deve ser capaz de visualizar informações gerais do curso selecionado | | X | |
+12 | O usuário deve ser capaz de visualizar as disciplinas obrigatórias, optativas e enfáticas do curso selecionado | X | | |
+13 | O usuário deve ser capaz de selecionar uma disciplina do curso selecionado | X | | |
+14 | O usuário deve ser capaz de visualizar os departamentos de um campus específico à qualquer momento | | | X |
+15 | O usuário deve ser capaz de selecionar um departamento de um campus específico | | X | |
+16 | O usuário deve ser capaz de visualizar as disciplinas do departamento selecionado | X | | |
+17 | O usuário deve ser capaz de fazer _login_ no sistema | X | | |
+18 | O usuário deve ser capaz de fazer _logout_ no sistema | X | | |
+19 | O usuário deve fazer confirmação de usuário por reCAPTCHA para fazer _login_ | | | X |
+20 | O usuário deve ser capaz de fazer solicitação de nova senha | X | | |
+21 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial | | X | |
+22 | O usuário deve ser capaz de visualizar saldo no RU | | | | X
+23 | O usuário deve ser capaz de visualizar seus dados pessoais | | | | X
+24 | O usuário deve ser capaz de editar seu endereço, telefone e raça/cor | | | | X
+25 | O usuário deve ser capaz de visualizar sua grade horária | | X | |
+26 | O usuário deve ser capaz de imprimir sua grade horária | | | X |
+27 | O usuário deve ser capaz de visualizar seu histórico escolar | | X | |
+28 | O usuário deve ser capaz de imprimir seu histórico escolar | | | X |
+29 | O usuário deve ser capaz de visualizar seu quadro resumo | | X | |
+30 | O usuário deve ser capaz de imprimir seu quadro resumo | | | X |
+31 | O sistema deve ofertar disciplinas ao usuário | | | X |
+32 | O usuário deve ser capaz de se matricular em disciplinas | X | | |
+33 | O usuário deve ser capaz de visualizar o resultado de matrículas nas matérias | X | | |
+34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado | | X | |
+35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado | | X | |
+36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula | | X | |
 
 ***
 
