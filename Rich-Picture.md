@@ -1,14 +1,13 @@
 ## Histórico de Revisões
 
-| Data | Versão | Descrição | Autor |
---------- | ------ | ------- | -------
-14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária |
-15/03/2018 | 0.1 | Criação do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária |
-16/03/2018 | 0.2 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária |
-16/03/2018 | 0.1 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária |
-|18/03/2018| 0.1 | Criação do Rich Picture Coordenador | Adrianne Alves |
-
-# Rich Picture
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+15/03/2018 | 0.1 | Criação do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+16/03/2018 | 0.2 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+16/03/2018 | 0.3 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+18/03/2018| 0.4 | Criação do Rich Picture Coordenador | Adrianne Alves
+12/04/2018 | 0.5 | Adição de tags para os Rich Pictures individuais | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -16,8 +15,19 @@ Na modelagem de um programa existem muitos aspectos envolvidos e, sendo essa ati
 
 É um artefato importante para a compilação de ideias, assim como a observação clara de atividades desempenhadas por papeis bem determinados no ecossistema que abrange o problema estudado. É flexível e permite a participação direta do cliente, o que o deixa mais confortável sobre o resultado do projeto que está em produção. Além disso, é de produção livre, permitindo que possa ser feito à mão livre e em qualquer ambiente que seja conveniente.
 
-
 ## Aplicação da Técnica
+
+#### Aplicações Individuais
+* [Adrianne](#adrianne)
+* Mateus de Oliveira
+<!-- * [Mateus de Oliveira](#mateus) -->
+* Matheus Roberto
+<!-- * [Matheus Roberto](#matheus) -->
+* Pedro
+<!-- * [Pedro](#pedro) -->
+* Victor
+<!-- * [Victor](#victor) -->
+* [Vinícius](#vinicius)
 
 ### Matrícula Web
 
@@ -51,13 +61,15 @@ Os pontos centrais das atividades englobam os departamentos, os cursos, discipli
 
 A graduação, de maneira geral pode visualizar seus dados por meio de relatórios como histórico, grade horária, quadro resumo, dados pessoais ou saldo do R.U, sendo essa última uma funcionalidade não tão antiga. De maneira geral, esse modelo expressa os desejos dos alunos, como preferência por professor, dúvidas sobre final da formação, trancamentos, vagas nas turmas ou matérias conseguidas por meio da realização da matrícula.
 
-#### Matrícula de aluno
+#### Matrícula de Aluno
 
 ![img](https://preview.ibb.co/gDxY9n/richpicture_Aluno_Maos.jpg)
 
 O rich picture destinado a matrícula de aluno consiste em um rich picture que traduz o fluxo de matrícula, assim, como o esperado, no centro encontra-se o ator aluno. Além disso, ele se relaciona diretamente com o coordenador em casos de condição, reintegrados ou PNE e indireta ao necessitar da realização do ajuste de matrícula. Para o coordenador existem as tarefas de matrícula e adição à fila em caso de solicitação de matrícula em disciplinas sem vaga.
 
 O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitação de matrícula, representando como resultado o sucesso na matrícula ou insucesso que encaminha o processo à fila de espera. Além disso, mesmo após a obtenção do resultado é possível retirar ou adicionar disciplinas no ajuste de matrícula. Uma ação imediata disponível após o login é o trancamento geral ou exclusivo de uma disciplina.
+
+## Rich Picture produzido por Adrianne <a name="adrianne"></a>
 
 ### Coordenador
 
@@ -66,3 +78,11 @@ Rich Picture desenvolvido pela aluna Adrianne Alves da Silva a fim de compreende
 ![img](https://preview.ibb.co/dOa0jx/rich_Picture_Coordenador.jpg)
 
 É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.
+
+***
+
+## Rich Picture produzido por Vinícius <a name="vinicius"></a>
+
+### Aluno de Graduação
+
+![](http://i65.tinypic.com/dwazrr.jpg)
