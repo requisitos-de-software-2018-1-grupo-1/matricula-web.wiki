@@ -6,6 +6,7 @@ Data | Versão | Descrição | Autor
 19/03/2018 | 0.2 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 | 25/03/2018 | 0.3 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
 12/04/2018 | 0.4 | Adição de Argumentações individual | Vinícius Cantuária
+12/04/2018 | 0.5 | Adição de tags para as Argumentações individuais | Vinícius Cantuária
 
 ## Framework de Avaliação da Aceitabilidade (ACE)
 
@@ -14,6 +15,18 @@ A argumentação é essencial para a existência da sociedade e isso é facilmen
 Dada a importância da atividade de argumentar, foram criados diversos modelos ao longo do tempo a fim de melhorar esse processo, um exemplo é o IBIS, através da visualização dos argumentos por meio de uma estrutura que permite a tomada de decisões. Outro exemplo, foi o ACE, tratado nesse documento, por meio do qual obtém-se critérios para identificar ou aceitar argumentos. Nesse caso, toda a discussão é representada por um grafo, em que as proposições representam as informações, conflitos e regras de inferência ou preferência.
 
 ## Aplicação da Técnica
+
+#### Aplicações Individuais
+* [Adrianne](#adrianne)
+* Mateus de Oliveira
+<!-- * [Mateus de Oliveira](#mateus) -->
+* Matheus Roberto
+<!-- * [Matheus Roberto](#matheus) -->
+* Pedro
+<!-- * [Pedro](#pedro) -->
+* Victor
+<!-- * [Victor](#victor) -->
+* [Vinícius](#vinicius)
 
 ### Reunião 1 Versão 0.1
 ![img](https://preview.ibb.co/f2cN27/ace1versao1maos_1.jpg)
@@ -38,7 +51,7 @@ A segunda versão representa o esforço do grupo em compreender o modelo, corrig
 
 ***
 
-### ACE produzido por Adrianne
+### ACE produzido por Adrianne <a name="adrianne"></a>
 
 #### Discussão a respeito da implementação da nova funcionalidade Recarga RU
 
@@ -55,7 +68,7 @@ Argumentos:
 * P5 : Entretanto, algumas pessoas ainda possuem receio de realizar transações/compras online (Lebron)
 * P6 : Mas hoje em dia, compra online é comum entre jovens e adolescentes, mas podemos aplicar um questionário para validar essa ideia (Adrianne)
 
-### ACE produzidos por Vinícius
+### ACE produzidos por Vinícius <a name="vinicius"></a>
 
 #### Agendamento da Reunião 1
 
