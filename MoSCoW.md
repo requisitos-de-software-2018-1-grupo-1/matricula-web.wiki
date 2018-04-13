@@ -8,6 +8,7 @@ Data | Versão | Descrição | Autor
 06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
 12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
 12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
+12/04/2018 | 0.7 | Adição de tags para os MoSCoWs individuais | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -22,7 +23,18 @@ Would | Menos crítico, com menos retorno sobre o investimento ou não adequados
 
 ## Aplicação da Técnica
 
-##### Comentários
+#### Aplicações Individuais
+* [Adrianne](#adrianne)
+* Mateus de Oliveira
+<!-- * [Mateus de Oliveira](#mateus) -->
+* [Matheus Roberto](#matheus)
+* Pedro
+<!-- * [Pedro](#pedro) -->
+* Victor
+<!-- * [Victor](#victor) -->
+* [Vinícius](#vinicius)
+
+### Aplicação do Grupo
 
 A primeira versão do MoSCoW apresentado pela equipe contou com uma validação posterior por meio de um questionário aplicado nos grupos da UnB, rede social do facebook. Com os resultados apresentados na página de [questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Question%C3%A1rio), atualizou-se o MoSCoW. Uma curiosidade da observação do ponto de vista dos usuários do sistema é que eles consideram que todas as funcionalidades apresentadas são essenciais para a existência e correto funcionamento do sistema.  
 
@@ -49,7 +61,7 @@ Trancar disciplina |  |  | X |
 
 ***
 
-### MoSCoW produzidos por Adrianne
+### MoSCoW produzido por Adrianne <a name="adrianne"></a>
 
 #### Versão modular
 
@@ -133,7 +145,7 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 49 | Trancar matrícula do semestre | X |  |  |  | Define basicamente a existência do usuário nas demais funcionalidades, é muito importante 			
 50 | Solicitar Diploma |  |  |  | X | A atividade poderia ser realizada direto na secretaria, uma vez que não é recorrente, mas agrega valor ao cliente			
 
-### MoSCoW produzidos por Matheus Roberto
+### MoSCoW produzido por Matheus Roberto <a name="matheus"></a>
 
 #### Versão seguindo as abas do Matrícula Web
 
@@ -172,7 +184,7 @@ Uma animação foi produzida com o intuito de facilitar e deixar mais interessan
 ![](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
 [Animação](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
 
-### MoSCoW produzidos por Vinícius
+### MoSCoW produzido por Vinícius <a name="vinicius"></a>
 
 O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
 
