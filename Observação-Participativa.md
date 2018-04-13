@@ -4,7 +4,8 @@ Data | Versão | Descrição | Autor
 -- | -- | -- | --
 04/04/2018 | 0.1 | Criação de Observação Participativa do Matrícula Web | Vinícius Cantuária
 05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
-05/04/2018 | 0.1 | Observação participativa comentada | Adrianne Alves da Silva
+05/04/2018 | 0.3 | Observação participativa comentada | Adrianne Alves da Silva
+12/04/2018 | 0.4 | Adição de tags para as Observações Participativas individuais | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -14,9 +15,27 @@ Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferên
 
 ## Aplicação da Técnica
 
-O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
+#### Aplicações Individuais
+* [Adrianne](#adrianne)
+* Mateus de Oliveira
+<!-- * [Mateus de Oliveira](#mateus) -->
+* Matheus Roberto
+<!-- * [Matheus Roberto](#matheus) -->
+* Pedro
+<!-- * [Pedro](#pedro) -->
+* Victor
+<!-- * [Victor](#victor) -->
+* [Vinícius](#vinicius)
 
-## Observação participativa por Vinícius Cantuária
+### Aplicação do Grupo
+
+###### Em Breve.
+
+***
+
+## Observação Participativa produzida por Vinícius <a name="vinicius"></a>
+
+O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
 
 Número | Requisito
 -- | --
@@ -57,7 +76,7 @@ Número | Requisito
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula
 
-## Observação participativa por Adrianne Alves
+## Observação Participativa produzida por Adrianne <a name="adrianne"></a>
 
 Esta observação foi realizada utilizando-se engenharia reversa e possui comentários a cerca das funcionalidades levantadas. Decidiu-se por uma divisão em módulos e subdivisão subsequente, de modo que só não foi possível introduzir a visão e uso do coordenador sobre a ferramenta. É preciso salientar que esta é uma listagem de requisitos por módulo, por esse motivo contempla funcionalidades identicas, essas marcadas com o asterisco (*).
 
