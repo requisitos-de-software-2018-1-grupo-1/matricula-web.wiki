@@ -1,11 +1,11 @@
 ## Histórico de Revisões
 
-| Data | Versão | Descrição | Autor |
---------- | ------ | ------- | -------
-14/03/2018 | 0.1 | Criação do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
-19/03/2018 | 0.2 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária |
-| 25/03/2018 | 0.1 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva |
-
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+14/03/2018 | 0.1 | Criação do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+19/03/2018 | 0.2 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+| 25/03/2018 | 0.3 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
+12/04/2018 | 0.4 | Adição de Argumentações individual | Vinícius Cantuária
 
 ## Framework de Avaliação da Aceitabilidade (ACE)
 
@@ -13,11 +13,9 @@ A argumentação é essencial para a existência da sociedade e isso é facilmen
 
 Dada a importância da atividade de argumentar, foram criados diversos modelos ao longo do tempo a fim de melhorar esse processo, um exemplo é o IBIS, através da visualização dos argumentos por meio de uma estrutura que permite a tomada de decisões. Outro exemplo, foi o ACE, tratado nesse documento, por meio do qual obtém-se critérios para identificar ou aceitar argumentos. Nesse caso, toda a discussão é representada por um grafo, em que as proposições representam as informações, conflitos e regras de inferência ou preferência.
 
-Os artefatos ACE gerados por esse projeto estão apresentados a seguir :
+## Aplicação da Técnica
 
-***
-
-## Reunião 1 Versão 0.1
+### Reunião 1 Versão 0.1
 ![img](https://preview.ibb.co/f2cN27/ace1versao1maos_1.jpg)
 
 Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
@@ -31,14 +29,18 @@ Argumentos:
 * P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
 * P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
-## Reunião 1 Versão 0.2
+### Reunião 1 Versão 0.2
 ![img](https://preview.ibb.co/kqAOaS/ace1versao2maos.jpg)
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
 ![img](https://preview.ibb.co/bxvOaS/ace1versao2.png)
 
-## Discussão a respeito da implementação da nova funcionalidade Recarga RU
+***
+
+### ACE produzido por Adrianne
+
+#### Discussão a respeito da implementação da nova funcionalidade Recarga RU
 
 O ACE apresentado foi produzido por Adrianne Alves da Silva e diz respeito à discussão utilizada para gerar documento de entrega individual da integrante, diz respeito à discussão com o membro Lebron a cerca da implementação da nova funcionalidade Recarregar RU através do matrícula Web.
 
@@ -52,3 +54,13 @@ Argumentos:
 * P4 : Podemos utilizar o paypal que também possibilita colocar o saldo por meio do boleto bancário. (Adrianne)
 * P5 : Entretanto, algumas pessoas ainda possuem receio de realizar transações/compras online (Lebron)
 * P6 : Mas hoje em dia, compra online é comum entre jovens e adolescentes, mas podemos aplicar um questionário para validar essa ideia (Adrianne)
+
+### ACE produzidos por Vinícius
+
+#### Agendamento da Reunião 1
+
+![](http://i68.tinypic.com/292wkqq.png)
+
+#### Agendamento da Reunião 3
+
+![](http://i65.tinypic.com/xp788w.png)
