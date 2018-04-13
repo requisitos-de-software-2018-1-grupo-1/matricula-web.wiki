@@ -19,6 +19,7 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.14 | Adição e correção de tags em alguns Cenários | Vinícius Cantuária
 11/04/2018 | 0.15 | Correção de alguns Cenários | Vinícius Cantuária
 12/04/2018 | 0.16 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
+12/04/2018 | 0.17 | Adição de tags para os Cenários individuais | Vinícius Cantuária
 
 ## Sobre a Estratégia
 
@@ -38,9 +39,17 @@ Faz uso de algumas abstrações específicas. São elas:
 
 ## Aplicação da Estratégia
 
+#### Aplicações Individuais
+ * [Adrianne](#adrianne)
+ * [Mateus de Oliveira](#mateus)
+ * [Matheus Roberto](#matheus)
+ * [Pedro](#pedro)
+ * [Victor](#victor)
+ * [Vinícius](#vinicius)
+
 A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pessoa, assim, segue abaixo os cenários e seus devidos produtores.
 
-### Cenários produzidos por Adrianne
+### Cenários produzidos por Adrianne <a name="adrianne"></a>
 
 | | Cenário 001 |
 | -- | -- |
@@ -140,7 +149,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Se [disciplina](#disciplina) desejada se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) SOLICITA MATRÍCULA na [disciplina](#disciplina).
 | | Se [disciplina](#disciplina) não se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) PROCURA POR DISCIPLINA que não esteja entre as listadas
 
-### Cenários produzidos por Matheus Roberto
+### Cenários produzidos por Matheus Roberto <a name="matheus"></a>
 
 | | Cenário 006 |
 | -- | -- |
@@ -211,7 +220,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O [aluno](Léxico#aluno) clica em resultado
 | | O [aluno](Léxico#aluno) pode visualizar as matérias em que ele foi matriculado ou em que ele não conseguiu se [matrícula](Léxico#matriculanasdisciplinas) ou uma matéria que foi retirada
 
-### Cenários produzidos por Mateus de Oliveira
+### Cenários produzidos por Mateus de Oliveira <a name="mateus"></a>
 
 | | Cenário 011 |
 | -- | -- |
@@ -297,7 +306,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | [Aluno](Léxico#aluno) clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
 
-### Cenários produzidos por Vinícius
+### Cenários produzidos por Vinícius <a name="vinicius"></a>
 
 | | Cenário 016 |
 | -- | -- |
@@ -444,7 +453,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | [Aluno](Léxico#aluno) seleciona "[Quadro Resumo](Léxico#quadroresumo)"
 | | Uma nova página é carregada com seu [quadro resumo](Léxico#quadroresumo)
 
-### Cenários produzidos por Victor
+### Cenários produzidos por Victor <a name="victor"></a>
 
 | | Cenário 025 |
 | -- | -- |
@@ -474,7 +483,26 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | [Aluno](Léxico#aluno) clica na [disciplina](#disciplina) que de que deseja visualizar informações de oferta.
 | | Um nova página é carregada com informações de oferta da [disciplina](#disciplina), como [turma](Léxico#turma)(s), [professor](Léxico#professor)(es), horários, etc.
 
-### Cenários produzidos por Pedro
+| | Cenário 030 |
+| -- | -- |
+| **Título** | Solicitar revisão de [menção](#mencao)
+| **Objetivo** | Solicitar que o colegiado revise a [menção](#mencao) que foi atribuída pelo [professor](#professor) ao [aluno](#aluno) em uma determinada [disciplina](#disciplina)
+| **Contexto** | [Aluno](#aluno) recebeu uma menção que a seu ver não foi correta ou justa e deseja que sua menção seja revisada por um outro grupo de [professor](#professor)
+| **Atores** | MW, [Aluno](#aluno), [Professor](#professor), Colegiado
+| **Recursos** | Computador, internet, acesso ao sistema do matrícula web, registros de notas e avaliações
+| **Restrição** | O [aluno](#aluno) precisa ter cursado a [disciplina](#disciplina) e ter tal registro no matrícula web, bem como sua menção final
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Pré-condição** | Estar logado no sistema
+| **Episódios** | O aluno clica no menu 'DADOS'
+| | O [aluno](#aluno) clica na opção 'Histórico Escolar' para VISUALIZAR SEU HISTÓRICO
+| | O [aluno](#aluno) visualiza a menção recebida na [disciplina](#disciplina) X
+| | O [aluno](#aluno) clica no botão 'Solicitar Revisão de [Menção](#mencao)'
+| | [Aluno](#aluno) preenche os devidos formulários e anexa os devidos documentos/evidências
+| | [Aluno](#aluno) clica no botão 'Enviar'
+| | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
+| | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao coordenador e aos membros do colegiado
+
+### Cenários produzidos por Pedro <a name="pedro"></a>
 
 | | Cenário 027 |
 | -- | -- |
@@ -516,27 +544,6 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O [aluno](Léxico#aluno) clica em CONFIRMAR LISTA
 | | O [aluno](Léxico#aluno) seleciona a [disciplina](#disciplina)
 | | O [aluno](Léxico#aluno) clica em PERMANECER NA LISTA
-
-### Cenários produzidos por Victor
-
-| | Cenário 030 |
-| -- | -- |
-| **Título** | Solicitar revisão de [menção](#mencao)
-| **Objetivo** | Solicitar que o colegiado revise a [menção](#mencao) que foi atribuída pelo [professor](#professor) ao [aluno](#aluno) em uma determinada [disciplina](#disciplina)
-| **Contexto** | [Aluno](#aluno) recebeu uma menção que a seu ver não foi correta ou justa e deseja que sua menção seja revisada por um outro grupo de [professor](#professor)
-| **Atores** | MW, [Aluno](#aluno), [Professor](#professor), Colegiado
-| **Recursos** | Computador, internet, acesso ao sistema do matrícula web, registros de notas e avaliações
-| **Restrição** | O [aluno](#aluno) precisa ter cursado a [disciplina](#disciplina) e ter tal registro no matrícula web, bem como sua menção final
-| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Pré-condição** | Estar logado no sistema
-| **Episódios** | O aluno clica no menu 'DADOS'
-| | O [aluno](#aluno) clica na opção 'Histórico Escolar' para VISUALIZAR SEU HISTÓRICO
-| | O [aluno](#aluno) visualiza a menção recebida na [disciplina](#disciplina) X
-| | O [aluno](#aluno) clica no botão 'Solicitar Revisão de [Menção](#mencao)'
-| | [Aluno](#aluno) preenche os devidos formulários e anexa os devidos documentos/evidências
-| | [Aluno](#aluno) clica no botão 'Enviar'
-| | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
-| | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao coordenador e aos membros do colegiado
 
 ***
 
