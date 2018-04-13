@@ -5,10 +5,9 @@ Data | Versão | Descrição | Autor
 28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
 02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
 04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
-06/04/2018 | 0.1 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
-06/04/2018 | 0.1 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
-
-# Storytelling
+06/04/2018 | 0.4 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
+06/04/2018 | 0.5 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+12/04/2018 | 0.6 | Adição de tags para os Storytellings individuais | Vinícius Cantuária
 
 ## Sobre a Técnica
 
@@ -22,8 +21,26 @@ Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramen
 
 A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista.
 
-
 ## Aplicação da Técnica
+
+#### Aplicações Individuais
+* [Adrianne](#adrianne)
+* Mateus de Oliveira
+<!-- * [Mateus de Oliveira](#mateus) -->
+* Matheus Roberto
+<!-- * [Matheus Roberto](#matheus) -->
+* Pedro
+<!-- * [Pedro](#pedro) -->
+* [Victor](#victorevinicius)
+* [Vinícius](#victorevinicius)
+
+### Aplicação do Grupo
+
+###### Em Breve.
+
+***
+
+### Storytelling produzidos por Victor e Vinícius <a name="victorevinicius"></a>
 
 ### Pesquisar Informações do Curso
 
@@ -51,9 +68,11 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 
-### Ver cursos de graduação de um campus
+### Storytelling produzidos por Adrianne <a name="adrianne"></a>
 
-##### Essa técnica foi aplicada por Adrianne Alves como entrega individual da disciplina.A persona da história é a Marina.
+##### Essas técnicas foram aplicadas por Adrianne Alves como entregas individuais da disciplina. As personas das histórias são a Marina.
+
+#### Ver cursos de graduação de um campus
 
 Marina é uma moça que está no segundo ano do ensino médio numa escola pública do
 Distrito Federal e ainda não sabe para qual o curso deseja utilizar a sua nota do enem no
@@ -78,8 +97,6 @@ sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos aba
 informações sobre a ‘modalidade’ e o ‘turno’.
 
 ### Ver limite de permanência de um curso
-
-##### Essa técnica foi aplicada por Adrianne Alves como entrega individual da disciplina.A persona da história é a Marina.
 
 Marina conseguiu visualizar os cursos de graduação do campus do Gama, mas saiu da
 plataforma sem saber qual o tempo de duração de nenhum deles. Ela tinha ouvido dizer
