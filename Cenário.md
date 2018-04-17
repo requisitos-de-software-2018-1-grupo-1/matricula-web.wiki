@@ -20,6 +20,7 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.15 | Correção de alguns Cenários | Vinícius Cantuária
 12/04/2018 | 0.16 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
 12/04/2018 | 0.17 | Adição de tags para os Cenários individuais | Vinícius Cantuária
+17/04/2018 | 0.2 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
 
 ## Sobre a Estratégia
 
@@ -39,7 +40,10 @@ Faz uso de algumas abstrações específicas. São elas:
 
 ## Aplicação da Estratégia
 
-#### Aplicações Individuais
+A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pessoa, assim, a fim de cobrir uma boa quantidade de características do sistema Matrícula Web segue abaixo os cenários e seus devidos produtores.
+
+Para maior organização e acesso, segue abaixo uma listagem dos produtores e devidos cenários:
+
  * [Adrianne](#adrianne)
  * [Mateus de Oliveira](#mateus)
  * [Matheus Roberto](#matheus)
@@ -47,9 +51,7 @@ Faz uso de algumas abstrações específicas. São elas:
  * [Victor](#victor)
  * [Vinícius](#vinicius)
 
-A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pessoa, assim, segue abaixo os cenários e seus devidos produtores.
-
-### Cenários produzidos por Adrianne <a name="adrianne"></a>
+### === <a name="adrianne"></a>
 
 | | Cenário 001 |
 | -- | -- |
@@ -149,7 +151,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Se [disciplina](#disciplina) desejada se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) SOLICITA MATRÍCULA na [disciplina](#disciplina).
 | | Se [disciplina](#disciplina) não se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) PROCURA POR DISCIPLINA que não esteja entre as listadas
 
-### Cenários produzidos por Matheus Roberto <a name="matheus"></a>
+### === <a name="matheus"></a>
 
 | | Cenário 006 |
 | -- | -- |
@@ -220,7 +222,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | O [aluno](Léxico#aluno) clica em resultado
 | | O [aluno](Léxico#aluno) pode visualizar as matérias em que ele foi matriculado ou em que ele não conseguiu se [matrícula](Léxico#matriculanasdisciplinas) ou uma matéria que foi retirada
 
-### Cenários produzidos por Mateus de Oliveira <a name="mateus"></a>
+### === <a name="mateus"></a>
 
 | | Cenário 011 |
 | -- | -- |
@@ -306,7 +308,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | [Aluno](Léxico#aluno) clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
 
-### Cenários produzidos por Vinícius <a name="vinicius"></a>
+### === <a name="vinicius"></a>
 
 | | Cenário 016 |
 | -- | -- |
@@ -453,7 +455,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | [Aluno](Léxico#aluno) seleciona "[Quadro Resumo](Léxico#quadroresumo)"
 | | Uma nova página é carregada com seu [quadro resumo](Léxico#quadroresumo)
 
-### Cenários produzidos por Victor <a name="victor"></a>
+### === <a name="victor"></a>
 
 | | Cenário 025 |
 | -- | -- |
@@ -502,7 +504,7 @@ A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pe
 | | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
 | | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao coordenador e aos membros do colegiado
 
-### Cenários produzidos por Pedro <a name="pedro"></a>
+### === <a name="pedro"></a>
 
 | | Cenário 027 |
 | -- | -- |
