@@ -132,7 +132,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
         1. Aluno acessa o menu Serviços;
         2. Aluno seleciona a opção solicitar diploma;
         3. Sistema retorna mensagem de erro, pois aluno não é provável formando.
-        5. Caso de Uso se Encerra.
+        4. Caso de Uso se Encerra.
 
 7.0 Pós Condições
 
@@ -201,7 +201,7 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
       1. Aluno loga no sistema;
       2. Aluno vê o saldo no campo superior esquerdo, ao lado da foto;
-      5. Caso de Uso se encerra.
+      3. Caso de Uso se encerra.
 
 5.0 Fluxos Alternativos
 
@@ -214,8 +214,68 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
       1. Aluno loga no sistema;
       2. Aluno não vê o saldo no campo superior esquerdo, ao lado da foto;
       2. Sistema substitui por mensagem "Visualizar Saldo"
-      5. Caso de Uso se Encerra.
+      3. Caso de Uso se Encerra.
 
 7.0 Pós Condições
 
     7.1 O sistema apresentar o saldo disponível.
+
+## Caso de Uso : UC05 -  Visualizar Oferta de Disciplinas
+
+FP05 - Visualizar Oferta de Disciplinas
+
+1.0 Breve Descrição
+
+Fornece a informações sobre as disciplinas que estão sendo ofertadas pela universidade.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+      Aluno deve estar logado;
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
+
+      1. Aluno vai até a aba oferta
+      2. Aluno seleciona um campus
+      3. Aluno seleciona departamento
+      4. Aluno visualiza disciplinas ofertadas.      
+      5. Caso de Uso se encerra.
+
+5.0 Fluxos Alternativos
+
+    5.1 FA06 - Pesquisar campus
+
+    Se no passo 2 do Fluxo básico o aluno observa que há um grande número de campus, então
+
+      1. Aluno vai até a aba oferta
+      2. Aluno pesquisa por um campus
+      3. Aluno seleciona um campus
+      4. Aluno seleciona departamento
+      5. Aluno visualiza disciplinas ofertadas.      
+      5. Caso de Uso se encerra.
+
+    5.2 FA07 - Pesquisar departamento
+
+    Se no passo 3 do Fluxo básico ou 4 fluxo alternativo FA06 o aluno observa que há um grande número de departamentos, então
+
+      1. Aluno vai até a aba oferta
+      2. Aluno seleciona um campus
+      3. Aluno pesquisa por um departamento
+      4. Aluno seleciona departamento
+      5. Aluno visualiza disciplinas ofertadas.      
+      5. Caso de Uso se encerra.
+
+6.0 Fluxo de Excessão
+
+  Não se aplica.
+
+7.0 Pós Condições
+
+    7.1 O sistema apresentar a listagem das disciplinas ofertadas.
