@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor |
 
 # Matrícula Web
 
-## Caso de Uso : UC01 - Matricular em Disciplina
+## Caso de Uso : UC02 - Solicitar Diploma
 
 FP01 - Matricular em Disciplina
 
@@ -89,3 +89,49 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 8.0 Pós Condições
 
       8.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
+
+## Caso de Uso : UC02 - Solicitar Diploma
+
+FP01 - Solicitar Diploma
+
+1.0 Breve Descrição
+
+Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por meio do sistema web.
+
+2.0 Breve descrição dos atores
+
+      2.1 Aluno
+      2.2 Secretaria
+
+3.0 Pré Condições
+
+    Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;    
+
+    Aluno deve ser provável formando        
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno está em situação de possível formando e decide solicitar o seu diploma.
+
+      1. Aluno acessa o menu Serviços;
+      2. Aluno seleciona a opção solicitar diploma;
+      3. Aluno envia solicitação;
+      4. Sistema apresenta mensagem de solicitação realizada com sucesso.
+      5. O caso de uso se encerra.
+
+5.0 Fluxos Alternativos
+
+      Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      6.1 FE01 - Erro ao solicitar Diploma
+
+        1. Aluno acessa o menu Serviços;
+        2. Aluno seleciona a opção solicitar diploma;
+        3. Sistema retorna mensagem de erro, pois aluno não é provável formando.
+        5. Caso de Uso se Encerra.
+
+8.0 Pós Condições
+
+      8.1 O sistema apresentar mensagem informando sucesso na solicitação de diploma.
