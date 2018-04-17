@@ -536,7 +536,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Noção**
 | Nota média(5,0 a 6,9) em determinada [disciplina](#disciplinaobrigatorias).
 | **Impacto**
-| Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
+| Essa menção informa ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
 | Modulo Livre <a name="modulolivre"></a>|
@@ -813,10 +813,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Sem rendimento (nota 0,0) em determinada [disciplina](#disciplinaobrigatorias).
 | Excedido o limite de faltas em determinada disciplina.
 | **Impacto**
-| Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
-|[Aluno](#aluno) que recebe esta nota não está aprovado na disciplina em questão.
-| Impossibilita cursar disciplinas que têm como pré-requisito a que recebe esta [menção](#mencao).
-| Diminui o [IRA](#IRA) do aluno.
+| Essa menção informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
+| [Aluno](#aluno) que recebe esta menção não está aprovado na disciplina em questão.
+| Esta [menção](#mencao) impossibilita o aluno cursar disciplinas que têm como pré-requisito a que ele recebe esta menção.
+| Receber esta menção diminui o [IRA](#IRA) do aluno.
 
 | SS <a name="ss"></a>|
 | -- |
