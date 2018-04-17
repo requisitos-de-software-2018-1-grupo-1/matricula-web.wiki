@@ -11,57 +11,86 @@ Especificação do caso de uso : <nome-caso-de-uso> | Data:
 
 
 
-## Caso de Uso : <use-case name>
+## Caso de Uso : UC01 - Matricular em Disciplina
 
-1 Breve Descrição
+FP01 - Matricular em Disciplina
 
-<brief description of use-case>
+1.0 Breve Descrição
 
-2.  Breve descrição dos atores
+Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este consiga cursá-la durante o semestre corrente.
 
-  2.1 <Nome do Ator>
+2.0   Breve descrição dos atores
 
-3. Pré Condições
+      2.1 Aluno
+      2.2 Coordenador  
 
-<pre-condition 1>
+3.0 Pré Condições
 
-4  Fluxo Básico de Eventos
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
 
- 1. O caso de Uso começa quando o <nome ator>, <does something>…
- 2. <basic flow step 1>
- 3. …
- 4. <basic flow step n>
- 5. The use case ends.
+      Deve haver vaga nas turmas da disciplina de interesse;
 
+      Aluno deve estar logado no sistema.
 
-5 Fluxos Alternativos
+4.0  Fluxo Básico de Eventos
 
-  5. <alternate flow 1>  
+      O caso de Uso começa quando o aluno decide se matricular em uma disciplina e realiza login na plataforma.
 
-      Se no passo <x> do fluxo básico o <actor or system does something>, then
+      1. Aluno acessa a opção matrícula vínculada.
+      2. Aluno aperta em confirmar matrícula na matéria desejada.
+      3. Aluno clica em enviar solicitação.
+      4. Sistema apresenta mensagem de solicitação realizada com sucesso.
+      5. O caso de uso se encerra.
 
-      1. <describe flow>  
-      2. The use case resumes at step <y>
+5.0 Fluxos Alternativos
 
+      5.1 FA02 - Recusar disciplina
 
-6 Fluxo de Excessão
+      Se no passo 2 do fluxo básico o aluno percebe que a disciplina desejada foi ofertada, mas não na turma que ele quer, então
 
-  6. subflow 1
+        1. Aluno aperta em recusar matrícula na turma indesejada
+        2. Aluno clica em enviar solicitação.
+        3. Sistema apresenta mensagem de solicitação realizada com sucesso.
+        4. O caso de uso se encerra.
 
-    1. <subflow 1, step 1>
-    2. …
-    3. <subflow 1, step n>
+      5.2 FA03 - Adicionar Disciplina
 
-7 cenários Chave
+      Se no passo 1 do fluxo básico o aluno percebe que a disciplina desejada não foi ofertada, então
 
-  7. scenario 1
+        1. Aluno acessa a área Adicionar Disciplina
+        2. Aluno Preenche os campos turma, código da disciplina e prioridade
+        3. Aluno aperta em Adicionar Disciplina.
+        4. Aluno aperta em Enviar Solicitação.
+        5. Sistema apresenta mensagem de solicitação realizada com sucesso.
+        6. Aluno acessa a opção Resultado e observa a matrícula na disciplina.
 
-    1. <scenario 1, step 1>
-    2. …
-    3. <scenario 1, step n>
+      5.3 FA04 - Entrar na lista de espera
 
-8 Pós Condições
-  8. <post-condition 1>
+      Se no passo 6 o aluno observa que a matrícula não pôde ser concluída, então
 
-9 Requisitos Especiais
-  <special requirement 1>
+        1. Aluno seleciona a opção confirmar lista de espera.
+        2. Aluno consulta opção Resultado e observa que foi matriculado.
+
+      5.4 FA05 - Matricular com o coordenador
+
+      Se no passo 2 aluno observa que não foi matriculado na disciplina que deseja, então
+
+        1. Aluno visita a coordenação
+        2. Coordenador vai em pesquisar
+        3. Coordenador pesquisa por disciplinas
+        4. Coordenador matricula o aluno através do SIGRA
+        5. Aluno consulta Resultado e observa que foi matriculado.
+
+6.0 Fluxo de Excessão
+
+      6.1 FE01 - Erro ao solicitar Disciplina
+
+        1. Aluno acessa a opção matrícula vínculada.
+        2. Aluno aperta em confirmar matrícula na matéria desejada.
+        3. Aluno clica em enviar solicitação.
+        4. Sistema apresenta erro avisando que disciplina possui pré requisito não cumprido pelo aluno.
+        5. Caso de Uso se Encerra.
+
+8.0 Pós Condições
+
+      8.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
