@@ -88,7 +88,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
         4. Sistema apresenta erro avisando que disciplina possui pré requisito não cumprido pelo aluno.
         5. Caso de Uso se Encerra.
 
-8.0 Pós Condições
+7.0 Pós Condições
 
       8.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
 
@@ -134,9 +134,9 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
         3. Sistema retorna mensagem de erro, pois aluno não é provável formando.
         5. Caso de Uso se Encerra.
 
-8.0 Pós Condições
+7.0 Pós Condições
 
-      8.1 O sistema apresentar mensagem informando sucesso na solicitação de diploma.
+      7.1 O sistema apresentar mensagem informando sucesso na solicitação de diploma.
 
 ## Caso de Uso : UC03 -  Trancar Matrícula Geral
 
@@ -177,3 +177,45 @@ Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo
 8.0 Pós Condições
 
       8.1 O sistema apresentar mensagem informando sucesso no trancamento geral.
+
+
+## Caso de Uso : UC04 -  Visualizar Saldo do Restaurante Universitário
+
+FP04 - Visualizar Saldo do Restaurante Universitário
+
+1.0 Breve Descrição
+
+Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno decide visualizar o seu saldo do R.U e realiza login na plataforma.
+
+      1. Aluno loga no sistema;
+      2. Aluno vê o saldo no campo superior esquerdo, ao lado da foto;
+      5. Caso de Uso se encerra.
+
+5.0 Fluxos Alternativos
+
+  Não se aplica.
+
+6.0 Fluxo de Excessão
+
+    6.1 FE07 - Erro ao tentar visualizar o saldo
+
+      1. Aluno loga no sistema;
+      2. Aluno não vê o saldo no campo superior esquerdo, ao lado da foto;
+      2. Sistema substitui por mensagem "Visualizar Saldo"
+      5. Caso de Uso se Encerra.
+
+7.0 Pós Condições
+
+    7.1 O sistema apresentar o saldo disponível.
