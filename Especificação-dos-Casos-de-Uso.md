@@ -79,7 +79,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
 6.0 Fluxo de Excessão
 
-      6.1 FE01 - Erro ao solicitar Disciplina
+      6.1 FE06 - Erro ao solicitar Disciplina
 
         1. Aluno acessa a opção matrícula vínculada.
         2. Aluno aperta em confirmar matrícula na matéria desejada.
@@ -93,7 +93,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
 ## Caso de Uso : UC02 - Solicitar Diploma
 
-FP01 - Solicitar Diploma
+FP02 - Solicitar Diploma
 
 1.0 Breve Descrição
 
@@ -126,7 +126,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 
 6.0 Fluxo de Excessão
 
-      6.1 FE01 - Erro ao solicitar Diploma
+      6.1 FE07 - Erro ao solicitar Diploma
 
         1. Aluno acessa o menu Serviços;
         2. Aluno seleciona a opção solicitar diploma;
@@ -136,3 +136,43 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 8.0 Pós Condições
 
       8.1 O sistema apresentar mensagem informando sucesso na solicitação de diploma.
+
+## Caso de Uso : UC03 -  Trancar Matrícula Geral
+
+FP03 - Trancar Matrícula Geral
+
+1.0 Breve Descrição
+
+Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+      Aluno deve estar logado no sistema.
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno decide se desvincular da universidade e realiza login na plataforma.
+
+      1. Aluno acessa a opção matrícula;
+      2. Aluno aperta em Trancamento Geral, aparecerá um botão com o mesmo nome;
+      3. Aluno clica em Tracamento Geral;
+      4. Sistema apresenta mensagem de Trancamento Realizado com sucesso.
+      5. Caso de Uso se encerra.
+
+5.0 Fluxos Alternativos
+
+  Não se aplica.
+
+6.0 Fluxo de Excessão
+
+  Não se aplica
+
+8.0 Pós Condições
+
+      8.1 O sistema apresentar mensagem informando sucesso no trancamento geral.
