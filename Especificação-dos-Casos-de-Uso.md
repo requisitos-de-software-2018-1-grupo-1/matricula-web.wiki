@@ -16,7 +16,7 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.13 | Adição do UC11 - Visualizar IRA | Matheus Roberto
 17/04/2018 | 0.14 | Adição do UC12 - Retirar Disciplina | Matheus Roberto
 17/04/2018 | 0.15 | Adição do UC13 - Visualizar resultado da matrícula | Matheus Roberto
-
+18/04/2018 | 0.16 | Adição do UC17 - Visualizar Curso | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -294,46 +294,6 @@ Ação para permanecer na lista de alunos que concorrem por uma vaga em determin
 7.0 Pós Condições
 
     7.1 O sistema apresentar a listagem das disciplinas ofertadas.
-
-## UC16 - Selecionar Nível Superior
-
-FP01 - Selecionar Nível Superior
-
-1.0 Breve Descrição
-
-      Fornecer ao visitante os cursos e disciplinas do nível superior desejado.
-
-2.0 Breve descrição dos atores
-
-      Visitante
-
-3.0 Pré-Condições
-
-      Não se aplica.
-
-4.0  Fluxo Principal de Eventos
-
-      1. O caso de uso começa quando o Matrícula Web é acessado.
-      2. Visitante seleciona o nível superior desejado.
-      3. O nível superior selecionado foi graduação.
-      4. Página recarregada com os cursos e as matérias do nível selecionado.
-      5. Fim do caso de uso.
-
-5.0 Fluxos Alternativos
-
-      5.1. FA02 - Selecionar Pós-Graduação.
-            Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
-
-                1. O nível superior selecionado foi pós-graduação.
-                2. O caso de uso retorna para o passo 4.
-
-6.0 Fluxo de Excessão
-
-      Não se aplica.
-
-7.0 Pós-Condições
-
-      Não se aplica.
 
 ## Caso de Uso : UC06 -  Confirmar Lista de Espera
 
@@ -682,3 +642,78 @@ O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
 8.1 O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
 
+## UC16 - Selecionar Nível Superior
+
+FP01 - Selecionar Nível Superior
+
+1.0 Breve Descrição
+
+      Fornecer ao visitante os cursos e disciplinas do nível superior desejado.
+
+2.0 Breve descrição dos atores
+
+      Visitante
+
+3.0 Pré-Condições
+
+      Não se aplica.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando o Matrícula Web é acessado.
+      2. Visitante seleciona o nível superior desejado.
+      3. O nível superior selecionado foi graduação.
+      4. Página recarregada com os cursos e as matérias do nível selecionado.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      5.1. FA02 - Selecionar Pós-Graduação.
+            Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
+
+                  1. O nível superior selecionado foi pós-graduação.
+                  2. O caso de uso retorna para o passo 4.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
+
+## UC17 - Visualizar Curso
+
+FP01 - Visualizar Curso
+
+1.0 Breve Descrição
+
+      Fornecer ao visitante informações do curso desejado.
+
+2.0 Breve descrição dos atores
+
+      Visitante
+
+3.0 Pré-Condições
+
+      Não se aplica.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
+      2. Visitante seleciona o campus do curso desejado.
+      3. Visitante seleciona o curso desejado.
+      4. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
