@@ -24,14 +24,42 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
 18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
 18/04/2018 | 0.23 | Adição do UC23 - Resolver reCAPTCHA | Mateus de Oliveira
-18/04/2018 | 0.24 | Adição do UC24 - Visualizar Histórico Escolar | Vinícius Cantuária
-18/04/2018 | 0.25 | Adição do UC25 - Visualizar Quadro Resumo | Vinícius Cantuária
+18/04/2018 | 0.24 | Adição do UC14 - Visualizar Histórico Escolar | Vinícius Cantuária
+18/04/2018 | 0.25 | Adição do UC15 - Visualizar Quadro Resumo | Vinícius Cantuária
 18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
-18/04/2018 | 0.27 | Adição do UC26 - Visualizar Disciplina | Vinícius Cantuária
+18/04/2018 | 0.27 | Adição do UC24 - Visualizar Disciplina | Vinícius Cantuária
+18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
 
 # Matrícula Web
 
-## Caso de Uso : UC01 -  Matricular em Disciplina
+#### Índice dos Casos de Uso
+
+  * [UC01 - Matricular em Disciplina](#UC01)
+  * [UC02 - Solicitar Diploma](#UC02)
+  * [UC03 - Trancar Matrícula Geral](#UC03)
+  * [UC04 - Visualizar Saldo do Restaurante Universitário](#UC04)
+  * [UC05 - Visualizar Oferta de Disciplinas](#UC05)
+  * [UC06 - Confirmar Lista de Espera](#UC06)
+  * [UC07 - Visualizar Dados](#UC07)
+  * [UC08 - Trancar Disciplina](#UC08)
+  * [UC09 - Fazer Logout do Sistema](#UC09)
+  * [UC10 - Visualizar histórico escolar](#UC10)
+  * [UC11 - Visualizar IRA](#UC11)
+  * [UC12 - Retirar Disciplina](#UC12)
+  * [UC13 - Visualizar resultado da matrícula](#UC13)
+  * [UC14 - Visualizar Histórico Escolar](#UC14)
+  * [UC15 - Visualizar Quadro Resumo](#UC15)
+  * [UC16 - Selecionar Nível Superior](#UC16)
+  * [UC17 - Visualizar Curso](#UC17)
+  * [UC18 - Realizar Login](#UC18)
+  * [UC19 - Confirmar Cadastro no MW](#UC19)
+  * [UC20 - Recuperar Senha](#UC20)
+  * [UC21 - Editar dados pessoais](#UC21)
+  * [UC22 - Imprimir Quadro Resumo](#UC22)
+  * [UC23 - Resolver reCAPTCHA](#UC23)
+  * [UC24 - Visualizar Disciplina](#UC24)
+
+## Caso de Uso : UC01 - Matricular em Disciplina <a name="UC01"></a>
 
 FP01 - Matricular em Disciplina
 
@@ -115,7 +143,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
       7.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
 
-## Caso de Uso : UC02 - Solicitar Diploma
+## Caso de Uso : UC02 - Solicitar Diploma <a name="UC02"></a>
 
 FP01 - Solicitar Diploma
 
@@ -161,7 +189,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 
       7.1 O sistema apresentar mensagem informando sucesso na solicitação de diploma.
 
-## Caso de Uso : UC03 -  Trancar Matrícula Geral
+## Caso de Uso : UC03 - Trancar Matrícula Geral <a name="UC03"></a>
 
 FP01 - Trancar Matrícula Geral
 
@@ -202,7 +230,7 @@ Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo
       7.1 O sistema apresentar mensagem informando sucesso no trancamento geral.
 
 
-## Caso de Uso : UC04 -  Visualizar Saldo do Restaurante Universitário
+## Caso de Uso : UC04 - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
 
 FP01 - Visualizar Saldo do Restaurante Universitário
 
@@ -243,7 +271,7 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
     7.1 O sistema apresentar o saldo disponível.
 
-## Caso de Uso : UC05 -  Visualizar Oferta de Disciplinas
+## Caso de Uso : UC05 - Visualizar Oferta de Disciplinas <a name="UC05"></a>
 
 FP01 - Visualizar Oferta de Disciplinas
 
@@ -303,7 +331,7 @@ Fornece a informações sobre as disciplinas que estão sendo ofertadas pela uni
 
     7.1 O sistema apresentar a listagem das disciplinas ofertadas.
 
-## Caso de Uso : UC06 -  Confirmar Lista de Espera
+## Caso de Uso : UC06 - Confirmar Lista de Espera <a name="UC06"></a>
 
 FP06 - Confirmar lista de espera
 
@@ -350,7 +378,7 @@ Aluno solicitou matricula em determinada disciplina mas após o período de matr
 
     7.1 O sistema inserir o aluno na fila de espera.
 
-## Caso de Uso : UC07 -  Visualizar dados
+## Caso de Uso : UC07 - Visualizar dados <a name="UC07"></a>
 
 FP07 - Visualizar dados
 
@@ -389,7 +417,7 @@ Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, ende
 
     7.1 O aluno ter visualizado seus dados com sucesso.
 
-## Caso de Uso : UC08 - Trancar disciplina
+## Caso de Uso : UC08 - Trancar disciplina <a name="UC08"></a>
 
 FP08 - Visualizar dados
 
@@ -439,7 +467,7 @@ Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
     7.1 O aluno estar desmatriculado de uma disciplina
 
 
-## Caso de Uso : UC09 -  Fazer logout do sistema
+## Caso de Uso : UC09 - Fazer logout do sistema <a name="UC09"></a>
 
 FP09 - Fazer logout do sistema
 
@@ -473,7 +501,7 @@ Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feit
       7.1 O aluno está deslogado do sistema.
 
 
-## Caso de Uso : UC10 -  Visualizar histórico escolar
+## Caso de Uso : UC10 - Visualizar histórico escolar <a name="UC10"></a>
 
 FP10 - Visualizar histórico escolar
 
@@ -522,7 +550,7 @@ Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser
       7.1 O Visualização do histórico escolar.
 
 
-## Caso de Uso : UC11 -  Visualizar IRA
+## Caso de Uso : UC11 - Visualizar IRA <a name="UC11"></a>
 
 FP11 - Visualizar IRA
 
@@ -559,7 +587,7 @@ Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico(IR
 
 
 
-## Caso de Uso : UC12 -  Retirar disciplina
+## Caso de Uso : UC12 - Retirar disciplina <a name="UC12"></a>
 
 FP12 - Retirar disciplina
 
@@ -610,7 +638,7 @@ Não se aplica
      7.1 O aluno irá conseguir retirar a matrícula indesejada.
 
 
-## Caso de Uso : UC13 -  Visualizar Resultado da matrícula
+## Caso de Uso : UC13 - Visualizar Resultado da matrícula <a name="UC13"></a>
 
 FP13 - Visualizar Resultado da matrícula
 
@@ -650,7 +678,79 @@ O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
 7.1 O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
 
-## UC16 - Selecionar Nível Superior
+## UC14 - Visualizar Histórico Escolar <a name="UC14"></a>
+
+FP01 - Visualizar Histórico Escolar
+
+1.0 Breve Descrição
+
+      Visualizar informações pessoais no histórico escolar.
+
+2.0 Breve descrição dos atores
+
+      Aluno
+
+3.0 Pré-Condições
+
+      Aluno deve ser cadastrado no sistema.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
+      2. Aluno clica em "dados".
+      3. Aluno clica em "Histórico Escolar".
+      4. Página recarregada com informações pessoais do aluno.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
+
+## UC15 - Visualizar Quadro Resumo <a name="UC15"></a>
+
+FP01 - Visualizar Quadro Resumo
+
+1.0 Breve Descrição
+
+      Visualizar condição na universidade no quadro resumo.
+
+2.0 Breve descrição dos atores
+
+      Aluno
+
+3.0 Pré-Condições
+
+      Aluno deve ser cadastrado no sistema.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
+      2. Aluno clica em "dados".
+      3. Aluno clica em "Quadro Resumo".
+      4. Página recarregada com informações pessoais do aluno.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
+
+## UC16 - Selecionar Nível Superior <a name="UC16"></a>
 
 FP01 - Selecionar Nível Superior
 
@@ -692,7 +792,7 @@ FP01 - Selecionar Nível Superior
 
       Não se aplica.
 
-## UC17 - Visualizar Curso
+## UC17 - Visualizar Curso <a name="UC17"></a>
 
 FP01 - Visualizar Curso
 
@@ -731,7 +831,7 @@ FP01 - Visualizar Curso
 
       Não se aplica.
 
-## UC18 - Realizar Login
+## UC18 - Realizar Login <a name="UC18"></a>
 
 FP01 - Realizar Login
 
@@ -781,7 +881,7 @@ FP01 - Realizar Login
 
       Não se aplica.
 
-## Caso de Uso : UC19 -  Confirmar cadastro no Matricula Web
+## Caso de Uso : UC19 - Confirmar cadastro no Matricula Web <a name="UC19"></a>
 
 FP01 - Confirmar cadastro no Matricula Web
 
@@ -843,7 +943,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
       7.1 O sistema salvar as alterações feitas pelo aluno.
 
-## Caso de Uso : UC20 -  Recuperar Senha
+## Caso de Uso : UC20 - Recuperar Senha <a name="UC20"></a>
 
 FP01 - Recuperar senha no matrícula web
 
@@ -910,7 +1010,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
       7.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
 
-## Caso de Uso : UC21 -  Editar Dados Pessoais
+## Caso de Uso : UC21 - Editar Dados Pessoais <a name="UC21"></a>
 
 FP01 - Editar dados pessoais no matrícula web
 
@@ -951,7 +1051,7 @@ Tem como objetivo modificar dados pessoais no matricula web.
 
       7.1 O sistema deve guardar as novas informações enviadas pelo aluno.
 
-## Caso de Uso : UC22 -  Imprimir Quadro Resumo
+## Caso de Uso : UC22 - Imprimir Quadro Resumo <a name="UC22"></a>
 
 FP01 - Imprimir quadro resumo do aluno no Matricula Web
 
@@ -990,7 +1090,7 @@ FP01 - Imprimir quadro resumo do aluno no Matricula Web
 
       7.1 O sistema deve abrir a página de impressão do sistema operacional.
 
-## Caso de Uso : UC23-  Resolver reCaptcha
+## Caso de Uso : UC23-  Resolver reCaptcha <a name="UC23"></a>
 
 FP01 - Resolver reCaptcha
 
@@ -1032,79 +1132,7 @@ Tem como objetivo comprovar para o matricula web que você não é um robô.
 
       7.1 O sistema deve permitir que o usuário faça o login.
 
-## UC24 - Visualizar Histórico Escolar
-
-FP01 - Visualizar Histórico Escolar
-
-1.0 Breve Descrição
-
-      Visualizar informações pessoais no histórico escolar.
-
-2.0 Breve descrição dos atores
-
-      Aluno
-
-3.0 Pré-Condições
-
-      Aluno deve ser cadastrado no sistema.
-
-4.0  Fluxo Principal de Eventos
-
-      1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
-      2. Aluno clica em "dados".
-      3. Aluno clica em "Histórico Escolar".
-      4. Página recarregada com informações pessoais do aluno.
-      5. Fim do caso de uso.
-
-5.0 Fluxos Alternativos
-
-      Não se aplica.
-
-6.0 Fluxo de Excessão
-
-      Não se aplica.
-
-7.0 Pós-Condições
-
-      Não se aplica.
-
-## UC25 - Visualizar Quadro Resumo
-
-FP01 - Visualizar Quadro Resumo
-
-1.0 Breve Descrição
-
-      Visualizar condição na universidade no quadro resumo.
-
-2.0 Breve descrição dos atores
-
-      Aluno
-
-3.0 Pré-Condições
-
-      Aluno deve ser cadastrado no sistema.
-
-4.0  Fluxo Principal de Eventos
-
-      1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
-      2. Aluno clica em "dados".
-      3. Aluno clica em "Quadro Resumo".
-      4. Página recarregada com informações pessoais do aluno.
-      5. Fim do caso de uso.
-
-5.0 Fluxos Alternativos
-
-      Não se aplica.
-
-6.0 Fluxo de Excessão
-
-      Não se aplica.
-
-7.0 Pós-Condições
-
-      Não se aplica.
-
-## UC26 - Visualizar Disciplina
+## UC24 - Visualizar Disciplina <a name="UC24"></a>
 
 FP01 - Visualizar Disciplina  
 
