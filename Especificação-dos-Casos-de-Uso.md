@@ -13,6 +13,8 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
 17/04/2018 | 0.11 | Adição do UC09 - Fazer logout do sistema | Matheus Roberto
 17/04/2018 | 0.11 | Adição do UC10 - Visualizar histórico escolar | Matheus Roberto
+17/04/2018 | 0.11 | Adição do UC11 - Visualizar IRA | Matheus Roberto
+
 
 # Matrícula Web
 
@@ -548,4 +550,41 @@ Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser
 7.0 Pós Condições
 
       7.1 O Visualização do histórico escolar.
+
+
+## Caso de Uso : UC11 -  Visualizar IRA
+
+FP11 - Visualizar IRA
+
+1.0 Breve Descrição
+
+Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico(IRA) do estudante.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.  
+
+4.0  Fluxo Básico de Eventos
+
+      1. O aluno faz o login no sistema
+      2. Clica em "DADOS"
+      3. Seleciona a opção quadro de resumo
+      4. O sistema irá apresentar o IRA do aluno em um de suas tabelas estará o "Índ. Rend. Acad.".
+
+5.0 Fluxos Alternativos
+
+      Não se aplica
+
+6.0 Fluxo de Excessão
+
+  Não se aplica
+
+7.0 Pós Condições
+
+      7.1 O Visualização do Índice de Rendimento Acadêmico do aluno.
+
 
