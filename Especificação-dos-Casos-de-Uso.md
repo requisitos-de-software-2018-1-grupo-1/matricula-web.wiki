@@ -23,7 +23,8 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
 18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
 18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
-18/04/2018 | 0.23 | Adição do UC23 - IResolver reCAPTCHA | Mateus de Oliveira
+18/04/2018 | 0.23 | Adição do UC23 - Resolver reCAPTCHA | Mateus de Oliveira
+18/04/2018 | 0.24 | Adição do UC24 - Visualizar Histórico Escolar | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -109,7 +110,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
 7.0 Pós Condições
 
-      8.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
+      7.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
 
 ## Caso de Uso : UC02 - Solicitar Diploma
 
@@ -193,9 +194,9 @@ Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo
 
   Não se aplica
 
-8.0 Pós Condições
+7.0 Pós Condições
 
-      8.1 O sistema apresentar mensagem informando sucesso no trancamento geral.
+      7.1 O sistema apresentar mensagem informando sucesso no trancamento geral.
 
 
 ## Caso de Uso : UC04 -  Visualizar Saldo do Restaurante Universitário
@@ -644,7 +645,7 @@ O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
 7.0 Pós Condições
 
-8.1 O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
+7.1 O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
 
 ## UC16 - Selecionar Nível Superior
 
@@ -832,7 +833,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
 7.0 Pós Condições
 
-      8.1 O sistema salvar as alterações feitas pelo aluno.
+      7.1 O sistema salvar as alterações feitas pelo aluno.
 
 ## Caso de Uso : UC20 -  Recuperar Senha
 
@@ -880,7 +881,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
       Se no passo 5 do fluxo básico o aluno decide cancelar a solicitação, então
 
-        1. Sistema retorna aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha) 
+        1. Sistema retorna aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha)
         2. Caso de uso se encerra.
 
 6.0 Fluxo de Exceção
@@ -899,7 +900,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
 7.0 Pós Condições
 
-      8.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
+      7.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
 
 ## Caso de Uso : UC21 -  Editar Dados Pessoais
 
@@ -940,7 +941,7 @@ Tem como objetivo modificar dados pessoais no matricula web.
 
 7.0 Pós Condições
 
-      8.1 O sistema deve guardar as novas informações enviadas pelo aluno.
+      7.1 O sistema deve guardar as novas informações enviadas pelo aluno.
 
 ## Caso de Uso : UC22 -  Imprimir Quadro Resumo
 
@@ -979,7 +980,7 @@ FP01 - Imprimir quadro resumo do aluno no Matricula Web
 
 7.0 Pós Condições
 
-      8.1 O sistema deve abrir a página de impressão do sistema operacional.
+      7.1 O sistema deve abrir a página de impressão do sistema operacional.
 
 ## Caso de Uso : UC23-  Resolver reCaptcha
 
@@ -1021,4 +1022,41 @@ Tem como objetivo comprovar para o matricula web que você não é um robô.
       Não se aplica
 7.0 Pós Condições
 
-      8.1 O sistema deve permitir que o usuário faça o login.
+      7.1 O sistema deve permitir que o usuário faça o login.
+
+## UC24 - Visualizar Histórico Escolar
+
+FP01 - Visualizar Histórico Escolar
+
+1.0 Breve Descrição
+
+      Visualizar informações pessoais no histórico escolar.
+
+2.0 Breve descrição dos atores
+
+      2.1 Sistema
+      2.2 Aluno
+
+3.0 Pré-Condições
+
+      Aluno deve ser cadastrado no sistema.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
+      2. Aluno clica em "dados".
+      3. Aluno clica em "Histórico Escolar".
+      4. Página recarregada com informações pessoais do aluno.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
