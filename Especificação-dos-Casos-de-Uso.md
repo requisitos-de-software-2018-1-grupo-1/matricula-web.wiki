@@ -23,6 +23,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
 18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
 18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
+18/04/2018 | 0.23 | Adição do UC23 - IResolver reCAPTCHA | Mateus de Oliveira
 
 # Matrícula Web
 
@@ -979,3 +980,45 @@ FP01 - Imprimir quadro resumo do aluno no Matricula Web
 7.0 Pós Condições
 
       8.1 O sistema deve abrir a página de impressão do sistema operacional.
+
+## Caso de Uso : UC23-  Resolver reCaptcha
+
+FP01 - Resolver reCaptcha
+
+1.0 Breve Descrição
+
+Tem como objetivo comprovar para o matricula web que você não é um robô.
+
+2.0   Breve descrição dos atores
+
+      2.1 Visitante
+
+3.0 Pré Condições
+
+      Não se aplica.
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o visitante entra na janela de login do sistema.
+
+      1. Visitante marca a opção "Não sou um robô".
+      2. Sistema processa e exibe confirmação
+      3. Caso de uso se encerra
+
+5.0 Fluxos Alternativos
+
+      5.1 FA02 - Selecionar opções
+
+      Se após o passo 1 do fluxo básico o sistema apresentar um menu para selecionar as opções, então
+
+        1. Visitante marca as alternativas pedidas pelo sistema     
+        2. Visitante aperta em Verificar
+        3. Sistema exibe confirmação.
+        4. Caso de uso se encerra.
+
+6.0 Fluxo de Exceção
+
+      Não se aplica
+7.0 Pós Condições
+
+      8.1 O sistema deve permitir que o usuário faça o login.
