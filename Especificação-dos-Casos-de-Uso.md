@@ -20,6 +20,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.17 | Atualização de numeração dos casos de Uso | Adrianne Alves da Silva
 18/04/2018 | 0.18 | Adição do UC18 - Realizar Login | Vinícius Cantuária
 18/04/2018 | 0.19 | Adição do UC19 - Confirmar Cadastro no MW | Mateus de Oliveira
+18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
 
 # Matrícula Web
 
@@ -829,3 +830,70 @@ Tem como objetivo realizar primeiro login no matricula web.
 7.0 Pós Condições
 
       8.1 O sistema salvar as alterações feitas pelo aluno.
+
+## Caso de Uso : UC20 -  Recuperar Senha
+
+FP01 - Recuperar senha no matrícula web
+
+1.0 Breve Descrição
+
+Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição.
+
+      Aluno deve possuir cadastro no sistema.
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno entra na janela de login do sistema.
+
+      1. Aluno aperta em Esqueci minha senha.
+      2. Sistema redireciona aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha)
+      3. Aluno fornece nome completo, matricula, RG e data de nascimento.
+      4. Sistema informa email que a senha sera enviada e espera confirmação do Aluno.
+      5. Aluno clica em "Sim, enviar senha para email alternativo".
+      6. Sistema encaminha email com a senha do aluno.
+      7. Caso de uso se encerra
+
+5.0 Fluxos Alternativos
+
+      5.1 FA01 - Alterar senha
+
+      Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha, então
+
+        1. Sistema redireciona aluno para [Alterar senha](https://aluno.unb.br/alterar-senha)        
+        2. Aluno fornece matricula, senha atual, nova senha e confirma nova senha,
+        3. Aluno aperta em Enviar dados.
+        4. Sistema apresenta mensagem de confirmação.
+        5. Caso de uso se encerra.
+
+      5.2 FA02 - Cancelar solicitação
+
+      Se no passo 5 do fluxo básico o aluno decide cancelar a solicitação, então
+
+        1. Sistema retorna aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha) 
+        2. Caso de uso se encerra.
+
+6.0 Fluxo de Exceção
+
+      6.1 FE03 - Erro ao informar dados
+
+        1. Aluno não digita nome, RG, data de nascimento ou matrícula conforme salva no SAA.
+        2. Sistema apresenta mensagem de erro dependendo da informação inserida erroneamente.
+        5. Caso de Uso se Encerra.
+
+      6.2 FE04 - Erro ao redefinir senha
+
+        1. Aluno deixa de inserir algum dos campos ou não insere as informações corretamente.
+        2. Sistema apresenta mensagem de erro dependendo do que o Aluno informou.
+        3. Caso de Uso se Encerra.
+
+7.0 Pós Condições
+
+      8.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
