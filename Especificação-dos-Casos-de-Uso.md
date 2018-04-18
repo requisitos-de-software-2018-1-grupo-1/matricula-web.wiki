@@ -1,12 +1,13 @@
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
-17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
+17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
 17/04/2018 | 0.11 | Adição do caso de uso US01 | Adrianne Alves da Silva
 17/04/2018 | 0.12 | Adição do caso de uso US02 | Adrianne Alves da Silva
 17/04/2018 | 0.13 | Adição do caso de uso US03 | Adrianne Alves da Silva
 17/04/2018 | 0.14 | Adição do caso de uso US04 | Adrianne Alves da Silva
 17/04/2018 | 0.15 | Adição do caso de uso US05 | Adrianne Alves da Silva
+17/04/2018 | 0.7 | Adição do UC16 - Selecionar Nível Superior | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -284,3 +285,43 @@ Ação para permanecer na lista de alunos que concorrem por uma vaga em determin
 7.0 Pós Condições
 
     7.1 O sistema apresentar a listagem das disciplinas ofertadas.
+
+## UC16 - Selecionar Nível Superior
+
+FP01 - Selecionar Nível Superior
+
+1.0 Breve Descrição
+
+      Fornecer ao visitante os cursos e disciplinas do nível superior desejado.
+
+2.0 Breve descrição dos atores
+
+      Visitante
+
+3.0 Pré-Condições
+
+      Não se aplica.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando o Matrícula Web é acessado.
+      2. Visitante seleciona o nível superior desejado.
+      3. O nível superior selecionado foi graduação.
+      4. Página recarregada com os cursos e as matérias do nível selecionado.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      5.1. FA02 - Selecionar Pós-Graduação.
+            Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
+
+                1. O nível superior selecionado foi pós-graduação.
+                2. O caso de uso retorna para o passo 4.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
