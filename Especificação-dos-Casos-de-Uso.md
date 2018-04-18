@@ -27,6 +27,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.24 | Adição do UC24 - Visualizar Histórico Escolar | Vinícius Cantuária
 18/04/2018 | 0.25 | Adição do UC25 - Visualizar Quadro Resumo | Vinícius Cantuária
 18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
+18/04/2018 | 0.27 | Adição do UC26 - Visualizar Disciplina | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -1094,6 +1095,75 @@ FP01 - Visualizar Quadro Resumo
 5.0 Fluxos Alternativos
 
       Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
+
+## UC26 - Visualizar Disciplina
+
+FP01 - Visualizar Disciplina  
+
+1.0 Breve Descrição
+
+      Visualizar informações de uma disciplina específica.
+
+2.0 Breve descrição dos atores
+
+      2.1 Visitante
+      2.2 Sistema
+
+3.0 Pré-Condições
+
+      Não se aplica.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
+      2. Visitante aperta em "Oferta".
+      3. Visitante seleciona o campus da disciplina desejada.
+      4. Visitante seleciona o departamento da disciplina desejada.
+      5. Visitante seleciona disciplina desejada.
+      6. Página recarregada com informações da disciplina desejada.
+      7. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      5.1. FA02 - Visualizar Disciplina por meio da Busca
+
+            Se no passo 2 do fluxo principal o visitante aperta na "Lupa", então
+
+                  1. Visitante informa disciplina desejada a ser buscada.
+                  2. Sistema informa disciplinas cadastradas com o nome informado ao visitante.
+                  3. O caso de uso retorna para o passo 3.
+
+      5.2. FA03 - Visualizar Disciplina por meio do Fluxo
+
+            Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
+
+                  1. Sistema informa campi cadastrados ao visitante.
+                  2. Visitante seleciona o campus do curso desejado.
+                  3. Sistema informa curso cadastrados ao visitante.
+                  4. Visitante seleciona o curso da disciplina desejada.
+                  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+                  6. Visitante aperta em "Fluxo".
+                  7. O caso de uso retorna para o passo 5.
+
+      5.3. FA04 - Visualizar Disciplina por meio do Currículo
+
+            Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
+
+                  1. Sistema informa campi cadastrados ao visitante.
+                  2. Visitante seleciona o campus do curso desejado.
+                  3. Sistema informa curso cadastrados ao visitante.
+                  4. Visitante seleciona o curso da disciplina desejada.
+                  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+                  6. Visitante aperta em "Currículo".
+                  7. O caso de uso retorna para o passo 5.
 
 6.0 Fluxo de Excessão
 
