@@ -19,6 +19,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.16 | Adição do UC17 - Visualizar Curso | Vinícius Cantuária
 18/04/2018 | 0.17 | Atualização de numeração dos casos de Uso | Adrianne Alves da Silva
 18/04/2018 | 0.18 | Adição do UC18 - Realizar Login | Vinícius Cantuária
+18/04/2018 | 0.19 | Adição do UC19 - Confirmar Cadastro no MW | Mateus de Oliveira
 
 # Matrícula Web
 
@@ -766,3 +767,65 @@ FP01 - Realizar Login
 7.0 Pós-Condições
 
       Não se aplica.
+
+## Caso de Uso : UC19 -  Confirmar cadastro no Matricula Web
+
+FP01 - Confirmar cadastro no Matricula Web
+
+1.0 Breve Descrição
+
+Tem como objetivo realizar primeiro login no matricula web.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+      2.2 Secretaria  
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+      Aluno deve levar toda documentação solicitada na matrícula presencial;
+
+      Secretaria deve cadastrar o aluno e gerar sua matrícula e senha.
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno tenta logar no sistema pela primeira vez.
+
+      1. Aluno aperta em Entrar(menu superior direito).
+      2. Aluno insere a matrícula e senha informados pela secretaria.
+      3. Aluno resolve o reCaptcha e clica no botão Entrar.
+      4. Sistema apresenta opção para redefinir senha.
+      5. Aluno informa informações necessárias para mudança de senha.
+      6. Sistema apresenta mensagem de confirmação.
+      7. Caso de uso se encerra
+
+5.0 Fluxos Alternativos
+
+      5.1 FA02 - Senha não redefinida
+
+      Se no passo 4 do fluxo básico o aluno decide não redefinir sua senha neste momento, então
+
+        1. Sistema segue apresentando mensagem de redefinição de senha.        
+        2. O caso de uso se encerra.
+
+6.0 Fluxo de Exceção
+
+      6.1 FE03 - Erro ao realizar login
+
+        1. Aluno insere matrícula ou senha erroneamente no momento do login.
+        2. Aluno resolve reCaptcha.
+        3. Aluno clica em entrar.
+        4. Sistema apresenta erro avisando que o acesso do aluno foi negado ao sistema.
+        5. Caso de Uso se Encerra.
+
+      6.2 FE04 - Erro ao redefinir senha
+
+        1. Aluno deixa de inserir algum dos campos ou não insere as informações corretamente.
+        2. Sistema apresenta mensagem de erro dependendo do que o Aluno informou.
+        3. Caso de Uso se Encerra.
+
+7.0 Pós Condições
+
+      8.1 O sistema salvar as alterações feitas pelo aluno.
