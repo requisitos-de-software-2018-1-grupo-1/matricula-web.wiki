@@ -5,6 +5,8 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.11 | Adição do caso de uso US01 | Adrianne Alves da Silva
 17/04/2018 | 0.12 | Adição do caso de uso US02 | Adrianne Alves da Silva
 17/04/2018 | 0.13 | Adição do caso de uso US03 | Adrianne Alves da Silva
+17/04/2018 | 0.14 | Adição do caso de uso US04 | Adrianne Alves da Silva
+17/04/2018 | 0.15 | Adição do caso de uso US05 | Adrianne Alves da Silva
 
 # Matrícula Web
 
