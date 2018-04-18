@@ -12,8 +12,9 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.9 | Adição do UC07 - Visualizar dados | Pedro Kelvin
 17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
 17/04/2018 | 0.11 | Adição do UC09 - Fazer logout do sistema | Matheus Roberto
-17/04/2018 | 0.11 | Adição do UC10 - Visualizar histórico escolar | Matheus Roberto
-17/04/2018 | 0.11 | Adição do UC11 - Visualizar IRA | Matheus Roberto
+17/04/2018 | 0.12 | Adição do UC10 - Visualizar histórico escolar | Matheus Roberto
+17/04/2018 | 0.13 | Adição do UC11 - Visualizar IRA | Matheus Roberto
+17/04/2018 | 0.14 | Adição do UC12 - Retirar Disciplina | Matheus Roberto
 
 
 # Matrícula Web
@@ -587,4 +588,55 @@ Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico(IR
 
       7.1 O Visualização do Índice de Rendimento Acadêmico do aluno.
 
+
+
+## Caso de Uso : UC12 -  Retirar disciplina
+
+FP12 - Retirar disciplina
+
+1.0 Breve Descrição
+
+Esta funcionalidade permite que o aluno retire uma disciplina em que ele se matriculou.
+
+2.0   Breve descrição dos atores
+
+2.1 Aluno
+
+3.0 Pré Condições
+
+O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.  
+
+4.0  Fluxo Básico de Eventos
+
+1. O aluno faz o login no sistema
+2. Clica em "MATRÍCULA"
+3. Seleciona a opção retirar matrícula
+4. O sistema irá apresentar todas as matérias matriculadas
+5. Selecionar a/as matéria/as que deseja retirar
+6. Clicar em retirar que fica ao final da página
+7. Clicar confirmar na caixa de confirmação que irá aparecer
+
+5.0 Fluxos Alternativos
+
+Não se aplica
+
+6.0 Fluxo de Excessão
+
+6.1 FE09 - Sistema se encontra fora do período de retirada de matrícula
+
+1. O aluno faz o login no sistema
+2. Clica em "MATRÍCULA"
+3. Seleciona a opção retirar matrícula
+4. O sistema irá apresentar a mensagem de que o sistema não se encontra no período de retirada de matrícula
+
+6.2 FE10 - Tentar retirar disciplina sem ter se matriculado
+
+1. O aluno faz o login no sistema
+2. Clica em "MATRÍCULA"
+3. Seleciona a opção retirar matrícula
+4. O sistema irá apresentar a mensagem falando que o aluno está matriculado em nenhuma disciplina
+
+7.0 Pós Condições
+
+8.1 O aluno irá conseguir retirar a matrícula indesejada.
 
