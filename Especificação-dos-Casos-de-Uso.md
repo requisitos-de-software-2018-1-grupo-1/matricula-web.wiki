@@ -26,6 +26,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.23 | Adição do UC23 - Resolver reCAPTCHA | Mateus de Oliveira
 18/04/2018 | 0.24 | Adição do UC24 - Visualizar Histórico Escolar | Vinícius Cantuária
 18/04/2018 | 0.25 | Adição do UC25 - Visualizar Quadro Resumo | Vinícius Cantuária
+18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -658,7 +659,8 @@ FP01 - Selecionar Nível Superior
 
 2.0 Breve descrição dos atores
 
-      Visitante
+      2.1 Sistema
+      2.2 Visitante
 
 3.0 Pré-Condições
 
@@ -667,10 +669,11 @@ FP01 - Selecionar Nível Superior
 4.0  Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o Matrícula Web é acessado.
-      2. Visitante seleciona o nível superior desejado.
-      3. O nível superior selecionado foi graduação.
-      4. Página recarregada com os cursos e as matérias do nível selecionado.
-      5. Fim do caso de uso.
+      2. Sistema informa níveis superiores ao visitante.
+      3. Visitante seleciona o nível superior desejado.
+      4. O nível superior selecionado foi graduação.
+      5. Página recarregada com os cursos e as matérias do nível selecionado.
+      6. Fim do caso de uso.
 
 5.0 Fluxos Alternativos
 
@@ -698,7 +701,8 @@ FP01 - Visualizar Curso
 
 2.0 Breve descrição dos atores
 
-      Visitante
+      2.1 Sistema
+      2.2 Visitante
 
 3.0 Pré-Condições
 
@@ -707,10 +711,12 @@ FP01 - Visualizar Curso
 4.0  Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
-      2. Visitante seleciona o campus do curso desejado.
-      3. Visitante seleciona o curso desejado.
-      4. Página recarregada com informações básicas de grau, créditos e permanência do curso.
-      5. Fim do caso de uso.
+      2. Sistema informa campi cadastrados ao visitante.
+      3. Visitante seleciona o campus do curso desejado.
+      4. Sistema informa curso cadastrados ao visitante.
+      5. Visitante seleciona o curso desejado.
+      6. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+      7. Fim do caso de uso.
 
 5.0 Fluxos Alternativos
 
@@ -753,7 +759,7 @@ FP01 - Realizar Login
 
 5.0 Fluxos Alternativos
 
-      6.1. FA02 - Recuperar Senha
+      5.1. FA02 - Recuperar Senha
 
             Se no passo 3 do fluxo principal o aluno esquecer a senha, então
 
