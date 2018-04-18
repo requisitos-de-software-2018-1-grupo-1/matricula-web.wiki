@@ -12,6 +12,7 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.9 | Adição do UC07 - Visualizar dados | Pedro Kelvin
 17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
 17/04/2018 | 0.11 | Adição do UC09 - Fazer logout do sistema | Matheus Roberto
+17/04/2018 | 0.11 | Adição do UC10 - Visualizar histórico escolar | Matheus Roberto
 
 # Matrícula Web
 
@@ -498,3 +499,53 @@ Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feit
 7.0 Pós Condições
 
       7.1 O aluno está deslogado do sistema.
+
+
+## Caso de Uso : UC10 -  Visualizar histórico escolar
+
+FP10 - Visualizar histórico escolar
+
+1.0 Breve Descrição
+
+Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser encontradas informações sobre o seu desempenho no curso.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Ter acesso ao sistema e ser um aluno regular da unb
+
+4.0  Fluxo Básico de Eventos
+
+        1. O aluno faz o login no sistema
+        2. Clica em "DADOS"
+        3. Seleciona a opção histórico escolar
+        4. O sistema irá apresentar o histórico escolar
+
+5.0 Fluxos Alternativos
+
+      5.1 FA09 - Impressão do histórico escolar
+
+      1. O aluno faz o login no sistema
+      2. Clica em "DADOS"
+      3. Seleciona a opção histórico escolar
+      4. Clica em "IMPRIMIR" que se encontra ao final da página
+
+      5.2 FA10 - Ver informações sobre disciplinas já cursadas
+
+      1. O aluno faz o login no sistema
+      2. Clica em "DADOS"
+      3. Seleciona a opção histórico escolar
+      4. Clica na matéria que deseja ver as informações
+      5. O sistema irá apresentar informações sobre a disciplina
+
+6.0 Fluxo de Excessão
+
+  Não se aplica
+
+7.0 Pós Condições
+
+      7.1 O Visualização do histórico escolar.
+
