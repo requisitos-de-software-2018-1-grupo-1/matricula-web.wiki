@@ -2,12 +2,15 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
-17/04/2018 | 0.11 | Adição do caso de uso US01 | Adrianne Alves da Silva
-17/04/2018 | 0.12 | Adição do caso de uso US02 | Adrianne Alves da Silva
-17/04/2018 | 0.13 | Adição do caso de uso US03 | Adrianne Alves da Silva
-17/04/2018 | 0.14 | Adição do caso de uso US04 | Adrianne Alves da Silva
-17/04/2018 | 0.15 | Adição do caso de uso US05 | Adrianne Alves da Silva
+17/04/2018 | 0.2 | Adição do caso de uso US01 | Adrianne Alves da Silva
+17/04/2018 | 0.3 | Adição do caso de uso US02 | Adrianne Alves da Silva
+17/04/2018 | 0.4 | Adição do caso de uso US03 | Adrianne Alves da Silva
+17/04/2018 | 0.5 | Adição do caso de uso US04 | Adrianne Alves da Silva
+17/04/2018 | 0.6 | Adição do caso de uso US05 | Adrianne Alves da Silva
 17/04/2018 | 0.7 | Adição do UC16 - Selecionar Nível Superior | Vinícius Cantuária
+17/04/2018 | 0.8 | Adição do UC06 - Confirmar Lista de Espera | Pedro Kelvin
+17/04/2018 | 0.9 | Adição do UC07 - Visualizar dados | Pedro Kelvin
+17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
 
 # Matrícula Web
 
@@ -325,3 +328,139 @@ FP01 - Selecionar Nível Superior
 7.0 Pós-Condições
 
       Não se aplica.
+
+## Caso de Uso : UC06 -  Confirmar Lista de Espera
+
+FP06 - Confirmar lista de espera
+
+1.0 Breve Descrição
+
+Aluno solicitou matricula em determinada disciplina mas após o período de matrícula ele não conseguiu ser matriculado pois as vagas acabaram. Então essa ação é para permanecer na lista de alunos que concorrem por uma vaga.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+      Aluno deve estar logado;
+
+      Aluno precisa ter requisitado matricula na disciplina que não tem vaga;
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
+
+      1. O aluno faz o login no sistema
+      2. O aluno clica em confirmar lista
+      3. O aluno seleciona a disciplina
+      4. O aluno clica em permanecer na lista
+      5. Caso de Uso se encerra.
+
+5.0 Fluxos Alternativos
+
+    5.1 FA08 - Recusar fila de espera
+
+      Se no passo 2 o aluno quiser não confirmar o nome dele na fila de espera, ele pode seguir os seguintes:
+
+      1. O aluno clica em recusar lista
+      2. Caso de Uso se encerra.
+
+6.0 Fluxo de Excessão
+
+  Não se aplica.
+
+7.0 Pós Condições
+
+    7.1 O sistema inserir o aluno na fila de espera.
+
+## Caso de Uso : UC07 -  Visualizar dados
+
+FP07 - Visualizar dados
+
+1.0 Breve Descrição
+
+Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, endereço, etc.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+      Aluno deve estar logado;
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno decide visualizar seus dados:
+
+      1. O aluno faz o login no sistema
+      2. O aluno clica em DADOS
+      3. O aluno clica DADOS PESSOAIS
+      4. Caso de Uso se encerra.
+
+5.0 Fluxos Alternativos
+
+  Não se aplica.
+
+6.0 Fluxo de Excessão
+
+  Não se aplica.
+
+7.0 Pós Condições
+
+    7.1 O aluno ter visualizado seus dados com sucesso.
+
+## Caso de Uso : UC08 - Trancar disciplina
+
+FP08 - Visualizar dados
+
+1.0 Breve Descrição
+
+Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+
+      Aluno deve estar logado;
+
+      Aluno deve estar matriculado na disciplina que quer trancar;
+
+      Período de trancamento deve estar em vigor;
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno decide se desmatricular de uma disciplina:
+
+      1. O aluno faz o login no sistema
+      2. O aluno clica em trancar disciplina
+      3. O aluno seleciona a disciplina que deseja
+      4. O aluno clica em confirmar
+      5. Caso de Uso se encerra.
+
+5.0 Fluxos Alternativos
+
+  Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      6.1 FE08 - Erro ao tentar trancar disciplina
+
+      1. O aluno faz o login no sistema
+      2. O aluno clica em trancar disciplina
+      3. O aluno vê que o período de trancamento se encerrou.
+      5. Caso de Uso se encerra.
+
+7.0 Pós Condições
+
+    7.1 O aluno estar desmatriculado de uma disciplina
+
