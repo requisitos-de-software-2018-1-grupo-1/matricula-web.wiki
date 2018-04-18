@@ -11,6 +11,7 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.8 | Adição do UC06 - Confirmar Lista de Espera | Pedro Kelvin
 17/04/2018 | 0.9 | Adição do UC07 - Visualizar dados | Pedro Kelvin
 17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
+17/04/2018 | 0.11 | Adição do UC09 - Fazer logout do sistema | Matheus Roberto
 
 # Matrícula Web
 
@@ -464,3 +465,36 @@ Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
 
     7.1 O aluno estar desmatriculado de uma disciplina
 
+
+## Caso de Uso : UC09 -  Fazer logout do sistema
+
+FP09 - Fazer logout do sistema
+
+1.0 Breve Descrição
+
+Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feito quando o usuário já estiver logado no sistema.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Ter acesso ao sistema e ser um aluno regular da unb
+
+4.0  Fluxo Básico de Eventos
+
+      1. O aluno faz o login no sistema
+      2. O aluno clica em sair
+
+5.0 Fluxos Alternativos
+
+  Não se aplica
+
+6.0 Fluxo de Excessão
+
+  Não se aplica
+
+7.0 Pós Condições
+
+      7.1 O aluno está deslogado do sistema.
