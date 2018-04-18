@@ -240,10 +240,12 @@ Ação para permanecer na lista de alunos que concorrem por uma vaga em determin
 
       Aluno deve estar logado;
 
+      Aluno precisa ter requisitado matricula na disciplina que não tem vaga;
 
 4.0  Fluxo Básico de Eventos
 
-      O caso de Uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
+      O caso de Uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
+
 
       1. Aluno vai até a aba oferta
       2. Aluno seleciona um campus
