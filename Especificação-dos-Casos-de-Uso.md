@@ -3,6 +3,7 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
 18/04/2018 | 0.11 | Adição do caso de uso US01 | Adrianne Alves da Silva
+18/04/2018 | 0.11 | Adição do caso de uso US02 | Adrianne Alves da Silva
 
 # Matrícula Web
 
