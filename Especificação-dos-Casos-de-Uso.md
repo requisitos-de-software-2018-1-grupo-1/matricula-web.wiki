@@ -21,6 +21,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.18 | Adição do UC18 - Realizar Login | Vinícius Cantuária
 18/04/2018 | 0.19 | Adição do UC19 - Confirmar Cadastro no MW | Mateus de Oliveira
 18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
+18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
 
 # Matrícula Web
 
@@ -897,3 +898,44 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 7.0 Pós Condições
 
       8.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
+
+## Caso de Uso : UC21 -  Editar Dados Pessoais
+
+FP01 - Editar dados pessoais no matrícula web
+
+1.0 Breve Descrição
+
+Tem como objetivo modificar dados pessoais no matricula web.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição.
+
+      Aluno deve estar logado no sistema.
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno realiza login no sistema.
+
+      1. Aluno aperta em Dados.
+      2. Sistema seleciona no menu dropdown a opção de Dados Pessoais
+      3. Aluno digita as informações que deseja alterar.
+      4. Aluno clica em Enviar.
+      5. Sistema apresenta a mensagem de "Registro alterado".
+      6. Caso de uso se encerra
+
+5.0 Fluxos Alternativos
+
+     Não se aplica.
+
+6.0 Fluxo de Exceção
+
+      Não se aplica.
+
+7.0 Pós Condições
+
+      8.1 O sistema deve guardar as novas informações enviadas pelo aluno.
