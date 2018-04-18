@@ -33,6 +33,9 @@
   * [Cenário](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cenário)
   * [Léxico](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Léxico)
   * [Cenário & Léxico](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rios-&-L%C3%A9xicos)
+
+* **Tradicional**
+
   * [Diagrama de Casos de Uso](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Diagrama-de-Casos-de-Uso)
   * [Especificações dos Casos de Uso](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
   * [Documentação Suplementar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Documenta%C3%A7%C3%A3o-Suplementar)
