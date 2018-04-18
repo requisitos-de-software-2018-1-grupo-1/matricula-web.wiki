@@ -25,6 +25,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
 18/04/2018 | 0.23 | Adição do UC23 - Resolver reCAPTCHA | Mateus de Oliveira
 18/04/2018 | 0.24 | Adição do UC24 - Visualizar Histórico Escolar | Vinícius Cantuária
+18/04/2018 | 0.25 | Adição do UC25 - Visualizar Quadro Resumo | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -1034,8 +1035,7 @@ FP01 - Visualizar Histórico Escolar
 
 2.0 Breve descrição dos atores
 
-      2.1 Sistema
-      2.2 Aluno
+      Aluno
 
 3.0 Pré-Condições
 
@@ -1046,6 +1046,42 @@ FP01 - Visualizar Histórico Escolar
       1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
       2. Aluno clica em "dados".
       3. Aluno clica em "Histórico Escolar".
+      4. Página recarregada com informações pessoais do aluno.
+      5. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      Não se aplica.
+
+6.0 Fluxo de Excessão
+
+      Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
+
+## UC25 - Visualizar Quadro Resumo
+
+FP01 - Visualizar Quadro Resumo
+
+1.0 Breve Descrição
+
+      Visualizar condição na universidade no quadro resumo.
+
+2.0 Breve descrição dos atores
+
+      Aluno
+
+3.0 Pré-Condições
+
+      Aluno deve ser cadastrado no sistema.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
+      2. Aluno clica em "dados".
+      3. Aluno clica em "Quadro Resumo".
       4. Página recarregada com informações pessoais do aluno.
       5. Fim do caso de uso.
 
