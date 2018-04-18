@@ -5,4 +5,4 @@ Data | Versão | Descrição | Autor |
 
 ## Matrícula Web
 
-![](http://i67.tinypic.com/e8aha9.png)
+![](http://i66.tinypic.com/282ds2e.png)
