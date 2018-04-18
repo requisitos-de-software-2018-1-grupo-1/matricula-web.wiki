@@ -22,6 +22,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.19 | Adição do UC19 - Confirmar Cadastro no MW | Mateus de Oliveira
 18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
 18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
+18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
 
 # Matrícula Web
 
@@ -939,3 +940,42 @@ Tem como objetivo modificar dados pessoais no matricula web.
 7.0 Pós Condições
 
       8.1 O sistema deve guardar as novas informações enviadas pelo aluno.
+
+## Caso de Uso : UC22 -  Imprimir Quadro Resumo
+
+FP01 - Imprimir quadro resumo do aluno no Matricula Web
+
+1.0 Breve Descrição
+
+	Tem como objetivo recuperar gerar versão para impressão do quadro resumo.
+
+2.0   Breve descrição dos atores
+
+      2.1 Aluno
+
+3.0 Pré Condições
+
+      Aluno deve possuir vínculo de graduação ou pós graduação com a instituição.
+
+      Aluno deve estar logado no sistema.
+
+4.0  Fluxo Básico de Eventos
+
+      O caso de Uso começa quando o aluno entra na janela de login do sistema.
+
+      1. Aluno aperta em Dados.
+      2. Sistema seleciona no menu dropdown a opção de Quadro Resumo
+      3. Aluno clica na opção Imprimir.
+      4. Caso de uso se encerra
+
+5.0 Fluxos Alternativos
+
+     Não se aplica.
+
+6.0 Fluxo de Exceção
+
+      Não se aplica.
+
+7.0 Pós Condições
+
+      8.1 O sistema deve abrir a página de impressão do sistema operacional.
