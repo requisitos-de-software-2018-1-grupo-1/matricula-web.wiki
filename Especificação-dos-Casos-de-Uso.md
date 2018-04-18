@@ -29,6 +29,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
 18/04/2018 | 0.27 | Adição do UC24 - Visualizar Disciplina | Vinícius Cantuária
 18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
+15/03/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Matrícula Web
 
@@ -92,7 +93,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
 5.0 Fluxos Alternativos
 
-      5.1 FA02 - Recusar disciplina
+      5.1 FA01 - Recusar disciplina
 
       Se no passo 2 do fluxo básico o aluno percebe que a disciplina desejada foi ofertada, mas não na turma que ele quer, então
 
@@ -101,7 +102,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
         3. Sistema apresenta mensagem de solicitação realizada com sucesso.
         4. O caso de uso se encerra.
 
-      5.2 FA03 - Adicionar Disciplina
+      5.2 FA02 - Adicionar Disciplina
 
       Se no passo 1 do fluxo básico o aluno percebe que a disciplina desejada não foi ofertada, então
 
@@ -112,14 +113,14 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
         5. Sistema apresenta mensagem de solicitação realizada com sucesso.
         6. Aluno acessa a opção Resultado e observa a matrícula na disciplina.
 
-      5.3 FA04 - Entrar na lista de espera
+      5.3 FA03 - Entrar na lista de espera
 
       Se no passo 6 o aluno observa que a matrícula não pôde ser concluída, então
 
         1. Aluno seleciona a opção confirmar lista de espera.
         2. Aluno consulta opção Resultado e observa que foi matriculado.
 
-      5.4 FA05 - Matricular com o coordenador
+      5.4 FA04 - Matricular com o coordenador
 
       Se no passo 2 aluno observa que não foi matriculado na disciplina que deseja, então
 
@@ -131,7 +132,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
 6.0 Fluxo de Excessão
 
-      6.1 FE06 - Erro ao solicitar Disciplina
+      6.1 FE01 - Erro ao solicitar Disciplina
 
         1. Aluno acessa a opção matrícula vínculada.
         2. Aluno aperta em confirmar matrícula na matéria desejada.
@@ -145,7 +146,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
 ## Caso de Uso : UC02 - Solicitar Diploma <a name="UC02"></a>
 
-FP01 - Solicitar Diploma
+FP02 - Solicitar Diploma
 
 1.0 Breve Descrição
 
@@ -178,7 +179,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 
 6.0 Fluxo de Excessão
 
-      6.1 FE01 - Erro ao solicitar Diploma
+      6.1 FE02 - Erro ao solicitar Diploma
 
         1. Aluno acessa o menu Serviços;
         2. Aluno seleciona a opção solicitar diploma;
@@ -191,7 +192,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 
 ## Caso de Uso : UC03 - Trancar Matrícula Geral <a name="UC03"></a>
 
-FP01 - Trancar Matrícula Geral
+FP03 - Trancar Matrícula Geral
 
 1.0 Breve Descrição
 
@@ -232,7 +233,7 @@ Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo
 
 ## Caso de Uso : UC04 - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
 
-FP01 - Visualizar Saldo do Restaurante Universitário
+FP04 - Visualizar Saldo do Restaurante Universitário
 
 1.0 Breve Descrição
 
@@ -260,7 +261,7 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
 6.0 Fluxo de Excessão
 
-    6.1 FE07 - Erro ao tentar visualizar o saldo
+    6.1 FE03 - Erro ao tentar visualizar o saldo
 
       1. Aluno loga no sistema;
       2. Aluno não vê o saldo no campo superior esquerdo, ao lado da foto;
@@ -273,7 +274,7 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
 ## Caso de Uso : UC05 - Visualizar Oferta de Disciplinas <a name="UC05"></a>
 
-FP01 - Visualizar Oferta de Disciplinas
+FP05 - Visualizar Oferta de Disciplinas
 
 1.0 Breve Descrição
 
@@ -301,7 +302,7 @@ Fornece a informações sobre as disciplinas que estão sendo ofertadas pela uni
 
 5.0 Fluxos Alternativos
 
-    5.1 FA02 - Pesquisar campus
+    5.1 FA05 - Pesquisar campus
 
     Se no passo 2 do Fluxo básico o aluno observa que há um grande número de campus, então
 
@@ -363,7 +364,7 @@ Aluno solicitou matricula em determinada disciplina mas após o período de matr
 
 5.0 Fluxos Alternativos
 
-    5.1 FA08 - Recusar fila de espera
+    5.1 FA06 - Recusar fila de espera
 
       Se no passo 2 o aluno quiser não confirmar o nome dele na fila de espera, ele pode seguir os seguintes:
 
@@ -437,8 +438,6 @@ Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
 
       Aluno deve estar matriculado na disciplina que quer trancar;
 
-      Período de trancamento deve estar em vigor;
-
 4.0  Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide se desmatricular de uma disciplina:
@@ -455,7 +454,7 @@ Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
 
 6.0 Fluxo de Excessão
 
-      6.1 FE08 - Erro ao tentar trancar disciplina
+      6.1 FE04 - Erro ao tentar trancar disciplina
 
       1. O aluno faz o login no sistema
       2. O aluno clica em trancar disciplina
@@ -526,14 +525,14 @@ Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser
 
 5.0 Fluxos Alternativos
 
-      5.1 FA09 - Impressão do histórico escolar
+      5.1 FA07 - Impressão do histórico escolar
 
       1. O aluno faz o login no sistema
       2. Clica em "DADOS"
       3. Seleciona a opção histórico escolar
       4. Clica em "IMPRIMIR" que se encontra ao final da página
 
-      5.2 FA10 - Ver informações sobre disciplinas já cursadas
+      5.2 FA08 - Ver informações sobre disciplinas já cursadas
 
       1. O aluno faz o login no sistema
       2. Clica em "DADOS"
@@ -619,14 +618,14 @@ Não se aplica
 
 6.0 Fluxo de Excessão
 
-     6.1 FE09 - Sistema se encontra fora do período de retirada de matrícula
+     6.1 FE05 - Sistema se encontra fora do período de retirada de matrícula
 
      1. O aluno faz o login no sistema
      2. Clica em "MATRÍCULA"
      3. Seleciona a opção retirar matrícula
      4. O sistema irá apresentar a mensagem de que o sistema não se encontra no período de retirada de matrícula
 
-     6.2 FE10 - Tentar retirar disciplina sem ter se matriculado
+     6.2 FE06 - Tentar retirar disciplina sem ter se matriculado
 
      1. O aluno faz o login no sistema
      2. Clica em "MATRÍCULA"
@@ -663,12 +662,12 @@ O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
 5.0 Fluxos Alternativos
 
-5.1 FA07 - Impressão do Resultado
+5.1 FA11 - Impressão do Resultado
 
-  1. O aluno faz o login no sistema
-  2. Clica em "MATRÍCULA"
-  3. Seleciona a opção "RESULTADO"
-  4. Clica em "IMPRIMIR", que se encontra no final da página
+      1. O aluno faz o login no sistema
+      2. Clica em "MATRÍCULA"
+      3. Seleciona a opção "RESULTADO"
+      4. Clica em "IMPRIMIR", que se encontra no final da página
 
 6.0 Fluxo de Excessão
 
@@ -680,7 +679,7 @@ O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
 ## UC14 - Visualizar Histórico Escolar <a name="UC14"></a>
 
-FP01 - Visualizar Histórico Escolar
+FP14 - Visualizar Histórico Escolar
 
 1.0 Breve Descrição
 
@@ -716,7 +715,7 @@ FP01 - Visualizar Histórico Escolar
 
 ## UC15 - Visualizar Quadro Resumo <a name="UC15"></a>
 
-FP01 - Visualizar Quadro Resumo
+FP15 - Visualizar Quadro Resumo
 
 1.0 Breve Descrição
 
@@ -752,7 +751,7 @@ FP01 - Visualizar Quadro Resumo
 
 ## UC16 - Selecionar Nível Superior <a name="UC16"></a>
 
-FP01 - Selecionar Nível Superior
+FP16 - Selecionar Nível Superior
 
 1.0 Breve Descrição
 
@@ -778,7 +777,7 @@ FP01 - Selecionar Nível Superior
 
 5.0 Fluxos Alternativos
 
-      5.1. FA02 - Selecionar Pós-Graduação
+      5.1. FA12 - Selecionar Pós-Graduação
             Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
 
                   1. O nível superior selecionado foi pós-graduação.
@@ -794,7 +793,7 @@ FP01 - Selecionar Nível Superior
 
 ## UC17 - Visualizar Curso <a name="UC17"></a>
 
-FP01 - Visualizar Curso
+FP17 - Visualizar Curso
 
 1.0 Breve Descrição
 
@@ -833,7 +832,7 @@ FP01 - Visualizar Curso
 
 ## UC18 - Realizar Login <a name="UC18"></a>
 
-FP01 - Realizar Login
+FP18 - Realizar Login
 
 1.0 Breve Descrição
 
@@ -860,7 +859,7 @@ FP01 - Realizar Login
 
 5.0 Fluxos Alternativos
 
-      5.1. FA02 - Recuperar Senha
+      5.1. FA13 - Recuperar Senha
 
             Se no passo 3 do fluxo principal o aluno esquecer a senha, então
 
@@ -870,7 +869,7 @@ FP01 - Realizar Login
 
 6.0 Fluxo de Excessão
 
-      6.1. FE01 - reCAPTCHA Inválido
+      6.1. FE07 - reCAPTCHA Inválido
 
             Se no passo 4 do fluxo principal o aluno não resolver o reCAPTCHA, então
 
@@ -883,7 +882,7 @@ FP01 - Realizar Login
 
 ## Caso de Uso : UC19 - Confirmar cadastro no Matricula Web <a name="UC19"></a>
 
-FP01 - Confirmar cadastro no Matricula Web
+FP19 - Confirmar cadastro no Matricula Web
 
 1.0 Breve Descrição
 
@@ -916,7 +915,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
 5.0 Fluxos Alternativos
 
-      5.1 FA02 - Senha não redefinida
+      5.1 FA14 - Senha não redefinida
 
       Se no passo 4 do fluxo básico o aluno decide não redefinir sua senha neste momento, então
 
@@ -925,7 +924,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
 6.0 Fluxo de Exceção
 
-      6.1 FE03 - Erro ao realizar login
+      6.1 FE08 - Erro ao realizar login
 
         1. Aluno insere matrícula ou senha erroneamente no momento do login.
         2. Aluno resolve reCaptcha.
@@ -933,7 +932,7 @@ Tem como objetivo realizar primeiro login no matricula web.
         4. Sistema apresenta erro avisando que o acesso do aluno foi negado ao sistema.
         5. Caso de Uso se Encerra.
 
-      6.2 FE04 - Erro ao redefinir senha
+      6.2 FE09 - Erro ao redefinir senha
 
         1. Aluno deixa de inserir algum dos campos ou não insere as informações corretamente.
         2. Sistema apresenta mensagem de erro dependendo do que o Aluno informou.
@@ -945,7 +944,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
 ## Caso de Uso : UC20 - Recuperar Senha <a name="UC20"></a>
 
-FP01 - Recuperar senha no matrícula web
+FP20 - Recuperar senha no matrícula web
 
 1.0 Breve Descrição
 
@@ -975,7 +974,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
 5.0 Fluxos Alternativos
 
-      5.1 FA01 - Alterar senha
+      5.1 FA15 - Alterar senha
 
       Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha, então
 
@@ -985,7 +984,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
         4. Sistema apresenta mensagem de confirmação.
         5. Caso de uso se encerra.
 
-      5.2 FA02 - Cancelar solicitação
+      5.2 FA16 - Cancelar solicitação
 
       Se no passo 5 do fluxo básico o aluno decide cancelar a solicitação, então
 
@@ -994,13 +993,13 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
 6.0 Fluxo de Exceção
 
-      6.1 FE03 - Erro ao informar dados
+      6.1 FE10 - Erro ao informar dados
 
         1. Aluno não digita nome, RG, data de nascimento ou matrícula conforme salva no SAA.
         2. Sistema apresenta mensagem de erro dependendo da informação inserida erroneamente.
         5. Caso de Uso se Encerra.
 
-      6.2 FE04 - Erro ao redefinir senha
+      6.2 FE11 - Erro ao redefinir senha
 
         1. Aluno deixa de inserir algum dos campos ou não insere as informações corretamente.
         2. Sistema apresenta mensagem de erro dependendo do que o Aluno informou.
@@ -1012,7 +1011,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
 ## Caso de Uso : UC21 - Editar Dados Pessoais <a name="UC21"></a>
 
-FP01 - Editar dados pessoais no matrícula web
+FP21 - Editar dados pessoais no matrícula web
 
 1.0 Breve Descrição
 
@@ -1053,7 +1052,7 @@ Tem como objetivo modificar dados pessoais no matricula web.
 
 ## Caso de Uso : UC22 - Imprimir Quadro Resumo <a name="UC22"></a>
 
-FP01 - Imprimir quadro resumo do aluno no Matricula Web
+FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
 1.0 Breve Descrição
 
@@ -1092,7 +1091,7 @@ FP01 - Imprimir quadro resumo do aluno no Matricula Web
 
 ## Caso de Uso : UC23-  Resolver reCaptcha <a name="UC23"></a>
 
-FP01 - Resolver reCaptcha
+FP23 - Resolver reCaptcha
 
 1.0 Breve Descrição
 
@@ -1116,7 +1115,7 @@ Tem como objetivo comprovar para o matricula web que você não é um robô.
 
 5.0 Fluxos Alternativos
 
-      5.1 FA02 - Selecionar opções
+      5.1 FA17 - Selecionar opções
 
       Se após o passo 1 do fluxo básico o sistema apresentar um menu para selecionar as opções, então
 
@@ -1128,13 +1127,14 @@ Tem como objetivo comprovar para o matricula web que você não é um robô.
 6.0 Fluxo de Exceção
 
       Não se aplica
+
 7.0 Pós Condições
 
       7.1 O sistema deve permitir que o usuário faça o login.
 
 ## UC24 - Visualizar Disciplina <a name="UC24"></a>
 
-FP01 - Visualizar Disciplina  
+FP24 - Visualizar Disciplina  
 
 1.0 Breve Descrição
 
@@ -1161,7 +1161,7 @@ FP01 - Visualizar Disciplina
 
 5.0 Fluxos Alternativos
 
-      5.1. FA02 - Visualizar Disciplina por meio da Busca
+      5.1. FA18 - Visualizar Disciplina por meio da Busca
 
             Se no passo 2 do fluxo principal o visitante aperta na "Lupa", então
 
@@ -1169,7 +1169,7 @@ FP01 - Visualizar Disciplina
                   2. Sistema informa disciplinas cadastradas com o nome informado ao visitante.
                   3. O caso de uso retorna para o passo 3.
 
-      5.2. FA03 - Visualizar Disciplina por meio do Fluxo
+      5.2. FA19 - Visualizar Disciplina por meio do Fluxo
 
             Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
 
@@ -1181,7 +1181,7 @@ FP01 - Visualizar Disciplina
                   6. Visitante aperta em "Fluxo".
                   7. O caso de uso retorna para o passo 5.
 
-      5.3. FA04 - Visualizar Disciplina por meio do Currículo
+      5.3. FA20 - Visualizar Disciplina por meio do Currículo
 
             Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
 
