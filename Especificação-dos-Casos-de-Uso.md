@@ -18,6 +18,7 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.15 | Adição do UC13 - Visualizar resultado da matrícula | Matheus Roberto
 18/04/2018 | 0.16 | Adição do UC17 - Visualizar Curso | Vinícius Cantuária
 18/04/2018 | 0.17 | Atualização de numeração dos casos de Uso | Adrianne Alves da Silva
+18/04/2018 | 0.18 | Adição do UC18 - Realizar Login | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -666,7 +667,7 @@ FP01 - Selecionar Nível Superior
 
 5.0 Fluxos Alternativos
 
-      5.1. FA02 - Selecionar Pós-Graduação.
+      5.1. FA02 - Selecionar Pós-Graduação
             Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
 
                   1. O nível superior selecionado foi pós-graduação.
@@ -711,6 +712,56 @@ FP01 - Visualizar Curso
 6.0 Fluxo de Excessão
 
       Não se aplica.
+
+7.0 Pós-Condições
+
+      Não se aplica.
+
+## UC18 - Realizar Login
+
+FP01 - Realizar Login
+
+1.0 Breve Descrição
+
+      Ir a área restrita a cadastrados.
+
+2.0 Breve descrição dos atores
+
+      2.1 Sistema
+      2.2 Aluno
+
+3.0 Pré-Condições
+
+      Aluno deve ser cadastrado no sistema.
+
+4.0  Fluxo Principal de Eventos
+
+      1. O caso de uso começa quando o aluno seleciona o nível superior desejado.
+      2. Aluno seleciona o botão entrar.
+      3. Aluno informa suas credenciais.
+      4. Aluno resolver o reCAPTCHA.
+      5. Sistema confere credenciais.
+      6. Página recarregada para área restrita a alunos.
+      7. Fim do caso de uso.
+
+5.0 Fluxos Alternativos
+
+      6.1. FA02 - Recuperar Senha
+
+            Se no passo 3 do fluxo principal o aluno esquecer a senha, então
+
+                  1. Aluno informa seus dados.
+                  2. Sistema informa senha cadastrada ao aluno.
+                  3. O caso de uso retorna para o passo 1.
+
+6.0 Fluxo de Excessão
+
+      6.1. FE01 - reCAPTCHA Inválido
+
+            Se no passo 4 do fluxo principal o aluno não resolver o reCAPTCHA, então
+
+                  1. Sistema informa que o reCAPTCHA está inválido.
+                  2. O caso de uso retorna para o passo 3.
 
 7.0 Pós-Condições
 
