@@ -461,29 +461,32 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | -- | -- |
 | **Título** | Pesquisar Disciplina
 | **Objetivo** | Encontrar uma [disciplina](#disciplina) específica.
-| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de oferta de alguma [disciplina](#disciplina)
-| **Atores** | [Aluno](Léxico#aluno)
+| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de oferta e currículo de alguma [disciplina](#disciplina)
+| | Não há necessidade que o aluno esteja logado na aplicação para utilizar tal funcionalidade
+| **Atores** | [Aluno](Léxico#aluno), MW
 | **Recursos** | Celular ou computador, acesso a internet
-| **Restrição** | O [aluno](Léxico#aluno) não precisa estar logado no sistema
-| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
-| **Episódios** | [Aluno](Léxico#aluno) clica no ícone de pesquisa, na barra superior da tela.
-| | [Aluno](Léxico#aluno) digita uma palavra, para pesquisar a [disciplina](#disciplina)
-| | Uma nova página é carregada com uma lista de disciplinas que contém a palavra informada.
-
-| | Cenário 026 |
-| -- | -- |
-| **Título** | Visualizar Disciplina
-| **Objetivo** | Visualizar informações de uma [disciplina](#disciplina)
-| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de oferta de alguma [disciplina](#disciplina)
-| **Atores** | [Aluno](Léxico#aluno)
-| **Recursos** | Celular ou computador, acesso a internet
-| **Restrição** | O [aluno](Léxico#aluno) precisa estar logado no sistema
+| **Restrição** | Internet lenta, grande quantidade de requisições no servidor da aplicação, limitação de recursos no servidor
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Episódios** | [Aluno](Léxico#aluno) clica no ícone de pesquisa, na barra superior da tela.
 | | [Aluno](Léxico#aluno) digita uma palavra, para pesquisar a [disciplina](#disciplina)
 | | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
-| | [Aluno](Léxico#aluno) clica na [disciplina](#disciplina) que de que deseja visualizar informações de oferta.
-| | Um nova página é carregada com informações de oferta da [disciplina](#disciplina), como [turma](Léxico#turma)(s), [professor](Léxico#professor)(es), horários, etc.
+| | [Aluno](Léxico#aluno) seleciona a [disciplina](#disciplina) desejada
+
+| | Cenário 026 |
+| -- | -- |
+| **Título** | Visualizar Oferta de Disciplina
+| **Objetivo** | Visualizar [oferta](#oferta) de uma [disciplina](#disciplina)
+| **Contexto** | Visualizar as informações de [oferta](#oferta) de alguma [disciplina](#disciplina)
+| | O aluno não precisa estar logado no sistema para utilizar tal funcionalidade
+| **Atores** | [Aluno](Léxico#aluno), MW
+| **Recursos** | Celular ou computador, acesso a internet
+| **Restrição** | Sistema lento, grande número de requisições para pesquisa da mesma disciplina
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | [Aluno](Léxico#aluno) clica no ícone de pesquisa, na barra superior da tela.
+| | [Aluno](Léxico#aluno) digita uma palavra, para pesquisar a [disciplina](#disciplina)
+| | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
+| | [Aluno](Léxico#aluno) clica na [disciplina](#disciplina) de que deseja visualizar informações de [oferta](#oferta).
+| | Um nova página é carregada com informações de [oferta](#oferta) da [disciplina](#disciplina), como [turma](Léxico#turma)(s), [professor](Léxico#professor)(es), [sala de aula](#sala), horários, etc.
 
 | | Cenário 030 |
 | -- | -- |
@@ -492,7 +495,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | **Contexto** | [Aluno](#aluno) recebeu uma menção que a seu ver não foi correta ou justa e deseja que sua menção seja revisada por um outro grupo de [professor](#professor)
 | **Atores** | MW, [Aluno](#aluno), [Professor](#professor), Colegiado
 | **Recursos** | Computador, internet, acesso ao sistema do matrícula web, registros de notas e avaliações
-| **Restrição** | O [aluno](#aluno) precisa ter cursado a [disciplina](#disciplina) e ter tal registro no matrícula web, bem como sua menção final
+| **Restrição** | Internet lenta, muitas requisições ao mesmo tempo na aplicação, servidor com baixos recursos
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Pré-condição** | Estar logado no sistema
 | **Episódios** | O aluno clica no menu 'DADOS'
