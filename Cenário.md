@@ -21,7 +21,7 @@ Data | Versão | Descrição | Autor |
 12/04/2018 | 0.16 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
 12/04/2018 | 0.17 | Adição de tags para os Cenários individuais | Vinícius Cantuária
 17/04/2018 | 0.2 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
-18/04/2018 | 0.21 | Correção dos Cenários 26, 27 e 30 | Victor Leite
+18/04/2018 | 0.21 | Correção dos Cenários 25, 26 e 30 | Victor Leite
 
 ## Sobre a Estratégia
 
