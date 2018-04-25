@@ -5,18 +5,23 @@ Data | Versão | Descrição | Autor
 24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
 25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus Oliveira, Matheus Roberto, Pedro Kelvin, Vinícius Cantuária, Victor
 25/04/2018 | 0.4 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
+25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
 
 A partir do backlog construído [aqui](https://docs.google.com/spreadsheets/d/1XrQUkxn8d3Qo2CcCN-Rbfzy2vNBQSs7HDQdHk1uZnJ0/edit?usp=sharing), construiu-se os seguintes quadros:
 
-# Curso
+## Curso
 ![img](https://preview.ibb.co/fYVcBx/oi.png)
 
-# Oferta
+## Oferta
 ![Imgur](https://i.imgur.com/7sYKR6v.jpg)
 
-# Matrícula
+## Matrícula
 ![](http://i67.tinypic.com/zld751.png)
 
+## Autenticação
+![Imgur](https://i.imgur.com/tguCL7Z.png)
+
+# Product Backlog
 Tema | Épico | Histórias | Tarefas | Prioridade | Pontuação
 -- | -- | -- | -- | -- | --
 Matrícula | Eu, como Estudante, gostaria de gerenciar as matérias que irei cursar no semestre para montar minha grade horária | Eu, como Estudante, gostaria de visualizar as matérias que me foram ofertadas para ter a possibilidade de cursa-lá | Adicionar tabela com disciplinas ofertadas | Alta | 3
