@@ -2,13 +2,13 @@ Data | Versão | Descrição | Autor
 -- | -- | -- | --
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
-24/04/2018 | 0.2 | Planejamento da Sprint 1 | Todos
+24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 
 # Planejamento da Sprint 1
 
-**Data de Início:**  23/04/2018 
+**Data de Início:**  23/04/2018
 
-**Data de Término:** 29/04/2018 
+**Data de Término:** 29/04/2018
 
 **Pontos Planejados:**
 
