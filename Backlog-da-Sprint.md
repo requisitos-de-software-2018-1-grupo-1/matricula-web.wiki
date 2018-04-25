@@ -1,10 +1,14 @@
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
+
 # Planejamento da Sprint 1
 
 **Data de Início:** 25/04/18
 
 **Data de Término:** 02/05/18
 
-**Pontos Planejados:** 
+**Pontos Planejados:**
 
 **Pontos Totais:** *
 
@@ -18,9 +22,9 @@ _*Soma dos pontos planejados com os pontos de dívidas técnicas._
 
 ## Papéis Scrum
 
-* **Scrum Master:** 
+* **Scrum Master:**
 
-* **Product Owner:** 
+* **Product Owner:**
 
 ## Histórias Alocadas para a Sprint
 ## Overview
