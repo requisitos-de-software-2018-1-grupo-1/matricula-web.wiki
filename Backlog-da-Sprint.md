@@ -2,12 +2,13 @@ Data | Versão | Descrição | Autor
 -- | -- | -- | --
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
+24/04/2018 | 0.2 | Planejamento da Sprint 1 | Todos
 
 # Planejamento da Sprint 1
 
-**Data de Início:** ~data de início do desenvolvimento do MW ~
+**Data de Início:**  23/04/2018 
 
-**Data de Término:** ~Fim da primeira iteração ~
+**Data de Término:** 29/04/2018 
 
 **Pontos Planejados:**
 
@@ -19,18 +20,38 @@ O objetivo desta sprint foi dar início às funcionalidades mais básicas do mat
 
 ## Papéis Scrum
 
-* **Scrum Master:**
+* **Scrum Master:**  Mateus de Oliveira
 
-* **Product Owner:**
+* **Product Owner:** Matheus Roberto
 
 ## Histórias Alocadas para a Sprint
 ## Overview
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
-|  | :x: |
+| US01 - Realizar Login | :x: |
+| US02 - Realizar Logout| :x: |
+| US03 - Visualizar Dados Pessoais | :x: |
+| US04 - Editar Dados Pessoais | :x: |
+| US05 -Integrar com SIGRA | :x: |
 
 
-### [USX - XXX](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/41)
-* **Responsáveis:** Todos
+### [US01 - Realizar Login]
+* **Responsáveis:** Pedro Kelvin
+* **Pontuação:** 3
+
+### [US02 - Realizar Logout]
+* **Responsáveis:** Pedro Kelvin
+* **Pontuação:** 2
+
+### [US03 - Visualizar Dados Pessoais]
+* **Responsáveis:** Mateus de Oliveira
+* **Pontuação:** 3
+
+### [US04 - Editar Dados Pessoais]
+* **Responsáveis:** Vinicius Cantuária
+* **Pontuação:** 5
+
+### [US05 - Integrar com SIGRA]
+* **Responsáveis:** Adrianne Alves, Matheus Roberto e Victor Leite
 * **Pontuação:** 8
