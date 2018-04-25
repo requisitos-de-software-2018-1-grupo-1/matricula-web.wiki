@@ -29,7 +29,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
 18/04/2018 | 0.27 | Adição do UC24 - Visualizar Disciplina | Vinícius Cantuária
 18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
-15/03/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+18/04/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Matrícula Web
 
