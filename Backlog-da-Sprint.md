@@ -12,6 +12,8 @@
 <p align = "justify"> </p>
 O objetivo desta sprint foi dar início às funcionalidades mais básicas do matrícula web, de maneira que cada pareamento ficou responsável pela execução de uma das histórias escolhidas. Uma história envolvia front e backEnd para que estivesse completa.
 
+* Como não se conhece exatamente o tamanho da equipe que desenvolveu o matrícula web, utiliza-se como parâmetro um conjunto de estagiários, como por exemplo, nós alunos, e estimamos uma configuração de 30 pontos para a primeira sprint.
+
 ## Papéis Scrum
 
 * **Scrum Master:** 
@@ -23,7 +25,7 @@ O objetivo desta sprint foi dar início às funcionalidades mais básicas do mat
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
-|  | :x: |
+|  Realizar Login | :x: |
 
 
 ### [USX - XXX](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/41)
