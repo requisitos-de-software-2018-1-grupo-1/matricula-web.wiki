@@ -30,6 +30,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.27 | Adição do UC24 - Visualizar Disciplina | Vinícius Cantuária
 18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
 18/04/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+01/05/2018 | 0.30 | Correção de atores em alguns casos de uso | Vinícius Cantuária
 
 # Matrícula Web
 
@@ -759,8 +760,7 @@ FP16 - Selecionar Nível Superior
 
 2.0 Breve descrição dos atores
 
-      2.1 Sistema
-      2.2 Visitante
+      Usuário
 
 3.0 Pré-Condições
 
@@ -769,8 +769,8 @@ FP16 - Selecionar Nível Superior
 4.0  Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o Matrícula Web é acessado.
-      2. Sistema informa níveis superiores ao visitante.
-      3. Visitante seleciona o nível superior desejado.
+      2. O sistema informa níveis superiores ao visitante.
+      3. Usuário seleciona o nível superior desejado.
       4. O nível superior selecionado foi graduação.
       5. Página recarregada com os cursos e as matérias do nível selecionado.
       6. Fim do caso de uso.
@@ -801,8 +801,7 @@ FP17 - Visualizar Curso
 
 2.0 Breve descrição dos atores
 
-      2.1 Sistema
-      2.2 Visitante
+      Usuário
 
 3.0 Pré-Condições
 
@@ -811,10 +810,10 @@ FP17 - Visualizar Curso
 4.0  Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
-      2. Sistema informa campi cadastrados ao visitante.
-      3. Visitante seleciona o campus do curso desejado.
-      4. Sistema informa curso cadastrados ao visitante.
-      5. Visitante seleciona o curso desejado.
+      2. O sistema informa campi cadastrados ao visitante.
+      3. Usuário seleciona o campus do curso desejado.
+      4. O sistema informa curso cadastrados ao visitante.
+      5. Usuário seleciona o curso desejado.
       6. Página recarregada com informações básicas de grau, créditos e permanência do curso.
       7. Fim do caso de uso.
 
@@ -840,8 +839,7 @@ FP18 - Realizar Login
 
 2.0 Breve descrição dos atores
 
-      2.1 Sistema
-      2.2 Aluno
+      Aluno
 
 3.0 Pré-Condições
 
@@ -853,7 +851,7 @@ FP18 - Realizar Login
       2. Aluno seleciona o botão entrar.
       3. Aluno informa suas credenciais.
       4. Aluno resolver o reCAPTCHA.
-      5. Sistema confere credenciais.
+      5. O sistema confere credenciais.
       6. Página recarregada para área restrita a alunos.
       7. Fim do caso de uso.
 
@@ -1142,8 +1140,7 @@ FP24 - Visualizar Disciplina
 
 2.0 Breve descrição dos atores
 
-      2.1 Visitante
-      2.2 Sistema
+      Usuário
 
 3.0 Pré-Condições
 
@@ -1152,10 +1149,10 @@ FP24 - Visualizar Disciplina
 4.0  Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
-      2. Visitante aperta em "Oferta".
-      3. Visitante seleciona o campus da disciplina desejada.
-      4. Visitante seleciona o departamento da disciplina desejada.
-      5. Visitante seleciona disciplina desejada.
+      2. Usuário aperta em "Oferta".
+      3. Usuário seleciona o campus da disciplina desejada.
+      4. Usuário seleciona o departamento da disciplina desejada.
+      5. Usuário seleciona disciplina desejada.
       6. Página recarregada com informações da disciplina desejada.
       7. Fim do caso de uso.
 
@@ -1165,32 +1162,32 @@ FP24 - Visualizar Disciplina
 
             Se no passo 2 do fluxo principal o visitante aperta na "Lupa", então
 
-                  1. Visitante informa disciplina desejada a ser buscada.
-                  2. Sistema informa disciplinas cadastradas com o nome informado ao visitante.
+                  1. Usuário informa disciplina desejada a ser buscada.
+                  2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
                   3. O caso de uso retorna para o passo 3.
 
       5.2. FA19 - Visualizar Disciplina por meio do Fluxo
 
             Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
 
-                  1. Sistema informa campi cadastrados ao visitante.
-                  2. Visitante seleciona o campus do curso desejado.
-                  3. Sistema informa curso cadastrados ao visitante.
-                  4. Visitante seleciona o curso da disciplina desejada.
+                  1. O sistema informa campi cadastrados ao visitante.
+                  2. Usuário seleciona o campus do curso desejado.
+                  3. O sistema informa curso cadastrados ao visitante.
+                  4. Usuário seleciona o curso da disciplina desejada.
                   5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
-                  6. Visitante aperta em "Fluxo".
+                  6. Usuário aperta em "Fluxo".
                   7. O caso de uso retorna para o passo 5.
 
       5.3. FA20 - Visualizar Disciplina por meio do Currículo
 
             Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
 
-                  1. Sistema informa campi cadastrados ao visitante.
-                  2. Visitante seleciona o campus do curso desejado.
-                  3. Sistema informa curso cadastrados ao visitante.
-                  4. Visitante seleciona o curso da disciplina desejada.
+                  1. O sistema informa campi cadastrados ao visitante.
+                  2. Usuário seleciona o campus do curso desejado.
+                  3. O sistema informa curso cadastrados ao visitante.
+                  4. Usuário seleciona o curso da disciplina desejada.
                   5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
-                  6. Visitante aperta em "Currículo".
+                  6. Usuário aperta em "Currículo".
                   7. O caso de uso retorna para o passo 5.
 
 6.0 Fluxo de Excessão
