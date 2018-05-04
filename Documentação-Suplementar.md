@@ -76,21 +76,31 @@ Outros requisitos, como sistemas operacionais e ambientes, requisitos de compati
 
 2 Funcionalidade
 
-  [Esta seção descreve os requisitos funcionais do sistema que são expressos no estilo de linguagem natural. Para muitos aplicativos, isso poderá constituir o volume do Pacote SRS. Deve-se refletir muito para organizar esta seção. Normalmente, ela é organizada por recurso, mas métodos de organização alternativos (como, por exemplo, organização por usuário ou organização por subsistema) também podem ser apropriados. Os requisitos funcionais podem incluir conjuntos de características, recursos e segurança.
-  Quando ferramentas de desenvolvimento de aplicativos (como, por exemplo, ferramentas de requisitos, de modelagem, etc.) forem utilizadas para capturar a funcionalidade, esta seção do documento fará referência à disponibilidade desses dados, indicando o local e o nome da ferramenta usada para capturar os dados.]
-
-  2. <Requisito Funcional Um>
-  [A descrição do requisito deve ser feita aqui.]
+  Tendo em vista a natureza desta documentação, os requisitos funcionais do sistema estão disponíveis no documento de Especificação suplementar, disponível nesta [wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
 3 Usabilidade
-  [Esta seção deve incluir todos os requisitos que afetam a usabilidade. Eis alguns exemplos:
-  especifique o tempo de treinamento necessário para que usuários normais e usuários com conhecimentos avançados se tornem produtivos em operações específicas
-  especifique períodos de tempo mensuráveis para tarefas típicas ou
-  especifique requisitos que estejam em conformidade com padrões de usabilidade comuns (como, por exemplo, os padrões CUA da IBM ou os padrões GUI da Microsoft)]
 
-  3. <Requisito de Usabilidade Um>
+  Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
-    A descrição do requisito.
+  3.1 RU01 - Tempo mínimo para a execução de uma atividade
+
+    É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
+
+  3.2 RU02 - Recuperação à falhas
+
+    É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
+
+  3.3 RU03 - Baixo número de erros na execução de uma tarefa
+
+    Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
+
+  3.4 RU04 - Número pequeno de passos para realização de um processo
+
+    Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
+
+  3.5 RU5 - Facilidade de Uso
+
+    Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades no sistema.
 
 4 Confiabilidade
 
