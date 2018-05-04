@@ -47,12 +47,9 @@ Data | Versão | Descrição | Autor |
 
 1. Introdução
 
-[A introdução da Especificação Suplementar fornece uma visão geral de todo o documento. Ela contém a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral desta Especificação Suplementar.]
+Esta especificação suplementar relata os requisitos do sistema que não estiveram presentes nas demais documentações elaboradas para o matrícula web. Seu foco principal é, por tanto, os requisitos não funcionais do sistema. Dentre estes estão incluídos requisitos de qualidade e segurança no aspecto da interação humano-computador.
 
-A Especificação Suplementar captura os requisitos de sistema que não são capturados imediatamente nos casos de uso do modelo de casos de uso. Entre os requisitos estão incluídos:
-Requisitos legais e reguladores, incluindo padrões de aplicativo.
-Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade, confiabilidade, desempenho e suportabilidade.
-Outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.]
+Os principais requisitos abordados são de usabilidade, confiabilidade, desempenho, design, observações legais, compatibilidade e outros.
 
 2 Finalidade
 
