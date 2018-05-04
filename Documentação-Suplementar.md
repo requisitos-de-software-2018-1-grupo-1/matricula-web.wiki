@@ -1,97 +1,96 @@
+## Histórico de Revisão
+
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
-17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
-17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
+17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
+17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves
+04/05/2018 | 0.2 | Adição de Introdução, Referências, Funcionalidade e Usabilidade | Adrianne Alves
+04/05/2018 | 0.3 | Correção do índice | Vinícius Cantuária
+04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 
 # Universidade de Brasília
 
 ## Matrícula Web
 ## Especificação Suplementar
 
-
 Matrícula Web | Versão:
  -- | --  
 Especificação Suplementar | Data: 17/04/2018
 
-### Histórico de Revisão
-
-Data | Versão | Descrição | Autor |
--- | -- | -- | --
-17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
-17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
-
 ### Índice Analítico
 
-.. | .. | página
--- | -- | --
-1 | Introdução | 4
-1.1 | Finalidade | 4
-1.2 | Escopo | 4
-1.3 | Definições, Acrônimos e Abreviações |4
-1.4 | Referências | 4
-1.5 | Visão Geral | 4
-2 | Funcionalidade | 4
-3 |	Usabilidade	 | 5
-4 |	Confiabilidade |	5
-5 |	Desempenho |	5
-6 |	Suportabilidade |	6
-7 |	Restrições de Design |	6
-8 |	Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line |	6
-9 |	Componentes Adquiridos |	6
-10 |	Interfaces |	6
-11 |	Requisitos de Licenciamento |	7
-12 |	Observações Legais, de Copyright e Outras |	7
-13 |	Padrões Aplicáveis
+  * 1 [Introdução](#introducao)
+    * 1.1 Finalidade
+    * 1.2 [Escopo](#escopo)
+    * 1.3 [Definições, Acrônimos e Abreviações](#daa)
+    * 1.4 [Referências](#referencias)
+  * 2 [Funcionalidade](#funcionalidade)
+  * 3 [Usabilidade](#usabilidade)
+  * 4 Confiabilidade
+  * 5 Desempenho
+  * 6 Suportabilidade
+  * 7 Restrições de Design
+  * 8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+  * 9 Componentes Adquiridos
+  * 10 Interfaces
+  * 11 Requisitos de Licenciamento
+  * 12 Observações Legais, de Copyright e Outras
+  * 13 Padrões Aplicáveis
 
-# Especificação Suplementar
-
-1. Introdução
+### 1 Introdução <a name="introducao"></a>
 
 Esta especificação suplementar relata os requisitos do sistema que não estiveram presentes nas demais documentações elaboradas para o matrícula web. Seu foco principal é, por tanto, os requisitos não funcionais do sistema. Dentre estes estão incluídos requisitos de qualidade e segurança no aspecto da interação humano-computador.
 
 Os principais requisitos abordados são de usabilidade, confiabilidade, desempenho, design, observações legais, compatibilidade e outros.
 
-2 Finalidade
+#### 1.1 Finalidade
 
-  Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
+Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
 
-  1. Escopo
+#### 1.2 Escopo
 
-  Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizaveis tais como segurança, usabilidade, confiabilidade e desempenho.
+  Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizáveis tais como segurança, usabilidade, confiabilidade e desempenho.
 
-  1. Definições, Acrônimos e Abreviações
+#### 1.3 Definições, Acrônimos e Abreviações <a name="daa"></a>
 
-  [Esta subseção fornece as definições de todos os termos, acrônimos e abreviações necessárias à adequada interpretação da Especificação Suplementar. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
+  * MW - Matrícula Web
+  * SIGRA - Sistema de Informações Acadêmicas de Graduação
+  * CPD - Centro de Processamento de Dados/ Centro de Informática
+  * SAA - Secretaria de Administração Acadêmica
+  * UC - Casos de Uso
+  * FP - Fluxo Principal
+  * FA - Fluxo Alternativo
+  * FE - Fluxo de Exceção
 
-  1. Referências
+#### 1.4 Referências <a name="referencias"></a>
 
   FUNPAR.Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>
 
-2 Funcionalidade
+### 2 Funcionalidade <a name="funcionalidade"></a>
 
   Tendo em vista a natureza desta documentação, os requisitos funcionais do sistema estão disponíveis no documento de Especificação suplementar, disponível nesta [wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
-3 Usabilidade
+### 3 Usabilidade <a name="usabilidade"></a>
 
   Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
-  3.1 RU01 - Tempo mínimo para a execução de uma atividade
+  * RU01 - Tempo mínimo para a execução de uma atividade
 
     É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
 
-  3.2 RU02 - Recuperação à falhas
+  * RU02 - Recuperação à falhas
 
     É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
 
-  3.3 RU03 - Baixo número de erros na execução de uma tarefa
+  * RU03 - Baixo número de erros na execução de uma tarefa
 
     Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
 
-  3.4 RU04 - Número pequeno de passos para realização de um processo
+  * RU04 - Número pequeno de passos para realização de um processo
 
     Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
 
-  3.5 RU5 - Facilidade de Uso
+  * RU5 - Facilidade de Uso
 
     Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
