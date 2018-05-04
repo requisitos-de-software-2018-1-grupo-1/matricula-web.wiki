@@ -65,9 +65,8 @@ Os principais requisitos abordados são de usabilidade, confiabilidade, desempen
   [Esta subseção fornece as definições de todos os termos, acrônimos e abreviações necessárias à adequada interpretação da Especificação Suplementar. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
 
   1. Referências
-  [Esta subseção fornece uma lista completa de todos os documentos mencionados na Especificação Suplementar. Identifique cada documento por título, número do relatório (se aplicável), data e organização de publicação. Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.]
-  1. Visão Geral
-  [Esta subseção descreve o que o restante da Especificação Suplementar contém e explica como o documento está organizado.]
+
+  FUNPAR.Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>
 
 2 Funcionalidade
 
