@@ -1,11 +1,7 @@
-## Histórico de Revisão
-
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
-04/05/2018 | 0.2 | Correção do índice | Vinícius Cantuária
-04/05/2018 | 0.3 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 
 # Universidade de Brasília
 
@@ -17,62 +13,59 @@ Matrícula Web | Versão:
  -- | --  
 Especificação Suplementar | Data: 17/04/2018
 
+### Histórico de Revisão
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
+17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
+
 ### Índice Analítico
 
-  * 1 [Introdução](#introducao)
-    * 1.1 Finalidade
-    * 1.2 Escopo
-    * 1.3 [Definições, Acrônimos e Abreviações](#daa)
-    * 1.4 Referências
-    * 1.5 Visão Geral
-  * 2 Funcionalidade
-  * 3 Usabilidade
-  * 4 Confiabilidade
-  * 5 Desempenho
-  * 6 Suportabilidade
-  * 7 Restrições de Design
-  * 8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-  * 9 Componentes Adquiridos
-  * 10 Interfaces
-  * 11 Requisitos de Licenciamento
-  * 12 Observações Legais, de Copyright e Outras
-  * 13 Padrões Aplicáveis
+.. | .. | página
+-- | -- | --
+1 | Introdução | 4
+1.1 | Finalidade | 4
+1.2 | Escopo | 4
+1.3 | Definições, Acrônimos e Abreviações |4
+1.4 | Referências | 4
+1.5 | Visão Geral | 4
+2 | Funcionalidade | 4
+3 |	Usabilidade	 | 5
+4 |	Confiabilidade |	5
+5 |	Desempenho |	5
+6 |	Suportabilidade |	6
+7 |	Restrições de Design |	6
+8 |	Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line |	6
+9 |	Componentes Adquiridos |	6
+10 |	Interfaces |	6
+11 |	Requisitos de Licenciamento |	7
+12 |	Observações Legais, de Copyright e Outras |	7
+13 |	Padrões Aplicáveis
 
-## 1 Introdução <a name="introducao"></a>
+# Especificação Suplementar
 
-[A introdução da Especificação Suplementar fornece uma visão geral de todo o documento. Ela contém a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral desta Especificação Suplementar.]
+1. Introdução
 
-A Especificação Suplementar captura os requisitos de sistema que não são capturados imediatamente nos casos de uso do modelo de casos de uso. Entre os requisitos estão incluídos:
-Requisitos legais e reguladores, incluindo padrões de aplicativo.
-Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade, confiabilidade, desempenho e suportabilidade.
-Outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.]
+Esta especificação suplementar relata os requisitos do sistema que não estiveram presentes nas demais documentações elaboradas para o matrícula web. Seu foco principal é, por tanto, os requisitos não funcionais do sistema. Dentre estes estão incluídos requisitos de qualidade e segurança no aspecto da interação humano-computador.
 
-#### 1.1 Finalidade
+Os principais requisitos abordados são de usabilidade, confiabilidade, desempenho, design, observações legais, compatibilidade e outros.
 
-  [Especifique a finalidade desta Especificação Suplementar.]
+2 Finalidade
 
-#### 1.2 Escopo
+  Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
 
-  [Uma breve descrição do escopo desta Especificação Suplementar; a que Projetos ela está associada e tudo o mais que seja afetado ou influenciado por este documento.]
+  1. Escopo
 
-#### 1.3 Definições, Acrônimos e Abreviações <a name="daa"></a>
+  Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizaveis tais como segurança, usabilidade, confiabilidade e desempenho.
 
-  * MW - Matrícula Web
-  * SIGRA - Sistema de Informações Acadêmicas de Graduação
-  * CPD - Centro de Processamento de Dados/ Centro de Informática
-  * SAA - Secretaria de Administração Acadêmica
-  * UC - Casos de Uso
-  * FP - Fluxo Principal
-  * FA - Fluxo Alternativo
-  * FE - Fluxo de Exceção
+  1. Definições, Acrônimos e Abreviações
 
-#### 1.4 Referências
+  [Esta subseção fornece as definições de todos os termos, acrônimos e abreviações necessárias à adequada interpretação da Especificação Suplementar. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
 
-  [Esta subseção fornece uma lista completa de todos os documentos mencionados na Especificação Suplementar. Identifique cada documento por título, número do relatório (se aplicável), data e organização de publicação. Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+  1. Referências
 
-#### 1.5 Visão Geral
-
-  [Esta subseção descreve o que o restante da Especificação Suplementar contém e explica como o documento está organizado.]
+  FUNPAR.Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>
 
 2 Funcionalidade
 
@@ -100,7 +93,7 @@ Outros requisitos, como sistemas operacionais e ambientes, requisitos de compati
 
   3.5 RU5 - Facilidade de Uso
 
-    Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades no sistema.
+    Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
 4 Confiabilidade
 
