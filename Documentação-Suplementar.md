@@ -26,7 +26,7 @@ Data | Versão | Descrição | Autor |
   * 1 [Introdução](#introducao)
     * 1.1 Finalidade
     * 1.2 Escopo
-    * 1.3 Definições, Acrônimos e Abreviações
+    * 1.3 [Definições, Acrônimos e Abreviações](#daa)
     * 1.4 Referências
     * 1.5 Visão Geral
   * 2 Funcionalidade
@@ -59,9 +59,16 @@ Outros requisitos, como sistemas operacionais e ambientes, requisitos de compati
 
   [Uma breve descrição do escopo desta Especificação Suplementar; a que Projetos ela está associada e tudo o mais que seja afetado ou influenciado por este documento.]
 
-#### 1.3 Definições, Acrônimos e Abreviações
+#### 1.3 Definições, Acrônimos e Abreviações <a name="daa"></a>
 
-  [Esta subseção fornece as definições de todos os termos, acrônimos e abreviações necessárias à adequada interpretação da Especificação Suplementar. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
+  * MW - Matrícula Web
+  * SIGRA - Sistema de Informações Acadêmicas de Graduação
+  * CPD - Centro de Processamento de Dados/ Centro de Informática
+  * SAA - Secretaria de Administração Acadêmica
+  * UC - Casos de Uso
+  * FP - Fluxo Principal
+  * FA - Fluxo Alternativo
+  * FE - Fluxo de Exceção
 
 #### 1.4 Referências
 
