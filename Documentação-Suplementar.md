@@ -53,11 +53,12 @@ Os principais requisitos abordados são de usabilidade, confiabilidade, desempen
 
 2 Finalidade
 
-  [Especifique a finalidade desta Especificação Suplementar.]
+  Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
+
 
   1. Escopo
 
-  [Uma breve descrição do escopo desta Especificação Suplementar; a que Projetos ela está associada e tudo o mais que seja afetado ou influenciado por este documento.]
+  Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizaveis tais como segurança, usabilidade, confiabilidade e desempenho.
 
   1. Definições, Acrônimos e Abreviações
 
