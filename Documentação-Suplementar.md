@@ -1,7 +1,11 @@
+## Histórico de Revisão
+
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
+04/05/2018 | 0.2 | Correção do índice | Vinícius Cantuária
+04/05/2018 | 0.3 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 
 # Universidade de Brasília
 
@@ -12,14 +16,6 @@ Data | Versão | Descrição | Autor |
 Matrícula Web | Versão:
  -- | --  
 Especificação Suplementar | Data: 17/04/2018
-
-### Histórico de Revisão
-
-Data | Versão | Descrição | Autor |
--- | -- | -- | --
-17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
-17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
-04/05/2018 | 0.2 | Correção do índice | Vinícius Cantuária
 
 ### Índice Analítico
 
