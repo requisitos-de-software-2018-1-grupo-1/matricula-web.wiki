@@ -11,7 +11,7 @@ Data | Versão | Descrição | Autor |
 
 Matrícula Web | Versão:
  -- | --  
-Especificação Suplementar | Data:
+Especificação Suplementar | Data: 17/04/2018
 
 ### Histórico de Revisão
 
