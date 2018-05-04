@@ -19,54 +19,57 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.1 | Criação do documento | Adrianne Alves da Silva
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
+04/05/2018 | 0.2 | Correção do índice | Vinícius Cantuária
 
 ### Índice Analítico
 
-.. | .. | página
--- | -- | --
-1 | Introdução | 4
-1.1 | Finalidade | 4
-1.2 | Escopo | 4
-1.3 | Definições, Acrônimos e Abreviações |4
-1.4 | Referências | 4
-1.5 | Visão Geral | 4
-2 | Funcionalidade | 4
-3 |	Usabilidade	 | 5
-4 |	Confiabilidade |	5
-5 |	Desempenho |	5
-6 |	Suportabilidade |	6
-7 |	Restrições de Design |	6
-8 |	Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line |	6
-9 |	Componentes Adquiridos |	6
-10 |	Interfaces |	6
-11 |	Requisitos de Licenciamento |	7
-12 |	Observações Legais, de Copyright e Outras |	7
-13 |	Padrões Aplicáveis
+  * 1 [Introdução](#introducao)
+    * 1.1 Finalidade
+    * 1.2 Escopo
+    * 1.3 Definições, Acrônimos e Abreviações
+    * 1.4 Referências
+    * 1.5 Visão Geral
+  * 2 Funcionalidade
+  * 3 Usabilidade
+  * 4 Confiabilidade
+  * 5 Desempenho
+  * 6 Suportabilidade
+  * 7 Restrições de Design
+  * 8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+  * 9 Componentes Adquiridos
+  * 10 Interfaces
+  * 11 Requisitos de Licenciamento
+  * 12 Observações Legais, de Copyright e Outras
+  * 13 Padrões Aplicáveis
 
-# Especificação Suplementar
+## 1 Introdução <a name="introducao"></a>
 
-1. Introdução
+[A introdução da Especificação Suplementar fornece uma visão geral de todo o documento. Ela contém a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral desta Especificação Suplementar.]
 
-Esta especificação suplementar relata os requisitos do sistema que não estiveram presentes nas demais documentações elaboradas para o matrícula web. Seu foco principal é, por tanto, os requisitos não funcionais do sistema. Dentre estes estão incluídos requisitos de qualidade e segurança no aspecto da interação humano-computador.
+A Especificação Suplementar captura os requisitos de sistema que não são capturados imediatamente nos casos de uso do modelo de casos de uso. Entre os requisitos estão incluídos:
+Requisitos legais e reguladores, incluindo padrões de aplicativo.
+Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade, confiabilidade, desempenho e suportabilidade.
+Outros requisitos, como sistemas operacionais e ambientes, requisitos de compatibilidade e restrições de design.]
 
-Os principais requisitos abordados são de usabilidade, confiabilidade, desempenho, design, observações legais, compatibilidade e outros.
+#### 1.1 Finalidade
 
-2 Finalidade
+  [Especifique a finalidade desta Especificação Suplementar.]
 
-  Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
+#### 1.2 Escopo
 
+  [Uma breve descrição do escopo desta Especificação Suplementar; a que Projetos ela está associada e tudo o mais que seja afetado ou influenciado por este documento.]
 
-  1. Escopo
-
-  Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizaveis tais como segurança, usabilidade, confiabilidade e desempenho.
-
-  1. Definições, Acrônimos e Abreviações
+#### 1.3 Definições, Acrônimos e Abreviações
 
   [Esta subseção fornece as definições de todos os termos, acrônimos e abreviações necessárias à adequada interpretação da Especificação Suplementar. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
 
-  1. Referências
+#### 1.4 Referências
 
-  FUNPAR.Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>
+  [Esta subseção fornece uma lista completa de todos os documentos mencionados na Especificação Suplementar. Identifique cada documento por título, número do relatório (se aplicável), data e organização de publicação. Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+
+#### 1.5 Visão Geral
+
+  [Esta subseção descreve o que o restante da Especificação Suplementar contém e explica como o documento está organizado.]
 
 2 Funcionalidade
 
