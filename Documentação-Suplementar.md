@@ -17,41 +17,45 @@ Matrícula Web | Versão:
  -- | --  
 Especificação Suplementar | Data: 17/04/2018
 
-### Índice Analítico
+## Índice Analítico
 
   * 1 [Introdução](#introducao)
-    * 1.1 Finalidade
+    * 1.1 [Finalidade](#finalidade)
     * 1.2 [Escopo](#escopo)
     * 1.3 [Definições, Acrônimos e Abreviações](#daa)
     * 1.4 [Referências](#referencias)
   * 2 [Funcionalidade](#funcionalidade)
   * 3 [Usabilidade](#usabilidade)
-  * 4 Confiabilidade
-  * 5 Desempenho
-  * 6 Suportabilidade
-  * 7 Restrições de Design
-  * 8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-  * 9 Componentes Adquiridos
-  * 10 Interfaces
-  * 11 Requisitos de Licenciamento
-  * 12 Observações Legais, de Copyright e Outras
-  * 13 Padrões Aplicáveis
+  * 4 [Confiabilidade](#confiabilidade)
+  * 5 [Desempenho](#desempenho)
+  * 6 [Suportabilidade](#suportabilidade)
+  * 7 [Restrições de Design](#rd)
+  * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo)
+  * 9 [Componentes Adquiridos](#ca)
+  * 10 [Interfaces](#interfaces)
+    * 10.1 [Interfaces do Usuário](#iu)
+    * 10.2 [Interfaces de Hardware](#ih)
+    * 10.3 [Interfaces de Software](#is)
+    * 10.4 [Interfaces de Comunicação](#ic)
+  * 11 [Requisitos de Licenciamento](#rl)
+  * 12 [Observações Legais, de Copyright e Outras](#olco)
+  * 13 [Padrões Aplicáveis](#pa)
 
-### 1 Introdução <a name="introducao"></a>
+## 1 Introdução <a name="introducao"></a>
 
 Esta especificação suplementar relata os requisitos do sistema que não estiveram presentes nas demais documentações elaboradas para o matrícula web. Seu foco principal é, por tanto, os requisitos não funcionais do sistema. Dentre estes estão incluídos requisitos de qualidade e segurança no aspecto da interação humano-computador.
 
 Os principais requisitos abordados são de usabilidade, confiabilidade, desempenho, design, observações legais, compatibilidade e outros.
 
-#### 1.1 Finalidade
+### 1.1 Finalidade <a name="finalidade"></a>
 
 Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
 
-#### 1.2 Escopo
+### 1.2 Escopo <a name="escopo"></a>
 
   Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizáveis tais como segurança, usabilidade, confiabilidade e desempenho.
 
-#### 1.3 Definições, Acrônimos e Abreviações <a name="daa"></a>
+### 1.3 Definições, Acrônimos e Abreviações <a name="daa"></a>
 
   * MW - Matrícula Web
   * SIGRA - Sistema de Informações Acadêmicas de Graduação
@@ -62,15 +66,15 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
   * FA - Fluxo Alternativo
   * FE - Fluxo de Exceção
 
-#### 1.4 Referências <a name="referencias"></a>
+### 1.4 Referências <a name="referencias"></a>
 
   FUNPAR.Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>
 
-### 2 Funcionalidade <a name="funcionalidade"></a>
+## 2 Funcionalidade <a name="funcionalidade"></a>
 
   Tendo em vista a natureza desta documentação, os requisitos funcionais do sistema estão disponíveis no documento de Especificação suplementar, disponível nesta [wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
-### 3 Usabilidade <a name="usabilidade"></a>
+## 3 Usabilidade <a name="usabilidade"></a>
 
   Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
@@ -94,7 +98,7 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
     Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
-4 Confiabilidade
+## 4 Confiabilidade <a name="confiabilidade"></a>
 
   [Os requisitos de confiabilidade do sistema devem ser especificados aqui. Eis algumas sugestões:
   Disponibilidade – especifique a porcentagem de tempo disponível ( xx.xx%), as horas de uso, o acesso à manutenção, as operações de modo degradado, etc.
@@ -107,7 +111,8 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
   4. <Requisito de Confiabilidade Um>
     [A descrição do requisito deve ser feita aqui.]
 
-5 Desempenho
+## 5 Desempenho <a name="desempenho"></a>
+
   [As características de desempenho do sistema devem ser descritas nesta seção. Inclua tempos de resposta específicos. Quando aplicável, faça referência, por nome, aos Casos de Uso relacionados.
   Tempo de resposta de uma transação (médio, máximo)
   Taxa de transferência (por exemplo, transações por segundo)
@@ -119,12 +124,13 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
     [A descrição do requisito deve ser feita aqui.]
 
-6 Suportabilidade
+## 6 Suportabilidade <a name="suportabilidade"></a>
+
   [Esta seção indica todos os requisitos que aprimorarão a suportabilidade ou manutenibilidade do sistema que está sendo criado, incluindo padrões de codificação, convenções de nomeação, bibliotecas de classes, acesso à manutenção e utilitários de manutenção.]
   6. <Requisito de Suportabilidade Um>
     [A descrição do requisito deve ser feita aqui.]
 
-7 Restrições de Design
+## 7 Restrições de Design <a name="rd"></a>
 
   [Esta seção deve indicar todas as restrições de design referentes ao sistema que está sendo criado. As restrições de design representam decisões de design que foram impostas e devem ser obedecidas. Entre os exemplos desse tipo de restrição estão linguagens de software, requisitos de processo de software, uso prescrito de ferramentas de desenvolvimento, restrições de design e de arquitetura, componentes comprados, bibliotecas de classes, etc.]
 
@@ -132,42 +138,42 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
     [A descrição do requisito deve ser feita aqui.]
 
-8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+## 8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line <a name="rsaduo"></a>
 
   [Descreve os requisitos (se houver) de documentação de usuário on-line, sistemas de ajuda, observações sobre ajuda, etc.]
 
-9 Componentes Adquiridos
+## 9 Componentes Adquiridos <a name="ca"></a>
 
   [Esta seção descreve todos os componentes adquiridos a serem usados no sistema, restrições de utilização ou de licenciamento aplicáveis e quaisquer padrões associados de compatibilidade/interoperabilidade ou de interface.]
 
-10 Interfaces
+## 10 Interfaces <a name="interfaces"></a>
 
   [Esta seção define as interfaces que devem ser suportadas pelo aplicativo. Ela deve conter especificidades, protocolos, portas e endereços lógicos adequados, entre outros, para que o software possa ser desenvolvido e verificado em relação aos requisitos de interface.]
 
-  10. Interfaces do Usuário
+### 10.1 Interfaces do Usuário <a name="iu"></a>
 
-    [Descreva as interfaces de usuário que deverão ser implementadas pelo software.]
+  [Descreva as interfaces de usuário que deverão ser implementadas pelo software.]
 
-  10. Interfaces de Hardware
+### 10.2 Interfaces de Hardware <a name="ih"></a>
 
   [Esta seção define todas as interfaces de hardware que devem ser suportadas pelo software, incluindo a estrutura lógica, os endereços físicos, o comportamento esperado, etc.]
 
-  10. Interfaces de Software
+### 10.3 Interfaces de Software <a name="is"></a>
 
   [Esta seção descreve as interfaces de software para outros componentes do sistema de software. Podem ser componentes adquiridos, componentes reutilizados de outro aplicativo ou componentes que estão sendo desenvolvidos para subsistemas fora do escopo desta SRS, mas com os quais esse aplicativo de software deve interagir.]
 
-  10. Interfaces de Comunicação
+### 10.4 Interfaces de Comunicação <a name="ic"></a>
 
   [Descreva todas as interfaces de comunicação com outros sistemas ou dispositivos como, por exemplo, redes locais, dispositivos seriais remotos, etc.]
 
-11 Requisitos de Licenciamento
+## 11 Requisitos de Licenciamento <a name="rl"></a>
 
   [Esta seção define todos os requisitos de imposição de licenciamento ou outros requisitos de restrição de utilização que devem ser exibidos pelo software.]
 
-12 Observações Legais, de Copyright e Outras
+## 12 Observações Legais, de Copyright e Outras <a name="olco"></a>
 
   [Esta seção descreve todos os avisos legais necessários, garantias, observações sobre direitos autorais, observações sobre patentes, logomarcas, marcas comerciais ou problemas de conformidade com logotipos referentes ao software.]
 
-13 Padrões Aplicáveis
+## 13 Padrões Aplicáveis <a name="pa"></a>
 
   [Esta seção descreve, por meio de referências, todos os padrões aplicáveis e as seções específicas desses padrões que se aplicam ao sistema que está sendo descrito. Entre esses padrões estão incluídos, por exemplo, padrões legais, de qualidade e reguladores, padrões de indústria referentes à usabilidade, interoperabilidade, internacionalização, compatibilidade com o sistema operacional, etc.]
