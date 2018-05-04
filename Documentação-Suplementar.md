@@ -22,36 +22,26 @@ Data | Versão | Descrição | Autor |
 
 ### Índice Analítico
 
-| | página
+.. | .. | página
 -- | -- | --
-1. | Introdução |	4
-1.1 |	Finalidade |	4
-1.2 |	Escopo	| 4
-1.3	| Definições, Acrônimos e Abreviações |	4
-1.4	| Referências |	4
-1.5 |	Visão Geral |	4
-2. |	Funcionalidade |	4
-2.1	| <Requisito Funcional Um>	| 5
-3. |	Usabilidade	 | 5
-3.1 |	<Requisito de Usabilidade Um> |	5
-4. |	Confiabilidade |	5
-4.1 |	<Requisito de Confiabilidade Um> |	5
-5. |	Desempenho |	5
-5.1 |	<Requisito de Desempenho Um> |	6
-6. |	Suportabilidade |	6
-6.1 |	<Requisito de Suportabilidade Um> |	6
-7. |	Restrições de Design |	6
-7.1 |	<Restrição de Design Um> |	6
-8. |	Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line |	6
-9. |	Componentes Adquiridos |	6
-10. |	Interfaces |	6
-10.1 |	Interfaces do Usuário |	6
-10.2 |	Interfaces de Hardware |	6
-10.3 |	Interfaces de Software |	6
-10.4 |	Interfaces de Comunicação |	7
-11. |	Requisitos de Licenciamento |	7
-12. |	Observações Legais, de Copyright e Outras |	7
-13. |	Padrões Aplicáveis
+1 | Introdução | 4
+1.1 | Finalidade | 4
+1.2 | Escopo | 4
+1.3 | Definições, Acrônimos e Abreviações |4
+1.4 | Referências | 4
+1.5 | Visão Geral | 4
+2 | Funcionalidade | 4
+3 |	Usabilidade	 | 5
+4 |	Confiabilidade |	5
+5 |	Desempenho |	5
+6 |	Suportabilidade |	6
+7 |	Restrições de Design |	6
+8 |	Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line |	6
+9 |	Componentes Adquiridos |	6
+10 |	Interfaces |	6
+11 |	Requisitos de Licenciamento |	7
+12 |	Observações Legais, de Copyright e Outras |	7
+13 |	Padrões Aplicáveis
 
 # Especificação Suplementar
 
