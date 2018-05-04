@@ -69,11 +69,11 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ### 1.4 Referências <a name="referencias"></a>
 
-  FUNPAR.Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>
+  [FUNPAR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm)
 
 ## 2 Funcionalidade <a name="funcionalidade"></a>
 
-  Tendo em vista a natureza desta documentação, os requisitos funcionais do sistema estão disponíveis no documento de Especificação suplementar, disponível nesta [wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+  Tendo em vista a natureza desta documentação, os requisitos funcionais do sistema estão disponíveis no documento de [Especificação dos Casos de Uso](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
 ## 3 Usabilidade <a name="usabilidade"></a>
 
