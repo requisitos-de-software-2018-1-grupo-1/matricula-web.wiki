@@ -7,6 +7,7 @@ Data | Versão | Descrição | Autor |
 04/05/2018 | 0.2 | Adição de Introdução, Referências, Funcionalidade e Usabilidade | Adrianne Alves
 04/05/2018 | 0.3 | Correção do índice | Vinícius Cantuária
 04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
+04/05/2018 | 0.5 | Adição de tags | Vinícius Cantuária
 
 # Universidade de Brasília
 
