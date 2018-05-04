@@ -198,7 +198,18 @@ Permite que o usuário visualize as informações sobre as ofertas e sobre o cur
 
 #### 10.1.2 Interface de Login
 
-Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
+6 Suportabilidade
+  Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
+
+       Modelo     | Aparelho                             | Sistema Operacional   |    
+   -- | -- | --
+   iPhone         | Qualquer Aparelho                    | iOS 1 ou Superior
+   iPad           | Qualquer Aparelho                    | iOS 01 ou Superior         
+   iPod           | 5ª geração do iPod Touch ou superior | iOS 3.1.3 ou Superior      
+   Android        | Qualquer Aparelho                    | Android OS 1.0 ou Superior
+   Tablet Android | Qualquer Aparelho                    | Android OS 1.0 ou Superior
+   Mac            | Qualquer Aparelho                    | MAC OS X 9.0 ou Superior   
+   Windows        | Qualquer Aparelho                    | Windows 97 ou Superior     
 
 #### 10.1.3 Interface pós-login
 
