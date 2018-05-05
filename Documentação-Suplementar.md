@@ -8,6 +8,7 @@ Data | Versão | Descrição | Autor |
 04/05/2018 | 0.3 | Correção do índice | Vinícius Cantuária
 04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 04/05/2018 | 0.5 | Adição de tags | Vinícius Cantuária
+05/05/2018 | 0.6 | Adição de Confiabilidade | Vinícius Cantuária
 
 # Universidade de Brasília
 
@@ -101,16 +102,34 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ## 4 Confiabilidade <a name="confiabilidade"></a>
 
-  [Os requisitos de confiabilidade do sistema devem ser especificados aqui. Eis algumas sugestões:
-  Disponibilidade – especifique a porcentagem de tempo disponível ( xx.xx%), as horas de uso, o acesso à manutenção, as operações de modo degradado, etc.
-  Tempo Médio entre Falhas (MTBF) – normalmente especificado em horas, mas também poderá ser especificado em termos de dias, meses ou anos.
-  Tempo Médio para Reparo (MTTR) – quanto tempo o sistema poderá ficar sem funcionar após uma falha?
-  Exatidão – especifique a precisão (resolução) e exatidão (através de algum padrão conhecido) necessárias na saída dos sistemas.
-  Taxa máxima de erros ou defeitos – geralmente expressa em termos de erros/KLOC (thousands of lines of code, milhares de linhas de código) ou de erros/ponto de função.
-  Taxa de erros ou defeitos – categorizada em termos de erros de pouca, média ou muita importância: os requisitos devem definir o que se entende por erro “crítico”(por exemplo, perda total de dados ou total incapacidade de usar determinadas partes da funcionalidade do sistema).]
+  * Segurança
 
-  4. <Requisito de Confiabilidade Um>
-    [A descrição do requisito deve ser feita aqui.]
+    Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
+
+  * Disponibilidade
+
+    O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos.
+
+    A manutenção deve ser feita em um período fora do horário de pico, pela madrugada, e fora do período de matrícula e ajustes, no início do semestre.
+
+  * Tempo Médio entre Falhas (MTBF)
+
+    O tempo médio entre falhas do sistema de ser de um mês.
+
+  * Tempo Médio para Reparo (MTTR)
+
+    O tempo médio de reparo de ser de um dia.
+
+  * Taxa de erros ou defeitos
+
+Categoria | Erro |
+-- | --
+Pouca importância | Sistema demorar para responder.
+Média importância | Sistema ficar fora do ar fora do período de matrícula e ajustes.
+Muita importância | Perda total dos dados de autenticação.
+  | Vazamento dos dados de autenticação.
+  | Total incapacidade da funcionalidade de login.
+  | Sistema ficar fora do ar no período de matrícula e ajustes.
 
 ## 5 Desempenho <a name="desempenho"></a>
 
