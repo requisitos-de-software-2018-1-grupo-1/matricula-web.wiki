@@ -223,6 +223,18 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
   * Copyright © 2016 Universidade de Brasília. Todos os direitos reservados.
 
+  Reconhecida internacionalmente como instituição dedicada ao ensino, à pesquisa e à extensão, a Universidade de Brasília é marca associada à qualidade. Seu nome é um de seus principais patrimônios. A expressão Universidade de Brasília e a sigla UnB remetem a um dos maiores centros de formação superior do país e evocam uma instituição calcada no pioneirismo. Desta forma, a marca UnB representa muito mais que um sinal ou um grafismo. Figura, simbolicamente, os valores desta universidade.
+
+  Consciente da importância de tal patrimônio, a UnB desenvolveu um novo manual de identidade visual, documentando as manifestações visuais de sua marca. Resultado de intenso trabalho de pesquisa e desenvolvimento, este projeto tem como principais objetivos a normatização do uso da marca UnB e a uniformização dos padrões de comunicação visual da universidade.
+
+  Para que estes objetivos sejam alcançados, a UnB disponibiliza à comunidade universitária os meios adequados para a formação de agentes da marca UnB. Como resultado da aplicação das orientações contidas neste manual, espera-se uma percepção positiva da marca UnB.
+
+  A Secretaria de Comunicação é o departamento responsável pela gestão de comunicação da marca UnB. Provedora de métodos e instrumentos que sustentam, protegem e valorizam a imagem da instituição, está à disposição para esclarecer dúvidas em relação à utilização da marca. Deve ser avisada sobre aplicações fora dos padrões especificados neste manual.
+
+  O Núcleo de Propriedade Intelectual, localizado no Centro de Apoio ao Desenvolvimento Tecnológico - CDT da universidade, é o órgão responsável pela gestão comercial da marca UnB. A utilização comercial da marca UnB sem autorização prévia é expressamente proibida e deve ser comunicada ao Núcleo de Propriedade Intelectual.
+
+  A Fundação Universidade de Brasília é detentora exclusiva do uso e comercialização de suas marcas. Os registros protegem o símbolo (registro de marca figurativa) e os nomes UnB e Universidade de Brasília (registro de marca mista).
+
 ## 13 Padrões Aplicáveis <a name="pa"></a>
 
   [Esta seção descreve, por meio de referências, todos os padrões aplicáveis e as seções específicas desses padrões que se aplicam ao sistema que está sendo descrito. Entre esses padrões estão incluídos, por exemplo, padrões legais, de qualidade e reguladores, padrões de indústria referentes à usabilidade, interoperabilidade, internacionalização, compatibilidade com o sistema operacional, etc.]
