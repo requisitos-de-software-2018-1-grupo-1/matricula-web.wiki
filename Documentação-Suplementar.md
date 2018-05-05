@@ -31,19 +31,19 @@ Especificação Suplementar | Data: 17/04/2018
   * 2 [Funcionalidade](#funcionalidade)
   * 3 [Usabilidade](#usabilidade)
   * 4 [Confiabilidade](#confiabilidade)
-  * 5 [Desempenho](#desempenho)
-  * 6 [Suportabilidade](#suportabilidade)
-  * 7 [Restrições de Design](#rd)
-  * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo)
-  * 9 [Componentes Adquiridos](#ca)
+  <!-- * 5 [Desempenho](#desempenho) -->
+  <!-- * 6 [Suportabilidade](#suportabilidade) -->
+  <!-- * 7 [Restrições de Design](#rd) -->
+  <!-- * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo) -->
+  <!-- * 9 [Componentes Adquiridos](#ca) -->
   * 10 [Interfaces](#interfaces)
     * 10.1 [Interfaces do Usuário](#iu)
     * 10.2 [Interfaces de Hardware](#ih)
     * 10.3 [Interfaces de Software](#is)
     * 10.4 [Interfaces de Comunicação](#ic)
-  * 11 [Requisitos de Licenciamento](#rl)
+  <!-- * 11 [Requisitos de Licenciamento](#rl) -->
   * 12 [Observações Legais, de Copyright e Outras](#olco)
-  * 13 [Padrões Aplicáveis](#pa)
+  <!-- * 13 [Padrões Aplicáveis](#pa) -->
 
 ## 1 Introdução <a name="introducao"></a>
 
