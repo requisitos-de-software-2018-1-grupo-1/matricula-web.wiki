@@ -171,29 +171,46 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ### 10.1 Interfaces do Usuário <a name="iu"></a>
 
-- Tela Inicial : Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
-- Interface de Login : Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
-- Interface pós-login: Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
-- Interface de Curso : Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
-- Interface de Oferta : Permite que o usuário veja as ofertas das disciplinas desejadas.
-- Interface de matrícula : Permite que o usuário se matricule na matéria que ele desejar.
+  * Tela Inicial
+
+    Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
+
+  * Interface de Login
+
+    Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
+
+  * Interface pós-login
+
+    Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
+
+  * Interface de Curso
+
+    Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
+
+  * Interface de Oferta
+
+    Permite que o usuário veja as ofertas das disciplinas desejadas.
+
+  * Interface de matrícula
+
+    Permite que o usuário se matricule na matéria que ele desejar.
 
 ### 10.2 Interfaces de Hardware <a name="ih"></a>
 
-  - Smartphone
-  - Computador Desktop
-  - Computador Notebook
-  - Tablet
+  * Smartphone
+  * Computador Desktop
+  * Computador Notebook
+  * Tablet
 
 ### 10.3 Interfaces de Software <a name="is"></a>
 
-  - O Matrícula Web possui integração com o site aluno.unb.br, para realizar a solicitação de uma nova senha.
+  O Matrícula Web possui integração com o site aluno.unb.br, para realizar a solicitação de uma nova senha.
 
 ### 10.4 Interfaces de Comunicação <a name="ic"></a>
 
-  - Ethernet
-  - Wifi
-  - Rede móvel
+  * Ethernet
+  * Wi-Fi
+  * Rede móvel
 
 ## 11 Requisitos de Licenciamento <a name="rl"></a>
 
