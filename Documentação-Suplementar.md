@@ -9,7 +9,8 @@ Data | Versão | Descrição | Autor |
 04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 04/05/2018 | 0.5 | Adição de tags | Vinícius Cantuária
 05/05/2018 | 0.6 | Adição de Confiabilidade | Vinícius Cantuária
-06/05/2018 | 0.7 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.7 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.8 | Adição de Copyrights | Vinícius Cantuária
 
 # Universidade de Brasília
 
@@ -218,7 +219,9 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ## 12 Observações Legais, de Copyright e Outras <a name="olco"></a>
 
-  [Esta seção descreve todos os avisos legais necessários, garantias, observações sobre direitos autorais, observações sobre patentes, logomarcas, marcas comerciais ou problemas de conformidade com logotipos referentes ao software.]
+  * Copyright © 2018 CPD - Centro de Informática
+
+  * Copyright © 2016 Universidade de Brasília. Todos os direitos reservados.
 
 ## 13 Padrões Aplicáveis <a name="pa"></a>
 
