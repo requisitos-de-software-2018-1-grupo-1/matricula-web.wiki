@@ -9,6 +9,7 @@ Data | Versão | Descrição | Autor |
 04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 04/05/2018 | 0.5 | Adição de tags | Vinícius Cantuária
 05/05/2018 | 0.6 | Adição de Confiabilidade | Vinícius Cantuária
+06/05/2018 | 0.7 | Adição de Interfaces | Matheus Roberto
 
 # Universidade de Brasília
 
@@ -168,23 +169,31 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ## 10 Interfaces <a name="interfaces"></a>
 
-  [Esta seção define as interfaces que devem ser suportadas pelo aplicativo. Ela deve conter especificidades, protocolos, portas e endereços lógicos adequados, entre outros, para que o software possa ser desenvolvido e verificado em relação aos requisitos de interface.]
-
 ### 10.1 Interfaces do Usuário <a name="iu"></a>
 
-  [Descreva as interfaces de usuário que deverão ser implementadas pelo software.]
+- Tela Inicial : Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
+- Interface de Login : Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
+- Interface pós-login: Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
+- Interface de Curso : Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
+- Interface de Oferta : Permite que o usuário veja as ofertas das disciplinas desejadas.
+- Interface de matrícula : Permite que o usuário se matricule na matéria que ele desejar.
 
 ### 10.2 Interfaces de Hardware <a name="ih"></a>
 
-  [Esta seção define todas as interfaces de hardware que devem ser suportadas pelo software, incluindo a estrutura lógica, os endereços físicos, o comportamento esperado, etc.]
+  - Smartphone
+  - Computador Desktop
+  - Computador Notebook
+  - Tablet
 
 ### 10.3 Interfaces de Software <a name="is"></a>
 
-  [Esta seção descreve as interfaces de software para outros componentes do sistema de software. Podem ser componentes adquiridos, componentes reutilizados de outro aplicativo ou componentes que estão sendo desenvolvidos para subsistemas fora do escopo desta SRS, mas com os quais esse aplicativo de software deve interagir.]
+  - O Matrícula Web possui integração com o site aluno.unb.br, para realizar a solicitação de uma nova senha.
 
 ### 10.4 Interfaces de Comunicação <a name="ic"></a>
 
-  [Descreva todas as interfaces de comunicação com outros sistemas ou dispositivos como, por exemplo, redes locais, dispositivos seriais remotos, etc.]
+  - Ethernet
+  - Wifi
+  - Rede móvel
 
 ## 11 Requisitos de Licenciamento <a name="rl"></a>
 
