@@ -122,14 +122,14 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
   * Taxa de erros ou defeitos
 
-Categoria | Erro |
--- | --
-Pouca importância | Sistema demorar para responder.
-Média importância | Sistema ficar fora do ar fora do período de matrícula e ajustes.
-Muita importância | Perda total dos dados de autenticação.
-  | Vazamento dos dados de autenticação.
-  | Total incapacidade da funcionalidade de login.
-  | Sistema ficar fora do ar no período de matrícula e ajustes.
+| Categoria | Erro |
+| -- | --
+| Pouca importância | Sistema demorar para responder.
+| Média importância | Sistema ficar fora do ar fora do período de matrícula e ajustes.
+| Muita importância | Perda total dos dados de autenticação.
+| | Vazamento dos dados de autenticação.
+| | Total incapacidade da funcionalidade de login.
+| | Sistema ficar fora do ar no período de matrícula e ajustes.
 
 ## 5 Desempenho <a name="desempenho"></a>
 
