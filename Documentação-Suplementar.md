@@ -16,7 +16,8 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 0.8 | Adição de Copyrights | Vinícius Cantuária
 05/05/2018 | 0.9 | Adição de Desempenho | Adrianne Alves
 05/05/2018 | 1.0 | Adição de Restrições de Design  | Adrianne Alves
-05/05/2018 | 1.1 | Requisitos de Sistema de Ajuda  | Adrianne Alves
+05/05/2018 | 1.1 | Adição Requisitos de Sistema de Ajuda  | Adrianne Alves
+05/05/2018 | 1.2 | Adição de Componentes Adquiridos  | Adrianne Alves
 
 # Universidade de Brasília
 
@@ -25,7 +26,7 @@ Data | Versão | Descrição | Autor |
 
 Matrícula Web | Versão:
  -- | --  
-Especificação Suplementar | Data: 17/04/2018
+Especificação Suplementar | Data: 05/05/2018
 
 ## Índice Analítico
 
@@ -41,7 +42,7 @@ Especificação Suplementar | Data: 17/04/2018
   * 6 [Suportabilidade](#suportabilidade)
   * 7 [Restrições de Design](#rd)
   * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo)
-  <!-- * 9 [Componentes Adquiridos](#ca) -->
+  * 9 [Componentes Adquiridos](#ca)
   * 10 [Interfaces](#interfaces)
     * 10.1 [Interfaces do Usuário](#iu)
     * 10.2 [Interfaces de Hardware](#ih)
@@ -173,7 +174,17 @@ O sistema deve apresentar um componente de ajuda para cada funcionalidade, a fim
 
 ## 9. Componentes Adquiridos <a name="ca"></a>
 
-  [Esta seção descreve todos os componentes adquiridos a serem usados no sistema, restrições de utilização ou de licenciamento aplicáveis e quaisquer padrões associados de compatibilidade/interoperabilidade ou de interface.]
+### 9.1 Componentes
+
+Será utilizado o componente captcha para evitar spans, assim, será preciso uma chave de api fornecida pelo google.
+
+### 9.2 Restrição de Uso
+
+O sistema poderá ser utilizado por qualquer tipo de usuário, através do perfil de visitante.
+
+### 9.3 compatibilidade
+
+O sistema deve ser compatível com todos os navegadores existentes, a fim de permitir acesso através de diferentes dispositivos.
 
 ## 10. Interfaces <a name="interfaces"></a>
 
