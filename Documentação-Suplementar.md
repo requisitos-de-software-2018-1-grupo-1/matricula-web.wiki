@@ -15,6 +15,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 0.7 | Adição de Interfaces | Matheus Roberto
 05/05/2018 | 0.8 | Adição de Copyrights | Vinícius Cantuária
 05/05/2018 | 0.9 | Adição de Desempenho | Adrianne Alves
+05/05/2018 | 1.0 | Adição de Restrições de Design  | Adrianne Alves
 
 # Universidade de Brasília
 
@@ -37,7 +38,7 @@ Especificação Suplementar | Data: 17/04/2018
   * 4 [Confiabilidade](#confiabilidade)
   * 5 [Desempenho](#desempenho)
   * 6 [Suportabilidade](#suportabilidade)
-  <!-- * 7 [Restrições de Design](#rd) -->
+  * 7 [Restrições de Design](#rd)
   <!-- * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo) -->
   <!-- * 9 [Componentes Adquiridos](#ca) -->
   * 10 [Interfaces](#interfaces)
@@ -153,13 +154,17 @@ Devido o grande número de acessos durante o período de matrícula, o sistema d
 
 ## 6. Suportabilidade <a name="suportabilidade"></a>
 
-  [Esta seção indica todos os requisitos que aprimorarão a suportabilidade ou manutenibilidade do sistema que está sendo criado, incluindo padrões de codificação, convenções de nomeação, bibliotecas de classes, acesso à manutenção e utilitários de manutenção.]
-  6. <Requisito de Suportabilidade Um>
-    [A descrição do requisito deve ser feita aqui.]
+[Lebron]
 
 ## 7.  Restrições de Design <a name="rd"></a>
 
-  [Esta seção deve indicar todas as restrições de design referentes ao sistema que está sendo criado. As restrições de design representam decisões de design que foram impostas e devem ser obedecidas. Entre os exemplos desse tipo de restrição estão linguagens de software, requisitos de processo de software, uso prescrito de ferramentas de desenvolvimento, restrições de design e de arquitetura, componentes comprados, bibliotecas de classes, etc.]
+### 7.1 Processo de software
+
+Deseja - se que o sistema seja desenvolvido utilizando a metodologia ágil de modo que cada incremento seja testado devidamente antes de ser incorporado.
+
+### 7.2 Design
+
+O sistema deve possuir um design intuitivo, utilizando um formato de posicionamento de informações claro e que facilite a visualização.
 
 ## 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line <a name="rsaduo"></a>
 
