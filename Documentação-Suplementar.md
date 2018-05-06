@@ -18,6 +18,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 1.0 | Adição de Restrições de Design  | Adrianne Alves
 05/05/2018 | 1.1 | Adição Requisitos de Sistema de Ajuda  | Adrianne Alves
 05/05/2018 | 1.2 | Adição de Componentes Adquiridos  | Adrianne Alves
+05/05/2018 | 2.0 | Adição de Licenciamento  | Adrianne Alves
 
 # Universidade de Brasília
 
@@ -48,9 +49,8 @@ Especificação Suplementar | Data: 05/05/2018
     * 10.2 [Interfaces de Hardware](#ih)
     * 10.3 [Interfaces de Software](#is)
     * 10.4 [Interfaces de Comunicação](#ic)
-  <!-- * 11 [Requisitos de Licenciamento](#rl) -->
+  * 11 [Requisitos de Licenciamento](#rl)
   * 12 [Observações Legais, de Copyright e Outras](#olco)
-  <!-- * 13 [Padrões Aplicáveis](#pa) -->
 
 ## 1. Introdução <a name="introducao"></a>
 
@@ -233,7 +233,7 @@ Permite que o usuário se matricule na matéria que ele desejar.
 
 ## 11. Requisitos de Licenciamento <a name="rl"></a>
 
-  [Esta seção define todos os requisitos de imposição de licenciamento ou outros requisitos de restrição de utilização que devem ser exibidos pelo software.]
+  O Núcleo de Propriedade Intelectual, localizado no Centro de Apoio ao Desenvolvimento Tecnológico - CDT da universidade, é o órgão responsável pela gestão comercial da marca UnB. A utilização comercial da marca UnB sem autorização prévia é expressamente proibida e deve ser comunicada ao Núcleo de Propriedade Intelectual. Dessa forma, o software deve apresentar o Copyright da marca.
 
 ## 12. Observações Legais, de Copyright e Outras <a name="olco"></a>
 
@@ -248,7 +248,5 @@ Permite que o usuário se matricule na matéria que ele desejar.
   Para que estes objetivos sejam alcançados, a UnB disponibiliza à comunidade universitária os meios adequados para a formação de agentes da marca UnB. Como resultado da aplicação das orientações contidas neste manual, espera-se uma percepção positiva da marca UnB.
 
   A Secretaria de Comunicação é o departamento responsável pela gestão de comunicação da marca UnB. Provedora de métodos e instrumentos que sustentam, protegem e valorizam a imagem da instituição, está à disposição para esclarecer dúvidas em relação à utilização da marca. Deve ser avisada sobre aplicações fora dos padrões especificados neste manual.
-
-  O Núcleo de Propriedade Intelectual, localizado no Centro de Apoio ao Desenvolvimento Tecnológico - CDT da universidade, é o órgão responsável pela gestão comercial da marca UnB. A utilização comercial da marca UnB sem autorização prévia é expressamente proibida e deve ser comunicada ao Núcleo de Propriedade Intelectual.
 
   A Fundação Universidade de Brasília é detentora exclusiva do uso e comercialização de suas marcas. Os registros protegem o símbolo (registro de marca figurativa) e os nomes UnB e Universidade de Brasília (registro de marca mista).
