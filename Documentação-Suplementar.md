@@ -16,6 +16,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 0.8 | Adição de Copyrights | Vinícius Cantuária
 05/05/2018 | 0.9 | Adição de Desempenho | Adrianne Alves
 05/05/2018 | 1.0 | Adição de Restrições de Design  | Adrianne Alves
+05/05/2018 | 1.1 | Requisitos de Sistema de Ajuda  | Adrianne Alves
 
 # Universidade de Brasília
 
@@ -39,7 +40,7 @@ Especificação Suplementar | Data: 17/04/2018
   * 5 [Desempenho](#desempenho)
   * 6 [Suportabilidade](#suportabilidade)
   * 7 [Restrições de Design](#rd)
-  <!-- * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo) -->
+  * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo)
   <!-- * 9 [Componentes Adquiridos](#ca) -->
   * 10 [Interfaces](#interfaces)
     * 10.1 [Interfaces do Usuário](#iu)
@@ -168,7 +169,7 @@ O sistema deve possuir um design intuitivo, utilizando um formato de posicioname
 
 ## 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line <a name="rsaduo"></a>
 
-  [Descreve os requisitos (se houver) de documentação de usuário on-line, sistemas de ajuda, observações sobre ajuda, etc.]
+O sistema deve apresentar um componente de ajuda para cada funcionalidade, a fim de oferecer suporte às dúvidas do usuário, melhorando a navegabilidade.
 
 ## 9. Componentes Adquiridos <a name="ca"></a>
 
