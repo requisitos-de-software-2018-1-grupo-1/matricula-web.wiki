@@ -4,7 +4,10 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves
-04/05/2018 | 0.2 | Adição de Introdução, Referências, Funcionalidade e Usabilidade | Adrianne Alves
+04/05/2018 | 0.2 | Adição de Introdução | Adrianne Alves
+04/05/2018 | 0.21 | Adição de Referências | Adrianne Alves
+04/05/2018 | 0.22 | Adição de Funcionalidade | Adrianne Alves
+04/05/2018 | 0.22 | Adição de Usabilidade | Adrianne Alves
 04/05/2018 | 0.3 | Correção do índice | Vinícius Cantuária
 04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
 04/05/2018 | 0.5 | Adição de tags | Vinícius Cantuária
