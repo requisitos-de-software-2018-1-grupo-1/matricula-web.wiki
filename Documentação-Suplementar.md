@@ -14,6 +14,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 0.6 | Adição de Confiabilidade | Vinícius Cantuária
 05/05/2018 | 0.7 | Adição de Interfaces | Matheus Roberto
 05/05/2018 | 0.8 | Adição de Copyrights | Vinícius Cantuária
+05/05/2018 | 0.9 | Adição de Desempenho | Adrianne Alves
 
 # Universidade de Brasília
 
@@ -34,7 +35,7 @@ Especificação Suplementar | Data: 17/04/2018
   * 2 [Funcionalidade](#funcionalidade)
   * 3 [Usabilidade](#usabilidade)
   * 4 [Confiabilidade](#confiabilidade)
-  <!-- * 5 [Desempenho](#desempenho) -->
+  * 5 [Desempenho](#desempenho) 
   <!-- * 6 [Suportabilidade](#suportabilidade) -->
   <!-- * 7 [Restrições de Design](#rd) -->
   <!-- * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo) -->
@@ -48,7 +49,7 @@ Especificação Suplementar | Data: 17/04/2018
   * 12 [Observações Legais, de Copyright e Outras](#olco)
   <!-- * 13 [Padrões Aplicáveis](#pa) -->
 
-## 1 Introdução <a name="introducao"></a>
+## 1. Introdução <a name="introducao"></a>
 
 Esta especificação suplementar relata os requisitos do sistema que não estiveram presentes nas demais documentações elaboradas para o matrícula web. Seu foco principal é, por tanto, os requisitos não funcionais do sistema. Dentre estes estão incluídos requisitos de qualidade e segurança no aspecto da interação humano-computador.
 
@@ -75,13 +76,13 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ### 1.4 Referências <a name="referencias"></a>
 
-  * [FUNPAR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm)
+  * FUNPAR. Disponível em : <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm>. Acesso em: 17/04/2018
 
-## 2 Funcionalidade <a name="funcionalidade"></a>
+## 2. Funcionalidade <a name="funcionalidade"></a>
 
   Tendo em vista a natureza desta documentação, os requisitos funcionais do sistema estão disponíveis no documento de [Especificação dos Casos de Uso](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso).
 
-## 3 Usabilidade <a name="usabilidade"></a>
+## 3. Usabilidade <a name="usabilidade"></a>
 
   Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
@@ -105,7 +106,7 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
     Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
-## 4 Confiabilidade <a name="confiabilidade"></a>
+## 4. Confiabilidade <a name="confiabilidade"></a>
 
   * Segurança
 
@@ -136,26 +137,27 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 | | Total incapacidade da funcionalidade de login.
 | | Sistema ficar fora do ar no período de matrícula e ajustes.
 
-## 5 Desempenho <a name="desempenho"></a>
+## 5. Desempenho <a name="desempenho"></a>
 
-  [As características de desempenho do sistema devem ser descritas nesta seção. Inclua tempos de resposta específicos. Quando aplicável, faça referência, por nome, aos Casos de Uso relacionados.
-  Tempo de resposta de uma transação (médio, máximo)
-  Taxa de transferência (por exemplo, transações por segundo)
-  Capacidade( por exemplo, o número de clientes ou de transações que o sistema pode acomodar)
-  Modos de degradação (o modo aceitável de operação quando o sistema tiver sido degradado de alguma maneira)
-  Uso de recursos: memória, disco, comunicações, etc]
+  * RD01 - Otimização de acessos
 
-  5. <Requisito de Desempenho Um>
+  Devido o grande número de acessos durante o período de matrícula, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
 
-    [A descrição do requisito deve ser feita aqui.]
+  * RD02 - Tempo de processamento
 
-## 6 Suportabilidade <a name="suportabilidade"></a>
+  O sistema não deve ultrapassar 30 segundos para processar a requisição de uma atividade.
+
+  * RD03 - Tempo de resposta
+
+  O tempo de resposta de uma pesquisa no sistema não deve ultrapassar o prazo máximo de 1 minuto.
+
+## 6. Suportabilidade <a name="suportabilidade"></a>
 
   [Esta seção indica todos os requisitos que aprimorarão a suportabilidade ou manutenibilidade do sistema que está sendo criado, incluindo padrões de codificação, convenções de nomeação, bibliotecas de classes, acesso à manutenção e utilitários de manutenção.]
   6. <Requisito de Suportabilidade Um>
     [A descrição do requisito deve ser feita aqui.]
 
-## 7 Restrições de Design <a name="rd"></a>
+## 7.  Restrições de Design <a name="rd"></a>
 
   [Esta seção deve indicar todas as restrições de design referentes ao sistema que está sendo criado. As restrições de design representam decisões de design que foram impostas e devem ser obedecidas. Entre os exemplos desse tipo de restrição estão linguagens de software, requisitos de processo de software, uso prescrito de ferramentas de desenvolvimento, restrições de design e de arquitetura, componentes comprados, bibliotecas de classes, etc.]
 
@@ -163,15 +165,15 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
     [A descrição do requisito deve ser feita aqui.]
 
-## 8 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line <a name="rsaduo"></a>
+## 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line <a name="rsaduo"></a>
 
   [Descreve os requisitos (se houver) de documentação de usuário on-line, sistemas de ajuda, observações sobre ajuda, etc.]
 
-## 9 Componentes Adquiridos <a name="ca"></a>
+## 9. Componentes Adquiridos <a name="ca"></a>
 
   [Esta seção descreve todos os componentes adquiridos a serem usados no sistema, restrições de utilização ou de licenciamento aplicáveis e quaisquer padrões associados de compatibilidade/interoperabilidade ou de interface.]
 
-## 10 Interfaces <a name="interfaces"></a>
+## 10. Interfaces <a name="interfaces"></a>
 
 ### 10.1 Interfaces do Usuário <a name="iu"></a>
 
@@ -237,7 +239,3 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
   O Núcleo de Propriedade Intelectual, localizado no Centro de Apoio ao Desenvolvimento Tecnológico - CDT da universidade, é o órgão responsável pela gestão comercial da marca UnB. A utilização comercial da marca UnB sem autorização prévia é expressamente proibida e deve ser comunicada ao Núcleo de Propriedade Intelectual.
 
   A Fundação Universidade de Brasília é detentora exclusiva do uso e comercialização de suas marcas. Os registros protegem o símbolo (registro de marca figurativa) e os nomes UnB e Universidade de Brasília (registro de marca mista).
-
-## 13 Padrões Aplicáveis <a name="pa"></a>
-
-  [Esta seção descreve, por meio de referências, todos os padrões aplicáveis e as seções específicas desses padrões que se aplicam ao sistema que está sendo descrito. Entre esses padrões estão incluídos, por exemplo, padrões legais, de qualidade e reguladores, padrões de indústria referentes à usabilidade, interoperabilidade, internacionalização, compatibilidade com o sistema operacional, etc.]
