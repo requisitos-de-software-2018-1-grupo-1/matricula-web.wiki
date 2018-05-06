@@ -35,8 +35,8 @@ Especificação Suplementar | Data: 17/04/2018
   * 2 [Funcionalidade](#funcionalidade)
   * 3 [Usabilidade](#usabilidade)
   * 4 [Confiabilidade](#confiabilidade)
-  * 5 [Desempenho](#desempenho) 
-  <!-- * 6 [Suportabilidade](#suportabilidade) -->
+  * 5 [Desempenho](#desempenho)
+  * 6 [Suportabilidade](#suportabilidade)
   <!-- * 7 [Restrições de Design](#rd) -->
   <!-- * 8 [Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#rsaduo) -->
   <!-- * 9 [Componentes Adquiridos](#ca) -->
@@ -86,47 +86,47 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
   Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
-  * RU01 - Tempo mínimo para a execução de uma atividade
+### 3.1 RU01 - Tempo mínimo para a execução de uma atividade
 
-    É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
+É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
 
-  * RU02 - Recuperação à falhas
+### 3.2 RU02 - Recuperação à falhas
 
-    É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
+É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
 
-  * RU03 - Baixo número de erros na execução de uma tarefa
+### 3.3 RU03 - Baixo número de erros na execução de uma tarefa
 
-    Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
+Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
 
-  * RU04 - Número pequeno de passos para realização de um processo
+### 3.4 RU04 - Número pequeno de passos para realização de um processo
 
-    Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
+Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
 
-  * RU5 - Facilidade de Uso
+### 3.5 RU5 - Facilidade de Uso
 
-    Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
+Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
 ## 4. Confiabilidade <a name="confiabilidade"></a>
 
-  * Segurança
+### 4.1 Segurança
 
-    Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
+Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
 
-  * Disponibilidade
+### 4.2 Disponibilidade
 
-    O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos.
+O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos.
 
-    A manutenção deve ser feita em um período fora do horário de pico, pela madrugada, e fora do período de matrícula e ajustes, no início do semestre.
+A manutenção deve ser feita em um período fora do horário de pico, pela madrugada, e fora do período de matrícula e ajustes, no início do semestre.
 
-  * Tempo Médio entre Falhas (MTBF)
+### 4.3 Tempo Médio entre Falhas (MTBF)
 
-    O tempo médio entre falhas do sistema de ser de um mês.
+O tempo médio entre falhas do sistema de ser de um mês.
 
-  * Tempo Médio para Reparo (MTTR)
+### 4.4 Tempo Médio para Reparo (MTTR)
 
-    O tempo médio de reparo de ser de um dia.
+O tempo médio de reparo de ser de um dia.
 
-  * Taxa de erros ou defeitos
+### 4.5 Taxa de erros ou defeitos
 
 | Categoria | Erro |
 | -- | --
@@ -139,15 +139,15 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ## 5. Desempenho <a name="desempenho"></a>
 
-  * RD01 - Otimização de acessos
+### 5.1 RD01 - Otimização de acessos
 
-  Devido o grande número de acessos durante o período de matrícula, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
+Devido o grande número de acessos durante o período de matrícula, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
 
-  * RD02 - Tempo de processamento
+### 5.2 RD02 - Tempo de processamento
 
   O sistema não deve ultrapassar 30 segundos para processar a requisição de uma atividade.
 
-  * RD03 - Tempo de resposta
+### 5.3 RD03 - Tempo de resposta
 
   O tempo de resposta de uma pesquisa no sistema não deve ultrapassar o prazo máximo de 1 minuto.
 
@@ -161,10 +161,6 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
   [Esta seção deve indicar todas as restrições de design referentes ao sistema que está sendo criado. As restrições de design representam decisões de design que foram impostas e devem ser obedecidas. Entre os exemplos desse tipo de restrição estão linguagens de software, requisitos de processo de software, uso prescrito de ferramentas de desenvolvimento, restrições de design e de arquitetura, componentes comprados, bibliotecas de classes, etc.]
 
-  7. <Restrição de Design Um>
-
-    [A descrição do requisito deve ser feita aqui.]
-
 ## 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line <a name="rsaduo"></a>
 
   [Descreve os requisitos (se houver) de documentação de usuário on-line, sistemas de ajuda, observações sobre ajuda, etc.]
@@ -177,29 +173,29 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
 ### 10.1 Interfaces do Usuário <a name="iu"></a>
 
-  * Tela Inicial
+#### 10.1.1 Tela Inicial
 
-    Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
+Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
 
-  * Interface de Login
+#### 10.1.2 Interface de Login
 
-    Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
+Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
 
-  * Interface pós-login
+#### 10.1.3 Interface pós-login
 
-    Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
+Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
 
-  * Interface de Curso
+#### 10.1.4 Interface de Curso
 
-    Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
+Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
 
-  * Interface de Oferta
+#### 10.1.5 Interface de Oferta
 
-    Permite que o usuário veja as ofertas das disciplinas desejadas.
+Permite que o usuário veja as ofertas das disciplinas desejadas.
 
-  * Interface de matrícula
+#### 10.1.6 Interface de matrícula
 
-    Permite que o usuário se matricule na matéria que ele desejar.
+Permite que o usuário se matricule na matéria que ele desejar.
 
 ### 10.2 Interfaces de Hardware <a name="ih"></a>
 
@@ -218,11 +214,11 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
   * Wi-Fi
   * Rede móvel
 
-## 11 Requisitos de Licenciamento <a name="rl"></a>
+## 11. Requisitos de Licenciamento <a name="rl"></a>
 
   [Esta seção define todos os requisitos de imposição de licenciamento ou outros requisitos de restrição de utilização que devem ser exibidos pelo software.]
 
-## 12 Observações Legais, de Copyright e Outras <a name="olco"></a>
+## 12. Observações Legais, de Copyright e Outras <a name="olco"></a>
 
   * Copyright © 2018 CPD - Centro de Informática
 
