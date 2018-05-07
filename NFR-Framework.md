@@ -26,6 +26,7 @@ As principais abstrações do SIG são:
 ## Aplicação da Estratégia
 
 ![](http://i68.tinypic.com/2r6z0o5.png)
+[Imagem ampliada](http://oi66.tinypic.com/2cxb6es.jpg)
 
 ***
 
