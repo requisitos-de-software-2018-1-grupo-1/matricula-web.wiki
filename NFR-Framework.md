@@ -3,6 +3,7 @@
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 ## Sobre o Framework
 
@@ -24,7 +25,7 @@ As principais abstrações do SIG são:
 
 ## Aplicação da Estratégia
 
-###### Em Breve.
+![](http://i68.tinypic.com/2r6z0o5.png)
 
 ***
 
