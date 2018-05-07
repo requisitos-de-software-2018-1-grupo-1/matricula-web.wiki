@@ -19,6 +19,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 1.1 | Adição Requisitos de Sistema de Ajuda  | Adrianne Alves
 05/05/2018 | 1.2 | Adição de Componentes Adquiridos  | Adrianne Alves
 05/05/2018 | 2.0 | Adição de Licenciamento  | Adrianne Alves
+05/05/2018 | 2.1 | Adição de Suportabilidade | Mateus de Oliveira Barbosa
 
 # Universidade de Brasília
 
@@ -158,7 +159,17 @@ Devido o grande número de acessos durante o período de matrícula, o sistema d
 
 ## 6. Suportabilidade <a name="suportabilidade"></a>
 
-[Lebron]
+   | Modelo | Aparelho | Sistema Operacional |
+| -- | -- | --
+| iPhone | Qualquer Aparelho | iOS 1 ou Superior
+| iPad | Qualquer Aparelho | iOS 1 ou Superior
+| iPod | 5ª geração do iPod Touch ou superior | iOS 3.1.3 ou Superior
+| Android | Qualquer Aparelho | Android OS 1.0 ou Superior
+| Tablet Android | Qualquer Aparelho | Android OS 1.0 ou Superior
+| Mac | Qualquer Aparelho | MAC OS X 9.0 ou Superior
+| Windows | Qualquer Aparelho | Windows 97 ou Superior
+
+O Matricula Web também funciona em diversos sistemas distintos como SmartTvs, Consoles e outros aparelhos desde que estes possuam acesso a algum navegador web.
 
 ## 7.  Restrições de Design <a name="rd"></a>
 
@@ -200,16 +211,6 @@ Permite que o usuário visualize as informações sobre as ofertas e sobre o cur
 
 6 Suportabilidade
   Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
-
-       Modelo     | Aparelho                             | Sistema Operacional   |    
-   -- | -- | --
-   iPhone         | Qualquer Aparelho                    | iOS 1 ou Superior
-   iPad           | Qualquer Aparelho                    | iOS 01 ou Superior         
-   iPod           | 5ª geração do iPod Touch ou superior | iOS 3.1.3 ou Superior      
-   Android        | Qualquer Aparelho                    | Android OS 1.0 ou Superior
-   Tablet Android | Qualquer Aparelho                    | Android OS 1.0 ou Superior
-   Mac            | Qualquer Aparelho                    | MAC OS X 9.0 ou Superior   
-   Windows        | Qualquer Aparelho                    | Windows 97 ou Superior     
 
 #### 10.1.3 Interface pós-login
 
