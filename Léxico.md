@@ -36,6 +36,7 @@ Cada símbolo é descrito com noção e impacto.
 
 * Noção é o que significa o símbolo (denotação).
 * Impacto descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
+[[1](#referencias)]
 
 ## Aplicação da Técnica
 
@@ -942,5 +943,5 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 ***
 
-#### Referências
+#### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
