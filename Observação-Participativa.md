@@ -11,7 +11,7 @@ Data | Versão | Descrição | Autor
 
 Observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Ontem-se os requisitos com base nas tarefas realizadas pelos interessados.
 
-Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferência do Engenheiro de Software no ambiente em estudo.
+Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferência do Engenheiro de Software no ambiente em estudo[[1](#referencias)].
 
 ## Aplicação da Técnica
 
@@ -183,5 +183,5 @@ ID | Descrição | Identificador | Comentário
 
 ***
 
-#### Referências
+#### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
