@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
 
 
 ## Sobre o Framework
@@ -26,9 +27,8 @@ As principais abstrações do SIG são:
 
 ## Aplicação da Estratégia
 
-![](http://i68.tinypic.com/10monee.png)
-[Imagem ampliada](https://camo.githubusercontent.com/c7f1761e9fbecae6b2779607567784f727cc5b2a/687474703a2f2f6936382e74696e797069632e636f6d2f31306d6f6e65652e706e67)
-
+![](https://i.imgur.com/npaBgkF.png)
+[Imagem ampliada](https://i.imgur.com/npaBgkF.png)
 ### Contribuições
 
 * NFR de Usabilidade: Adrianne
