@@ -20,6 +20,7 @@ Must | Prioritários/Críticos para o negócio.
 Should | Importante, mas não são necessários (do ponto de vista estratégico) para entrega neste momento.
 Could |  Desejável, mas não são necessários (do ponto de vista estratégico) e podem melhorar a satisfação do cliente com algum esforço de desenvolvimento.
 Would | Menos crítico, com menos retorno sobre o investimento ou não adequados para serem realizados.
+[[1](#referencias)]
 
 ## Aplicação da Técnica
 
@@ -233,5 +234,5 @@ ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 
 ***
 
-#### Referências
+#### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
