@@ -60,15 +60,15 @@ Esta especificação suplementar relata os requisitos do sistema que não estive
 
 Os principais requisitos abordados são de usabilidade, confiabilidade, desempenho, design, observações legais, compatibilidade e outros.
 
-### 1.1 Finalidade <a name="finalidade"></a>
+### 1.1. Finalidade <a name="finalidade"></a>
 
 Esta especificação suplementar tem como objetivo lidar com os requisitos não funcionais que não foram captados pelos casos de uso.
 
-### 1.2 Escopo <a name="escopo"></a>
+### 1.2. Escopo <a name="escopo"></a>
 
-  Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizáveis tais como segurança, usabilidade, confiabilidade e desempenho.
+Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricula Web. Estes requisitos são funcionalidades não utilizáveis tais como segurança, usabilidade, confiabilidade e desempenho.
 
-### 1.3 Definições, Acrônimos e Abreviações <a name="daa"></a>
+### 1.3. Definições, Acrônimos e Abreviações <a name="daa"></a>
 
   * MW - Matrícula Web
   * SIGRA - Sistema de Informações Acadêmicas de Graduação
@@ -79,7 +79,7 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
   * FA - Fluxo Alternativo
   * FE - Fluxo de Exceção
 
-### 1.4 Referências <a name="referencias"></a>
+### 1.4. Referências <a name="referencias"></a>
 
   * FUNPAR: http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_sspec.htm, acessado em 17 de abril de 2018.
 
@@ -93,47 +93,47 @@ Esta especificação suplementar tem como objetivo lidar com os requisitos não 
 
   Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
-### 3.1 RU01 - Tempo mínimo para a execução de uma atividade
+  * RU01 - Tempo mínimo para a execução de uma atividade
 
-É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
+    É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
 
-### 3.2 RU02 - Recuperação à falhas
+  * RU02 - Recuperação à falhas
 
-É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
+    É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
 
-### 3.3 RU03 - Baixo número de erros na execução de uma tarefa
+  * RU03 - Baixo número de erros na execução de uma tarefa
 
-Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
+    Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
 
-### 3.4 RU04 - Número pequeno de passos para realização de um processo
+  * RU04 - Número pequeno de passos para realização de um processo
 
-Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
+    Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
 
-### 3.5 RU5 - Facilidade de Uso
+  * RU5 - Facilidade de Uso
 
-Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
+    Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
 ## 4. Confiabilidade <a name="confiabilidade"></a>
 
-### 4.1 Segurança
+  * Segurança
 
-Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
+    Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
 
-### 4.2 Disponibilidade
+  * Disponibilidade
 
-O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos.
+    O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos.
 
-A manutenção deve ser feita em um período fora do horário de pico, pela madrugada, e fora do período de matrícula e ajustes, no início do semestre.
+    A manutenção deve ser feita em um período fora do horário de pico, pela madrugada, e fora do período de matrícula e ajustes, no início do semestre.
 
-### 4.3 Tempo Médio entre Falhas (MTBF)
+  * Tempo Médio entre Falhas (MTBF)
 
-O tempo médio entre falhas do sistema de ser de um mês.
+    O tempo médio entre falhas do sistema de ser de um mês.
 
-### 4.4 Tempo Médio para Reparo (MTTR)
+  * Tempo Médio para Reparo (MTTR)
 
-O tempo médio de reparo de ser de um dia.
+    O tempo médio de reparo de ser de um dia.
 
-### 4.5 Taxa de erros ou defeitos
+  * Taxa de erros ou defeitos
 
 | Categoria | Erro |
 | -- | --
@@ -146,15 +146,15 @@ O tempo médio de reparo de ser de um dia.
 
 ## 5. Desempenho <a name="desempenho"></a>
 
-### 5.1 RD01 - Otimização de acessos
+  * RD01 - Otimização de acessos
 
-Devido o grande número de acessos durante o período de matrícula, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
+  Devido o grande número de acessos durante o período de matrícula, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
 
-### 5.2 RD02 - Tempo de processamento
+  * RD02 - Tempo de processamento
 
   O sistema não deve ultrapassar 30 segundos para processar a requisição de uma atividade.
 
-### 5.3 RD03 - Tempo de resposta
+  * RD03 - Tempo de resposta
 
   O tempo de resposta de uma pesquisa no sistema não deve ultrapassar o prazo máximo de 1 minuto.
 
@@ -174,11 +174,11 @@ O Matricula Web também funciona em diversos sistemas distintos como SmartTvs, C
 
 ## 7.  Restrições de Design <a name="rd"></a>
 
-### 7.1 Processo de software
+### 7.1. Processo de software
 
 Deseja - se que o sistema seja desenvolvido utilizando a metodologia ágil de modo que cada incremento seja testado devidamente antes de ser incorporado.
 
-### 7.2 Design
+### 7.2. Design
 
 O sistema deve possuir um design intuitivo, utilizando um formato de posicionamento de informações claro e que facilite a visualização.
 
@@ -188,59 +188,58 @@ O sistema deve apresentar um componente de ajuda para cada funcionalidade, a fim
 
 ## 9. Componentes Adquiridos <a name="ca"></a>
 
-### 9.1 Componentes
+### 9.1. Componentes
 
 Será utilizado o componente captcha para evitar spans, assim, será preciso uma chave de api fornecida pelo google.
 
-### 9.2 Restrição de Uso
+### 9.2. Restrição de Uso
 
 O sistema poderá ser utilizado por qualquer tipo de usuário, através do perfil de visitante.
 
-### 9.3 compatibilidade
+### 9.3. compatibilidade
 
 O sistema deve ser compatível com todos os navegadores existentes, a fim de permitir acesso através de diferentes dispositivos.
 
 ## 10. Interfaces <a name="interfaces"></a>
 
-### 10.1 Interfaces do Usuário <a name="iu"></a>
+### 10.1. Interfaces do Usuário <a name="iu"></a>
 
-#### 10.1.1 Tela Inicial
+  * Tela Inicial
 
-Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
+    Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
 
-#### 10.1.2 Interface de Login
+  * Interface de Login
 
-6 Suportabilidade
-  Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
+    Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
 
-#### 10.1.3 Interface pós-login
+  * Interface pós-login
 
-Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
+    Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
 
-#### 10.1.4 Interface de Curso
+  * Interface de Curso
 
-Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
+    Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
 
-#### 10.1.5 Interface de Oferta
+  * Interface de Oferta
 
-Permite que o usuário veja as ofertas das disciplinas desejadas.
+    Permite que o usuário veja as ofertas das disciplinas desejadas.
 
-#### 10.1.6 Interface de matrícula
+  * Interface de matrícula
 
-Permite que o usuário se matricule na matéria que ele desejar.
+    Permite que o usuário se matricule na matéria que ele desejar.
 
-### 10.2 Interfaces de Hardware <a name="ih"></a>
+### 10.2. Interfaces de Hardware <a name="ih"></a>
 
   * Smartphone
   * Computador Desktop
   * Computador Notebook
   * Tablet
 
-### 10.3 Interfaces de Software <a name="is"></a>
+### 10.3. Interfaces de Software <a name="is"></a>
 
   O Matrícula Web possui integração com o site aluno.unb.br, para realizar a solicitação de uma nova senha.
 
-### 10.4 Interfaces de Comunicação <a name="ic"></a>
+### 10.4. Interfaces de Comunicação <a name="ic"></a>
 
   * Ethernet
   * Wi-Fi
