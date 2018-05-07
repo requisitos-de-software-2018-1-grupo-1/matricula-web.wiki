@@ -5,21 +5,22 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
 17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves
 04/05/2018 | 0.2 | Adição de Introdução | Adrianne Alves
-04/05/2018 | 0.21 | Adição de Referências | Adrianne Alves
-04/05/2018 | 0.22 | Adição de Funcionalidade | Adrianne Alves
-04/05/2018 | 0.22 | Adição de Usabilidade | Adrianne Alves
-04/05/2018 | 0.3 | Correção do índice | Vinícius Cantuária
-04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
-04/05/2018 | 0.5 | Adição de tags | Vinícius Cantuária
-05/05/2018 | 0.6 | Adição de Confiabilidade | Vinícius Cantuária
-05/05/2018 | 0.7 | Adição de Interfaces | Matheus Roberto
-05/05/2018 | 0.8 | Adição de Copyrights | Vinícius Cantuária
-05/05/2018 | 0.9 | Adição de Desempenho | Adrianne Alves
-05/05/2018 | 1.0 | Adição de Restrições de Design  | Adrianne Alves
-05/05/2018 | 1.1 | Adição Requisitos de Sistema de Ajuda  | Adrianne Alves
-05/05/2018 | 1.2 | Adição de Componentes Adquiridos  | Adrianne Alves
-05/05/2018 | 2.0 | Adição de Licenciamento  | Adrianne Alves
-05/05/2018 | 2.1 | Adição de Suportabilidade | Mateus de Oliveira Barbosa
+04/05/2018 | 0.3 | Adição de Referências | Adrianne Alves
+04/05/2018 | 0.4 | Adição de Funcionalidade | Adrianne Alves
+04/05/2018 | 0.5 | Adição de Usabilidade | Adrianne Alves
+04/05/2018 | 0.6 | Correção do índice | Vinícius Cantuária
+04/05/2018 | 0.7 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
+04/05/2018 | 0.8 | Adição de tags | Vinícius Cantuária
+05/05/2018 | 0.9 | Adição de Confiabilidade | Vinícius Cantuária
+05/05/2018 | 0.10 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.11 | Adição de Copyrights | Vinícius Cantuária
+05/05/2018 | 0.12 | Adição de Desempenho | Adrianne Alves
+05/05/2018 | 0.13 | Adição de Restrições de Design  | Adrianne Alves
+05/05/2018 | 0.14 | Adição Requisitos de Sistema de Ajuda  | Adrianne Alves
+05/05/2018 | 0.15 | Adição de Componentes Adquiridos  | Adrianne Alves
+05/05/2018 | 0.16 | Adição de Licenciamento  | Adrianne Alves
+06/05/2018 | 0.17 | Adição de Suportabilidade | Mateus de Oliveira
+06/05/2018 | 0.18 | Correção de Suportabilidade | Vinícius Cantuária
 
 # Universidade de Brasília
 
@@ -159,15 +160,15 @@ Devido o grande número de acessos durante o período de matrícula, o sistema d
 
 ## 6. Suportabilidade <a name="suportabilidade"></a>
 
-   | Modelo | Aparelho | Sistema Operacional |
-| -- | -- | --
-| iPhone | Qualquer Aparelho | iOS 1 ou Superior
-| iPad | Qualquer Aparelho | iOS 1 ou Superior
-| iPod | 5ª geração do iPod Touch ou superior | iOS 3.1.3 ou Superior
-| Android | Qualquer Aparelho | Android OS 1.0 ou Superior
-| Tablet Android | Qualquer Aparelho | Android OS 1.0 ou Superior
-| Mac | Qualquer Aparelho | MAC OS X 9.0 ou Superior
-| Windows | Qualquer Aparelho | Windows 97 ou Superior
+Modelo | Aparelho | Sistema Operacional |
+-- | -- | --
+iPhone | Qualquer Aparelho | iOS 1 ou Superior
+iPad | Qualquer Aparelho | iOS 01 ou Superior
+iPod | 5ª geração do iPod Touch ou superior | iOS 3.1.3 ou Superior
+Android | Qualquer Aparelho | Android OS 1.0 ou Superior
+Tablet Android | Qualquer Aparelho | Android OS 1.0 ou Superior
+Mac | Qualquer Aparelho | MAC OS X 9.0 ou Superior
+PC | Qualquer Aparelho | Windows 97 ou Superior e Qualquer distribuição Linux
 
 O Matricula Web também funciona em diversos sistemas distintos como SmartTvs, Consoles e outros aparelhos desde que estes possuam acesso a algum navegador web.
 
