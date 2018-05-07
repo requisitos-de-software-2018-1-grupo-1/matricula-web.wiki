@@ -19,7 +19,7 @@ Permite analisar algo sob um dado ponto de vista.
 
 Pode ser bastante útil, se bem aplicada, mas pode também causar timidez no orador.
 
-A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas, além do uso do áudio.
+A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas, além do uso do áudio[[1](#referencias)].
 
 ## Aplicação da Técnica
 
@@ -68,5 +68,5 @@ Número | Requisito
 
 ***
 
-#### Referências
+#### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
