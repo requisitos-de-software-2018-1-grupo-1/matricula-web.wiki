@@ -44,3 +44,7 @@
 
   * [Backlog do Produto](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto)
   * [Backlog da Sprint](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-da-Sprint)
+
+* **Intencional**
+
+  * [NFR Framework](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/NFR-Framework)
