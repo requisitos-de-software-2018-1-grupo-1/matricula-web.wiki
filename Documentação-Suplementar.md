@@ -249,4 +249,9 @@ Permite que o usuário se matricule na matéria que ele desejar.
 
   A Secretaria de Comunicação é o departamento responsável pela gestão de comunicação da marca UnB. Provedora de métodos e instrumentos que sustentam, protegem e valorizam a imagem da instituição, está à disposição para esclarecer dúvidas em relação à utilização da marca. Deve ser avisada sobre aplicações fora dos padrões especificados neste manual.
 
-  A Fundação Universidade de Brasília é detentora exclusiva do uso e comercialização de suas marcas. Os registros protegem o símbolo (registro de marca figurativa) e os nomes UnB e Universidade de Brasília (registro de marca mista).
+  A Fundação Universidade de Brasília é detentora exclusiva do uso e comercialização de suas marcas. Os registros protegem o símbolo (registro de marca figurativa) e os nomes UnB e Universidade de Brasília (registro de marca mista) [[1](#referencias)].
+
+***
+
+#### Referências <a name="referencias"></a>
+  * [1] Marca UnB: http://www.marca.unb.br, em 05 de maio de 2018.
