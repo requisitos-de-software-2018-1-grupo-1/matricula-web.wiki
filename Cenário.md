@@ -38,6 +38,7 @@ Faz uso de algumas abstrações específicas. São elas:
 * Restrições
 * Exceções
 * Episódios
+[[1](#referencias)]
 
 ## Aplicação da Estratégia
 
@@ -553,5 +554,5 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ***
 
-#### Referências
+#### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
