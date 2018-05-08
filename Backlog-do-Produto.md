@@ -8,6 +8,7 @@ Data | Versão | Descrição | Autor
 25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
 07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
 08/05/2018 | 0.7 | Adição do índice e backlog 0.1 | Vinícius Cantuária
+08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
 
 ## Índice
 
