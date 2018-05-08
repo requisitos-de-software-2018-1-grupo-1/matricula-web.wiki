@@ -21,15 +21,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 0.16 | Adição de Licenciamento  | Adrianne Alves
 06/05/2018 | 0.17 | Adição de Suportabilidade | Mateus de Oliveira
 06/05/2018 | 0.18 | Correção de Suportabilidade | Vinícius Cantuária
-
-# Universidade de Brasília
-
-## Matrícula Web
-## Especificação Suplementar
-
-Matrícula Web | Versão:
- -- | --  
-Especificação Suplementar | Data: 05/05/2018
+08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
 
 ## Índice Analítico
 
