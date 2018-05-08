@@ -7,22 +7,29 @@ Data | Versão | Descrição | Autor
 25/04/2018 | 0.4 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
 25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
 07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
+08/05/2018 | 0.7 | Adição do índice e backlog 0.1 | Vinícius Cantuária
 
-* As  histórias utilizadas decorrem do backlog inicial construído para o MOSCOW presente [neste](https://docs.google.com/spreadsheets/d/1KOpjYGduCzY94Ge4DgOzi9-48rn1fZ7QluPtA9xRYRQ/edit#gid=0) documento.
+## Índice
 
-A partir do backlog construído [aqui](https://docs.google.com/spreadsheets/d/1XrQUkxn8d3Qo2CcCN-Rbfzy2vNBQSs7HDQdHk1uZnJ0/edit?usp=sharing), construiu-se os seguintes quadros:
+  * [Quadros por Níveis](#quadros)
+  * [Backlog 1.0](b1)
+  * [Backlog 0.1](b01)
 
-## Autenticação
-![Imgur](https://i.imgur.com/tguCL7Z.png)
+## Quadros por Níveis <a name="quadros"></a>
 
-## Curso
-![img](https://preview.ibb.co/fYVcBx/oi.png)
+### Autenticação
+![autenticacao](https://i.imgur.com/tguCL7Z.png)
 
-## Matrícula
-![](http://i67.tinypic.com/zld751.png)
+### Curso
+![curso](https://preview.ibb.co/fYVcBx/oi.png)
 
-## Oferta
-![Imgur](https://i.imgur.com/7sYKR6v.jpg)
+### Matrícula
+![matricula1](http://i67.tinypic.com/zld751.png)
+
+### Oferta
+![oferta](https://i.imgur.com/7sYKR6v.jpg)
+
+## Backlog 1.0 <a name="b1"></a>
 
 | Identificador | Tema          | Épico                                                                                                                                                                            | Histórias                                                                                                                                                            | Tarefas                                                                                                                                                                                                                                                                | Prioridade      | Pontuação |
 |---------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|-----------|
@@ -92,3 +99,37 @@ A partir do backlog construído [aqui](https://docs.google.com/spreadsheets/d/1X
 |               | Tasks Soltas  |                                                                                                                                                                                  |                                                                                                                                                                      |                                                                                                                                                                                                                                                                        |                 |           |
 |               |               | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações.                                                                            |                                                                                                                                                                      |                                                                                                                                                                                                                                                                        |                 |           |
 |               |               | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação.                                                                                                   |                                                                                                                                                                      |                                                                                                                                                                                                                                                                        |                 |           |
+
+## Backlog 0.1 <a name="b01"></a>
+
+| Prioridade | ID   | Descrição                                                                                                                                                        | Comentários                                                                         | Valor do Negócio | Size       | Sprint | Status    |
+|------------|------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|------------------|------------|--------|-----------|
+| Média      | US21 | Como usuário, gostaria de realizar login na plataforma para acessar as funcionalidades da minha categoria                                                        | Alto valor pois divide os ambientes para o usuário                                  | 1 - Must Have    | 1 - Small  | 2      | Concluída |
+| Baixa      | US34 | Como usuário, gostaria de visualizar os cursos presentes nos quatro campus da uiversidade para para saber dados como limite de permanência e relação de créditos |                                                                                     | 2 - Should have  | 1 - Small  | 9      | Concluída |
+| Baixa      | US51 | Como usuário, gostaria de pesquisar por curso em um campus para agilizar o resgate das informações                                                               | Não é tão necessário assim, pois a universidade possui um número limitado de campus | 3 - Could have   | 1 - Small  | 8      | Concluída |
+| Média      | US36 | Como usuário, gostaria de visualizar o fluxo de um curso para acompanhar meu progresso dentro do curso e planejar meus semestres.                                | Alto valor para o cliente pois auxilia no planejamento da graduação                 | 2 - Should have  | 1 - Small  | 6      | Concluída |
+| Baixa      | US15 | Como usuário, gostaria de visualizar a ementa e demais informações de uma disciplina para obter uma prévia a respeito da mesma                                   |                                                                                     | 4 - Would have   | 1 - Small  | 6      | Concluída |
+| Alta       | 6    | Como usuário, gostaria de ver a oferta de uma disciplina para programar a minha grade horária                                                                    |                                                                                     | 1 - Must Have    | 1 - Medium | 7      | Concluída |
+| Alta       | 7    | Como usuário, gostaria de visualizar os alunos que não foram atendidos por uma disciplina para gerenciar o reajuste                                              |                                                                                     | 3 - Could have   | 1 -Medium  | 7      | Concluída |
+| Baixa      | 8    | Como usuário, gostaria de visualizar o currículo de um curso para diferenciar as áreas contempladas pelas disciplinas a serem cursadas                           |                                                                                     | 4 - Would have   | 1 - Medium | 7      | Concluída |
+|            |      |                                                                                                                                                                  |                                                                                     |                  |            |        |           |
+|            |      |                                                                                                                                                                  |                                                                                     |                  |            |        |           |
+| Alta       | 9    | Como usuário, gostaria de me matricular para adquirir conhecimento específico                                                                                    | Essa funcionalidade é crítica pois é a principal função do sistema                  | 1 - Must Have    |            |        |           |
+| Alta       | 10   | Como usuário, gostaria de saber as disciplinas que serão ofertadas para me matricular                                                                            |                                                                                     | 1 - Must Have    |            |        |           |
+| Média      | 11   | Como usuário, gostaria de visualizar a minha menção para saber se minhas notas estão corretas                                                                    |                                                                                     | 2 - Should have  |            |        |           |
+| Média      | 12   | Como usuário, gostaria de ter acesso aos meus dados para ter certeza de que estão corretos                                                                       |                                                                                     | 4 - Would have   |            |        |           |
+| Baixa      | 13   | Como usuário, gostaria de visualizar meu saldo no RU para não precisr pegar fila para ver o saldo                                                                |                                                                                     | 4 - Would have   |            |        |           |
+| Média      | 14   | Como usuário, gostaria de visualizar meu histórico escolar para provar o meu desempenho                                                                          |                                                                                     | 2 - Should have  |            |        |           |
+| Média      | 15   | Como usuário, gostaria de trancar uma disciplina que não quero mais cursar                                                                                       |                                                                                     | 3 - Could have   |            |        |           |
+|            |      |                                                                                                                                                                  |                                                                                     |                  |            |        |           |
+|            | 16   | Como desenvolvedor, gostaria de fazer confirmação de login por recaptcha                                                                                         |                                                                                     | 3 - Could Have   |            |        |           |
+|            | 17   | Mensagens e/ou informações em geral na página inicial                                                                                                            |                                                                                     | 2 - Should Have  |            |        |           |
+|            | 18   | Aba de opções de dados                                                                                                                                           |                                                                                     | 4 - Would Have   |            |        |           |
+|            | 19   | Como usuário, gostaria de visualizar a minha grade horária                                                                                                       |                                                                                     | 2 - Should Have  |            |        |           |
+|            | 20   | Como usuário, gostaria de imprimir a minha grade horária                                                                                                         |                                                                                     | 4 - Would Have   |            |        |           |
+|            |      |                                                                                                                                                                  |                                                                                     |                  |            |        |           |
+|            | 21   | Barra de pesquisa na navbar                                                                                                                                      |                                                                                     | 3 - Could Have   |            |        |           |
+|            | 22   | Menu lateral fixo com as opções Curso e Oferta                                                                                                                   |                                                                                     | 2 - Should Have  |            |        |           |
+|            | 23   | Tabela com informações básicas/gerais do curso                                                                                                                   |                                                                                     | 3 - Could Have   |            |        |           |
+|            | 24   | Visualizar fluxo                                                                                                                                                 |                                                                                     | 1 - Must Have    |            |        |           |
+|            | 25   | Visualizar currículo                                                                                                                                             |                                                                                     | 1 - Must Have    |            |        |           |
