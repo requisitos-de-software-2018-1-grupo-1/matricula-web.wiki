@@ -3,26 +3,26 @@ Data | Versão | Descrição | Autor
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 24/04/2018 | 0.1 | Adição do tema Curso | Adrianne Alves
 24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
-25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária 
+25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
 25/04/2018 | 0.4 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
 25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
 07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
 
-*As  histórias utilizadas decorrem do backlog inicial construído para o MOSCOW presente [neste](https://docs.google.com/spreadsheets/d/1KOpjYGduCzY94Ge4DgOzi9-48rn1fZ7QluPtA9xRYRQ/edit#gid=0) documento.
+* As  histórias utilizadas decorrem do backlog inicial construído para o MOSCOW presente [neste](https://docs.google.com/spreadsheets/d/1KOpjYGduCzY94Ge4DgOzi9-48rn1fZ7QluPtA9xRYRQ/edit#gid=0) documento.
 
 A partir do backlog construído [aqui](https://docs.google.com/spreadsheets/d/1XrQUkxn8d3Qo2CcCN-Rbfzy2vNBQSs7HDQdHk1uZnJ0/edit?usp=sharing), construiu-se os seguintes quadros:
+
+## Autenticação
+![Imgur](https://i.imgur.com/tguCL7Z.png)
 
 ## Curso
 ![img](https://preview.ibb.co/fYVcBx/oi.png)
 
-## Oferta
-![Imgur](https://i.imgur.com/7sYKR6v.jpg)
-
 ## Matrícula
 ![](http://i67.tinypic.com/zld751.png)
 
-## Autenticação
-![Imgur](https://i.imgur.com/tguCL7Z.png)
+## Oferta
+![Imgur](https://i.imgur.com/7sYKR6v.jpg)
 
 | Identificador | Tema          | Épico                                                                                                                                                                            | Histórias                                                                                                                                                            | Tarefas                                                                                                                                                                                                                                                                | Prioridade      | Pontuação |
 |---------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|-----------|
