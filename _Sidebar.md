@@ -48,3 +48,4 @@
 * **Intencional**
 
   * [NFR Framework](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/NFR-Framework)
+  * [iStar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/iStar)
