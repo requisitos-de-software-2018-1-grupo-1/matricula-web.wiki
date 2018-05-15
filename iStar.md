@@ -26,6 +26,8 @@ Baseia-se em dois modelos:
 
 ## Aplicação da Estratégia
 
+O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). A imagem original da primeira versão está no [drive](https://drive.google.com/drive/folders/1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO) e o código gerado pelo próprio site, em JSON, está [aqui](https://drive.google.com/drive/folders/1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
+
 * Versão 1 Completo
 
 ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
