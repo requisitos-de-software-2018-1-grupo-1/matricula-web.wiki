@@ -30,6 +30,11 @@ Baseia-se em dois modelos:
 
 ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
 
+* Versão 1 SD
+
+![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
+
+
 
 ***
 
