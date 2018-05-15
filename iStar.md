@@ -3,6 +3,9 @@
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 09/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.1 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.1 | Produção do SR de Aluno | Adrianne Alves da Silva
 
 ## Sobre o Framework
 
@@ -23,7 +26,10 @@ Baseia-se em dois modelos:
 
 ## Aplicação da Estratégia
 
-###### Em Breve.
+* Versão 1 Completo
+
+![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
+
 
 ***
 
