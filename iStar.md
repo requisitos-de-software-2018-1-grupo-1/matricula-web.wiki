@@ -34,7 +34,11 @@ Baseia-se em dois modelos:
 
 ![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
 
+* Versão 1 dos SR's
 
+  * Aluno
+
+![IMG](http://i68.tinypic.com/5xu13r.png)
 
 ***
 
