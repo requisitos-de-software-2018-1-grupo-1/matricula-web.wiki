@@ -6,6 +6,7 @@ Data | Versão | Descrição | Autor |
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.1 | Produção do SR de Aluno | Adrianne Alves da Silva
+15/05/2018 | 0.1 | Produção do SR de SIGRA | Adrianne Alves da Silva
 
 ## Sobre o Framework
 
@@ -41,6 +42,11 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * Aluno
 
 ![IMG](http://i68.tinypic.com/5xu13r.png)
+
+  * Sigra
+
+![img](https://image.ibb.co/n4srad/Captura_de_tela_de_2018_05_15_18_23_25.png)
+
 
 ***
 
