@@ -5,11 +5,16 @@ Data | Versão | Descrição | Autor |
 09/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.2 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.3 | Produção da primeira versão do SR de Aluno | Adrianne Alves da Silva
-15/05/2018 | 0.4 | Produção da primeira versão do SR de SIGRA | Adrianne Alves da Silva
-15/05/2018 | 0.5 | Produção da primeira versão do SR de Professor | Adrianne Alves da Silva
-15/05/2018 | 0.6 | Produção da primeira versão do SR de MençãoWeb | Adrianne Alves da Silva
-15/05/2018 | 0.7 | Produção da primeira versão do SR de Coordenador | Adrianne Alves da Silva
+15/05/2018 | 0.3 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.4 | Produção do SR de SIGRA 0.1| Adrianne Alves da Silva
+15/05/2018 | 0.5 | Produção do SR de Professor 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.6 | Produção do SR de MençãoWeb 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.7 | Produção do SR de Coordenador 0.1 | Adrianne Alves da Silva
+16/05/2018 | 0.8 | Adição do SR do SAA 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.9 | Adição do SR do Matrícula Web 0.1| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.10 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.11 | Adição do iStar Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.12 | Adição do SD 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 ## Sobre o Framework
 
@@ -32,35 +37,54 @@ Baseia-se em dois modelos:
 
 O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). A imagem original da primeira versão está no [drive](https://drive.google.com/drive/folders/1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO) e o código gerado pelo próprio site, em JSON, está [aqui](https://drive.google.com/drive/folders/1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
 
-* Versão 1 Completo
+## iStar Completo
+  * v0.2
+  ![]()
 
-![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
+  * v0.1
+  ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
 
-* Versão 1 SD
+## SD
+  * v0.2
+  ![](https://i.imgur.com/5xhmlP4.jpg)
 
-![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
+  * v0.1
+  ![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
 
-* Versão 1 dos SR's
+## SR
 
-  * Aluno
+### Aluno
+  * v0.2
+  ![](https://image.ibb.co/no7MRJ/goal_Model_Aluno.png)
 
-![IMG](http://i68.tinypic.com/5xu13r.png)
+  * v0.1
+  ![IMG](http://i68.tinypic.com/5xu13r.png)
 
-  * Sigra
+### Coordenador
+  * v0.1
+  ![img](https://preview.ibb.co/hXmyoy/Captura_de_tela_de_2018_05_15_18_36_51.png)
 
-![img](https://image.ibb.co/n4srad/Captura_de_tela_de_2018_05_15_18_23_25.png)
+### Matrícula Web
+  * v0.1
+  ![](https://image.ibb.co/jqoH0d/goal_Model_MW.png)
 
-  * Professor
+### Menção Web
+  * v0.1
+  ![img](https://preview.ibb.co/eWoYMJ/Captura_de_tela_de_2018_05_15_18_29_39.png)
 
-![img](https://preview.ibb.co/dOtWad/Captura_de_tela_de_2018_05_15_18_27_40.png)
+### Professor
+  * v0.1
+  ![img](https://preview.ibb.co/dOtWad/Captura_de_tela_de_2018_05_15_18_27_40.png)
 
- * MençãoWeb
+### SAA
+  * v0.1
+  ![](https://image.ibb.co/fzFx0d/goal_Model_SAA.png)
 
-![img](https://preview.ibb.co/eWoYMJ/Captura_de_tela_de_2018_05_15_18_29_39.png)
+### Sigra
+  * v0.1
+  ![img](https://image.ibb.co/n4srad/Captura_de_tela_de_2018_05_15_18_23_25.png)
 
- * Coordenador
 
-![img](https://preview.ibb.co/hXmyoy/Captura_de_tela_de_2018_05_15_18_36_51.png)
 
 
 ***
