@@ -4,9 +4,10 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 09/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.1 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.1 | Produção do SR de Aluno | Adrianne Alves da Silva
-15/05/2018 | 0.1 | Produção do SR de SIGRA | Adrianne Alves da Silva
+15/05/2018 | 0.2 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.3 | Produção da primeira versão do SR de Aluno | Adrianne Alves da Silva
+15/05/2018 | 0.4 | Produção da primeira versão do SR de SIGRA | Adrianne Alves da Silva
+15/05/2018 | 0.5 | Produção da primeira versão do SR de Professor | Adrianne Alves da Silva
 
 ## Sobre o Framework
 
@@ -47,6 +48,9 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 
 ![img](https://image.ibb.co/n4srad/Captura_de_tela_de_2018_05_15_18_23_25.png)
 
+  * Professor
+
+![img](https://preview.ibb.co/dOtWad/Captura_de_tela_de_2018_05_15_18_27_40.png)
 
 ***
 
