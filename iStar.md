@@ -9,6 +9,7 @@ Data | Versão | Descrição | Autor |
 15/05/2018 | 0.4 | Produção da primeira versão do SR de SIGRA | Adrianne Alves da Silva
 15/05/2018 | 0.5 | Produção da primeira versão do SR de Professor | Adrianne Alves da Silva
 15/05/2018 | 0.6 | Produção da primeira versão do SR de MençãoWeb | Adrianne Alves da Silva
+15/05/2018 | 0.7 | Produção da primeira versão do SR de Coordenador | Adrianne Alves da Silva
 
 ## Sobre o Framework
 
@@ -56,6 +57,11 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
  * MençãoWeb
 
 ![img](https://preview.ibb.co/eWoYMJ/Captura_de_tela_de_2018_05_15_18_29_39.png)
+
+ * Coordenador
+
+![img](https://preview.ibb.co/hXmyoy/Captura_de_tela_de_2018_05_15_18_36_51.png)
+
 
 ***
 
