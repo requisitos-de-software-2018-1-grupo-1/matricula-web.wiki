@@ -15,6 +15,7 @@ Data | Versão | Descrição | Autor |
 16/05/2018 | 0.10 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 16/05/2018 | 0.11 | Adição do iStar Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 16/05/2018 | 0.12 | Adição do SD 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.13 | Adição do SR 0.2 de Aluno Externo e SAA | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 ## Sobre o Framework
 
@@ -60,6 +61,10 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.1
   ![IMG](http://i68.tinypic.com/5xu13r.png)
 
+### Aluno Externo
+  * v0.1
+  ![Imgur](https://i.imgur.com/VPAiAXV.png)
+
 ### Coordenador
   * v0.1
   ![img](https://preview.ibb.co/hXmyoy/Captura_de_tela_de_2018_05_15_18_36_51.png)
@@ -77,6 +82,8 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   ![img](https://preview.ibb.co/dOtWad/Captura_de_tela_de_2018_05_15_18_27_40.png)
 
 ### SAA
+  * v0.2
+  ![Imgur](https://i.imgur.com/LZgKlIT.png)
   * v0.1
   ![](https://image.ibb.co/fzFx0d/goal_Model_SAA.png)
 
