@@ -28,7 +28,7 @@ As principais abstrações do SIG são:
 ## Aplicação da Estratégia
 
 ![](NFR Framework/nfr-framework-0-1.png)
-[Imagem ampliada](https://i.imgur.com/npaBgkF.png)
+[Imagem ampliada](https://camo.githubusercontent.com/f4ce08b22e61b7d025683c96bcd7937cd0e4a1b1/68747470733a2f2f692e696d6775722e636f6d2f6e706142676b462e706e67)
 ### Contribuições
 
 * NFR de Usabilidade: Adrianne
