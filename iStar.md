@@ -15,7 +15,7 @@ Data | Versão | Descrição | Autor |
 16/05/2018 | 0.10 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 16/05/2018 | 0.11 | Adição do iStar Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 16/05/2018 | 0.12 | Adição do SD 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.13 | Adição do SR 0.2 de Aluno Externo e SAA | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.13 | Adição do SR 0.1 de Aluno Externo e 0.2 de SAA | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 17/05/2018 | 0.14 | Adição da ampliação de algumas imagens | Vinícius Cantuária
 
 ## Sobre o Framework
