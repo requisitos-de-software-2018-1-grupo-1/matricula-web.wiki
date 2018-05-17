@@ -40,23 +40,23 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 
 ## iStar Completo
   * v0.2
-  ![]()
+  ![](iStar/completo-0-2.png)
 
   * v0.1
   ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
 
-## SD
+## Strategic Dependency Model (SD)
   * v0.2
-  ![](https://i.imgur.com/5xhmlP4.jpg)
+  ![](iStar/strategic-dependency-model-0-2.png)
 
   * v0.1
   ![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
 
-## SR
+## Strategic Rationale Model (SR)
 
 ### Aluno
   * v0.2
-  ![](https://image.ibb.co/no7MRJ/goal_Model_Aluno.png)
+  ![](iStar/aluno-0-2.png)
 
   * v0.1
   ![IMG](http://i68.tinypic.com/5xu13r.png)
@@ -71,7 +71,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 
 ### Matrícula Web
   * v0.1
-  ![](https://image.ibb.co/jqoH0d/goal_Model_MW.png)
+  ![](iStar/matricula-web-0-1.png)
 
 ### Menção Web
   * v0.1
@@ -85,7 +85,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.2
   ![Imgur](https://i.imgur.com/LZgKlIT.png)
   * v0.1
-  ![](https://image.ibb.co/fzFx0d/goal_Model_SAA.png)
+  ![](iStar/saa-0-1.png)
 
 ### Sigra
   * v0.1
