@@ -32,6 +32,7 @@ Dada a importância da atividade de argumentar, foram criados diversos modelos a
 
   * v0.1
 ![](ACE/reuniao-1-0-1.png)
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/reuniao-1-0-1.png)
 
 Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
 
@@ -46,6 +47,7 @@ Argumentos:
 
   * v0.2
 ![](ACE/reuniao-1-0-2.png)
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/reuniao-1-0-2.png)
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
@@ -73,7 +75,9 @@ Argumentos:
 #### Agendamento da Reunião 1
 
 ![](ACE/1-vinicius.png)
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/1-vinicius.png)
 
 #### Agendamento da Reunião 3
 
 ![](ACE/2-vinicius.png)
+[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/2-vinicius.png)
