@@ -83,5 +83,5 @@ Rich Picture desenvolvido pela aluna Adrianne Alves da Silva a fim de compreende
 
 ### Aluno de Graduação
 
-![](http://i65.tinypic.com/dwazrr.jpg)
+![](Rich-Picture/aluno-graduacao-vinicius.png)
 [Imagem ampliada](https://camo.githubusercontent.com/27b93a48fd7d393b0b5635e1d9d805935736eacc/687474703a2f2f6936352e74696e797069632e636f6d2f6477617a72722e6a7067)
