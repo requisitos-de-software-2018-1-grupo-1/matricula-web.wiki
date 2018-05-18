@@ -7,8 +7,6 @@ Data | Versão | Descrição | Autor
 04/04/2018 | 0.3 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
 05/04/2018 | 0.1 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
 
-# Análise de Protocolo
-
 ## Sobre a Técnica
 
 Análise de protocolo solicita ao sujeito que engaje em alguma tarefa e concorrentemente, em voz alta, explique o processo que realiza.
@@ -28,24 +26,24 @@ A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas,
 ##### Essa técnica foi aplicada pelo Victor Leite e Vinícius Cantuária através de uma vídeo conferência, com a narração e _prints_ feitos pelo Vinícius e a transcrição feita pelo Victor.
 
 Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
-![](http://i68.tinypic.com/zo9jzp.png)
-![](http://i68.tinypic.com/ht8ggo.png)
+![](Análise de Protocolo/1-seleciona-nivel.png)
+![](Análise de Protocolo/2-pagina-inicial.png)
 
 Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
-![](http://i66.tinypic.com/29m0k6c.png)
-![](http://i66.tinypic.com/2evq4xk.png)
+![](Análise de Protocolo/3-recaptcha.png)
+![](Análise de Protocolo/4-autenticacao.png)
 
 Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
-![](http://i66.tinypic.com/2n1xr3t.png)
+![](Análise de Protocolo/5-pagina-inicial-logado.png)
 
 Passo 4: "Eu clico em dados, ao lado do meu nome, e uma aba é aberta, mostrando algumas opções, dentre elas a opção 'Grade Horária'."
-![](http://i63.tinypic.com/261g26w.png)
+![](Análise de Protocolo/6-aba.png)
 
 Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde posso visualizar minha grade horária."
-![](http://i64.tinypic.com/nl27f5.png)
+![](Análise de Protocolo/7-grade-horaria.png)
 
 Passo 6: "No final da página, observo a opção de imprimir a grade horária."
-![](http://i67.tinypic.com/rmuwja.png)
+![](Análise de Protocolo/8-imprimir-grade-horaria.png)
 
 #### Resultado Obtido
 
