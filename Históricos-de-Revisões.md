@@ -16,7 +16,8 @@ Data | Versão | Descrição | Autor
 12/04/2018 | 0.51 | Adição de tags para os Rich Pictures individuais | Vinícius Cantuária
 20/05/2018 | 0.6 | Adição de Rich Picture Geral Ilustrativo do sistema | Adrianne Alves
 20/05/2018 | 0.7 | Adição de Rich Picture Aluno de Graduação Ilustrativo | Adrianne Alves
-20/05/2018 | 0.8 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.8 | Adição de link para pasta de RichPictures no drive | Adrianne Alves
+20/05/2018 | 0.9 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Argumentação <a name="historicoArgumentacao"></a>
 
