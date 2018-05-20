@@ -14,7 +14,9 @@ Data | Versão | Descrição | Autor
 18/03/2018| 0.41 | Adição de explicação acerca do Rich Picture Coordenador | Adrianne Alves
 18/03/2018| 0.5 | Criação do Rich Picture Aluno de Graduação | Adrianne Alves
 12/04/2018 | 0.51 | Adição de tags para os Rich Pictures individuais | Vinícius Cantuária
-20/05/2018 | 0.6 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.6 | Adição de Rich Picture Geral Ilustrativo do sistema | Adrianne Alves
+20/05/2018 | 0.7 | Adição de Rich Picture Aluno de Graduação Ilustrativo | Adrianne Alves
+20/05/2018 | 0.8 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Argumentação <a name="historicoArgumentacao"></a>
 
