@@ -1,5 +1,7 @@
 #### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoRichPicture)
 
+#### [Pasta do drive com os Rich Pictures](https://drive.google.com/open?id=1EjhDMxKUJuw_elg6WrM4dNyHC9GyeAlt)
+
 ## Rich Picture
 
 <p align = "justify"> Na modelagem de um programa existem muitos aspectos envolvidos e, sendo essa atividade intimamente ligada ao cliente, é preciso que o mesmo expresse suas ideias, sendo assim, é necessário que não seja utilizada linguagem técnica com um cliente que não é técnico, pois não o permite compreender os aspectos envolvidos na concepção do sistema. Nesse sentido, o rich picture consiste em um artefato de pré-rastreabilidade focado na representação de ideias de maneira menos formal, o que deixa mais claro pro cliente o que está sendo concebido e o possibilita introduzir novas ideias e auxiliar a equipe de desenvolvimento no entendimento do problema e aspectos obscuros à ele.
