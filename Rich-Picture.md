@@ -12,7 +12,7 @@
 
 Estudando os rich pictures elaborados, percebeu-se que a atividade de realização de matrícula consistia na principal funcionalidade do sistema, de modo que tornou-se necessário elaborar um rich picture especial para esse caso. Assim, o aluno se tornou ator principal e foi representado o fluxograma que descreve a sucessão de passos para se obter êxito nessa tarefa. </p>
 
-### Modelo Inicial
+## Modelo Inicial
 
 Produzido por toda equipe, consiste em um modelo inicial do sistema.
 
@@ -24,13 +24,11 @@ Além disso, o aluno constantemente levado a se deslocar para realizar atividade
 
 Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é a constante necessidade de divulgação de informações, como grade horária, fluxograma do curso, oferta de disciplinas, os quais antes de serem feitos pelo matrícula web se davam manualmente. O fluxo dessa atividade partia da solicitação à consequente impressão do documento.</p>
 
-### Geral
-
-#### Versão 1
+## Modelo geral primeira versão
 
 ![img](https://preview.ibb.co/cm3XkS/richpicture_Geral_Versao1.jpg)
 
-#### Versão 2
+## Modelo geral segunda versão
 
 ![img](https://preview.ibb.co/egh89n/richpicture_Geral_Mao.jpg)
 
@@ -38,7 +36,7 @@ Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é 
 
 Os pontos centrais das atividades englobam os departamentos, os cursos, disciplinas, dados dos alunos e corpo docente, o que possibilita que o coordenador consiga gerenciar a lista de espera, assim como a matrícula confirmando, recusando, requisitando,trancando ou retirando matérias para os alunos. Os alunos de pós-graduação possuem, nesse rich picture ainda uma atividade obscura para a equipe possivelmente sendo capaz de gerenciar a sua matrícula pelo sistema. Nessa versão foi possível constatar o aluno especial, que pode realizar curso de verão ou participar no sistema como visitante.
 
-A graduação, de maneira geral pode visualizar seus dados por meio de relatórios como histórico, grade horária, quadro resumo, dados pessoais ou saldo do R.U, sendo essa última uma funcionalidade não tão antiga. De maneira geral, esse modelo expressa os desejos dos alunos, como preferência por professor, dúvidas sobre final da formação, trancamentos, vagas nas turmas ou matérias conseguidas por meio da realização da matrícula.</p>
+A graduação pode visualizar seus dados por meio de relatórios como histórico, grade horária, quadro resumo, dados pessoais ou saldo do R.U, sendo essa última uma funcionalidade não tão antiga. De maneira ampla, esse modelo expressa os desejos dos alunos, como preferência por professor, dúvidas sobre final da formação, trancamentos, vagas nas turmas ou matérias conseguidas por meio da realização da matrícula.</p>
 
 #### Matrícula de Aluno
 
@@ -52,11 +50,11 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 ### Coordenador
 
-<p align = "justify"> Rich Picture desenvolvido pela aluna Adrianne Alves da Silva a fim de compreender a função do coordenador de curso no matrícula web. Entretanto, observa-se que existem ainda muitas informações a serem descobertas a partir da atividade desenvolvida por este ator.
+<p align = "justify"> Rich Picture desenvolvido pela aluna Adrianne Alves da Silva a fim de compreender a função do coordenador de curso no matrícula web. Entretanto, observa-se que existem ainda muitas informações a serem descobertas a partir da atividade desenvolvida por este ator.</p>
 
 ![img](https://preview.ibb.co/dOa0jx/rich_Picture_Coordenador.jpg)
 
-É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.</p>
+<p align = "justify"> É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.</p>
 
 ## Rich Picture produzido por Vinícius <a name="vinicius"></a>
 
