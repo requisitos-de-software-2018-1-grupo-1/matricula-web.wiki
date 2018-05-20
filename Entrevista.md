@@ -1,11 +1,4 @@
-## Histórico de Revisões
-
-| Data | Versão | Descrição | Autor |
---------- | ------ | ------- | -------
-29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira |
-30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
-01/04/2018 | 0.1 | Entrevista Coordenador | Victor Leite |
-01/04/2018 | 0.1 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite |
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#entrevista)
 
 ## Entrevista
 

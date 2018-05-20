@@ -1,36 +1,4 @@
-Data | Versão | Descrição | Autor |
--- | -- | -- | --
-17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
-17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
-17/04/2018 | 0.2 | Adição do caso de uso US01 | Adrianne Alves da Silva
-17/04/2018 | 0.3 | Adição do caso de uso US02 | Adrianne Alves da Silva
-17/04/2018 | 0.4 | Adição do caso de uso US03 | Adrianne Alves da Silva
-17/04/2018 | 0.5 | Adição do caso de uso US04 | Adrianne Alves da Silva
-17/04/2018 | 0.6 | Adição do caso de uso US05 | Adrianne Alves da Silva
-17/04/2018 | 0.7 | Adição do UC16 - Selecionar Nível Superior | Vinícius Cantuária
-17/04/2018 | 0.8 | Adição do UC06 - Confirmar Lista de Espera | Pedro Kelvin
-17/04/2018 | 0.9 | Adição do UC07 - Visualizar dados | Pedro Kelvin
-17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
-17/04/2018 | 0.11 | Adição do UC09 - Fazer logout do sistema | Matheus Roberto
-17/04/2018 | 0.12 | Adição do UC10 - Visualizar histórico escolar | Matheus Roberto
-17/04/2018 | 0.13 | Adição do UC11 - Visualizar IRA | Matheus Roberto
-17/04/2018 | 0.14 | Adição do UC12 - Retirar Disciplina | Matheus Roberto
-17/04/2018 | 0.15 | Adição do UC13 - Visualizar resultado da matrícula | Matheus Roberto
-18/04/2018 | 0.16 | Adição do UC17 - Visualizar Curso | Vinícius Cantuária
-18/04/2018 | 0.17 | Atualização de numeração dos casos de Uso | Adrianne Alves da Silva
-18/04/2018 | 0.18 | Adição do UC18 - Realizar Login | Vinícius Cantuária
-18/04/2018 | 0.19 | Adição do UC19 - Confirmar Cadastro no MW | Mateus de Oliveira
-18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
-18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
-18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
-18/04/2018 | 0.23 | Adição do UC23 - Resolver reCAPTCHA | Mateus de Oliveira
-18/04/2018 | 0.24 | Adição do UC14 - Visualizar Histórico Escolar | Vinícius Cantuária
-18/04/2018 | 0.25 | Adição do UC15 - Visualizar Quadro Resumo | Vinícius Cantuária
-18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
-18/04/2018 | 0.27 | Adição do UC24 - Visualizar Disciplina | Vinícius Cantuária
-18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
-18/04/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-01/05/2018 | 0.30 | Correção de atores em alguns casos de uso | Vinícius Cantuária
+# [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#especificacaoCasosUso)
 
 # Matrícula Web
 

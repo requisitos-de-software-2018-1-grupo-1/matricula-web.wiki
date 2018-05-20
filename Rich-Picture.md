@@ -1,13 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-15/03/2018 | 0.1 | Criação do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-16/03/2018 | 0.2 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-16/03/2018 | 0.3 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-18/03/2018| 0.4 | Criação do Rich Picture Coordenador | Adrianne Alves
-12/04/2018 | 0.5 | Adição de tags para os Rich Pictures individuais | Vinícius Cantuária
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoRichPicture)
 
 ## Sobre a Técnica
 

@@ -1,11 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-04/04/2018 | 0.1 | Criação de Observação Participativa do Matrícula Web | Vinícius Cantuária
-05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
-05/04/2018 | 0.3 | Observação participativa comentada | Adrianne Alves da Silva
-12/04/2018 | 0.4 | Adição de tags para as Observações Participativas individuais | Vinícius Cantuária
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoObservacaoParticipativa)
 
 ## Sobre a Técnica
 

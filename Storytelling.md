@@ -1,13 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
-02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
-04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
-06/04/2018 | 0.4 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
-06/04/2018 | 0.5 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
-12/04/2018 | 0.6 | Adição de tags para os Storytellings individuais | Vinícius Cantuária
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#storytelling)
 
 ## Sobre a Técnica
 

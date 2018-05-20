@@ -1,14 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária
-28/03/2018 | 0.2 | Atualização do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Victor Leite
-04/04/2018 | 0.3 | Adição de novos requisitos ao MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
-12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
-12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
-12/04/2018 | 0.7 | Adição de tags para os MoSCoWs individuais | Vinícius Cantuária
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#moscow)
 
 ## Sobre a Técnica
 

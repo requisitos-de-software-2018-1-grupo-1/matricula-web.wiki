@@ -1,11 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária
-02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Visualização da Grade Horária | Vinícius Cantuária
-04/04/2018 | 0.3 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
-05/04/2018 | 0.1 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#analiseDeProtocolo)
 
 ## Sobre a Técnica
 

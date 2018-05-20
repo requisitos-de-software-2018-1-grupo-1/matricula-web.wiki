@@ -1,12 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-14/03/2018 | 0.1 | Criação do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-19/03/2018 | 0.2 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-25/03/2018 | 0.3 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
-12/04/2018 | 0.4 | Adição de Argumentações individual | Vinícius Cantuária
-12/04/2018 | 0.5 | Adição de tags para as Argumentações individuais | Vinícius Cantuária
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoArgumentacao)
 
 ## Framework de Avaliação da Aceitabilidade (ACE)
 

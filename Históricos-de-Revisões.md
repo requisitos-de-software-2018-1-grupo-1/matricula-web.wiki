@@ -1,0 +1,269 @@
+# Rich Picture <a name="historicoRichPicture"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+15/03/2018 | 0.1 | Criação do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+16/03/2018 | 0.2 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+16/03/2018 | 0.3 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+18/03/2018| 0.4 | Criação do Rich Picture Coordenador | Adrianne Alves
+12/04/2018 | 0.5 | Adição de tags para os Rich Pictures individuais | Vinícius Cantuária
+20/05/2018 | 0.6 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Argumentação <a name="historicoArgumentacao"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+14/03/2018 | 0.1 | Criação do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+19/03/2018 | 0.2 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+25/03/2018 | 0.3 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
+12/04/2018 | 0.4 | Adição de Argumentações individual | Vinícius Cantuária
+12/04/2018 | 0.5 | Adição de tags para as Argumentações individuais | Vinícius Cantuária
+20/05/2018 | 0.6 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Observação Participativa <a name="historicoObservacaoParticipativa"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+04/04/2018 | 0.1 | Criação de Observação Participativa do Matrícula Web | Vinícius Cantuária
+05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
+05/04/2018 | 0.3 | Observação participativa comentada | Adrianne Alves da Silva
+12/04/2018 | 0.4 | Adição de tags para as Observações Participativas individuais | Vinícius Cantuária
+20/05/2018 | 0.5 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Análise de Protocolo <a name="analiseDeProtocolo"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária
+02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Visualização da Grade Horária | Vinícius Cantuária
+04/04/2018 | 0.3 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
+05/04/2018 | 0.4 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
+20/05/2018 | 0.5 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Storytelling <a name="storytelling"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
+02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
+04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
+06/04/2018 | 0.4 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
+06/04/2018 | 0.5 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+12/04/2018 | 0.6 | Adição de tags para os Storytellings individuais | Vinícius Cantuária
+20/05/2018 | 0.7 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Entrevista <a name="entrevista"></a>
+
+| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira |
+30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
+01/04/2018 | 0.3 | Entrevista Coordenador | Victor Leite |
+01/04/2018 | 0.4 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite |
+20/05/2018 | 0.5 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Questionário <a name="questionario"></a>
+
+| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira |
+04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
+04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
+07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin |
+20/05/2018 | 0.5 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Moscow <a name="moscow"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária
+28/03/2018 | 0.2 | Atualização do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Victor Leite
+04/04/2018 | 0.3 | Adição de novos requisitos ao MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
+12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
+12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
+12/04/2018 | 0.7 | Adição de tags para os MoSCoWs individuais | Vinícius Cantuária
+20/05/2018 | 0.8 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Cenário <a name="cenario"></a>
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
+08/04/2018 | 0.2 | Melhora dos 5 cenários adicionados | Adrianne Alves
+08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
+08/04/2018 | 0.4 | Formatação dos Cenários | Vinícius Cantuária
+08/04/2018 | 0.5 | Adição de 5 diferentes Cenários | Matheus Roberto
+08/04/2018 | 0.6 | Adição de 5 diferentes Cenários | Mateus de Oliveira
+09/04/2018 | 0.7 | Adição de 9 diferentes Cenários | Vinícius Cantuária
+09/04/2018 | 0.8 | Formatação dos Cenários | Vinícius Cantuária
+09/04/2018 | 0.9 | Adição de 2 cenários | Victor Leite
+09/04/2018 | 0.10 | Adição de 3 cenários | Pedro Kelvin
+10/04/2018 | 0.11 | Adição de tags em alguns Cenários | Vinícius Cantuária
+10/04/2018 | 0.12 | Adição de tags em alguns Cenários | Mateus de Oliveira
+11/04/2018 | 0.13 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
+11/04/2018 | 0.14 | Adição e correção de tags em alguns Cenários | Vinícius Cantuária
+11/04/2018 | 0.15 | Correção de alguns Cenários | Vinícius Cantuária
+12/04/2018 | 0.16 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
+12/04/2018 | 0.17 | Adição de tags para os Cenários individuais | Vinícius Cantuária
+17/04/2018 | 0.2 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
+18/04/2018 | 0.3 | Correção dos Cenários 25, 26 e 30 | Victor Leite
+20/05/2018 | 0.4 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Léxico <a name="lexico"></a>
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+07/04/2018 | 0.1 | Adição de 16 Léxicos | Adrianne Alves
+08/04/2018 | 0.2 | Melhora de alguns entre os 16 léxicos adicionados | Adrianne Alves
+08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
+08/04/2018 | 0.4 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
+08/04/2018 | 0.5 | Adição de 15 Léxicos | Matheus Roberto
+08/04/2018 | 0.6 | Adição de tags para os léxicos já colocados | Matheus Roberto
+08/04/2018 | 0.7 | Adição de 16 Léxicos | Mateus de Oliveira
+09/04/2018 | 0.8 | Adição de 15 Léxicos | Vinícius Cantuária
+09/04/2018 | 0.9 | Adição de 18 Léxicos | Victor Leite
+09/04/2018 | 0.10 | Adição de 15 Léxicos e tags | Pedro Kelvin
+09/04/2018 | 0.11 | Correção de 15 Léxicos | Vinícius Cantuária
+10/04/2018 | 0.12 | Adição de tags em alguns Léxicos | Vinícius Cantuária
+10/04/2018 | 0.13 | Correção de algumas tags | Vinícius Cantuária
+10/04/2018 | 0.14 | Adição de tags em alguns Léxicos | Matheus Roberto
+10/04/2018 | 0.15 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
+11/04/2018 | 0.16 | Correção de léxicos | Victor Leite
+11/04/2018 | 0.17 | Correção e melhoria do léxico 'Aluno' | Victor Leite
+11/04/2018 | 0.18 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
+11/04/2018 | 0.19 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
+11/04/2018 | 0.20 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
+12/04/2018 | 0.21 | Correção da ordem dos Léxicos | Vinícius Cantuária
+12/04/2018 | 0.22 | Correção de Léxicos | Vinícius Cantuária
+20/05/2018 | 0.23 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Diagrama de Casos de Uso <a name = "diagramaCasosUso">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
+18/04/2018 | 0.1 | Adição do Diagrama de Casos de Uso do Matrícula Web | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+18/04/2018 | 0.11 | Adição de link para modelo | Adrianne Alves da Silva
+20/05/2018 | 0.2 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
+17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves da Silva
+17/04/2018 | 0.2 | Adição do caso de uso US01 | Adrianne Alves da Silva
+17/04/2018 | 0.3 | Adição do caso de uso US02 | Adrianne Alves da Silva
+17/04/2018 | 0.4 | Adição do caso de uso US03 | Adrianne Alves da Silva
+17/04/2018 | 0.5 | Adição do caso de uso US04 | Adrianne Alves da Silva
+17/04/2018 | 0.6 | Adição do caso de uso US05 | Adrianne Alves da Silva
+17/04/2018 | 0.7 | Adição do UC16 - Selecionar Nível Superior | Vinícius Cantuária
+17/04/2018 | 0.8 | Adição do UC06 - Confirmar Lista de Espera | Pedro Kelvin
+17/04/2018 | 0.9 | Adição do UC07 - Visualizar dados | Pedro Kelvin
+17/04/2018 | 0.10 | Adição do UC08 - Trancar disciplina | Pedro Kelvin
+17/04/2018 | 0.11 | Adição do UC09 - Fazer logout do sistema | Matheus Roberto
+17/04/2018 | 0.12 | Adição do UC10 - Visualizar histórico escolar | Matheus Roberto
+17/04/2018 | 0.13 | Adição do UC11 - Visualizar IRA | Matheus Roberto
+17/04/2018 | 0.14 | Adição do UC12 - Retirar Disciplina | Matheus Roberto
+17/04/2018 | 0.15 | Adição do UC13 - Visualizar resultado da matrícula | Matheus Roberto
+18/04/2018 | 0.16 | Adição do UC17 - Visualizar Curso | Vinícius Cantuária
+18/04/2018 | 0.17 | Atualização de numeração dos casos de Uso | Adrianne Alves da Silva
+18/04/2018 | 0.18 | Adição do UC18 - Realizar Login | Vinícius Cantuária
+18/04/2018 | 0.19 | Adição do UC19 - Confirmar Cadastro no MW | Mateus de Oliveira
+18/04/2018 | 0.20 | Adição do UC20 - Recuperar Senha | Mateus de Oliveira
+18/04/2018 | 0.21 | Adição do UC21 - Editar dados pessoais | Mateus de Oliveira
+18/04/2018 | 0.22 | Adição do UC22 - Imprimir Quadro Resumo | Mateus de Oliveira
+18/04/2018 | 0.23 | Adição do UC23 - Resolver reCAPTCHA | Mateus de Oliveira
+18/04/2018 | 0.24 | Adição do UC14 - Visualizar Histórico Escolar | Vinícius Cantuária
+18/04/2018 | 0.25 | Adição do UC15 - Visualizar Quadro Resumo | Vinícius Cantuária
+18/04/2018 | 0.26 | Adição de atores a alguns casos de uso | Vinícius Cantuária
+18/04/2018 | 0.27 | Adição do UC24 - Visualizar Disciplina | Vinícius Cantuária
+18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
+18/04/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+01/05/2018 | 0.30 | Correção de atores em alguns casos de uso | Vinícius Cantuária
+20/05/2018 | 0.4 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Documentação Suplementar <a name = "documentacaoSuplementar">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
+17/04/2018 | 0.1 | Adição da estrutura inicial  | Adrianne Alves
+04/05/2018 | 0.2 | Adição de Introdução | Adrianne Alves
+04/05/2018 | 0.3 | Adição de Referências | Adrianne Alves
+04/05/2018 | 0.4 | Adição de Funcionalidade | Adrianne Alves
+04/05/2018 | 0.5 | Adição de Usabilidade | Adrianne Alves
+04/05/2018 | 0.6 | Correção do índice | Vinícius Cantuária
+04/05/2018 | 0.7 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
+04/05/2018 | 0.8 | Adição de tags | Vinícius Cantuária
+05/05/2018 | 0.9 | Adição de Confiabilidade | Vinícius Cantuária
+05/05/2018 | 0.10 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.11 | Adição de Copyrights | Vinícius Cantuária
+05/05/2018 | 0.12 | Adição de Desempenho | Adrianne Alves
+05/05/2018 | 0.13 | Adição de Restrições de Design  | Adrianne Alves
+05/05/2018 | 0.14 | Adição Requisitos de Sistema de Ajuda  | Adrianne Alves
+05/05/2018 | 0.15 | Adição de Componentes Adquiridos  | Adrianne Alves
+05/05/2018 | 0.16 | Adição de Licenciamento  | Adrianne Alves
+06/05/2018 | 0.17 | Adição de Suportabilidade | Mateus de Oliveira
+06/05/2018 | 0.18 | Correção de Suportabilidade | Vinícius Cantuária
+08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
+20/05/2018 | 1.1 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Backlog do Produto <a name = "backlogProduto">
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
+24/04/2018 | 0.1 | Adição do tema Curso | Adrianne Alves
+24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
+25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
+25/04/2018 | 0.4 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
+25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
+07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
+08/05/2018 | 0.7 | Adição do índice e backlog 0.1 | Vinícius Cantuária
+08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
+20/05/2018 | 1.1 | Adição de tag para histórico de versões | Adrianne Alves
+
+# Backlog da Sprint <a name = "backlogSprint">
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
+24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
+24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+20/05/2018 | 0.3 | Adição de tag para histórico de versões | Adrianne Alves
+
+# NFR Framework <a name = "nfrFramework">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
+20/05/2018 | 0.3 | Adição de tag para histórico de versões | Adrianne Alves
+
+# iStar <a name = "iStar">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+09/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.2 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.3 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.4 | Produção do SR de SIGRA 0.1| Adrianne Alves da Silva
+15/05/2018 | 0.5 | Produção do SR de Professor 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.6 | Produção do SR de MençãoWeb 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.7 | Produção do SR de Coordenador 0.1 | Adrianne Alves da Silva
+16/05/2018 | 0.8 | Adição do SR do SAA 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.9 | Adição do SR do Matrícula Web 0.1| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.10 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.11 | Adição do iStar Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.12 | Adição do SD 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.13 | Adição do SR 0.1 de Aluno Externo e 0.2 de SAA | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+17/05/2018 | 0.14 | Adição da ampliação de algumas imagens | Vinícius Cantuária
+17/05/2018 | 0.15 | Adição de índice | Vinícius Cantuária
+20/05/2018 | 0.2 | Adição de tag para histórico de versões | Adrianne Alves

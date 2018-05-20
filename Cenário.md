@@ -1,27 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor |
--- | -- | -- | --
-05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
-07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
-08/04/2018 | 0.2 | Melhora dos 5 cenários adicionados | Adrianne Alves
-08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
-08/04/2018 | 0.4 | Formatação dos Cenários | Vinícius Cantuária
-08/04/2018 | 0.5 | Adição de 5 diferentes Cenários | Matheus Roberto
-08/04/2018 | 0.6 | Adição de 5 diferentes Cenários | Mateus de Oliveira
-09/04/2018 | 0.7 | Adição de 9 diferentes Cenários | Vinícius Cantuária
-09/04/2018 | 0.8 | Formatação dos Cenários | Vinícius Cantuária
-09/04/2018 | 0.9 | Adição de 2 cenários | Victor Leite
-09/04/2018 | 0.10 | Adição de 3 cenários | Pedro Kelvin
-10/04/2018 | 0.11 | Adição de tags em alguns Cenários | Vinícius Cantuária
-10/04/2018 | 0.12 | Adição de tags em alguns Cenários | Mateus de Oliveira
-11/04/2018 | 0.13 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
-11/04/2018 | 0.14 | Adição e correção de tags em alguns Cenários | Vinícius Cantuária
-11/04/2018 | 0.15 | Correção de alguns Cenários | Vinícius Cantuária
-12/04/2018 | 0.16 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
-12/04/2018 | 0.17 | Adição de tags para os Cenários individuais | Vinícius Cantuária
-17/04/2018 | 0.2 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
-18/04/2018 | 0.21 | Correção dos Cenários 25, 26 e 30 | Victor Leite
+## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#cenario)
 
 ## Sobre a Estratégia
 

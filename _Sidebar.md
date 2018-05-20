@@ -2,6 +2,8 @@
 
 ![Matrícula Web](https://upload.wikimedia.org/wikipedia/commons/c/c3/Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg)
 
+* [Versionamento das documentações](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es)
+
 #### Home
 
 * [Home](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki)

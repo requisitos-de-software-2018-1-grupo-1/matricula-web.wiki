@@ -1,11 +1,4 @@
-## Histórico de Revisões
-
-Data | Versão | Descrição | Autor |
--- | -- | -- | --
-06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
-07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
-
+## [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#nfrFramework)
 
 ## Sobre o Framework
 

@@ -1,8 +1,4 @@
-Data | Versão | Descrição | Autor
--- | -- | -- | --
-23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
-24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
-24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+# [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#backlogSprint)
 
 # Planejamento da Sprint 1
 
