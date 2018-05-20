@@ -26,9 +26,13 @@ Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é 
 
 ## Modelo geral primeira versão
 
+Produzido por toda equipe, consiste em um modelo geral inicial do sistema.
+
 ![img](https://preview.ibb.co/cm3XkS/richpicture_Geral_Versao1.jpg)
 
 ## Modelo geral segunda versão
+
+Produzido por toda equipe, consiste na evolução do modelo geral do sistema apresentado anteriormente.
 
 ![img](https://preview.ibb.co/egh89n/richpicture_Geral_Mao.jpg)
 
@@ -46,7 +50,13 @@ A graduação pode visualizar seus dados por meio de relatórios como histórico
 
 O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitação de matrícula, representando como resultado o sucesso na matrícula ou insucesso que encaminha o processo à fila de espera. Além disso, mesmo após a obtenção do resultado é possível retirar ou adicionar disciplinas no ajuste de matrícula. Uma ação imediata disponível após o login é o trancamento geral ou exclusivo de uma disciplina.</p>
 
-## Rich Picture produzido por Adrianne <a name="adrianne"></a>
+## Produções Independentes
+
+### Rich Picture Geral
+
+<p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves tendo como foco uma maior descontração para o Rich Picture geral do sistema.</p>
+
+![img](https://preview.ibb.co/nCx6ko/rich_Picture_Geral.jpg)
 
 ### Coordenador
 
@@ -56,10 +66,14 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 <p align = "justify"> É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.</p>
 
-## Rich Picture produzido por Vinícius <a name="vinicius"></a>
-
 ### Aluno de Graduação
+
+<p align = "justify"> O Rich Picture abaixo foi desenvolvido por Vinícius Cantuária.</p>
 
 ![img](https://preview.ibb.co/bHGVd8/aluno_graduacao_vinicius.png)
 
 [Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/Rich-Picture/aluno-graduacao-vinicius.png)
+
+<p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves como uma versão ilustrativa das atividades do aluno de graduação dentro do sistema.</p>
+
+![img](https://preview.ibb.co/c1EVBT/rich_Picture_Matricula_Aluno.jpg)
