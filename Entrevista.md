@@ -84,6 +84,8 @@ Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato co
 
 ### Após 1 mês
 
+#### Entrevista com Coordenador
+
 Tendo em vista a dificuldade em marcar horário para a entrevista, **Adrianne Alves** enviou um email para o coordenador André, checando se, visto o tempo ocupado dele, poderia responder às perguntas por email. O corpo do email, foi o seguinte:
 
 """
