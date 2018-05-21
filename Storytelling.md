@@ -58,6 +58,17 @@ Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não pre
 
 Percebeu que havia um total de 6 cursos existentes no campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com informações sobre a ‘modalidade’ e o ‘turno’.
 
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar por um curso 
+2 | O usuário deve ser capaz de selecionar um campus a qualquer momento
+3 | O usuário deve ser capaz de visualizar os cursos de um campus 
+4 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
+5 | O usuário deve ser capaz de visualizar as informações de um curso
+
 ### Ver limite de permanência de um curso
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona desta história também é a Marina.
