@@ -1,34 +1,20 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoObservacaoParticipativa)
+#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoObservacaoParticipativa)
 
-## Sobre a Técnica
+#### [Pasta do drive com os Observações Participativas](https://drive.google.com/drive/folders/1nr3g36micAZ8QeVRnTeoBk_7py8a-B78?usp=sharing)
 
-Observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Ontem-se os requisitos com base nas tarefas realizadas pelos interessados.
+## Observação Participativa
+
+<p align="justify"> Observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtem-se, dessa forma, os requisitos com base nas tarefas realizadas pelos interessados.</p>
 
 Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferência do Engenheiro de Software no ambiente em estudo[[1](#referencias)].
 
-## Aplicação da Técnica
+## Matrícula WEB
 
-#### Aplicações Individuais
-* [Adrianne](#adrianne)
-* Mateus de Oliveira
-<!-- * [Mateus de Oliveira](#mateus) -->
-* Matheus Roberto
-<!-- * [Matheus Roberto](#matheus) -->
-* Pedro
-<!-- * [Pedro](#pedro) -->
-* Victor
-<!-- * [Victor](#victor) -->
-* [Vinícius](#vinicius)
+Para realizar a observação participativa com relação ao matrícula web, é necessário acessar o site [matriculaweb.unb.br](https://matriculaweb.unb.br/) e possuir acesso ao perfil de aluno disponibilizado pela plataforma. Entretanto, no perfil de visitante não é preciso nenhum dado de login. Abaixo segue a avaliação sob a perspectiva dos diferentes membros da equipe.
 
-### Aplicação do Grupo
+### Versão catalogada 1
 
-###### Em Breve.
-
-***
-
-## Observação Participativa produzida por Vinícius <a name="vinicius"></a>
-
-O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais.
+Esta versão é composta pela aplicação da observação participativa no Matrícula Web, pelo aluno **Vinícius Cantuária**, afim de obter os requisitos funcionais.
 
 Número | Requisito
 -- | --
@@ -69,9 +55,9 @@ Número | Requisito
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula
 
-## Observação Participativa produzida por Adrianne <a name="adrianne"></a>
+### Versão catalogada 2
 
-Esta observação foi realizada utilizando-se engenharia reversa e possui comentários a cerca das funcionalidades levantadas. Decidiu-se por uma divisão em módulos e subdivisão subsequente, de modo que só não foi possível introduzir a visão e uso do coordenador sobre a ferramenta. É preciso salientar que esta é uma listagem de requisitos por módulo, por esse motivo contempla funcionalidades identicas, essas marcadas com o asterisco (*).
+<p align="justify"> Esta observação foi realizada pela aluna **Adrianne Alves** através de engenharia reversa e possui comentários a cerca das funcionalidades levantadas. Decidiu-se por uma divisão em módulos e subdivisão subsequente, de modo que só não foi possível introduzir a visão e uso do coordenador sobre a ferramenta, uma vez que o seu acesso ao mw não é conhecida. É preciso salientar que esta é uma listagem de requisitos por módulo, por esse motivo contempla funcionalidades idênticas, essas marcadas com o asterisco (*).</p>
 
 **Requisitos Funcionais**
 
