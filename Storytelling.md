@@ -1,6 +1,8 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#storytelling)
+#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#storytelling)
 
-## Sobre a Técnica
+#### [Pasta do drive com os Storytelling](https://drive.google.com/open?id=1nr3g36micAZ8QeVRnTeoBk_7py8a-B78)
+
+## Storytelling
 
 Storytelling é uma técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.
 
@@ -12,30 +14,13 @@ Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramen
 
 A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
 
-## Aplicação da Técnica
+## Matrícula Web
 
-#### Aplicações Individuais
-* [Adrianne](#adrianne)
-* Mateus de Oliveira
-<!-- * [Mateus de Oliveira](#mateus) -->
-* Matheus Roberto
-<!-- * [Matheus Roberto](#matheus) -->
-* Pedro
-<!-- * [Pedro](#pedro) -->
-* [Victor](#victorevinicius)
-* [Vinícius](#victorevinicius)
-
-### Aplicação do Grupo
-
-###### Em Breve.
-
-***
-
-### Storytelling produzidos por Victor e Vinícius <a name="victorevinicius"></a>
+A produção de storytelling para o matrícula web tem como origem as funcionalidades absorvidas nas técnicas anteriores.
 
 ### Pesquisar Informações do Curso
 
-##### Essa técnica foi aplicada pelo Victor Leite e Vinícius Cantuária através de uma vídeo conferência.
+Abaixo, segue o resultado da aplicação da técnica por **Victor Leite e Vinícius Cantuária** através de uma vídeo conferência.
 
 João (Persona?) é um rapaz do terceiro ano do ensino médio que pretende cursar Engenharia de Software na Universidade de Brasília. Como ele não sabe exatamente como é o curso, decidiu pesquisar por informações. Encontrou uma plataforma chamada Matrícula Web, que possui a funcionalidade de exibir informações das disciplinas de qualquer curso da Universidade.
 
@@ -59,53 +44,34 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 
-### Storytelling produzidos por Adrianne <a name="adrianne"></a>
+### Ver cursos de graduação de um campus
 
-##### Essas técnicas foram aplicadas por Adrianne Alves como entregas individuais da disciplina. As personas das histórias são a Marina.
+Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona é a Marina.
 
-#### Ver cursos de graduação de um campus
+Marina é uma moça que está no segundo ano do ensino médio numa escola pública do Distrito Federal e ainda não sabe para qual o curso deseja utilizar a sua nota do enem no próximo ano. Sua mãe disse que não deixará que ela ela saia do Gama para fazer um curso superior, então Marina tem uma decisão a tomar : Deve estudar no Gama em uma universidade pública. Ela pesquisou e viu que a melhor universidade da região é a Universidade de Brasília, entretanto, está numa situação complicada pois nem mesmo sabe quais são os cursos oferecidos pela Faculdade do Gama.
 
-Marina é uma moça que está no segundo ano do ensino médio numa escola pública do
-Distrito Federal e ainda não sabe para qual o curso deseja utilizar a sua nota do enem no
-próximo ano. Sua mãe disse que não deixará que ela ela saia do Gama para fazer um
-curso superior, então Marina tem uma decisão a tomar : Deve estudar no Gama em uma
-universidade pública. Ela pesquisou e viu que a melhor universidade da região é a
-Universidade de Brasília, entretanto, está numa situação complicada pois nem mesmo
-sabe quais são os cursos oferecidos pela Faculdade do Gama.
+Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só demonstram as disciplinas ofertadas. 
 
-Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é
-Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da
-qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só
-demonstram as disciplinas ofertadas. Olhando mais um pouco, para sua sorte ela
-encontrou de cara uma aba chamada ‘curso’ e percebeu que ao clicar no símbolo ‘+’ ao
-lado aparecia exatamente o que ela procurava, o campus do Gama.
+Olhando mais um pouco, para sua sorte ela encontrou de cara uma aba chamada ‘curso’ e percebeu que ao clicar no símbolo ‘+’ ao lado aparecia exatamente o que ela procurava, o campus do Gama.
 
-Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar
-nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do
-campus ‘Gama’, como ela queria. Percebeu que havia um total de 6 cursos existentes no
-campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não
-sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com
-informações sobre a ‘modalidade’ e o ‘turno’.
+Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do campus ‘Gama’, como ela queria. 
+
+Percebeu que havia um total de 6 cursos existentes no campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com informações sobre a ‘modalidade’ e o ‘turno’.
 
 ### Ver limite de permanência de um curso
 
-Marina conseguiu visualizar os cursos de graduação do campus do Gama, mas saiu da
-plataforma sem saber qual o tempo de duração de nenhum deles. Ela tinha ouvido dizer
-que engenharia durava 6 anos, mas não estava certa disso. Ela visitou novamente o
-matrícula web, foi em ‘Curso’ e selecionou o ‘Gama’.
-Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa,
-mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’.
-Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda
-assim não sabia ao certo que curso fazer. Clicou sobre o nome do curso de engenharia
-de energia, viu que na nova página havia um botão de ‘fluxo’ e outro de ‘currículo’, além
-de uma tabela com informações sobre créditos a serem cursados e quantidade de horas
+Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona desta história também é a Marina.
+
+Marina conseguiu visualizar os cursos de graduação do campus do Gama, mas saiu da plataforma sem saber qual o tempo de duração de nenhum deles. Ela tinha ouvido dizer que engenharia durava 6 anos, mas não estava certa disso. Ela visitou novamente o matrícula web, foi em ‘Curso’ e selecionou o ‘Gama’.
+
+Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa, mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’. Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda assim não sabia ao certo que curso fazer. 
+
+Ela clicou sobre o nome do curso de engenharia de energia, viu que na nova página havia um botão de ‘fluxo’ e outro de ‘currículo’, além de uma tabela com informações sobre créditos a serem cursados e quantidade de horas
 de extensão.
-Procurando na tabela de informações observou que havia ‘Limite de permanência
-mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade
-se encontrava essa informação. Ela não desistiu e clicou no botão ‘Fluxo’ que possuía
-lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e
-conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela
-concluiu o que significa 5 anos.
+
+Procurando na tabela de informações observou que havia ‘Limite de permanência mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade se encontrava essa informação. 
+
+Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela concluiu o que significa 5 anos.
 
 ***
 
