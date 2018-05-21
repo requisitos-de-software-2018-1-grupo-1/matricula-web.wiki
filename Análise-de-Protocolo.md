@@ -1,6 +1,8 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#analiseDeProtocolo)
+#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#analiseDeProtocolo)
 
-## Sobre a Técnica
+#### [Pasta do drive com as Análises de protocolo](https://drive.google.com/open?id=1nr3g36micAZ8QeVRnTeoBk_7py8a-B78)
+
+## Análise de Protocolo
 
 Análise de protocolo solicita ao sujeito que engaje em alguma tarefa e concorrentemente, em voz alta, explique o processo que realiza.
 
@@ -12,31 +14,39 @@ Pode ser bastante útil, se bem aplicada, mas pode também causar timidez no ora
 
 A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas, além do uso do áudio[[1](#referencias)].
 
-## Aplicação da Técnica
+## Matrícula Web
+
+A aplicação da técnica no matrícula web, consistiu na atividade dos próprios integrantes da equipe realizando as atividades, uma vez que são eles mesmos, atores importantes do sistema.
 
 ### Visualização da Grade Horária
 
-##### Essa técnica foi aplicada pelo Victor Leite e Vinícius Cantuária através de uma vídeo conferência, com a narração e _prints_ feitos pelo Vinícius e a transcrição feita pelo Victor.
+Abaixo, segue a aplicação da técnica por **Victor Leite e Vinícius Cantuária** através de uma vídeo conferência, com a narração e _prints_ feitos pelo Vinícius e a transcrição feita por Victor.
 
-Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
-![](Analise-de-Protocolo/1-seleciona-nivel.png)
-![](Analise-de-Protocolo/2-pagina-inicial.png)
+* Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
 
-Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
-![](Analise-de-Protocolo/3-recaptcha.png)
-![](Analise-de-Protocolo/4-autenticacao.png)
+![img](https://preview.ibb.co/hr4VT8/1_seleciona_nivel.png)
+![img](https://preview.ibb.co/nhf9MT/2_pagina_inicial.png)
 
-Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
-![](Analise-de-Protocolo/5-pagina-inicial-logado.png)
+* Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
 
-Passo 4: "Eu clico em dados, ao lado do meu nome, e uma aba é aberta, mostrando algumas opções, dentre elas a opção 'Grade Horária'."
-![](Analise-de-Protocolo/6-aba.png)
+![img](https://preview.ibb.co/fXg5vo/3_recaptcha.png)
+![img](https://preview.ibb.co/gJ3UMT/4_autenticacao.png)
 
-Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde posso visualizar minha grade horária."
-![](Analise-de-Protocolo/7-grade-horaria.png)
+* Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
 
-Passo 6: "No final da página, observo a opção de imprimir a grade horária."
-![](Analise-de-Protocolo/8-imprimir-grade-horaria.png)
+![img](https://preview.ibb.co/egj8Fo/5_pagina_inicial_logado.png)
+
+* Passo 4: "Eu clico em dados, ao lado do meu nome, e uma aba é aberta, mostrando algumas opções, dentre elas a opção 'Grade Horária'."
+
+![img](https://preview.ibb.co/jmk4o8/6_aba.png)
+
+* Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde posso visualizar minha grade horária."
+
+![img](https://preview.ibb.co/nF1c88/7_grade_horaria.png)
+
+* Passo 6: "No final da página, observo a opção de imprimir a grade horária."
+
+![img](https://preview.ibb.co/eYum1T/8_imprimir_grade_horaria.png)
 
 #### Resultado Obtido
 
@@ -53,9 +63,61 @@ Número | Requisito
 
 ### Visualização do Histórico Escolar
 
-##### Essa técnica foi aplicada por Adrianne Alves e entregue como atividade individual, foi realizada por meio da fala em alto tom enquanto utilizava o sistema e transcrição direta disso. O resultado encontra-se no link abaixo.
+Abaixo, segue a aplicação da técnica por **Adrianne Alves** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
 
-[Análise de Protocolo - Histórico Escolar](https://docs.google.com/spreadsheets/d/1pCFZfUh72qxw3tilwVj4VWEFURs7mZa0cFenYmec8zM/edit?usp=sharing)
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+* Passo 3: “A tela aberta solicita a inserção da minha matrícula e senha, além disso,
+preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
+
+![img](https://preview.ibb.co/cS9sao/image.png)
+
+* Passo 4: “Após clicar em ‘Entrar’ é aberta uma página personalizada e eu clico na seta à
+direita de ‘Dados’”
+
+![img](https://preview.ibb.co/jzf4o8/image.png)
+
+* Passo 5 : “É aberto um menu suspenso e eu clico em ‘Histórico Escolar’”
+
+![img](https://preview.ibb.co/cR98Fo/image.png)
+
+* Passo 6: "Depois de clicar nessa opção, sou redirecionado à uma página onde visualizo
+inicialmente os meus dados quanto aluno"
+
+![img](https://preview.ibb.co/fyc61T/image.png)
+
+* Passo 7: “Após rolar a tela consigo visualizar o meu histórico escolar”
+
+![img](https://preview.ibb.co/k0PEo8/image.png)
+
+* Passo 8: “Ao rolar ainda mais a página posso ver o total de créditos obtidos e a legenda
+para correto entendimento”
+
+![img](https://preview.ibb.co/mvtkvo/image.png)
+
+* Passo 9: “Ao final da página há a opção de imprimir o histórico que desejo visualizar”
+
+![img](https://preview.ibb.co/b9YqT8/image.png)
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer _login_ no sistema
+4 | O usuário deve ser capaz de fazer confirmação de _login_ por reCaptcha
+5 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial
+6 | O usuário deve ser capaz de escolher uma opção de dados
+7 | O usuário deve ser capaz de visualizar histórico escolar
+8 | O usuário deve ser capaz de imprimir o seu histórico escolar
 
 ***
 
