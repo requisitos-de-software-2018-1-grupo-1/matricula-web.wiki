@@ -90,7 +90,9 @@ Data | Versão | Descrição | Autor
 30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
 01/04/2018 | 0.3 | Entrevista Coordenador | Victor Leite |
 01/04/2018 | 0.4 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite |
-20/05/2018 | 0.5 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.5 | Adição de resultado da entrevista ao coordenador | Adrianne Alves
+20/05/2018 | 0.6 | Adição de link para pasta de Entrevistas no drive | Adrianne Alves
+20/05/2018 | 0.61 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Questionário <a name="questionario"></a>
 
