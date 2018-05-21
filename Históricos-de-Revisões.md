@@ -67,13 +67,20 @@ Data | Versão | Descrição | Autor
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
+13/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+13/03/2018 | 0.01 | Explicação sobre Storytelling | Vinícius Cantuária
 28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
 02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
 04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
 06/04/2018 | 0.4 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
+06/04/2018 | 0.41 | Adição de Pré-Rastreabilidade em Ver cursos de graduação de um campus | Adrianne Alves
 06/04/2018 | 0.5 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+06/04/2018 | 0.51 | Adição de Pré-Rastreabilidade em Ver limite de permanência de um curso | Adrianne Alves
 12/04/2018 | 0.6 | Adição de tags para os Storytellings individuais | Vinícius Cantuária
-20/05/2018 | 0.7 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.7 | Adição do resultado do Storytelling Ver cursos de graduação | Adrianne Alves
+20/05/2018 | 0.8 | Adição do resultado do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+20/05/2018 | 0.9 | Adição de link para pasta de Storytelling no drive | Adrianne Alves
+20/05/2018 | 0.91 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Entrevista <a name="entrevista"></a>
 
