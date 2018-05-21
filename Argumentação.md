@@ -1,4 +1,6 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoArgumentacao)
+#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoArgumentacao)
+
+#### [Pasta do drive com os ACE's](https://drive.google.com/open?id=1vPFxZiiJnNSrncgHqNWcFSkHm3dDb_9b)
 
 ## Framework de Avaliação da Aceitabilidade (ACE)
 
@@ -6,23 +8,14 @@ A argumentação é essencial para a existência da sociedade e isso é facilmen
 
 Dada a importância da atividade de argumentar, foram criados diversos modelos ao longo do tempo a fim de melhorar esse processo, um exemplo é o IBIS, através da visualização dos argumentos por meio de uma estrutura que permite a tomada de decisões. Outro exemplo, foi o ACE, tratado nesse documento, por meio do qual obtém-se critérios para identificar ou aceitar argumentos. Nesse caso, toda a discussão é representada por um grafo, em que as proposições representam as informações, conflitos e regras de inferência ou preferência.
 
-## Aplicação da Técnica
+## ACE'S
 
-#### Aplicações Individuais
-* [Adrianne](#adrianne)
-* Mateus de Oliveira
-<!-- * [Mateus de Oliveira](#mateus) -->
-* Matheus Roberto
-<!-- * [Matheus Roberto](#matheus) -->
-* Pedro
-<!-- * [Pedro](#pedro) -->
-* Victor
-<!-- * [Victor](#victor) -->
-* [Vinícius](#vinicius)
+### Reunião 1
 
-## Reunião 1
+  * Primeira versão do ACE produzido
+  
+![img](https://preview.ibb.co/cDVj5o/reuniao_1_0_1.png)
 
-  * v0.1
 ![](ACE/reuniao-1-0-1.png)
 [Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/reuniao-1-0-1.png)
 
@@ -37,7 +30,10 @@ Argumentos:
   * P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
   * P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
-  * v0.2
+  * Segunda versão do ACE produzido
+
+![img](https://preview.ibb.co/giOFBT/reuniao_1_0_2.png)
+
 ![](ACE/reuniao-1-0-2.png)
 [Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/reuniao-1-0-2.png)
 
@@ -45,11 +41,9 @@ A segunda versão representa o esforço do grupo em compreender o modelo, corrig
 
 ![img](https://preview.ibb.co/bxvOaS/ace1versao2.png)
 
-### ACE produzido por Adrianne <a name="adrianne"></a>
+### Discussão sobre a implantação da nova funcionalidade Recarga RU
 
-#### Discussão a respeito da implementação da nova funcionalidade Recarga RU
-
-O ACE apresentado foi produzido por Adrianne Alves da Silva e diz respeito à discussão utilizada para gerar documento de entrega individual da integrante, diz respeito à discussão com o membro Lebron a cerca da implementação da nova funcionalidade Recarregar RU através do matrícula Web.
+O ACE apresentado abaixo foi produzido por Adrianne Alves da Silva e diz respeito à diz respeito à discussão com o membro Lebron acerca da implementação da nova funcionalidade Recarregar RU através do matrícula Web.
 
 ![img](https://preview.ibb.co/iPjbPx/ACE.jpg)
 
@@ -62,14 +56,20 @@ Argumentos:
   * P5 : Entretanto, algumas pessoas ainda possuem receio de realizar transações/compras online (Mateus LeBron)
   * P6 : Mas hoje em dia, compra online é comum entre jovens e adolescentes, mas podemos aplicar um questionário para validar essa ideia (Adrianne)
 
-### ACE produzidos por Vinícius <a name="vinicius"></a>
+### Agendamento da Reunião 1
 
-#### Agendamento da Reunião 1
+O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da primeira reunião. 
+
+![img](https://preview.ibb.co/eBpfT8/1_vinicius.png)
 
 ![](ACE/1-vinicius.png)
 [Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/1-vinicius.png)
 
-#### Agendamento da Reunião 3
+### Agendamento da Reunião 3
+
+O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da terceira reunião. 
+
+![img](https://preview.ibb.co/jwgG1T/2_vinicius.png)
 
 ![](ACE/2-vinicius.png)
 [Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/2-vinicius.png)
