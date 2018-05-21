@@ -1,4 +1,6 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#entrevista)
+#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#entrevista)
+
+#### [Pasta do drive com as Entrevistas](https://drive.google.com/open?id=1vwbLPShMva0YX9CG9mw0PaUVXq6idfCS)
 
 ## Entrevista
 
@@ -8,11 +10,17 @@ As entrevistas fechadas se baseiam basicamente em perguntas definidas a priori, 
 
 É necessário salientar, entretanto que existe dificuldade para lidar com esse tipo de elicitação devido ao grande número de dados obtidos. Nessa atividade, foi construído um modelo de entrevista fechada.
 
-## Entrevista versão 1 :  Geral
+## Matrícula Web
+
+As entrevistas destinaram-se aos seguintes atores: Coordenador, usuários do R.U, desenvolvedores do MW e Funcionários do SAA.
+
+### Entrevista aos usuários do R.U (versão 1)
+
+A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mateus Oliveira** , com o objetivo de validar o suposto desenvolvimento de uma nova funcionalidade de realizar recarga na carteirinha do R.U pelo matrícula web.
 
 ![img](https://preview.ibb.co/i3HuX7/entrevista_Geral1.jpg)
 
-As questões iniciais dessa entrevista, são:
+As questões dessa versão da entrevista, são:
 
 1. Você me permite gravar esta entrevista em áudio?
 2. Todo dia tem fila para a recarga, já pensou se não fosse preciso pegá-la?
@@ -24,7 +32,9 @@ As questões iniciais dessa entrevista, são:
 
 Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como avaliado na figura acima, tornou-se um questionário. É importante lembrar que a entrevista trata de detalhes, então deve ser o mais direto possível e não tão abrangente quanto essa primeira versão. Entretanto, essa elaboração nos permitiu levantar questionamentos importantes relacionados ao matrícula web,, como por exemplo o motivo de ter o valor máximo de 32 créditos por semestre, esses questionamentos geraram as questões a seguir.
 
-## Entrevista versão 2 : Desenvolvedores/mantenedores do matrícula web
+## Entrevista aos desenvolvedores do matrícula web 
+
+A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mateus Oliveira** , com o objetivo de coletar informações desconhecidas a respeito do sistema Matrícula Web, aquelas que não conseguimos ter acesso apenas através da internet.
 
 ![img](https://preview.ibb.co/bBNgen/entrevista_Cpd2.jpg)
 
@@ -40,11 +50,11 @@ As questões dessa entrevista são:
 8. Como é disponibilizada a relação de matérias e professores que compõe a oferta de disciplinas?
 9. Qual é o papel do coordenador no matrícula web (ex: limitação de créditos)?
 
-As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, todos os componentes do grupo revisaram e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá posterior à essa postagem.
+As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, **todos os componentes do grupo revisaram** e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá em tempo posterior à essa postagem.
 
 ## Entrevista com Coordenador
 
-Entrevista fechada elaborada por Victor Leite, com o intuito de elicitar requisitos relacionados ao ator Coordenador.
+Entrevista fechada elaborada por **Victor Leite**, com o intuito de elicitar requisitos relacionados ao ator Coordenador.
 
 Propósito: Entender a participação do(a) coordenador(a) no MW, especialmente no processo de oferta de disciplinas.
 
@@ -56,7 +66,7 @@ Propósito: Entender a participação do(a) coordenador(a) no MW, especialmente 
 
 ## Entrevista com Funcionário SAA
 
-Entrevista fechada elaborada por Victor Leite, com o intuito de elicitar requisitos relacionados à figura da Secretaria da UnB.
+Entrevista fechada elaborada por **Victor Leite**, com o intuito de elicitar requisitos relacionados à figura da Secretaria da UnB.
 
 Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especialmente no processo de matrícula.
 
@@ -68,4 +78,50 @@ Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especi
 
 ## RESULTADOS
 
+### Na época da Postagem
+
 Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato com os atores listados mas até o momento não existem respostas. Foi enviado um email para a coordenação e para o atual coordenador de engenharia de software, além disso, procurou-se por meio de outras mídias, como whatsapp,  ex-coordenadores de curso, a fim de obter a visão destes. 
+
+### Após 1 mês
+
+Tendo em vista a dificuldade em marcar horário para a entrevista, **Adrianne Alves** enviou um email para o coordenador André, checando se, visto o tempo ocupado dele, poderia responder às perguntas por email. O corpo do email, foi o seguinte:
+
+"""
+Boa tarde, Meu nome é Adrianne, sou estudante de engenharia de software e gostaria de sanar algumas dúvidas a respeito do matrícula web para um trabalho da matéria de Requisitos de software. Segue abaixo um compilado de 5 perguntas abertas, ficaria extremamente grata caso respondesse. 
+
+Propósito: Entender a participação do(a) coordenador(a) no Matrícula Web, especialmente no processo de oferta de disciplinas.
+
+Quais são as atividades relacionadas ao matrícula web as quais só você, como coordenador, tem acesso?
+Qual é a sua participação na oferta de disciplinas? Como esse processo acontece?
+Quais são as principais regras para formulação da oferta de disciplinas? E para a oferta individual (pré-matrícula)?
+Quais são os critérios importantes para que uma disciplina seja ofertada? E como você recebe as informações de quantidade de professores, salas disponíveis, etc?
+É você mesmo quem faz o “lançamento” da oferta de disciplinas? Se sim, você utiliza o Matrícula Web para isso, como? Se não, qual sistema e como ele se integra ao Matrícula Web? 
+
+Adrianne Alves 
+Estudante de Engenharia de Software - UnB
+"""
+
+**A resposta do coordenador foi a seguinte:** 
+
+"""
+Bom dia Adrianne,
+
+Caso deseje conversar comigo, podemos conversar na quinta-feira às 10:00.
+Aguardo a sua confirmação.
+
+
+Cordialmente,
+
+André Barros de Sales.
+"""
+
+Dessa forma, na quarta feira, o aluno **Mateus Oliveira** foi à sala dele e realizou a entrevista. 
+
+Os resultados obtidos, de maneira sintetizada, foram os seguintes:
+
+O coordenador não tem acesso nenhum ao matrícula web, não possui login ou senha no sistema. Para atividades de reajuste de matrícula ele utiliza um sistema específico chamado SIGRA, que não se comunica diretamente com o matrícula web. Além disso, quando precisa de informações específicas de uma disciplina ou oferta ele precisa acessar o matrícula web no perfil de aluno. A partir de então ficou mais claro como ocorre a participação do coordenador no ambiente do sistema estudado.
+
+
+
+
+
