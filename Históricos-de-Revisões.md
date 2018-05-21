@@ -39,11 +39,15 @@ Data | Versão | Descrição | Autor
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
+13/03/2018 | 0.0 | Criação do Documento | Adrianne Alves da Silva
+13/03/2018 | 0.01 | Breve explicação sobre Observação Participativa | Adrianne Alves da Silva
 04/04/2018 | 0.1 | Criação de Observação Participativa do Matrícula Web | Vinícius Cantuária
 05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
 05/04/2018 | 0.3 | Observação participativa comentada | Adrianne Alves da Silva
 12/04/2018 | 0.4 | Adição de tags para as Observações Participativas individuais | Vinícius Cantuária
-20/05/2018 | 0.5 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.5 | Corrigindo algumas informações da Observação participativa comentada | Adrianne Alves
+20/05/2018 | 0.6 | Adição de link para pasta que contém as observações participativas desenvolvidas no drive | Adrianne Alves
+20/05/2018 | 0.7 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
