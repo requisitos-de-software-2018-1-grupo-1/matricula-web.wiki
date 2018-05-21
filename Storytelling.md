@@ -84,6 +84,15 @@ Procurando na tabela de informações observou que havia ‘Limite de permanênc
 
 Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela concluiu o que significa 5 anos.
 
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar por um curso 
+2 | O usuário deve ser capaz de selecionar o curso de um campus 
+3 | O usuário deve ser capaz de visualizar as informações de um curso
+4 | O usuário deve ser capaz de visualizar o fluxo de um curso 
+
 ***
 
 #### Referências <a name="referencias"></a>
