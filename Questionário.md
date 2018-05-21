@@ -1,4 +1,6 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#questionario)
+#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#questionario)
+
+#### [Pasta do drive com os Questionários Aplicados](https://drive.google.com/open?id=1EMZBMvd6syzJDOE2SACrH7V22gKZ637P)
 
 ## Questionário
 
@@ -8,15 +10,15 @@ Na elaboração de um questionário é preciso considerar metodologias de formul
 
 É possível ainda utilizar perguntas discursivas em um questionário, quando é preciso analisar aspectos mais subjetivos, no entanto, essa é uma tarefa perigosa quando se tem um grande número de interessados. Isso por que a análise não será automatizada exigindo técnicas de análise de linguagens naturais que são complexas em sua essência.
 
-## Questionários elaborados
+## Matrícula Web
 
-Os questionários elaborados da equipe tiveram como objetivo básico validação de novas funcionalidades a serem incorporadas no sistema em estudo, o matrícula Web.
+Os questionários elaborados pela equipe tiveram como objetivo básico validação de novas funcionalidades a serem incorporadas no sistema em estudo, o matrícula Web.
 
-### **1.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW ###
+### Validação da funcionalidade Recarga do R.U pelo MW 
 
 ![img](https://preview.ibb.co/kzucKn/questionarioruf1.jpg)
 
-Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi acrescentado na segunda página a seguir: 
+Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi realizado na segunda página a seguir: 
 
 ![img](https://preview.ibb.co/iKHEzn/questionarioruf2.jpg)
 
@@ -106,12 +108,7 @@ Questões:
 ---
 ---
 
-**2.** Questionário voltado à validação da funcionalidade de recarga do R.U pelo MW
-
-![img](https://imgur.com/uwPPICp)
-
-
-### **2.** Questionário voltado à validação de novas funcionalidades ###
+### Validação de novas funcionalidades 
 
 Título : Novas funcionalidades para o matrícula Web
 
@@ -161,22 +158,19 @@ Questões:
 ---
 
 7. Existe alguma funcionalidade, não mencionada, que você gostaria de adicionar?
----
-Aqui um espaço para a escrita.
----
 
-### Resultados das pesquisas
+#### Resultados das pesquisas
 
 Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e com isso, foi possível coletar opiniões de um número razoável de pessoas.
 
-### Validação de novas funcionalidades
+#### Validação de novas funcionalidades
 
 ![img](https://image.ibb.co/hr9qUx/git1.png)
 ![img](https://image.ibb.co/chj2bc/git2.png)
 ![img](https://image.ibb.co/cKmFwc/git3.png)
 ![img](https://image.ibb.co/bA6thH/git4.png)
 
-### **3.** Questionário voltado à validação de novas funcionalidades ###
+### Questionário voltado à validação de novas funcionalidades
 
 Título : Prioridades - Matricula Web
 
@@ -256,10 +250,10 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-### Resultados das pesquisas
+#### Resultados das pesquisas
 
 O questionário em questão teve a participação de cerca de 88 pessoas, alunos e alunas da UNB. Esse questionário foi apresentado em um grupo da Universidade no facebook, seu resultado foi mostrado durante a apresentação do grupo na aula de Requisitos de Software. 
 
 ____________________________________________________________________________________
 
-* Após revisão por todo o grupo, com as devidas correções, esses questionários foi lançado à público e está disponível no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
+* Após **revisão por todo o grupo**, com as devidas correções, esses questionários foram lançado à público e estão disponíveis no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
