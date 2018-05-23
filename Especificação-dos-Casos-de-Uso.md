@@ -29,7 +29,7 @@
   * [UC23 - Resolver reCAPTCHA](#UC23)
   * [UC24 - Visualizar Disciplina](#UC24)
 
-## Caso de Uso : UC01 - Matricular em Disciplina <a name="UC01"></a>
+## UC01 - Matricular em Disciplina <a name="UC01"></a>
 
 FP01 - Matricular em Disciplina
 
@@ -113,7 +113,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
       7.1 O sistema apresentar mensagem informando sucesso na matrícula do aluno.
 
-## Caso de Uso : UC02 - Solicitar Diploma <a name="UC02"></a>
+## UC02 - Solicitar Diploma <a name="UC02"></a>
 
 FP02 - Solicitar Diploma
 
@@ -159,7 +159,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 
       7.1 O sistema apresentar mensagem informando sucesso na solicitação de diploma.
 
-## Caso de Uso : UC03 - Trancar Matrícula Geral <a name="UC03"></a>
+## UC03 - Trancar Matrícula Geral <a name="UC03"></a>
 
 FP03 - Trancar Matrícula Geral
 
@@ -200,7 +200,7 @@ Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo
       7.1 O sistema apresentar mensagem informando sucesso no trancamento geral.
 
 
-## Caso de Uso : UC04 - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
+## UC04 - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
 
 FP04 - Visualizar Saldo do Restaurante Universitário
 
@@ -241,7 +241,7 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
     7.1 O sistema apresentar o saldo disponível.
 
-## Caso de Uso : UC05 - Visualizar Oferta de Disciplinas <a name="UC05"></a>
+## UC05 - Visualizar Oferta de Disciplinas <a name="UC05"></a>
 
 FP05 - Visualizar Oferta de Disciplinas
 
@@ -301,7 +301,7 @@ Fornece a informações sobre as disciplinas que estão sendo ofertadas pela uni
 
     7.1 O sistema apresentar a listagem das disciplinas ofertadas.
 
-## Caso de Uso : UC06 - Confirmar Lista de Espera <a name="UC06"></a>
+## UC06 - Confirmar Lista de Espera <a name="UC06"></a>
 
 FP06 - Confirmar lista de espera
 
@@ -348,7 +348,7 @@ Aluno solicitou matricula em determinada disciplina mas após o período de matr
 
     7.1 O sistema inserir o aluno na fila de espera.
 
-## Caso de Uso : UC07 - Visualizar dados <a name="UC07"></a>
+## UC07 - Visualizar dados <a name="UC07"></a>
 
 FP07 - Visualizar dados
 
@@ -387,7 +387,7 @@ Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, ende
 
     7.1 O aluno ter visualizado seus dados com sucesso.
 
-## Caso de Uso : UC08 - Trancar disciplina <a name="UC08"></a>
+## UC08 - Trancar disciplina <a name="UC08"></a>
 
 FP08 - Visualizar dados
 
@@ -435,7 +435,7 @@ Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
     7.1 O aluno estar desmatriculado de uma disciplina
 
 
-## Caso de Uso : UC09 - Fazer logout do sistema <a name="UC09"></a>
+## UC09 - Fazer logout do sistema <a name="UC09"></a>
 
 FP09 - Fazer logout do sistema
 
@@ -469,7 +469,7 @@ Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feit
       7.1 O aluno está deslogado do sistema.
 
 
-## Caso de Uso : UC10 - Visualizar histórico escolar <a name="UC10"></a>
+## UC10 - Visualizar histórico escolar <a name="UC10"></a>
 
 FP10 - Visualizar histórico escolar
 
@@ -518,7 +518,7 @@ Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser
       7.1 O Visualização do histórico escolar.
 
 
-## Caso de Uso : UC11 - Visualizar IRA <a name="UC11"></a>
+## UC11 - Visualizar IRA <a name="UC11"></a>
 
 FP11 - Visualizar IRA
 
@@ -555,7 +555,7 @@ Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico(IR
 
 
 
-## Caso de Uso : UC12 - Retirar disciplina <a name="UC12"></a>
+## UC12 - Retirar disciplina <a name="UC12"></a>
 
 FP12 - Retirar disciplina
 
@@ -606,7 +606,7 @@ Não se aplica
      7.1 O aluno irá conseguir retirar a matrícula indesejada.
 
 
-## Caso de Uso : UC13 - Visualizar Resultado da matrícula <a name="UC13"></a>
+## UC13 - Visualizar Resultado da matrícula <a name="UC13"></a>
 
 FP13 - Visualizar Resultado da matrícula
 
@@ -846,7 +846,7 @@ FP18 - Realizar Login
 
       Não se aplica.
 
-## Caso de Uso : UC19 - Confirmar cadastro no Matricula Web <a name="UC19"></a>
+## UC19 - Confirmar cadastro no Matricula Web <a name="UC19"></a>
 
 FP19 - Confirmar cadastro no Matricula Web
 
@@ -908,7 +908,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
       7.1 O sistema salvar as alterações feitas pelo aluno.
 
-## Caso de Uso : UC20 - Recuperar Senha <a name="UC20"></a>
+## UC20 - Recuperar Senha <a name="UC20"></a>
 
 FP20 - Recuperar senha no matrícula web
 
@@ -975,7 +975,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
       7.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
 
-## Caso de Uso : UC21 - Editar Dados Pessoais <a name="UC21"></a>
+## UC21 - Editar Dados Pessoais <a name="UC21"></a>
 
 FP21 - Editar dados pessoais no matrícula web
 
@@ -1016,7 +1016,7 @@ Tem como objetivo modificar dados pessoais no matricula web.
 
       7.1 O sistema deve guardar as novas informações enviadas pelo aluno.
 
-## Caso de Uso : UC22 - Imprimir Quadro Resumo <a name="UC22"></a>
+## UC22 - Imprimir Quadro Resumo <a name="UC22"></a>
 
 FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
@@ -1055,7 +1055,7 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
       7.1 O sistema deve abrir a página de impressão do sistema operacional.
 
-## Caso de Uso : UC23-  Resolver reCaptcha <a name="UC23"></a>
+## UC23 - Resolver reCaptcha <a name="UC23"></a>
 
 FP23 - Resolver reCaptcha
 
