@@ -46,7 +46,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 
 ## 3. Checklist <a name="checklist"></a>
 
-### 3.1. Rich Picture <a name="#richpicture"></a>
+### 3.1. Rich Picture <a name="richpicture"></a>
 
 - [ ] Representação correta do modelo inicial (antes do Matricula Web) 
   - [ ] Todos os atores são representados no modelo.
@@ -76,7 +76,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - [x] Possui escopo do problema bem delimitado
 
 
-### 3.2. Argumentação <a name="escopo"></a>
+### 3.2. Argumentação <a name="argumentacao"></a>
 
 - [x] O modelo de argumentação é abrangente.
 - [x] Possui legendas explicativas para fácil entendimento.
@@ -233,7 +233,7 @@ que exija ação direta de um dos atores envolvidos;
 - [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
 - [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
 
-### 3.13. Moscow <a name="backlog-sprint"></a>
+### 3.13. Moscow <a name="moscow"></a>
 
 - [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto
 - [x] Possui código de identificação de requisito
