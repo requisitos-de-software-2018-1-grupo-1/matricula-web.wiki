@@ -80,4 +80,14 @@ Está próximo ao desejado, uma vez que expressa quase que em totalidade os requ
 
 Essa parte deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não soube montar uma estratégia para onde colocá-las. Também há disparidade entre à tabela e as imagens dos quadros, faltando bastante coisa nos quadros que estão na tabela.
 
+### 1.12. Backlog da Sprint <a name="backlog-sprint"></a>
+
+* **Ponto de Vista 1**
+
+Encontra-se no formato desejado, possui justificativas para as escolhas feitas e respaldo no desempenho da equipe em módulos anteriores, além de mostrar o status da história selecionada (Se dívida técnica ou não),  logo agrega valor ao trabalho.
+
+* **Ponto de Vista 2**
+
+Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
+
 
