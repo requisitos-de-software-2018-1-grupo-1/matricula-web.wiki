@@ -46,7 +46,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 
 ## 3. Checklist <a name="checklist"></a>
 
-### 3.1. Rich Picture <a name="finalidade"></a>
+### 3.1. Rich Picture <a name="#richpicture"></a>
 
 - [ ] Representação correta do modelo inicial (antes do Matricula Web) 
   - [ ] Todos os atores são representados no modelo.
