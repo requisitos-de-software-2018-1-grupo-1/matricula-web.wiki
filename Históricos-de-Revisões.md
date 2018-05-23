@@ -322,3 +322,6 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.9 | Adição checklist de Backlog do Produto| Adrianne Alves e Pedro Kelvin
 23/05/2018 | 1.0 | Adição checklist de Backlog da Sprint| Adrianne Alves e Pedro Kelvin
 23/05/2018 | 1.1 | Adição checklist de Moscow| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 1.2 | Adição do planejamento | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 1.3 | Adição da preparação | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 1.4 | Correção de algumas âncoras | Adrianne Alves
