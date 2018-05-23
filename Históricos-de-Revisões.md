@@ -217,7 +217,8 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.28 | Adição do índice | Vinícius Cantuária
 18/04/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 01/05/2018 | 0.30 | Correção de atores em alguns casos de uso | Vinícius Cantuária
-20/05/2018 | 0.4 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.31 | Adição de tag para histórico de versões | Adrianne Alves
+23/05/2018 | 0.32 | Correção da numeração dos fluxos alternativos | Mateus Oliveira e Vinícius Cantuária
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
@@ -307,3 +308,7 @@ Data | Versão | Descrição | Autor |
 22/05/2018 | 0.0 | Criação do Documento | Mateus Oliveira e Matheus Roberto
 22/05/2018 | 0.1 | Adição de tag para histórico de versões | Mateus Oliveira e Matheus Roberto
 23/05/2018 | 0.2 | Adição de checklist do cenário | Matheus Roberto e Victor Leite
+23/05/2018 | 0.3 | Adição de checklist da documentação suplementar | Mateus Oliveira e Vinícius Cantuária
+23/05/2018 | 0.4 | Adição de checklist do diagrama do caso de uso | Mateus Oliveira e Vinícius Cantuária
+23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus Oliveira e Vinícius Cantuária
+
