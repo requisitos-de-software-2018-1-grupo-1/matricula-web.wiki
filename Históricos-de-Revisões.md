@@ -333,9 +333,9 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 23/05/2018 | 0.0 | Criação do Documento | Adrianne Alves 
 23/05/2018 | 0.1 | Adição de tag para histórico de versões | Adrianne Alves 
-23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista RichPicture | Adrianne Alves 
-23/05/2018 | 0.3 | Adição de validação parcial por ponto de vista Argumentação | Adrianne Alves 
-23/05/2018 | 0.4 | Adição de validação parcial por ponto de vista Backlog do Produto | Adrianne Alves 
-23/05/2018 | 0.5 | Adição de validação parcial por ponto de vista Backlog da Sprint | Adrianne Alves
-23/05/2018 | 0.6 | Adição de validação parcial por ponto de vista Backlog da Moscow | Adrianne Alves
+23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista RichPicture | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.3 | Adição de validação parcial por ponto de vista Argumentação | Adrianne Alves e Pedro Kelvin 
+23/05/2018 | 0.4 | Adição de validação parcial por ponto de vista Backlog do Produto | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.5 | Adição de validação parcial por ponto de vista Backlog da Sprint | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.6 | Adição de validação parcial por ponto de vista Backlog da Moscow | Adrianne Alves e Pedro Kelvin
 
