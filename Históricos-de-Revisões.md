@@ -223,7 +223,8 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.29 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 01/05/2018 | 0.30 | Correção de atores em alguns casos de uso | Vinícius Cantuária
 20/05/2018 | 0.31 | Adição de tag para histórico de versões | Adrianne Alves
-23/05/2018 | 0.32 | Correção da numeração dos fluxos alternativos | Mateus Oliveira e Vinícius Cantuária
+23/05/2018 | 0.32 | Correção da numeração dos fluxos alternativos | Mateus de Oliveira e Vinícius Cantuária
+23/05/2018 | 0.33 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
@@ -258,7 +259,7 @@ Data | Versão | Descrição | Autor
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 24/04/2018 | 0.1 | Adição do tema Curso | Adrianne Alves
 24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
-25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
+25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
 25/04/2018 | 0.4 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
 25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
 07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
@@ -310,12 +311,12 @@ Data | Versão | Descrição | Autor |
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
-22/05/2018 | 0.0 | Criação do Documento | Mateus Oliveira e Matheus Roberto
-22/05/2018 | 0.1 | Adição de tag para histórico de versões | Mateus Oliveira e Matheus Roberto
+22/05/2018 | 0.0 | Criação do Documento | Mateus de Oliveira e Matheus Roberto
+22/05/2018 | 0.1 | Adição de tag para histórico de versões | Mateus de Oliveira e Matheus Roberto
 23/05/2018 | 0.2 | Adição de checklist do cenário | Matheus Roberto e Victor Leite
-23/05/2018 | 0.3 | Adição de checklist da documentação suplementar | Mateus Oliveira e Vinícius Cantuária
-23/05/2018 | 0.4 | Adição de checklist do diagrama do caso de uso | Mateus Oliveira e Vinícius Cantuária
-23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus Oliveira e Vinícius Cantuária
+23/05/2018 | 0.3 | Adição de checklist da documentação suplementar | Mateus de Oliveira e Vinícius Cantuária
+23/05/2018 | 0.4 | Adição de checklist do diagrama do caso de uso | Mateus de Oliveira e Vinícius Cantuária
+23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus de Oliveira e Vinícius Cantuária
 23/05/2018 | 0.6 | Adição de checklist do iStar | Matheus Roberto e Victor Leite
 23/05/2018 | 0.7 | Adição checklist de RichPicture | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.8 | Adição checklist de Argumentação| Adrianne Alves e Pedro Kelvin
