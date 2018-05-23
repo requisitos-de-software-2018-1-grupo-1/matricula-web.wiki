@@ -52,7 +52,7 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
 * **Ponto de Vista 1**
 
-A argumentação apresentada, apesar de estar dentro dos padrões,  não agrega valor nenhum para o cliente pois expressa uma discussão interna e não possui qualquer vínculo real com o sistema ou as regras de negócio envolvidas por ele.
+A argumentação apresentada, apesar de estar dentro dos padrões, não agrega valor nenhum para o cliente pois expressa uma discussão interna e não possui qualquer vínculo real com o sistema ou as regras de negócio envolvidas por ele.
 
 * **Ponto de Vista 2** 
 
@@ -60,7 +60,15 @@ Este documento também está muito bom. É possível ver que o grupo tentou expr
 
 ### 1.3. Cenários <a name="daa"></a>
 
+* **Ponto de Vista 1**
+
+O documento de cenários está quase completo. Existem algumas correções a serem realizadas, principalmente na parte de Restrições e Pré-condições, onde existe uma leve confusão em alguns momentos. Além disso, é preciso referenciar mais léxicos no corpo do documento, com os devidos links, e ainda implementar as ocorrência de sub-cenários que estão faltando. Mas de forma geral, o documento está bom, pois expõe os cenários mais importante da aplicação.
+
 ### 1.4. Léxicos <a name="referencias"></a>
+
+* **Ponto de Vista 1**
+
+O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom. 
 
 ### 1.5. Priorização - Moscow <a name="priorizacao"></a>
 
@@ -73,6 +81,10 @@ Este documento também está muito bom. É possível ver que o grupo tentou expr
 No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de constribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
 
 ### 1.10. Istar <a name="istar"></a>
+
+* **Ponto de Vista 1**
+
+Está bom, mas precisa de algumas correções importantes. No entanto, o documento foi feito com esforço,com muitas relações de dependência, entre todos os atores, o que mostra que o documento está com uma boa abrangência e que muitos pontos e regras de negócio foram consideradas. Os SDs estão bons, mas os SRs podem ficar melhores, pois precisam de algumas correções importantes, como o relacionamento de tasks com hardgoals e mais contribuições em softgoals.
 
 ### 1.11. Backlog do Produto <a name="backlog-produto"></a>
 
