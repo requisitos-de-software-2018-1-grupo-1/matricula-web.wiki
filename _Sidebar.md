@@ -53,7 +53,7 @@
   * [iStar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/iStar)
 
 * **Análise**
-  * **Verificação**
+  * [**Verificação**](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Verifica%C3%A7%C3%A3o)
      * [Inspeção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Inspe%C3%A7%C3%A3o)
   * **Validação**
      * [Ponto de Vista](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Valida%C3%A7%C3%A3o)
