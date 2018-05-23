@@ -1,5 +1,21 @@
 ## [Histórico de Revisão](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#)
 
+# Inspeção
+
+Para fazer a verificação do trabalho realizado até agora, utilizamos a estratégia de inspeções. 
+
+Inspeções podem ser aplicadas na definição de requisitos para a verificação em documentos de requisitos, quer eles sejam produzidos por clientes, e sem uma estrutura própria, ou produzidos por Engenheiros de Software/Requisitos, sendo, nesse caso, uma lista de requisitos.
+
+O objetivo básico das Inspeções é verificar se o modelo de requisitos está de acordo com a notação do modelo e com o que se espera desse modelo.
+
+Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre os pares.
+
+| Par | Documentos|
+| ------------- |:-------------:|
+| Adrianne e Pedro | Backlog do produto/Moscow, backlog da sprint e pré-rastreabilidade|
+| Vinícius e Mateus Oliveira | Especificação dos casos de uso, diagrama dos casos de uso e documento suplementar|
+| Matheus Roberto e Victor | Cenário, Léxico, NFR e iStar|
+
 ## Índice Analítico
 
   * 1 [Planejamento](#planejamento)
