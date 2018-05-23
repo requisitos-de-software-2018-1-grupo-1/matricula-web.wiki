@@ -340,4 +340,8 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.5 | Adição de validação parcial por ponto de vista Backlog da Sprint | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.6 | Adição de validação parcial por ponto de vista Backlog da Moscow | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.7 | Adição de validação parcial por ponto de vista do documento NFR | Victor Leite e Mateus Roberto
+23/05/2018 | 0.8 | Adição de validação parcial por ponto de vista do documento iStar | Victor Leite e Mateus Roberto
+23/05/2018 | 0.9 | Adição de validação parcial por ponto de vista do documento Léxicos | Victor Leite e Mateus Roberto
+23/05/2018 | 0.10 | Adição de validação parcial por ponto de vista do documento Cenários | Victor Leite e Mateus Roberto
+23/05/2018 | 0.11 | Correções ortográficas em alguns pontos do documento | Victor Leite
 
