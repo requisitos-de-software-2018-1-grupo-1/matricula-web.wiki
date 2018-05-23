@@ -68,6 +68,10 @@ Este documento também está muito bom. É possível ver que o grupo tentou expr
 
 ### 1.9. NFR <a name="nfr"></a>
 
+* **Ponto de Vista 1** 
+
+No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de constribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
+
 ### 1.10. Istar <a name="istar"></a>
 
 ### 1.11. Backlog do Produto <a name="backlog-produto"></a>
