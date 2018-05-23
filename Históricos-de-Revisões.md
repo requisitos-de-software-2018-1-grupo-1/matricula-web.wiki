@@ -329,6 +329,7 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 1.3 | Adição da preparação | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 1.4 | Correção de algumas âncoras | Adrianne Alves
 23/05/2018 | 1.5 | Adição de checklist de NFR | Victor Leite e Mateus Roberto
+23/05/2018 | 1.6 | Adição de checklist de Léxicos | Victor Leite e Mateus Roberto
 
 # Validação <a name = "validacao">
 
