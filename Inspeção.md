@@ -142,7 +142,6 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 
 
 ### 3.4. Léxicos <a name="referencias"></a>
-
 - [x] Existe uma quantidade significante de léxicos, visto o tamanho do universo de informações e domínio da aplicação;
 - [ ] Léxicos possuem ‘noção’ detalhada e auto explicativa;
 - [ ] Léxicos possuem ‘impactos’ identificando todas as ocorrências do léxico no domínio da aplicação;
@@ -151,6 +150,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Todas as ocorrências de cada léxicos estão devidamente referenciadas (links) no corpo do documento;
 - [ ] Todas as ocorrências dos léxicos no corpo do documento de cenários estão devidamente referenciadas (links);
 - [x] Não existe redundância e/ou conflitos de léxicos;
+- [ ] Corrigir erros de ortografia e erros gramaticais nos textos;
 
 ### 3.5. Priorização - Moscow <a name="priorizacao"></a>
 
