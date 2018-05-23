@@ -304,4 +304,5 @@ Data | Versão | Descrição | Autor |
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
-06/05/2018 | 0.0 | Criação do Documento | Mateus Oliveira e Matheus Roberto
+22/05/2018 | 0.0 | Criação do Documento | Mateus Oliveira e Matheus Roberto
+22/05/2018 | 0.1 | Adição de tag para histórico de versões | Mateus Oliveira e Matheus Roberto
