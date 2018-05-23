@@ -54,11 +54,11 @@ FP01 - Matricular em Disciplina
     O caso de Uso começa quando o aluno decide se matricular em uma disciplina
     e realiza login na plataforma.
 
-    1. Aluno acessa a opção matrícula vínculada.
-    2. Aluno aperta em confirmar matrícula na matéria desejada.
-    3. Aluno clica em enviar solicitação.
-    4. Sistema apresenta mensagem de solicitação realizada com sucesso.
-    5. O caso de uso se encerra.
+        1. Aluno acessa a opção matrícula vínculada.
+        2. Aluno aperta em confirmar matrícula na matéria desejada.
+        3. Aluno clica em enviar solicitação.
+        4. Sistema apresenta mensagem de solicitação realizada com sucesso.
+        5. O caso de uso se encerra.
 
 5.0 Fluxos Alternativos
 
@@ -86,10 +86,10 @@ FP01 - Matricular em Disciplina
 
     5.3 FA03 - Entrar na lista de espera
 
-    Se no passo 6 o aluno observa que a matrícula não pôde ser concluída, então
+        Se no passo 6 o aluno observa que a matrícula não pôde ser concluída, então
 
-        1. Aluno seleciona a opção confirmar lista de espera.
-        2. Aluno consulta opção Resultado e observa que foi matriculado.
+            1. Aluno seleciona a opção confirmar lista de espera.
+            2. Aluno consulta opção Resultado e observa que foi matriculado.
 
     5.4 FA04 - Matricular com o coordenador
 
@@ -758,10 +758,11 @@ FP16 - Selecionar Nível Superior
 5.0 Fluxos Alternativos
 
     5.1. FA11 - Selecionar Pós-Graduação
-    Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
 
-        1. O nível superior selecionado foi pós-graduação.
-        2. O caso de uso retorna para o passo 4.
+        Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
+
+            1. O nível superior selecionado foi pós-graduação.
+            2. O caso de uso retorna para o passo 4.
 
 6.0 Fluxo de Excessão
 
