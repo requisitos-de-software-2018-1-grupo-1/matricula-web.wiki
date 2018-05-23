@@ -530,6 +530,56 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) clica em PERMANECER NA LISTA
 
 ***
+| | Cenário 030 |
+| -- | -- |
+| **Título** | Visualizar Disciplinas Optativas
+| **Objetivo** | Visualizar as disciplinas optativas de um curso específico
+| **Contexto** | O aluno deseja visualizar todas as disciplinas optativas que ele pode pegar para o seu curso
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador e acesso a internet
+| **Restrição** | O aluno deve estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno loga no sistema
+| | Aluno clica em CURSO
+| | Aluno seleciona o [campus](Léxico#campus)
+| | Aluno seleciona o [curso](Léxico#curso)
+| | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
+| | Aluno seleciona [currículo](Léxico#curriculo)
+| | Aluno tem acesso as disciplinas optativas do curso escolhido
+
+| | Cenário 031 |
+| -- | -- |
+| **Título** | Visualizar Disciplinas Obrigatórias
+| **Objetivo** | Visualizar as disciplinas obrigatórias de um curso específico
+| **Contexto** | O aluno deseja visualizar todas as disciplinas obrigatórias que ele deve cursar
+| **Atores** | Aluno
+| **Recursos** | Celular ou computador e acesso a internet
+| **Restrição** | O aluno deve estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Aluno loga no sistema
+| | Aluno clica em CURSO
+| | Aluno seleciona o [campus](Léxico#campus)
+| | Aluno seleciona o [curso](Léxico#curso)
+| | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
+| | Aluno seleciona [currículo](Léxico#curriculo)
+| | Aluno tem acesso as disciplinas obrigatórias do seu curso
+
+| | Cenário 032 |
+| -- | -- |
+| **Título** | Visualizar Fluxo
+| **Objetivo** | Visualizar o fluxo de um curso específico
+| **Contexto** | O visitante deseja visualizar o fluxo de um curso específico para verificar todas as matérias que deverão ser cursadas para a conclusão do curso
+| **Atores** | Visitante e aluno graduação
+| **Recursos** | Celular ou computador e acesso a internet
+| **Restrição** | O visitante deve estar logado no sistema
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | Visitante acessa o matrícula web
+| | Seleciona a opção graduação
+| | O visitante Clica em CURSO
+| | O visitante seleciona o campus que ele deseja
+| | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
+| | O visitante seleciona a opção FLUXO
+| | O visitante tem acesso ao fluxo do curso escolhido
 
 #### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
