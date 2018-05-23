@@ -53,6 +53,19 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 ### 3.5. Priorização - Moscow <a name="priorizacao"></a>
 
 ### 3.6. Espeficicação dos casos de uso <a name="especificacao"></a>
+- [ ] Todos os casos de uso estão especificados.
+- Há casos de uso faltantes.
+- [x] Todos os casos de uso possuem tags.
+- [ ] Os casos de uso seguem um padrão de numeração
+- O UC05 está com um Fluxo Alternativo com a numeração errada.
+- [ ] Todos os nomes dos casos de uso estão padronizados.
+- Há nomes diferentes.
+- [ ] Todos os tópicos seguem o mesmo padrão de estilo.
+- O tópico de “breve descrições” possui diferença de estilos em certos casos de uso.
+- [x] O nome dos atores se encontram padronizados.
+- [ ] Todas as Pós condições indicam exatamente onde o sistema deve seguir após o caso de uso.
+- Algumas pós condições não se encontram descritas.
+- [x] Os fluxos alternativos, de exceção e básicos se encontram devidamente indexados.
 
 ### 3.7. Diagrama caso de uso <a name="diagrama"></a>
 - [ ] Todos os casos de uso especificados se encontram no diagrama.
