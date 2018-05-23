@@ -48,15 +48,15 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Se a [disciplina](Léxico#disciplina) encontra-se na lista, o [Aluno](Léxico#aluno) CONFIRMA MATRÍCULA ou RECUSA MATRÍCULA na [disciplina](Léxico#disciplina)
 | | Se a [disciplina](Léxico#disciplina) não foi ofertada na lista de [matrícula](Léxico#matriculanasdisciplinas) vinculada, ALUNO ADICIONA DISCIPLINA
 | | [Aluno](Léxico#aluno) VERIFICA RESULTADO,
-| | Se solicitação de [matrícula](Léxico#matriculanasdisciplinas) em [disciplina](Léxico#disciplina) não foi aceita por falta de vaga, ALUNO CONFIRMA LISTA DE ESPERA.
-| | Se [aluno](Léxico#aluno) não foi chamado, [aluno](Léxico#aluno) vai até o coordenador
+| | Se solicitação de [matrícula](Léxico#matriculanasdisciplinas) em [disciplina](Léxico#disciplina) não foi aceita por [falta de vaga](Léxico#faltadevagas), ALUNO CONFIRMA LISTA DE ESPERA.
+| | Se [aluno](Léxico#aluno) não foi chamado, [aluno](Léxico#aluno) vai até o [coordenador](Léxico#coordenador)
 | | Se ainda há vaga em alguma [turma](Léxico#turma) da [disciplina](Léxico#disciplina), COORDENADOR MATRICULA ALUNO
 
 | | Cenário 002 |
 | -- | -- |
 | **Título** | [Solicitar Diploma](Léxico#solicitardiploma)
 | **Objetivo** | Obter Diploma de conclusão de [curso](Léxico#curso)
-| **Contexto** | [Aluno](Léxico#aluno) apresentou e recebeu resultado da matéria de Trabalho de Conclusão de Curso II no fim de [semestre](Léxico#semestre), necessário ter cursado todas as disciplinas obrigatórias e  cumprir os créditos exigidos para conclusão.
+| **Contexto** | [Aluno](Léxico#aluno) apresentou e recebeu resultado da matéria de Trabalho de Conclusão de Curso II no fim de [semestre](Léxico#semestre), necessário ter cursado todas as [disciplinas obrigatórias](Léxico#disciplinaobrigatorias) e  cumprir os [créditos exigidos](Léxico#creditosexigidos) para conclusão.
 | **Atores** | [Aluno](Léxico#aluno) e [secretaria](Léxico#secretaria) da UnB.
 | **Recursos** | total de créditos cursados, tempo
 | **Restrição** | Sistema deve processar rapidamente o pedido.
@@ -67,7 +67,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) CHECA CUMPRIMENTO DE CARGA HORÁRIA OPTATIVA
 | | [Aluno](Léxico#aluno) CHECA CUMPRIMENTO DE CRÉDITOS DE EXTENSÃO  
 | | Se cumprir com os requisitos, ALUNO SOLICITA DIPLOMA
-| | Se não cumprir requisitos, aluno procura a coordenação
+| | Se não cumprir requisitos, aluno procura a [coordenação](Léxico#coordenacao)
 | | Se faltar carga horária, aluno prolonga um [semestre](Léxico#semestre) para cumprir com o requisito
 | | Se carga horária estiver completa, aluno abre um processo na [secretaria](Léxico#secretaria)
 
@@ -75,8 +75,8 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | -- | -- |
 | **Título** | Trancamento Geral de matrícula
 | **Objetivo** | Desfazer vínculo com Universidade
-| **Contexto** | Qualquer época do semestre, necessário apenas possuir vínculo de graduação ou [pós-graduação](Léxico#posgraduacao) com a instituição
-| **Atores** | [Aluno](Léxico#aluno) e Coordenação
+| **Contexto** | Qualquer época do semestre, necessário apenas possuir vínculo de [graduação](Léxico#graduacao) ou [pós-graduação](Léxico#posgraduacao) com a instituição
+| **Atores** | [Aluno](Léxico#aluno) e [Coordenação](#coordenacao)
 | **Recursos** | Computador, Internet, tempo
 | **Restrição** | Não identificado
 | **Exceção** | Queda do sistema, falta de internet, falta de energia
@@ -99,7 +99,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | -- | -- |
 | **Título** | Almoçar no Restaurante Universitário
 | **Objetivo** | Visualizar Saldo do Restaurante Universitário
-| **Contexto** | Horário de alguma das três principais refeições (café da manhã, almoço e janta), é preciso possuir vínculo de graduação ou [pós-graduação](Léxico#posgraduacao) com a instituição de ensino
+| **Contexto** | Horário de alguma das três principais refeições (café da manhã, almoço e janta), é preciso possuir vínculo de [graduação](Léxico#graduacao) ou [pós-graduação](Léxico#posgraduacao) com a instituição de ensino
 | **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Celular ou computador com internet, tempo
 | **Restrição** | Internet precisa estar veloz
@@ -148,20 +148,20 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 007 |
 | -- | -- |
-| **Título** | Histórico escolar
-| **Objetivo** | Imprimir o histórico escolar
-| **Contexto** | O [aluno](Léxico#aluno) deseja realizar a impressão do seu histórico escolar
+| **Título** | [Histórico Escolar](Léxico#historicoescolar)
+| **Objetivo** | Imprimir o [histórico escolar](Léxico#historicoescolar)
+| **Contexto** | O [aluno](Léxico#aluno) deseja realizar a impressão do seu [histórico escolar](Léxico#historicoescolar)
 | **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Computador, internet, acesso ao sistema do Matrícula Web e uma conta no sistema
 | **Restrição** | O [aluno](Léxico#aluno) estar logado no sistema
 | **Episódios** | O [aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
 | | O [aluno](Léxico#aluno) clica em "DADOS"
-| | O [aluno](Léxico#aluno) clica em histórico escolar
+| | O [aluno](Léxico#aluno) clica em [histórico escolar](Léxico#historicoescolar)
 | | O [aluno](Léxico#aluno) vai até o final da página e clica em imprimir
 
 | | Cenário 008 |
 | -- | -- |
-| **Título** | Visualizar IRA
+| **Título** | Visualizar [IRA](Léxico#IRA)
 | **Objetivo** | Visualizar o Índice de Rendimento Acadêmico
 | **Contexto** | O [aluno](Léxico#aluno) deseja visualizar o seu índice de rendimento acadêmico para saber se pode participar de um projeto ou para dar monitoria
 | **Atores** | [Aluno](Léxico#aluno)
@@ -171,7 +171,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | **Episódios** | O [aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
 | | O [aluno](Léxico#aluno) clica em "DADOS"
 | | O [aluno](Léxico#aluno) clica em quadro de resumo
-| | O [aluno](Léxico#aluno) verifica o Índ. Rend. Acad.(IRA)
+| | O [aluno](Léxico#aluno) verifica o Índ. Rend. Acad.([IRA](Léxico#IRA))
 
 | | Cenário 009 |
 | -- | -- |
@@ -335,7 +335,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 019 |
 | -- | -- |
-| **Título** | Visualizar Disciplina por meio do Fluxo
+| **Título** | Visualizar Disciplina por meio do [Fluxo](Léxico#fluxo)
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
@@ -353,7 +353,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 020 |
 | -- | -- |
-| **Título** | Visualizar Disciplina por meio do Currículo
+| **Título** | Visualizar Disciplina por meio do [Currículo](Léxico#curriculo)
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
@@ -404,7 +404,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 023 |
 | -- | -- |
-| **Título** | Visualizar Histórico Escolar
+| **Título** | Visualizar [Histórico Escolar](Léxico#historicoescolar)
 | **Objetivo** | Visualizar informações de seu [histórico escolar](Léxico#historicoescolar)
 | **Pré-Condição** | O [aluno](Léxico#aluno) deve estar logado no sistema
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação em seu [histórico escolar](Léxico#historicoescolar)
@@ -440,7 +440,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | -- | -- |
 | **Título** | Pesquisar Disciplina
 | **Objetivo** | Encontrar uma [disciplina](#disciplina) específica.
-| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de oferta e currículo de alguma [disciplina](#disciplina)
+| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de oferta e [currículo](Léxico#curriculo) de alguma [disciplina](#disciplina)
 | | Não há necessidade que o aluno esteja logado na aplicação para utilizar tal funcionalidade
 | **Atores** | [Aluno](Léxico#aluno), MW
 | **Recursos** | Celular ou computador, acesso a internet
@@ -478,13 +478,13 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
 | **Pré-condição** | Estar logado no sistema
 | **Episódios** | O aluno clica no menu 'DADOS'
-| | O [aluno](#aluno) clica na opção 'Histórico Escolar' para VISUALIZAR SEU HISTÓRICO
+| | O [aluno](#aluno) clica na opção ['Histórico escolar'](Léxico#historicoescolar) para VISUALIZAR SEU HISTÓRICO
 | | O [aluno](#aluno) visualiza a menção recebida na [disciplina](#disciplina) X
 | | O [aluno](#aluno) clica no botão 'Solicitar Revisão de [Menção](#mencao)'
 | | [Aluno](#aluno) preenche os devidos formulários e anexa os devidos documentos/evidências
 | | [Aluno](#aluno) clica no botão 'Enviar'
 | | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
-| | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao coordenador e aos membros do colegiado
+| | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao [coordenador](Léxico#coordenador) e aos membros do colegiado
 
 ### === <a name="pedro"></a>
 
@@ -517,7 +517,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 029 |
 | -- | -- |
-| **Título** | Confirmar lista de espera
+| **Título** | Confirmar [lista de espera](Léxico#listadeespera)
 | **Objetivo** | Permanecer na lista de alunos que concorrem por uma vaga
 | **Contexto** | [Aluno](Léxico#aluno) solicitou matricula em determinada [disciplina](#disciplina) mas após o [período](Léxico#periodo) de [matrícula](Léxico#matriculanasdisciplinas) ele não conseguiu ser matriculado pois as vagas acabaram.
 | **Atores** | [Aluno](Léxico#aluno)
@@ -530,6 +530,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) clica em PERMANECER NA LISTA
 
 ***
+
 | | Cenário 030 |
 | -- | -- |
 | **Título** | Visualizar Disciplinas Optativas
