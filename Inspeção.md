@@ -31,6 +31,9 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
     * 3.8 [Documentação Suplementar](#suplementar)
     * 3.9 [NFR](#nfr)
     * 3.10 [Istar](#istar)
+    * 3.11 [Backlog do Produto](#backlog-produto)
+    * 3.12 [Backlog da Sprint](#backlog-sprint)
+    * 3.13 [Moscow](#moscow)
 
 
 ## 1. Planejamento <a name="planejamento"></a>
@@ -43,99 +46,96 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 
 ### 3.1. Rich Picture <a name="finalidade"></a>
 
+- [ ] Representação correta do modelo inicial (antes do Matricula Web) 
+  - [ ] Todos os atores são representados no modelo.
+  - [ ] Representa o ponto de vista de apenas um ator
+  - [x] Os desenhos e representações são de fácil entendimento.
+  - [ ] Demonstra requisitos de um processo de negócio
+  - [x] Todos os atores possuem funções bem explícitas
+  - [x]  Há um problema central
+  - [ ] Possui escopo do problema bem delimitado
+
+- [ ] Representação correta do modelo geral.
+  - [ ] Todos os atores são representados no modelo. 
+  - [ ] Representa o ponto de vista de apenas um ator
+  - [x] Os desenhos e representações são de fácil entendimento.
+  - [x] Demonstra requisitos de um processo de negócio
+  - [x] Todos os atores possuem funções bem explícitas
+  - [x]  Há um problema central
+  - [x] Possui escopo do problema bem delimitado
+
+- [ ] Representação correta do modelo de matrícula do aluno
+  - [ ] Todos os atores são representados no modelo.
+  - [x] Representa o ponto de vista de apenas um ator
+  - [x] Os desenhos e representações são de fácil entendimento.
+  - [x] Demonstra requisitos de um processo de negócio
+  - [x] Todos os atores possuem funções bem explícitas
+  - [ ]  Há um problema central
+  - [x] Possui escopo do problema bem delimitado
+
 
 ### 3.2. Argumentação <a name="escopo"></a>
 
+- [x] O modelo de argumentação é abrangente.
+- [x] Possui legendas explicativas para fácil entendimento.
+- [x] Alcançou uma conclusão consistente e racional.
+- [x] Os pontos de vista controversos foram resolvidos.
+- [x] É possível rastrear a origem dos argumentos
+- [x] Realiza a validação relativa de alguma situação
+- [x] Respeita a notação de argumento
+- [x] Inferências são feitas corretamente
+- [x] Conflitos entre pontos de vistas opostos estão bem representados
+- [x] Preferências geram conflito com os conflitos corretamente
+
 ### 3.3. Cenários <a name="daa"></a>
 
-###Cenários
-
 - [x] Todos os cenários possuem título
-
 - [x] Todos os cenários possuem objetivo
-
 - [ ] Todos os usuários estão devidamente definidos
-
 - [ ] Distinguir usuários do sistema (Aluno graduação e pós-graduação)
-
 - [x] Todos os atores estão devidamente definidos
 
 - [ ] Todos os cenários foram adicionados
-
   - [ ] Mudar a senha
-
   - [ ] Reajuste com o Coordenador
-
   - [ ] Filtrar Disciplina por horário disponível
-
   - [ ] Solicitação de mudança de curso
-
   - [ ] Visualizar menções
-
   - [x] Visualizar todas as disciplinas optativas do curso
-
   - [x] Visualizar todas as disciplinas obrigatórias do curso
-
   - [x] Visualizar Fluxo
-
   - [ ] Verificar Alunos não atendidos por falta de vagas (Visualizar lista de espera?)
-
   - [ ] Visualizar posição no fluxo
-
   - [ ] Visualizar turno da disciplina
 
-
 - [ ] Todos os cenários possuem nomes significativos
-
   - [ ] Cenário 001 -> Cursar Disciplina (Sugestão: Alterar para matricular em disciplina) ?
-
   - [ ] Cenário 004 -> Almoçar no Restaurante Universitário (Sugestão: Saldo RU)
-
   - [ ] Cenário 027 -> Visualizar Dados (Sugestão: Alterar para visualizar dados pessoais)
 
-
 - [ ] Todas as tags para os léxicos estão presentes no cenário
-
   - [x] graduação
-
   - [x] coordenador
-
   - [x] coordenação
-
   - [x] créditos exigidos
-
   - [x] currículo
-
   - [x] disciplinas obrigatórias
-
   - [x] falta de vaga
-
   - [x] fluxo
-
   - [x] histórico escolar
-
   - [x] IRA/Índice de rendimento acadêmico
-
   - [x] lista de espera
-
   - [ ] logout
-
   - [ ] oferta de disciplinas
-
   - [ ] quadro de resumo
-
   - [ ] reCAPTCHA
-
   - [ ] secretaria
-
   - [ ] senha
-
   - [ ] trancamento geral
 
 - [x] Links para os léxicos estão disponíveis
 
 - [ ] Corrigir erros de digitação
-
   - [ ] grade horário
 
 
@@ -179,7 +179,6 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 ### 3.9. NFR <a name="nfr"></a>
 
 ### 3.10. Istar <a name="istar"></a>
-### iStar
 
 - [x] Os atores estão bem definidos
 
@@ -207,3 +206,39 @@ que exija ação direta de um dos atores envolvidos;
 - [ ] Tentar utilizar herança no diagrama (Ex.: De aluno de graduação para aluno de pós-graduação); # verificar utilidade para tal
 
 - [ ] O maior número possível de impactos de tarefas em softgoals deve estar presente no diagrama;
+
+### 3.11. Backlog do Produto <a name="backlog-produto"></a>
+
+- [x] Todas as histórias estão representadas seguindo um padrão de escrita. 
+- [x] As histórias são especificadas tendo em vista o que e não como fazer.
+- [x] Os épicos são especificados tendo em vista o que e não como fazer.
+- [x] Descrição das tarefas inicializa com verbos.
+- [x] Existem épicos
+- [ ] Existem features
+- [x] As histórias são separadas por tema
+- [ ] Existem tasks para as histórias
+- [x] Não existem tarefas sem tema.
+- [ ] Não existem tarefas sem tema.
+- [x] A descrição dos temas, épicos e histórias de usuários e tarefas são coerentes.
+- [ ] As histórias possuem códigos de especificação (ex: US01)
+
+### 3.12. Backlog da Sprint <a name="backlog-sprint"></a>
+
+- [x] Os itens do backlog da Sprint encontram-se no backlog do produto.
+- [x] Os itens do backlog da Sprint foram escolhidos conforme prioridades
+- [x] Os itens do backlog da Sprint estão pontuados
+- [x] Possui indicação informando se item é dívida técnica
+- [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
+- [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
+
+### 3.13. Moscow <a name="backlog-sprint"></a>
+
+- [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto
+- [x] Possui código de identificação de requisito
+- [ ] Requisito possui referência para história do backlog de produto
+- [x] Todas as histórias possuem priorização 
+- [x] Cada história possui peso único de priorização
+- [x] Toda história utiliza o mesmo padrão de priorização
+- [x] A priorização de cada história pertence à escala Would, could, should, must
+- [x] Existe justificativa para a priorização de cada história
+- [x] Priorização foi parcialmente validada pela visão de usuários
