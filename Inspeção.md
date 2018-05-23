@@ -57,7 +57,13 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 ### 3.7. Diagrama caso de uso <a name="diagrama"></a>
 
 ### 3.8. Documentação Suplementar <a name="suplementar"></a>
-
+- [X] A especificação suplementar segue o modelo FURPS+.
+- [ ] Os requisitos não funcionais estão bem definidos.
+	- Falta falar sobre manutenibilidade.
+- [ ] Todos os requisitos não funcionais possuem suas necessidades definidas.
+	- Há tópicos que necessitam de uma definição mais aprofundada.
+- [ ] Todos os tópicos estão bem definidos e enumerados.
+	- Há tópicos com necessidade de sub tópicos.
 ### 3.9. NFR <a name="nfr"></a>
 
 ### 3.10. Istar <a name="istar"></a>
