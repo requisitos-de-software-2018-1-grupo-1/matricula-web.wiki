@@ -317,3 +317,8 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.4 | Adição de checklist do diagrama do caso de uso | Mateus Oliveira e Vinícius Cantuária
 23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus Oliveira e Vinícius Cantuária
 23/05/2018 | 0.6 | Adição de checklist do iStar | Matheus Roberto e Victor Leite
+23/05/2018 | 0.7 | Adição checklist de RichPicture | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.8 | Adição checklist de Argumentação| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.9 | Adição checklist de Backlog do Produto| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 1.0 | Adição checklist de Backlog da Sprint| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 1.1 | Adição checklist de Moscow| Adrianne Alves e Pedro Kelvin
