@@ -306,3 +306,4 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 22/05/2018 | 0.0 | Criação do Documento | Mateus Oliveira e Matheus Roberto
 22/05/2018 | 0.1 | Adição de tag para histórico de versões | Mateus Oliveira e Matheus Roberto
+23/05/2018 | 0.2 | Adição de checklist do cenário | Matheus Roberto e Victor Leite
