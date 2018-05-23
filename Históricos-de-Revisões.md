@@ -311,4 +311,4 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.3 | Adição de checklist da documentação suplementar | Mateus Oliveira e Vinícius Cantuária
 23/05/2018 | 0.4 | Adição de checklist do diagrama do caso de uso | Mateus Oliveira e Vinícius Cantuária
 23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus Oliveira e Vinícius Cantuária
-
+23/05/2018 | 0.6 | Adição de checklist do iStar | Matheus Roberto e Victor Leite
