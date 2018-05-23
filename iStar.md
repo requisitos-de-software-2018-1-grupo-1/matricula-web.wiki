@@ -37,12 +37,12 @@ Baseia-se em dois modelos:
 O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). As imagens das versões e o código gerado pelo próprio site, em JSON, estão [aqui](https://drive.google.com/drive/folders/1X5GLt3yFnpWACDBphKCcUGmrMQD0vve6). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
 
 ## iStar Completo <a name="istarcompleto"></a>
+  * v0.1
+  ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
+
   * v0.2
   ![](iStar/completo-0-2.png)
   [Ampliar a imagem](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/iStar/completo-0-2.png)
-
-  * v0.1
-  ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
 
 ## Strategic Dependency Model (SD) <a name="sd"></a>
   * v0.2
