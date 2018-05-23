@@ -48,6 +48,97 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 
 ### 3.3. Cenários <a name="daa"></a>
 
+##Cenários
+
+- [x] Todos os cenários possuem título
+
+- [x] Todos os cenários possuem objetivo
+
+- [ ] Todos os usuários estão devidamente definidos
+
+- [ ] Distinguir usuários do sistema (Aluno graduação e pós-graduação)
+
+- [x] Todos os atores estão devidamente definidos
+
+- [ ] Todos os cenários foram adicionados
+
+  - [ ] Mudar a senha
+
+  - [ ] Reajuste com o Coordenador
+
+  - [ ] Filtrar Disciplina por horário disponível
+
+  - [ ] Solicitação de mudança de curso
+
+  - [ ] Visualizar menções
+
+  - [x] Visualizar todas as disciplinas optativas do curso
+
+  - [x] Visualizar todas as disciplinas obrigatórias do curso
+
+  - [x] Visualizar Fluxo
+
+  - [ ] Verificar Alunos não atendidos por falta de vagas (Visualizar lista de espera?)
+
+  - [ ] Visualizar posição no fluxo
+
+  - [ ] Visualizar turno da disciplina
+
+
+- [ ] Todos os cenários possuem nomes significativos
+
+  - [ ] Cenário 001 -> Cursar Disciplina (Sugestão: Alterar para matricular em disciplina) ?
+
+  - [ ] Cenário 004 -> Almoçar no Restaurante Universitário (Sugestão: Saldo RU)
+
+  - [ ] Cenário 027 -> Visualizar Dados (Sugestão: Alterar para visualizar dados pessoais)
+
+
+- [ ] Todas as tags para os léxicos estão presentes no cenário
+
+  - [x] graduação
+
+  - [x] coordenador
+
+  - [x] coordenação
+
+  - [x] créditos exigidos
+
+  - [x] currículo
+
+  - [x] disciplinas obrigatórias
+
+  - [x] falta de vaga
+
+  - [x] fluxo
+
+  - [x] histórico escolar
+
+  - [x] IRA/Índice de rendimento acadêmico
+
+  - [x] lista de espera
+
+  - [ ] logout
+
+  - [ ] oferta de disciplinas
+
+  - [ ] quadro de resumo
+
+  - [ ] reCAPTCHA
+
+  - [ ] secretaria
+
+  - [ ] senha
+
+  - [ ] trancamento geral
+
+- [x] Links para os léxicos estão disponíveis
+
+- [ ] Corrigir erros de digitação
+
+  - [ ] grade horário
+
+
 ### 3.4. Léxicos <a name="referencias"></a>
 
 ### 3.5. Priorização - Moscow <a name="priorizacao"></a>
