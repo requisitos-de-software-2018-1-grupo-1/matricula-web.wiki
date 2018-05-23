@@ -2,7 +2,7 @@
 
 # Inspeção
 
-Para fazer a verificação do trabalho realizado até agora, utilizamos a estratégia de inspeções. 
+Para fazer a verificação do trabalho realizado até agora, utilizamos a estratégia de inspeções.
 
 Inspeções podem ser aplicadas na definição de requisitos para a verificação em documentos de requisitos, quer eles sejam produzidos por clientes, e sem uma estrutura própria, ou produzidos por Engenheiros de Software/Requisitos, sendo, nesse caso, uma lista de requisitos.
 
@@ -48,7 +48,7 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 
 ### 3.3. Cenários <a name="daa"></a>
 
-##Cenários
+###Cenários
 
 - [x] Todos os cenários possuem título
 
@@ -179,3 +179,31 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 ### 3.9. NFR <a name="nfr"></a>
 
 ### 3.10. Istar <a name="istar"></a>
+### iStar
+
+- [x] Os atores estão bem definidos
+
+- [x] Hardgoal estão bem definidos
+
+- [x] Softgoal estão bem definidos
+
+- [x] As tasks estão bem definidas
+
+
+- [x] Associação entre atores estão bem definidas
+
+- [x] Links de dependência estão bem definidos
+
+- [ ] Tasks devem estar ligadas à alguma hardgoal ou softgoal, não podendo estar ‘soltas’ no diagrama;
+
+- [ ] Todas as dependência de um ator devem estar descritas e
+detalhadas no SR do mesmo;
+
+- [ ] Geralmente, pode existir um recurso logo após uma hardgoal
+que exija ação direta de um dos atores envolvidos;
+
+- [ ] Todas as labels devem ter textos claros e concisos;
+
+- [ ] Tentar utilizar herança no diagrama (Ex.: De aluno de graduação para aluno de pós-graduação); # verificar utilidade para tal
+
+- [ ] O maior número possível de impactos de tarefas em softgoals deve estar presente no diagrama;
