@@ -90,4 +90,15 @@ Encontra-se no formato desejado, possui justificativas para as escolhas feitas e
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
 
+### 1.13. Moscow <a name="moscow"></a>
+
+* **Ponto de Vista 1**
+
+O moscow está bem dividido em módulos e contempla de maneira satisfatórias as histórias, entretanto, não possui ligação com o backlog do produto, que é base para essa priorização. Essa falha afeta muito a rastreabilidade, o que o torna inútil para o uso direto.
+
+* **Ponto de Vista 2**
+
+Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou-se questionários com usuários reais para a validação dos dados que se encontram na  tabela.
+
+
 
