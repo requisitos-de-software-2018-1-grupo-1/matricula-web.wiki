@@ -146,7 +146,7 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.5 | Adição do cenário Visualizar disciplinas optativas | Matheus Roberto
 23/05/2018 | 0.6 | Adição do cenário Visualizar disciplinas obrigatórias | Matheus Roberto
 23/05/2018 | 0.7 | Adição do cenário Visualizar Fluxo | Matheus Roberto
-
+23/05/2018 | 0.8 | Adição de tags para léxicos nos cenários | Matheus Roberto
 
 
 # Léxico <a name="lexico"></a>
