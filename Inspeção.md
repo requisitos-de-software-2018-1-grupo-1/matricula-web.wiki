@@ -55,15 +55,23 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 ### 3.6. Espeficicação dos casos de uso <a name="especificacao"></a>
 
 ### 3.7. Diagrama caso de uso <a name="diagrama"></a>
+- [ ] Todos os casos de uso especificados se encontram no diagrama.
+- 5 casos de uso não se encontram no diagrama.
+- [ ] Todos os atores identificados na especificação se encontram no diagrama.
+- Não, o coordenador, visitante e secretaria não se encontram no diagrama.
+- [x] As relações de include e extends foram utilizadas corretamente.
+- [ ] Estão condizentes com os cenários.
+- [ ] O diagrama de cada escopo do projeto está definido.
+- Adicionar novos diagramas para funcionalidades específicas.
 
 ### 3.8. Documentação Suplementar <a name="suplementar"></a>
 - [X] A especificação suplementar segue o modelo FURPS+.
 - [ ] Os requisitos não funcionais estão bem definidos.
-	- Falta falar sobre manutenibilidade.
+- Falta falar sobre manutenibilidade.
 - [ ] Todos os requisitos não funcionais possuem suas necessidades definidas.
-	- Há tópicos que necessitam de uma definição mais aprofundada.
+- Há tópicos que necessitam de uma definição mais aprofundada.
 - [ ] Todos os tópicos estão bem definidos e enumerados.
-	- Há tópicos com necessidade de sub tópicos.
+- Há tópicos com necessidade de sub tópicos.
 ### 3.9. NFR <a name="nfr"></a>
 
 ### 3.10. Istar <a name="istar"></a>
