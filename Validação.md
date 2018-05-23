@@ -58,5 +58,26 @@ A argumentação apresentada, apesar de estar dentro dos padrões,  não agrega 
 
 Este documento também está muito bom. É possível ver que o grupo tentou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não tem como olhar muito bem.
 
+### 1.3. Cenários <a name="daa"></a>
+
+### 1.4. Léxicos <a name="referencias"></a>
+
+### 1.5. Priorização - Moscow <a name="priorizacao"></a>
+
+### 1.6. Espeficicação dos casos de uso <a name="especificacao"></a>
+
+### 1.9. NFR <a name="nfr"></a>
+
+### 1.10. Istar <a name="istar"></a>
+
+### 1.11. Backlog do Produto <a name="backlog-produto"></a>
+
+* **Ponto de Vista 1**
+
+Está próximo ao desejado, uma vez que expressa quase que em totalidade os requisitos do sistema. Dessa forma, é um artefato que agrega muito valor ao cliente e é essencial para as etapas subsequentes. Entretanto, deve-se salientar que possui códigos identificadores que possibilitam uma maior rastreabilidade das histórias.
+
+* **Ponto de Vista 2**
+
+Essa parte deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não soube montar uma estratégia para onde colocá-las. Também há disparidade entre à tabela e as imagens dos quadros, faltando bastante coisa nos quadros que estão na tabela.
 
 
