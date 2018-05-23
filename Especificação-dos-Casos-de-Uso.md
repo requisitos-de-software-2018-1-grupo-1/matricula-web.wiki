@@ -37,7 +37,7 @@ FP01 - Matricular em Disciplina
 
 Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este consiga cursá-la durante o semestre corrente.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
       2.2 Coordenador  
@@ -50,7 +50,7 @@ Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este c
 
       Aluno deve estar logado no sistema.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide se matricular em uma disciplina e realiza login na plataforma.
 
@@ -132,7 +132,7 @@ Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por m
 
     Aluno deve ser provável formando        
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno está em situação de possível formando e decide solicitar o seu diploma.
 
@@ -167,7 +167,7 @@ FP03 - Trancar Matrícula Geral
 
 Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -177,7 +177,7 @@ Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo
 
       Aluno deve estar logado no sistema.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide se desvincular da universidade e realiza login na plataforma.
 
@@ -208,7 +208,7 @@ FP04 - Visualizar Saldo do Restaurante Universitário
 
 Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -216,7 +216,7 @@ Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
 
       Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide visualizar o seu saldo do R.U e realiza login na plataforma.
 
@@ -249,7 +249,7 @@ FP05 - Visualizar Oferta de Disciplinas
 
 Fornece a informações sobre as disciplinas que estão sendo ofertadas pela universidade.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -259,7 +259,7 @@ Fornece a informações sobre as disciplinas que estão sendo ofertadas pela uni
 
       Aluno deve estar logado;
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
 
@@ -282,7 +282,7 @@ Fornece a informações sobre as disciplinas que estão sendo ofertadas pela uni
       5. Aluno visualiza disciplinas ofertadas.      
       5. Caso de Uso se encerra.
 
-    5.2 FA03 - Pesquisar departamento
+    5.2 FA06 - Pesquisar departamento
 
     Se no passo 3 do Fluxo básico ou 4 fluxo alternativo FA06 o aluno observa que há um grande número de departamentos, então
 
@@ -309,7 +309,7 @@ FP06 - Confirmar lista de espera
 
 Aluno solicitou matricula em determinada disciplina mas após o período de matrícula ele não conseguiu ser matriculado pois as vagas acabaram. Então essa ação é para permanecer na lista de alunos que concorrem por uma vaga.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -321,7 +321,7 @@ Aluno solicitou matricula em determinada disciplina mas após o período de matr
 
       Aluno precisa ter requisitado matricula na disciplina que não tem vaga;
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
 
@@ -333,7 +333,7 @@ Aluno solicitou matricula em determinada disciplina mas após o período de matr
 
 5.0 Fluxos Alternativos
 
-    5.1 FA06 - Recusar fila de espera
+    5.1 FA07 - Recusar fila de espera
 
       Se no passo 2 o aluno quiser não confirmar o nome dele na fila de espera, ele pode seguir os seguintes:
 
@@ -356,7 +356,7 @@ FP07 - Visualizar dados
 
 Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, endereço, etc.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -366,7 +366,7 @@ Aluno deseja conferir seus dados pessoais, tais como email, telefone, nome, ende
 
       Aluno deve estar logado;
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide visualizar seus dados:
 
@@ -395,7 +395,7 @@ FP08 - Visualizar dados
 
 Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -407,7 +407,7 @@ Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
 
       Aluno deve estar matriculado na disciplina que quer trancar;
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno decide se desmatricular de uma disciplina:
 
@@ -443,7 +443,7 @@ FP09 - Fazer logout do sistema
 
 Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feito quando o usuário já estiver logado no sistema.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -451,7 +451,7 @@ Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feit
 
       Ter acesso ao sistema e ser um aluno regular da unb
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       1. O aluno faz o login no sistema
       2. O aluno clica em sair
@@ -477,7 +477,7 @@ FP10 - Visualizar histórico escolar
 
 Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser encontradas informações sobre o seu desempenho no curso.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -485,7 +485,7 @@ Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser
 
       Ter acesso ao sistema e ser um aluno regular da unb
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
         1. O aluno faz o login no sistema
         2. Clica em "DADOS"
@@ -494,14 +494,14 @@ Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser
 
 5.0 Fluxos Alternativos
 
-      5.1 FA07 - Impressão do histórico escolar
+      5.1 FA08 - Impressão do histórico escolar
 
       1. O aluno faz o login no sistema
       2. Clica em "DADOS"
       3. Seleciona a opção histórico escolar
       4. Clica em "IMPRIMIR" que se encontra ao final da página
 
-      5.2 FA08 - Ver informações sobre disciplinas já cursadas
+      5.2 FA09 - Ver informações sobre disciplinas já cursadas
 
       1. O aluno faz o login no sistema
       2. Clica em "DADOS"
@@ -526,7 +526,7 @@ FP11 - Visualizar IRA
 
 Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico(IRA) do estudante.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -534,7 +534,7 @@ Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico(IR
 
       O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.  
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       1. O aluno faz o login no sistema
       2. Clica em "DADOS"
@@ -563,7 +563,7 @@ FP12 - Retirar disciplina
 
 Esta funcionalidade permite que o aluno retire uma disciplina em que ele se matriculou.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
      2.1 Aluno
 
@@ -571,7 +571,7 @@ Esta funcionalidade permite que o aluno retire uma disciplina em que ele se matr
 
 O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.  
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
      1. O aluno faz o login no sistema
      2. Clica em "MATRÍCULA"
@@ -614,7 +614,7 @@ FP13 - Visualizar Resultado da matrícula
 
 Esta funcionalidade permite que o aluno visualize o resultado das matrículas que ele efetuou.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
      2.1 Aluno
 
@@ -622,7 +622,7 @@ Esta funcionalidade permite que o aluno visualize o resultado das matrículas qu
 
 O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.  
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
      1. O aluno faz o login no sistema
      2. Clica em "MATRÍCULA"
@@ -631,7 +631,7 @@ O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
 5.0 Fluxos Alternativos
 
-5.1 FA11 - Impressão do Resultado
+5.1 FA10 - Impressão do Resultado
 
       1. O aluno faz o login no sistema
       2. Clica em "MATRÍCULA"
@@ -662,7 +662,7 @@ FP14 - Visualizar Histórico Escolar
 
       Aluno deve ser cadastrado no sistema.
 
-4.0  Fluxo Principal de Eventos
+4.0 Fluxo Principal de Eventos
 
       1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
       2. Aluno clica em "dados".
@@ -698,7 +698,7 @@ FP15 - Visualizar Quadro Resumo
 
       Aluno deve ser cadastrado no sistema.
 
-4.0  Fluxo Principal de Eventos
+4.0 Fluxo Principal de Eventos
 
       1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
       2. Aluno clica em "dados".
@@ -734,7 +734,7 @@ FP16 - Selecionar Nível Superior
 
       Não se aplica.
 
-4.0  Fluxo Principal de Eventos
+4.0 Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o Matrícula Web é acessado.
       2. O sistema informa níveis superiores ao visitante.
@@ -745,7 +745,7 @@ FP16 - Selecionar Nível Superior
 
 5.0 Fluxos Alternativos
 
-      5.1. FA12 - Selecionar Pós-Graduação
+      5.1. FA11 - Selecionar Pós-Graduação
             Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
 
                   1. O nível superior selecionado foi pós-graduação.
@@ -775,7 +775,7 @@ FP17 - Visualizar Curso
 
       Não se aplica.
 
-4.0  Fluxo Principal de Eventos
+4.0 Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
       2. O sistema informa campi cadastrados ao visitante.
@@ -813,7 +813,7 @@ FP18 - Realizar Login
 
       Aluno deve ser cadastrado no sistema.
 
-4.0  Fluxo Principal de Eventos
+4.0 Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o aluno seleciona o nível superior desejado.
       2. Aluno seleciona o botão entrar.
@@ -825,7 +825,7 @@ FP18 - Realizar Login
 
 5.0 Fluxos Alternativos
 
-      5.1. FA13 - Recuperar Senha
+      5.1. FA12 - Recuperar Senha
 
             Se no passo 3 do fluxo principal o aluno esquecer a senha, então
 
@@ -854,7 +854,7 @@ FP19 - Confirmar cadastro no Matricula Web
 
 Tem como objetivo realizar primeiro login no matricula web.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
       2.2 Secretaria  
@@ -867,7 +867,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
       Secretaria deve cadastrar o aluno e gerar sua matrícula e senha.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno tenta logar no sistema pela primeira vez.
 
@@ -881,7 +881,7 @@ Tem como objetivo realizar primeiro login no matricula web.
 
 5.0 Fluxos Alternativos
 
-      5.1 FA14 - Senha não redefinida
+      5.1 FA13 - Senha não redefinida
 
       Se no passo 4 do fluxo básico o aluno decide não redefinir sua senha neste momento, então
 
@@ -916,7 +916,7 @@ FP20 - Recuperar senha no matrícula web
 
 Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -926,7 +926,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
       Aluno deve possuir cadastro no sistema.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno entra na janela de login do sistema.
 
@@ -940,7 +940,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
 
 5.0 Fluxos Alternativos
 
-      5.1 FA15 - Alterar senha
+      5.1 FA14 - Alterar senha
 
       Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha, então
 
@@ -950,7 +950,7 @@ Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
         4. Sistema apresenta mensagem de confirmação.
         5. Caso de uso se encerra.
 
-      5.2 FA16 - Cancelar solicitação
+      5.2 FA15 - Cancelar solicitação
 
       Se no passo 5 do fluxo básico o aluno decide cancelar a solicitação, então
 
@@ -983,7 +983,7 @@ FP21 - Editar dados pessoais no matrícula web
 
 Tem como objetivo modificar dados pessoais no matricula web.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -993,7 +993,7 @@ Tem como objetivo modificar dados pessoais no matricula web.
 
       Aluno deve estar logado no sistema.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno realiza login no sistema.
 
@@ -1024,7 +1024,7 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
 	Tem como objetivo recuperar gerar versão para impressão do quadro resumo.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Aluno
 
@@ -1034,7 +1034,7 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
       Aluno deve estar logado no sistema.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o aluno entra na janela de login do sistema.
 
@@ -1063,7 +1063,7 @@ FP23 - Resolver reCaptcha
 
 Tem como objetivo comprovar para o matricula web que você não é um robô.
 
-2.0   Breve descrição dos atores
+2.0 Breve descrição dos atores
 
       2.1 Visitante
 
@@ -1071,7 +1071,7 @@ Tem como objetivo comprovar para o matricula web que você não é um robô.
 
       Não se aplica.
 
-4.0  Fluxo Básico de Eventos
+4.0 Fluxo Básico de Eventos
 
       O caso de Uso começa quando o visitante entra na janela de login do sistema.
 
@@ -1081,7 +1081,7 @@ Tem como objetivo comprovar para o matricula web que você não é um robô.
 
 5.0 Fluxos Alternativos
 
-      5.1 FA17 - Selecionar opções
+      5.1 FA16 - Selecionar opções
 
       Se após o passo 1 do fluxo básico o sistema apresentar um menu para selecionar as opções, então
 
@@ -1114,7 +1114,7 @@ FP24 - Visualizar Disciplina
 
       Não se aplica.
 
-4.0  Fluxo Principal de Eventos
+4.0 Fluxo Principal de Eventos
 
       1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
       2. Usuário aperta em "Oferta".
@@ -1126,7 +1126,7 @@ FP24 - Visualizar Disciplina
 
 5.0 Fluxos Alternativos
 
-      5.1. FA18 - Visualizar Disciplina por meio da Busca
+      5.1. FA17 - Visualizar Disciplina por meio da Busca
 
             Se no passo 2 do fluxo principal o visitante aperta na "Lupa", então
 
@@ -1134,7 +1134,7 @@ FP24 - Visualizar Disciplina
                   2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
                   3. O caso de uso retorna para o passo 3.
 
-      5.2. FA19 - Visualizar Disciplina por meio do Fluxo
+      5.2. FA18 - Visualizar Disciplina por meio do Fluxo
 
             Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
 
@@ -1146,7 +1146,7 @@ FP24 - Visualizar Disciplina
                   6. Usuário aperta em "Fluxo".
                   7. O caso de uso retorna para o passo 5.
 
-      5.3. FA20 - Visualizar Disciplina por meio do Currículo
+      5.3. FA19 - Visualizar Disciplina por meio do Currículo
 
             Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
 
