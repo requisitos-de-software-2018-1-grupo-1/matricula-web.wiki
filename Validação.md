@@ -48,5 +48,15 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
  A representação do sistemas através dos desenhos está muito boa, foram produzidos diversos modelos pelos integrantes do grupo, o que dá uma ideia de abrangência muito boa. A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado.
 
+### 1.2. Argumentação <a name="argumentacao"></a>
+
+* **Ponto de Vista 1**
+
+A argumentação apresentada, apesar de estar dentro dos padrões,  não agrega valor nenhum para o cliente pois expressa uma discussão interna e não possui qualquer vínculo real com o sistema ou as regras de negócio envolvidas por ele.
+
+* **Ponto de Vista 2** 
+
+Este documento também está muito bom. É possível ver que o grupo tentou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não tem como olhar muito bem.
+
 
 
