@@ -326,6 +326,7 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 1.2 | Adição do planejamento | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 1.3 | Adição da preparação | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 1.4 | Correção de algumas âncoras | Adrianne Alves
+23/05/2018 | 1.5 | Adição de checklist de NFR | Victor Leite e Mateus Roberto
 
 # Validação <a name = "validacao">
 
