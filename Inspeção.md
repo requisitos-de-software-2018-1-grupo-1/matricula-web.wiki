@@ -42,6 +42,8 @@ Como dito anteriormente a equipe se dividiu em duplas e cada dupla representou, 
 
 ## 2. Preparação <a name="preparacao"></a>
 
+Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica de todos os artefatos criados, para possibilitar um melhor entendimento a respeito da forma como estes funcionam a fim de aplicar as técnicas de forma mais coerente aos artefatos produzidos pelo grupo. Tendo em vista essa necessidade, as fontes de informação principais são os materiais da disciplina que serviram de apoio, inclusive, para a elaboração dos checklists.
+
 ## 3. Checklist <a name="checklist"></a>
 
 ### 3.1. Rich Picture <a name="finalidade"></a>
