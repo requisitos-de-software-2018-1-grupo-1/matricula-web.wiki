@@ -38,9 +38,9 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 
 ## 1. Planejamento <a name="planejamento"></a>
 
+Como dito anteriormente a equipe se dividiu em duplas e cada dupla representou, nessa atividade, o papel do moderador. Tendo isso em mente, a inspeção foi realizada sobre artefatos gerados pela equipe a respeito do sistema matrícula web, com o objetivo de levantar possíveis erros cometidos no processo. São eles: RichPicture, Argumentação, Backlog do produto, backlog da sprint, moscow, Especificação dos casos de uso, diagrama dos casos de uso e documento suplementar, Cenário, Léxico, NFR e iStar.  A inspeção consistiu na aplicação de checklists definidos por cada dupla sobre cada um dos artefatos a serem analisados, dessa forma, cada componente da dupla aplicou individualmente e os resultados forma comparados. 
 
 ## 2. Preparação <a name="preparacao"></a>
-
 
 ## 3. Checklist <a name="checklist"></a>
 
