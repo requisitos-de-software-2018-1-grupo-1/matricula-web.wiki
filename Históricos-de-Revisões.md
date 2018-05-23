@@ -305,7 +305,9 @@ Data | Versão | Descrição | Autor |
 16/05/2018 | 0.13 | Adição do SR 0.1 de Aluno Externo e 0.2 de SAA | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 17/05/2018 | 0.14 | Adição da ampliação de algumas imagens | Vinícius Cantuária
 17/05/2018 | 0.15 | Adição de índice | Vinícius Cantuária
-20/05/2018 | 0.2 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.16 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.17 | Adição do SD de Portal Aluno para Aluno | Victor Leite
+23/05/2018 | 1.0 | Adição do iStar Completo V0.3 | Victor Leite
 
 # Inspeção <a name = "inspecao">
 
