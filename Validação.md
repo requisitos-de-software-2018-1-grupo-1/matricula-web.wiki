@@ -1,3 +1,5 @@
+## [Histórico de Revisão](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#validacao)
+
 ## Validação 
 
 A validação de software diz respeito à adequação ou não do produto ao desejo do usuário. Quando se trata de sistemas, os testes são conhecidos como uma forma de validação. Mas, a título dessa atividade, visto que propõe-se a validar artefatos, a mesma será realizada por meio da análise dos pontos de vistas por dupla, de acordo com a divisão abaixo:
@@ -7,4 +9,44 @@ A validação de software diz respeito à adequação ou não do produto ao dese
 | Adrianne e Pedro | Backlog do produto/Moscow, backlog da sprint e pré-rastreabilidade|
 | Vinícius e Mateus Oliveira | Especificação dos casos de uso, diagrama dos casos de uso e documento suplementar|
 | Matheus Roberto e Victor | Cenário, Léxico, NFR e iStar|
+
+## Índice Analítico
+  * 1 Validações Parciais
+    * 1.1 [Rich Picture](#richpicture)
+    * 1.2 [Argumentação](#argumentacao)
+    * 1.3 [Cenário](#cenarios)
+    * 1.4 [Léxicos](#lexicos)
+    * 1.5 [Priorização - Moscow](#priorizacao)
+    * 1.6 [Especificação dos casos de uso](#especificacao)
+    * 1.7 [Diagrama casos de uso](#diagrama)
+    * 1.8 [Documentação Suplementar](#suplementar)
+    * 1.9 [NFR](#nfr)
+    * 1.10 [Istar](#istar)
+    * 1.11 [Backlog do Produto](#backlog-produto)
+    * 1.12 [Backlog da Sprint](#backlog-sprint)
+    * 1.13 [Moscow](#moscow)
+
+## 1 Validações Parciais
+
+### 1.1. Rich Picture <a name="richpicture"></a>
+
+* **Ponto de Vista 1**
+
+**RichPicture Inicial** 
+
+O RichPicture inicial possui uma visão geral do sistema em termos de necessidades anteriores ao desenvolvimento deste, entretanto, qualifica-se como um modelo que não atende às necessidades completas dos stakeholders, pois não consegue abordar as reais pendências na época. A principal justificativa da ocorrência disto decorre do déficit ou falta de conhecimento geral do universo de conhecimento na época relatada.
+
+**RichPicture Geral**
+
+O RichPicture geral possui uma melhor abordagem de todo o sistema pois representa os atores e seus perfis envolvidos ali, entretanto, não possui ideia de fluxo ou sequência de atividades, o que compromete a necessidade do cliente de definir de maneira mais sólida o principal processo do sistema, que é a matrícula do aluno. Além disso, os inúmeros dados faltantes a respeito dos sistemas desconhecidos que interagem com o matrícula web torna difícil ao cliente perceber a relevância desse sistema para a secretaria acadêmica, por exemplo.
+
+**RichPicture  Aluno**
+
+O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras iterações diferentes da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator. 
+
+* **Ponto de Vista 2**
+
+ A representação do sistemas através dos desenhos está muito boa, foram produzidos diversos modelos pelos integrantes do grupo, o que dá uma ideia de abrangência muito boa. A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado.
+
+
 
