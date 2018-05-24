@@ -143,10 +143,10 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.2 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
 18/04/2018 | 0.3 | Correção dos Cenários 25, 26 e 30 | Victor Leite
 20/05/2018 | 0.4 | Adição de tag para histórico de versões | Adrianne Alves
-23/05/2018 | 0.5 | Adição do cenário Visualizar disciplinas optativas | Matheus Roberto
-23/05/2018 | 0.6 | Adição do cenário Visualizar disciplinas obrigatórias | Matheus Roberto
-23/05/2018 | 0.7 | Adição do cenário Visualizar Fluxo | Matheus Roberto
-23/05/2018 | 0.8 | Adição de tags para léxicos nos cenários | Matheus Roberto
+23/05/2018 | 0.5 | Adição do cenário Visualizar disciplinas optativas | Matheus Roberto e Victor Leite
+23/05/2018 | 0.6 | Adição do cenário Visualizar disciplinas obrigatórias | Matheus Roberto e Victor Leite
+23/05/2018 | 0.7 | Adição do cenário Visualizar Fluxo | Matheus Roberto e Victor Leite
+23/05/2018 | 0.8 | Adição de tags para léxicos nos cenários | Matheus Roberto e Victor Leite
 
 
 # Léxico <a name="lexico"></a>
