@@ -119,7 +119,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Existe justificativa para a priorização de cada história
 - [x] Priorização foi parcialmente validada pela visão de usuários
 
-### 3.2 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
+### 3.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
 
 ### 3.3.1 Inicial <a name="inicial"></a>
 
