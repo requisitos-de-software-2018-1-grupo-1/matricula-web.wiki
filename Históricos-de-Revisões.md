@@ -323,22 +323,22 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.7 | Adição checklist de RichPicture | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.8 | Adição checklist de Argumentação| Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.9 | Adição checklist de Backlog do Produto| Adrianne Alves e Pedro Kelvin
-23/05/2018 | 1.0 | Adição checklist de Backlog da Sprint| Adrianne Alves e Pedro Kelvin
-23/05/2018 | 1.1 | Adição checklist de Moscow| Adrianne Alves e Pedro Kelvin
-23/05/2018 | 1.2 | Adição do planejamento | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 1.3 | Adição da preparação | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 1.4 | Correção de algumas âncoras | Adrianne Alves
-23/05/2018 | 1.5 | Adição de checklist de NFR | Victor Leite e Mateus Roberto
-23/05/2018 | 1.6 | Adição de checklist de Léxicos | Victor Leite e Mateus Roberto
+23/05/2018 | 0.10 | Adição checklist de Backlog da Sprint| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.11 | Adição checklist de Moscow| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.12 | Adição do planejamento | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.13 | Adição da preparação | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.14 | Correção de algumas âncoras | Adrianne Alves
+23/05/2018 | 0.15 | Adição de checklist de NFR | Victor Leite e Mateus Roberto
+23/05/2018 | 0.16 | Adição de checklist de Léxicos | Victor Leite e Mateus Roberto
 
 # Validação <a name = "validacao">
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
-23/05/2018 | 0.0 | Criação do Documento | Adrianne Alves 
-23/05/2018 | 0.1 | Adição de tag para histórico de versões | Adrianne Alves 
+23/05/2018 | 0.0 | Criação do Documento | Adrianne Alves
+23/05/2018 | 0.1 | Adição de tag para histórico de versões | Adrianne Alves
 23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista RichPicture | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.3 | Adição de validação parcial por ponto de vista Argumentação | Adrianne Alves e Pedro Kelvin 
+23/05/2018 | 0.3 | Adição de validação parcial por ponto de vista Argumentação | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.4 | Adição de validação parcial por ponto de vista Backlog do Produto | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.5 | Adição de validação parcial por ponto de vista Backlog da Sprint | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.6 | Adição de validação parcial por ponto de vista Backlog da Moscow | Adrianne Alves e Pedro Kelvin
@@ -347,4 +347,3 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.9 | Adição de validação parcial por ponto de vista do documento Léxicos | Victor Leite e Mateus Roberto
 23/05/2018 | 0.10 | Adição de validação parcial por ponto de vista do documento Cenários | Victor Leite e Mateus Roberto
 23/05/2018 | 0.11 | Correções ortográficas em alguns pontos do documento | Victor Leite
-
