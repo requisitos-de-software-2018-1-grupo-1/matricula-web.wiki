@@ -34,20 +34,18 @@ Baseia-se em dois modelos:
 
 ## Aplicação da Estratégia
 
-O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). As imagens das versões e o código gerado pelo próprio site, em JSON, estão [aqui](https://drive.google.com/drive/folders/1X5GLt3yFnpWACDBphKCcUGmrMQD0vve6). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
+O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). As imagens das versões e o código gerado pelo próprio site, em JSON, estão [aqui](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Modelagem%20de%20Requisitos/Intencional/iStar). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
 
 ## iStar Completo <a name="istarcompleto"></a>
+  * v0.2
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Completo%20v0.2.png)
+
   * v0.1
   ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
 
-  * v0.2
-  ![](iStar/completo-0-2.png)
-  [Ampliar a imagem](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/iStar/completo-0-2.png)
-
 ## Strategic Dependency Model (SD) <a name="sd"></a>
   * v0.2
-  ![](iStar/strategic-dependency-model-0-2.png)
-  [Ampliar a imagem](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/iStar/strategic-dependency-model-0-2.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Strategic%20Dependency%20Model%20v0.2.png)
 
   * v0.1
   ![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
@@ -56,8 +54,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 
 ### Aluno <a name="aluno"></a>
   * v0.2
-  ![](iStar/aluno-0-2.png)
-  [Ampliar a imagem](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/iStar/aluno-0-2.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Aluno%20v0.2.png)
 
   * v0.1
   ![IMG](http://i68.tinypic.com/5xu13r.png)
@@ -72,8 +69,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 
 ### Matrícula Web <a name="maw"></a>
   * v0.1
-  ![](iStar/matricula-web-0-1.png)
-  [Ampliar a imagem](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/iStar/matricula-web-0-1.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Matr%C3%ADcula%20Web%20v0.1.png)
 
 ### Menção Web <a name="mew"></a>
   * v0.1
@@ -88,8 +84,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   ![Imgur](https://i.imgur.com/LZgKlIT.png)
 
   * v0.1
-  ![](iStar/saa-0-1.png)
-  [Ampliar a imagem](https://camo.githubusercontent.com/2f240d5ecbdc9c3d268bc3241781038b098ac2f6/68747470733a2f2f692e696d6775722e636f6d2f4c5a674b6c49542e706e67)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/SAA%20v0.1.png)
 
 ### Sigra <a name="sigra"></a>
   * v0.1
