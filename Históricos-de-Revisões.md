@@ -321,10 +321,10 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus de Oliveira e Vinícius Cantuária
 23/05/2018 | 0.6 | Adição de checklist do iStar | Matheus Roberto e Victor Leite
 23/05/2018 | 0.7 | Adição checklist de RichPicture | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.8 | Adição checklist de Argumentação| Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.9 | Adição checklist de Backlog do Produto| Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.10 | Adição checklist de Backlog da Sprint| Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.11 | Adição checklist de Moscow| Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.8 | Adição checklist de Argumentação | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.9 | Adição checklist de Backlog do Produto | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.10 | Adição checklist de Backlog da Sprint | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.11 | Adição checklist de Moscow | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.12 | Adição do planejamento | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.13 | Adição da preparação | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.14 | Correção de algumas âncoras | Adrianne Alves
@@ -342,6 +342,7 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.26 | Correção do planejamento com linkagens | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.27 | Correção da numeração de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.28 | Correção da numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.29 | Marcação do checkbox de nomes diferentes em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 

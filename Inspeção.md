@@ -41,7 +41,7 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
         * 3.3.1.2 [Léxico](#lexico)
       * 3.3.2 [Tradicional](#tradicional)
         * 3.3.2.1 [Diagrama de Casos de Uso](#diagrama)
-        * 3.3.2.2 [Especificações dos Casos de Uso](#especificacao)
+        * 3.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
         * 3.3.2.3 [Documentação Suplementar](#suplementar)
       * 3.3.3 [Ágil](#agil)
         * 3.3.3.1 [Backlog do Produto](#backlog-produto)
@@ -199,20 +199,20 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] O diagrama de cada escopo do projeto está definido.
 - Adicionar novos diagramas para funcionalidades específicas.
 
-#### 3.3.2.2 Espeficicação dos Casos de Uso <a name="especificacao"></a>
+#### 3.3.2.2 Especificações dos Casos de Uso <a name="especificacoes"></a>
 
 - [ ] Todos os casos de uso estão especificados.
-- Há casos de uso faltantes.
+  - Há casos de uso faltantes.
 - [x] Todos os casos de uso possuem tags.
 - [ ] Os casos de uso seguem um padrão de numeração
-- O UC05 está com um Fluxo Alternativo com a numeração errada.
-- [ ] Todos os nomes dos casos de uso estão padronizados.
-- Há nomes diferentes.
+  - O UC05 está com um Fluxo Alternativo com a numeração errada.
+- [x] Todos os nomes dos casos de uso estão padronizados.
+  - Há nomes diferentes. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especificação-dos-Casos-de-Uso/_compare/fab396070524a64fe6e5d1ff65da7e1f54eb7207...4fb7dc6958de80fb4943ffe394de97ab06b83c7e)
 - [ ] Todos os tópicos seguem o mesmo padrão de estilo.
-- O tópico de “breve descrições” possui diferença de estilos em certos casos de uso.
+  - O tópico de “breve descrições” possui diferença de estilos em certos casos de uso.
 - [x] O nome dos atores se encontram padronizados.
 - [ ] Todas as Pós condições indicam exatamente onde o sistema deve seguir após o caso de uso.
-- Algumas pós condições não se encontram descritas.
+  - Algumas pós condições não se encontram descritas.
 - [x] Os fluxos alternativos, de exceção e básicos se encontram devidamente indexados.
 
 #### 3.3.2.3 Documentação Suplementar <a name="suplementar"></a>
