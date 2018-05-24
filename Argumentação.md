@@ -13,11 +13,8 @@ Dada a importância da atividade de argumentar, foram criados diversos modelos a
 ### Reunião 1
 
   * Primeira versão do ACE produzido
-  
-![img](https://preview.ibb.co/cDVj5o/reuniao_1_0_1.png)
 
-![](ACE/reuniao-1-0-1.png)
-[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/reuniao-1-0-1.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1.png)
 
 Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
 
@@ -32,10 +29,7 @@ Argumentos:
 
   * Segunda versão do ACE produzido
 
-![img](https://preview.ibb.co/giOFBT/reuniao_1_0_2.png)
-
-![](ACE/reuniao-1-0-2.png)
-[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/reuniao-1-0-2.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
@@ -58,18 +52,12 @@ Argumentos:
 
 ### Agendamento da Reunião 1
 
-O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da primeira reunião. 
+O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da primeira reunião.
 
-![img](https://preview.ibb.co/eBpfT8/1_vinicius.png)
-
-![](ACE/1-vinicius.png)
-[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/1-vinicius.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%201.png)
 
 ### Agendamento da Reunião 3
 
-O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da terceira reunião. 
+O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da terceira reunião.
 
-![img](https://preview.ibb.co/jwgG1T/2_vinicius.png)
-
-![](ACE/2-vinicius.png)
-[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/ACE/2-vinicius.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
