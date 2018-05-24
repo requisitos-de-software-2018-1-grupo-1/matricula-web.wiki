@@ -343,6 +343,7 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.27 | Correção da numeração de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.28 | Correção da numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.29 | Marcação do checkbox de nomes diferentes em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
+24/05/2018 | 0.30 | Marcação do checkbox de Fluxos Alternativos com a numerações erradas em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 

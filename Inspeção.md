@@ -204,8 +204,8 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Todos os casos de uso estão especificados.
   - Há casos de uso faltantes.
 - [x] Todos os casos de uso possuem tags.
-- [ ] Os casos de uso seguem um padrão de numeração
-  - O UC05 está com um Fluxo Alternativo com a numeração errada.
+- [x] Os casos de uso seguem um padrão de numeração
+  - Há Fluxos Alternativos com a numerações erradas.[Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especificação-dos-Casos-de-Uso/_compare/4fb7dc6958de80fb4943ffe394de97ab06b83c7e...17452b17233a529c233374efb477d48f9e6fb539)
 - [x] Todos os nomes dos casos de uso estão padronizados.
   - Há nomes diferentes. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Especificação-dos-Casos-de-Uso/_compare/fab396070524a64fe6e5d1ff65da7e1f54eb7207...4fb7dc6958de80fb4943ffe394de97ab06b83c7e)
 - [ ] Todos os tópicos seguem o mesmo padrão de estilo.
