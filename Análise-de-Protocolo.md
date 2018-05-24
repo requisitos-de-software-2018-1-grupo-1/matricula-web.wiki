@@ -24,29 +24,29 @@ Abaixo, segue a aplicação da técnica por **Victor Leite e Vinícius Cantuári
 
 * Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
 
-![img](https://preview.ibb.co/hr4VT8/1_seleciona_nivel.png)
-![img](https://preview.ibb.co/nhf9MT/2_pagina_inicial.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/1%20Seleciona%20N%C3%ADvel.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/2%20Página%20Inicial.png)
 
 * Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
 
-![img](https://preview.ibb.co/fXg5vo/3_recaptcha.png)
-![img](https://preview.ibb.co/gJ3UMT/4_autenticacao.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/3%20reCAPTCHA.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/4%20Autenticação.png)
 
 * Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
 
-![img](https://preview.ibb.co/egj8Fo/5_pagina_inicial_logado.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/5%20Página%20Inicial%20Logado.png)
 
 * Passo 4: "Eu clico em dados, ao lado do meu nome, e uma aba é aberta, mostrando algumas opções, dentre elas a opção 'Grade Horária'."
 
-![img](https://preview.ibb.co/jmk4o8/6_aba.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/6%20Aba.png)
 
 * Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde posso visualizar minha grade horária."
 
-![img](https://preview.ibb.co/nF1c88/7_grade_horaria.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/7%20Grade%20Horária.png)
 
 * Passo 6: "No final da página, observo a opção de imprimir a grade horária."
 
-![img](https://preview.ibb.co/eYum1T/8_imprimir_grade_horaria.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/8%20Imprimir%20Grade%20Horária.png)
 
 #### Resultado Obtido
 
