@@ -1,4 +1,4 @@
-## [Histórico de Revisão]((Históricos-de-Revisões#validacao)
+## [Histórico de Revisão](Históricos-de-Revisões#validacao)
 
 ## Validação
 
