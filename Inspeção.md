@@ -30,7 +30,7 @@ Matheus Roberto e Victor | Cenário
   * 1 [Planejamento](#planejamento)
   * 2 [Preparação](#preparacao)
   * 3 [Checklist](#checklist)
-    * 3.1 Pré-Rastreabilidade
+    * 3.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
       * 3.1.1 [Rich Picture](#richpicture)
       * 3.1.2 [Argumentação](#argumentacao)
     * 3.2 [Priorização](#priorizacao)
@@ -60,9 +60,11 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 
 ## 3. Checklist <a name="checklist"></a>
 
-### 3.1. Rich Picture <a name="richpicture"></a>
+### 3.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
 
-- [ ] Representação correta do modelo inicial (antes do Matricula Web) 
+#### 3.1.1 Rich Picture <a name="richpicture"></a>
+
+- [ ] Representação correta do modelo inicial (antes do Matricula Web)
   - [ ] Todos os atores são representados no modelo.
   - [ ] Representa o ponto de vista de apenas um ator
   - [x] Os desenhos e representações são de fácil entendimento.
@@ -72,7 +74,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - [ ] Possui escopo do problema bem delimitado
 
 - [ ] Representação correta do modelo geral.
-  - [ ] Todos os atores são representados no modelo. 
+  - [ ] Todos os atores são representados no modelo.
   - [ ] Representa o ponto de vista de apenas um ator
   - [x] Os desenhos e representações são de fácil entendimento.
   - [x] Demonstra requisitos de um processo de negócio
@@ -90,7 +92,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - [x] Possui escopo do problema bem delimitado
 
 
-### 3.2. Argumentação <a name="argumentacao"></a>
+#### 3.1.2 Argumentação <a name="argumentacao"></a>
 
 - [x] O modelo de argumentação é abrangente.
 - [x] Possui legendas explicativas para fácil entendimento.
