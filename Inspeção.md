@@ -1,4 +1,4 @@
-## [Histórico de Revisão](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#inspecao)
+## [Histórico de Revisão](Históricos-de-Revisões#inspecao)
 
 # Inspeção
 
