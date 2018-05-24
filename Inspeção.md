@@ -251,7 +251,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
 - [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
 
-### 3.3.3 Intencional <a name="intencional"></a>
+### 3.3.4 Intencional <a name="intencional"></a>
 
 #### 3.3.4.1 NFR Framework <a name="nfr"></a>
 
