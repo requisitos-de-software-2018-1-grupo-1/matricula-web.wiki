@@ -330,6 +330,7 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.14 | Correção de algumas âncoras | Adrianne Alves
 23/05/2018 | 0.15 | Adição de checklist de NFR | Victor Leite e Mateus Roberto
 23/05/2018 | 0.16 | Adição de checklist de Léxicos | Victor Leite e Mateus Roberto
+24/05/2018 | 0.17 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 
