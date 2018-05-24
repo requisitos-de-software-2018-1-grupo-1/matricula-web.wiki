@@ -72,9 +72,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Vinícius Cantuária.</p>
 
-![img](https://preview.ibb.co/bHGVd8/aluno_graduacao_vinicius.png)
-
-[Imagem ampliada](https://raw.githubusercontent.com/wiki/Requisitos-Grupo1/MatriculaWeb/Rich-Picture/aluno-graduacao-vinicius.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Aluno%20Graduacao%20Vin%C3%ADcius.png)
 
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves como uma versão ilustrativa das atividades do aluno de graduação dentro do sistema.</p>
 
