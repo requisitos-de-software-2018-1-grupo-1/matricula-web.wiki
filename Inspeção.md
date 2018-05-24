@@ -10,20 +10,20 @@ O objetivo básico das Inspeções é verificar se o modelo de requisitos está 
 
 Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre os pares.
 
-Par | Documentos
--- | --
-Adrianne e Pedro | Rich Picture
-| Argumentação
-| MoSCoW
-| Backlog do produto
-| Backlog da sprint
-Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
-| Especificações dos Casos de Uso
-| Documentação Suplementar
-Matheus Roberto e Victor | Cenário
-| Léxico
-| NFR Framework
-| iStar
+| Par | Documentos
+| -- | --
+| Adrianne e Pedro | Rich Picture
+| | Argumentação
+| | MoSCoW
+| | Backlog do produto
+| | Backlog da sprint
+| Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
+| | Especificações dos Casos de Uso
+| | Documentação Suplementar
+| Matheus Roberto e Victor | Cenário
+| | Léxico
+| | NFR Framework
+| | iStar
 
 ## Índice Analítico
 
