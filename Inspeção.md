@@ -30,20 +30,25 @@ Matheus Roberto e Victor | Cenário
   * 1 [Planejamento](#planejamento)
   * 2 [Preparação](#preparacao)
   * 3 [Checklist](#checklist)
-    * 3.1 [Rich Picture](#richpicture)
-    * 3.2 [Argumentação](#argumentacao)
-    * 3.3 [Cenário](#cenarios)
-    * 3.4 [Léxicos](#lexicos)
-    * 3.5 [Priorização - Moscow](#priorizacao)
-    * 3.6 [Especificação dos casos de uso](#especificacao)
-    * 3.7 [Diagrama casos de uso](#diagrama)
-    * 3.8 [Documentação Suplementar](#suplementar)
-    * 3.9 [NFR](#nfr)
-    * 3.10 [Istar](#istar)
-    * 3.11 [Backlog do Produto](#backlog-produto)
-    * 3.12 [Backlog da Sprint](#backlog-sprint)
-    * 3.13 [Moscow](#moscow)
-
+    * 3.1 Pré-Rastreabilidade
+      * 3.1.1 [Rich Picture](#richpicture)
+      * 3.1.2 [Argumentação](#argumentacao)
+    * 3.2 [Priorização](#priorizacao)
+      * 3.2.1 [MoSCoW](#moscow)
+    * 3.3 Modelagem de Requisitos
+      * 3.3.1 Inicial
+        * 3.3.1.1 [Cenário](#cenarios)
+        * 3.3.1.2 [Léxicos](#lexicos)
+      * 3.3.2 Tradicional
+        * 3.3.2.1 [Diagrama de Casos de Uso](#diagrama)
+        * 3.3.2.2 [Especificações dos Casos de Uso](#especificacao)
+        * 3.3.2.3 [Documentação Suplementar](#suplementar)
+      * 3.3.3 Ágil
+        * 3.3.3.1 [Backlog do Produto](#backlog-produto)
+        * 3.3.3.2 [Backlog da Sprint](#backlog-sprint)
+      * 3.3.4 Intencional
+        * 3.3.4.1 [NFR Framework](#nfr)
+        * 3.3.4.2 [iStar](#istar)
 
 ## 1. Planejamento <a name="planejamento"></a>
 
