@@ -359,3 +359,4 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.9 | Adição de validação parcial por ponto de vista do documento Léxicos | Victor Leite e Mateus Roberto
 23/05/2018 | 0.10 | Adição de validação parcial por ponto de vista do documento Cenários | Victor Leite e Mateus Roberto
 23/05/2018 | 0.11 | Correções ortográficas em alguns pontos do documento | Victor Leite
+24/05/2018 | 0.12 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária

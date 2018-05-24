@@ -1,14 +1,24 @@
 ## [Histórico de Revisão](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#validacao)
 
-## Validação 
+## Validação
 
 A validação de software diz respeito à adequação ou não do produto ao desejo do usuário. Quando se trata de sistemas, os testes são conhecidos como uma forma de validação. Mas, a título dessa atividade, visto que propõe-se a validar artefatos, a mesma será realizada por meio da análise dos pontos de vistas por dupla, de acordo com a divisão abaixo:
 
-| Par | Documentos|
-| ------------- |:-------------:|
-| Adrianne e Pedro | Backlog do produto/Moscow, backlog da sprint e pré-rastreabilidade|
-| Vinícius e Mateus Oliveira | Especificação dos casos de uso, diagrama dos casos de uso e documento suplementar|
-| Matheus Roberto e Victor | Cenário, Léxico, NFR e iStar|
+
+| Par | Documentos
+| -- | --
+| Adrianne e Pedro | Rich Picture
+| | Argumentação
+| | MoSCoW
+| | Backlog do produto
+| | Backlog da sprint
+| Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
+| | Especificações dos Casos de Uso
+| | Documentação Suplementar
+| Matheus Roberto e Victor | Cenário
+| | Léxico
+| | NFR Framework
+| | iStar
 
 ## Índice Analítico
   * 1 Validações Parciais
@@ -32,7 +42,7 @@ A validação de software diz respeito à adequação ou não do produto ao dese
 
 * **Ponto de Vista 1**
 
-**RichPicture Inicial** 
+**RichPicture Inicial**
 
 O RichPicture inicial possui uma visão geral do sistema em termos de necessidades anteriores ao desenvolvimento deste, entretanto, qualifica-se como um modelo que não atende às necessidades completas dos stakeholders, pois não consegue abordar as reais pendências na época. A principal justificativa da ocorrência disto decorre do déficit ou falta de conhecimento geral do universo de conhecimento na época relatada.
 
@@ -42,7 +52,7 @@ O RichPicture geral possui uma melhor abordagem de todo o sistema pois represent
 
 **RichPicture  Aluno**
 
-O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras iterações diferentes da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator. 
+O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras iterações diferentes da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator.
 
 * **Ponto de Vista 2**
 
@@ -54,7 +64,7 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
 A argumentação apresentada, apesar de estar dentro dos padrões, não agrega valor nenhum para o cliente pois expressa uma discussão interna e não possui qualquer vínculo real com o sistema ou as regras de negócio envolvidas por ele.
 
-* **Ponto de Vista 2** 
+* **Ponto de Vista 2**
 
 Este documento também está muito bom. É possível ver que o grupo tentou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não tem como olhar muito bem.
 
@@ -68,7 +78,7 @@ O documento de cenários está quase completo. Existem algumas correções a ser
 
 * **Ponto de Vista 1**
 
-O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom. 
+O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom.
 
 ### 1.5. Priorização - Moscow <a name="priorizacao"></a>
 
@@ -76,7 +86,7 @@ O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o 
 
 ### 1.9. NFR <a name="nfr"></a>
 
-* **Ponto de Vista 1** 
+* **Ponto de Vista 1**
 
 No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de constribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
 
@@ -115,6 +125,3 @@ O moscow está bem dividido em módulos e contempla de maneira satisfatórias as
 * **Ponto de Vista 2**
 
 Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou-se questionários com usuários reais para a validação dos dados que se encontram na  tabela.
-
-
-
