@@ -35,18 +35,18 @@ Matheus Roberto e Victor | Cenário
       * 3.1.2 [Argumentação](#argumentacao)
     * 3.2 [Priorização](#priorizacao)
       * 3.2.1 [MoSCoW](#moscow)
-    * 3.3 Modelagem de Requisitos
-      * 3.3.1 Inicial
-      * 3.3.2 Tradicional
+    * 3.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
+      * 3.3.1 [Inicial](#inicial)
         * 3.3.1.1 [Cenário](#cenario)
         * 3.3.1.2 [Léxico](#lexico)
+      * 3.3.2 [Tradicional](#tradicional)
         * 3.3.2.1 [Diagrama de Casos de Uso](#diagrama)
         * 3.3.2.2 [Especificações dos Casos de Uso](#especificacao)
         * 3.3.2.3 [Documentação Suplementar](#suplementar)
-      * 3.3.3 Ágil
+      * 3.3.3 [Ágil](#agil)
         * 3.3.3.1 [Backlog do Produto](#backlog-produto)
         * 3.3.3.2 [Backlog da Sprint](#backlog-sprint)
-      * 3.3.4 Intencional
+      * 3.3.4 [Intencional](#intencional)
         * 3.3.4.1 [NFR Framework](#nfr)
         * 3.3.4.2 [iStar](#istar)
 
@@ -119,6 +119,10 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Existe justificativa para a priorização de cada história
 - [x] Priorização foi parcialmente validada pela visão de usuários
 
+### 3.2 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
+
+### 3.3.1 Inicial <a name="inicial"></a>
+
 #### 3.3.1.1 Cenário <a name="cenario"></a>
 
 - [x] Todos os cenários possuem título
@@ -182,6 +186,8 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Não existe redundância e/ou conflitos de léxicos;
 - [ ] Corrigir erros de ortografia e erros gramaticais nos textos;
 
+### 3.3.2 Tradicional <a name="tradicional"></a>
+
 #### 3.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
 - [ ] Todos os casos de uso especificados se encontram no diagrama.
@@ -219,6 +225,8 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Todos os tópicos estão bem definidos e enumerados.
 - Há tópicos com necessidade de sub tópicos.
 
+### 3.3.3 Ágil <a name="agil"></a>
+
 #### 3.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
 - [x] Todas as histórias estão representadas seguindo um padrão de escrita.
@@ -242,6 +250,8 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Possui indicação informando se item é dívida técnica
 - [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
 - [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
+
+### 3.3.3 Intencional <a name="intencional"></a>
 
 #### 3.3.4.1 NFR Framework <a name="nfr"></a>
 

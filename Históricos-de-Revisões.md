@@ -337,6 +337,7 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.21 | Adição de link para Pré-Rastreabilidade | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.22 | Adição de link para Priorização e reordenamento | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.23 | Atualização da ordenação de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.24 | Adição de links para Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 
