@@ -335,6 +335,7 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.19 | Atualização do planejamento com linkagens | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.20 | Atualização do Índice Analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.21 | Adição de link para Pré-Rastreabilidade | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.22 | Adição de link para Priorização | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 

@@ -105,6 +105,20 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Conflitos entre pontos de vistas opostos estão bem representados
 - [x] Preferências geram conflito com os conflitos corretamente
 
+### 3.2 Priorização <a name="priorizacao"></a>
+
+#### 3.2.1 MoSCoW <a name="moscow"></a>
+
+- [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto
+- [x] Possui código de identificação de requisito
+- [ ] Requisito possui referência para história do backlog de produto
+- [x] Todas as histórias possuem priorização
+- [x] Cada história possui peso único de priorização
+- [x] Toda história utiliza o mesmo padrão de priorização
+- [x] A priorização de cada história pertence à escala Would, could, should, must
+- [x] Existe justificativa para a priorização de cada história
+- [x] Priorização foi parcialmente validada pela visão de usuários
+
 ### 3.3. Cenários <a name="daa"></a>
 
 - [x] Todos os cenários possuem título
