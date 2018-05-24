@@ -37,9 +37,9 @@ Matheus Roberto e Victor | Cenário
       * 3.2.1 [MoSCoW](#moscow)
     * 3.3 Modelagem de Requisitos
       * 3.3.1 Inicial
-        * 3.3.1.1 [Cenário](#cenarios)
-        * 3.3.1.2 [Léxicos](#lexicos)
       * 3.3.2 Tradicional
+        * 3.3.1.1 [Cenário](#cenario)
+        * 3.3.1.2 [Léxico](#lexico)
         * 3.3.2.1 [Diagrama de Casos de Uso](#diagrama)
         * 3.3.2.2 [Especificações dos Casos de Uso](#especificacao)
         * 3.3.2.3 [Documentação Suplementar](#suplementar)
@@ -119,7 +119,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Existe justificativa para a priorização de cada história
 - [x] Priorização foi parcialmente validada pela visão de usuários
 
-### 3.3. Cenários <a name="daa"></a>
+#### 3.3.1.1 Cenário <a name="cenario"></a>
 
 - [x] Todos os cenários possuem título
 - [x] Todos os cenários possuem objetivo
@@ -170,8 +170,8 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Corrigir erros de digitação
   - [ ] grade horário
 
+#### 3.3.1.2 Léxico <a name="lexico"></a>
 
-### 3.4. Léxicos <a name="referencias"></a>
 - [x] Existe uma quantidade significante de léxicos, visto o tamanho do universo de informações e domínio da aplicação;
 - [ ] Léxicos possuem ‘noção’ detalhada e auto explicativa;
 - [ ] Léxicos possuem ‘impactos’ identificando todas as ocorrências do léxico no domínio da aplicação;
@@ -182,9 +182,19 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Não existe redundância e/ou conflitos de léxicos;
 - [ ] Corrigir erros de ortografia e erros gramaticais nos textos;
 
-### 3.5. Priorização - Moscow <a name="priorizacao"></a>
+#### 3.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
-### 3.6. Espeficicação dos casos de uso <a name="especificacao"></a>
+- [ ] Todos os casos de uso especificados se encontram no diagrama.
+- 5 casos de uso não se encontram no diagrama.
+- [ ] Todos os atores identificados na especificação se encontram no diagrama.
+- Não, o coordenador, visitante e secretaria não se encontram no diagrama.
+- [x] As relações de include e extends foram utilizadas corretamente.
+- [ ] Estão condizentes com os cenários.
+- [ ] O diagrama de cada escopo do projeto está definido.
+- Adicionar novos diagramas para funcionalidades específicas.
+
+#### 3.3.2.2 Espeficicação dos Casos de Uso <a name="especificacao"></a>
+
 - [ ] Todos os casos de uso estão especificados.
 - Há casos de uso faltantes.
 - [x] Todos os casos de uso possuem tags.
@@ -199,17 +209,8 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - Algumas pós condições não se encontram descritas.
 - [x] Os fluxos alternativos, de exceção e básicos se encontram devidamente indexados.
 
-### 3.7. Diagrama caso de uso <a name="diagrama"></a>
-- [ ] Todos os casos de uso especificados se encontram no diagrama.
-- 5 casos de uso não se encontram no diagrama.
-- [ ] Todos os atores identificados na especificação se encontram no diagrama.
-- Não, o coordenador, visitante e secretaria não se encontram no diagrama.
-- [x] As relações de include e extends foram utilizadas corretamente.
-- [ ] Estão condizentes com os cenários.
-- [ ] O diagrama de cada escopo do projeto está definido.
-- Adicionar novos diagramas para funcionalidades específicas.
+#### 3.3.2.3 Documentação Suplementar <a name="suplementar"></a>
 
-### 3.8. Documentação Suplementar <a name="suplementar"></a>
 - [X] A especificação suplementar segue o modelo FURPS+.
 - [ ] Os requisitos não funcionais estão bem definidos.
 - Falta falar sobre manutenibilidade.
@@ -218,48 +219,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Todos os tópicos estão bem definidos e enumerados.
 - Há tópicos com necessidade de sub tópicos.
 
-### 3.9. NFR <a name="nfr"></a>
-- [x] Todos os requisitos não funcionais possuem softgoal;
-- [x] Todas as softgoals e operacionalizações possuem labels;
-- [ ] Softgoals devem possuir nomes claros (Ex.: Bom desempenho != Desempenho);
-- [ ] Impactos entre softgoals devem ser incluídas (Ex.: Suportabilidade afeta Usabilidade);
-- [ ] Uso de claims para comentar impactos gerados de uma softgoal para outra;
-- [ ] Operacionalizações no softgoal de Interface [Sistema] devem enumerar ações concretas a ser realizadas;
-- [ ] Impactos devem ser de um único tipo de operacionalizações/softgoals para softgoals (Ex.: Contribuição AND não pode existir junto com +);
-- [ ] As contribuições (impactos positivos ou negativos, ou mesmo as contribuições OR ou AND) precisam existir, ou seja, não pode haver ligação sem um impacto;
+#### 3.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
-### 3.10. Istar <a name="istar"></a>
-
-- [x] Os atores estão bem definidos
-
-- [x] Hardgoal estão bem definidos
-
-- [x] Softgoal estão bem definidos
-
-- [x] As tasks estão bem definidas
-
-
-- [x] Associação entre atores estão bem definidas
-
-- [x] Links de dependência estão bem definidos
-
-- [ ] Tasks devem estar ligadas à alguma hardgoal ou softgoal, não podendo estar ‘soltas’ no diagrama;
-
-- [ ] Todas as dependência de um ator devem estar descritas e
-detalhadas no SR do mesmo;
-
-- [ ] Geralmente, pode existir um recurso logo após uma hardgoal
-que exija ação direta de um dos atores envolvidos;
-
-- [ ] Todas as labels devem ter textos claros e concisos;
-
-- [ ] Tentar utilizar herança no diagrama (Ex.: De aluno de graduação para aluno de pós-graduação); # verificar utilidade para tal
-
-- [ ] O maior número possível de impactos de tarefas em softgoals deve estar presente no diagrama;
-
-### 3.11. Backlog do Produto <a name="backlog-produto"></a>
-
-- [x] Todas as histórias estão representadas seguindo um padrão de escrita. 
+- [x] Todas as histórias estão representadas seguindo um padrão de escrita.
 - [x] As histórias são especificadas tendo em vista o que e não como fazer.
 - [x] Os épicos são especificados tendo em vista o que e não como fazer.
 - [x] Descrição das tarefas inicializa com verbos.
@@ -272,7 +234,7 @@ que exija ação direta de um dos atores envolvidos;
 - [x] A descrição dos temas, épicos e histórias de usuários e tarefas são coerentes.
 - [ ] As histórias possuem códigos de especificação (ex: US01)
 
-### 3.12. Backlog da Sprint <a name="backlog-sprint"></a>
+#### 3.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
 - [x] Os itens do backlog da Sprint encontram-se no backlog do produto.
 - [x] Os itens do backlog da Sprint foram escolhidos conforme prioridades
@@ -281,14 +243,30 @@ que exija ação direta de um dos atores envolvidos;
 - [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
 - [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
 
-### 3.13. Moscow <a name="moscow"></a>
+#### 3.3.4.1 NFR Framework <a name="nfr"></a>
 
-- [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto
-- [x] Possui código de identificação de requisito
-- [ ] Requisito possui referência para história do backlog de produto
-- [x] Todas as histórias possuem priorização 
-- [x] Cada história possui peso único de priorização
-- [x] Toda história utiliza o mesmo padrão de priorização
-- [x] A priorização de cada história pertence à escala Would, could, should, must
-- [x] Existe justificativa para a priorização de cada história
-- [x] Priorização foi parcialmente validada pela visão de usuários
+- [x] Todos os requisitos não funcionais possuem softgoal;
+- [x] Todas as softgoals e operacionalizações possuem labels;
+- [ ] Softgoals devem possuir nomes claros (Ex.: Bom desempenho != Desempenho);
+- [ ] Impactos entre softgoals devem ser incluídas (Ex.: Suportabilidade afeta Usabilidade);
+- [ ] Uso de claims para comentar impactos gerados de uma softgoal para outra;
+- [ ] Operacionalizações no softgoal de Interface [Sistema] devem enumerar ações concretas a ser realizadas;
+- [ ] Impactos devem ser de um único tipo de operacionalizações/softgoals para softgoals (Ex.: Contribuição AND não pode existir junto com +);
+- [ ] As contribuições (impactos positivos ou negativos, ou mesmo as contribuições OR ou AND) precisam existir, ou seja, não pode haver ligação sem um impacto;
+
+#### 3.3.4.1 iStar <a name="istar"></a>
+
+- [x] Os atores estão bem definidos
+- [x] Hardgoal estão bem definidos
+- [x] Softgoal estão bem definidos
+- [x] As tasks estão bem definidas
+- [x] Associação entre atores estão bem definidas
+- [x] Links de dependência estão bem definidos
+- [ ] Tasks devem estar ligadas à alguma hardgoal ou softgoal, não podendo estar ‘soltas’ no diagrama;
+- [ ] Todas as dependência de um ator devem estar descritas e
+detalhadas no SR do mesmo;
+- [ ] Geralmente, pode existir um recurso logo após uma hardgoal
+que exija ação direta de um dos atores envolvidos;
+- [ ] Todas as labels devem ter textos claros e concisos;
+- [ ] Tentar utilizar herança no diagrama (Ex.: De aluno de graduação para aluno de pós-graduação); # verificar utilidade para tal
+- [ ] O maior número possível de impactos de tarefas em softgoals deve estar presente no diagrama;
