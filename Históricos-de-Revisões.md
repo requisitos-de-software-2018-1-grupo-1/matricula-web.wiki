@@ -362,3 +362,4 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.11 | Correções ortográficas em alguns pontos do documento | Victor Leite
 24/05/2018 | 0.12 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.13 | Atualização linkagem para Histórico de Versão | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.14 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária

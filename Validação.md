@@ -22,23 +22,31 @@ A validação de software diz respeito à adequação ou não do produto ao dese
 
 ## Índice Analítico
   * 1 Validações Parciais
-    * 1.1 [Rich Picture](#richpicture)
-    * 1.2 [Argumentação](#argumentacao)
-    * 1.3 [Cenário](#cenarios)
-    * 1.4 [Léxicos](#lexicos)
-    * 1.5 [Priorização - Moscow](#priorizacao)
-    * 1.6 [Especificação dos casos de uso](#especificacao)
-    * 1.7 [Diagrama casos de uso](#diagrama)
-    * 1.8 [Documentação Suplementar](#suplementar)
-    * 1.9 [NFR](#nfr)
-    * 1.10 [Istar](#istar)
-    * 1.11 [Backlog do Produto](#backlog-produto)
-    * 1.12 [Backlog da Sprint](#backlog-sprint)
-    * 1.13 [Moscow](#moscow)
+    * 1.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
+      * 1.1.1 [Rich Picture](#richpicture)
+      * 1.1.2 [Argumentação](#argumentacao)
+    * 1.2 [Priorização](#priorizacao)
+      * 1.2.1 [Moscow](#moscow)
+    * 1.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
+      * 1.3.1 [Inicial](#incial)
+        * 1.3.1.1 [Cenário](#cenarios)
+        * 1.3.1.2 [Léxicos](#lexicos)
+      * 1.3.2 [Tradicional](#tradicional)
+        * 1.3.2.1 [Diagrama de Casos de Uso](#diagrama)
+        * 1.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
+        * 1.3.2.3 [Documentação Suplementar](#suplementar)
+      * 1.3.3 [Ágil](#agil)
+        * 1.3.3.1 [Backlog do Produto](#backlog-produto)
+        * 1.3.3.2 [Backlog da Sprint](#backlog-sprint)
+      * 1.3.4 [Intencional](#intencional)
+        * 1.3.4.1 [NFR Framework](#nfr)
+        * 1.3.4.2 [iStar](#istar)
 
 ## 1 Validações Parciais
 
-### 1.1. Rich Picture <a name="richpicture"></a>
+### 1.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
+
+### 1.1.1 Rich Picture <a name="richpicture"></a>
 
 * **Ponto de Vista 1**
 
@@ -58,7 +66,7 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
  A representação do sistemas através dos desenhos está muito boa, foram produzidos diversos modelos pelos integrantes do grupo, o que dá uma ideia de abrangência muito boa. A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado.
 
-### 1.2. Argumentação <a name="argumentacao"></a>
+### 1.1.2 Argumentação <a name="argumentacao"></a>
 
 * **Ponto de Vista 1**
 
@@ -68,35 +76,45 @@ A argumentação apresentada, apesar de estar dentro dos padrões, não agrega v
 
 Este documento também está muito bom. É possível ver que o grupo tentou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não tem como olhar muito bem.
 
-### 1.3. Cenários <a name="daa"></a>
+
+### 1.2 Priorização <a name="priorizacao"></a>
+### 1.2.1 Moscow <a name="moscow"></a>
+* **Ponto de Vista 1**
+
+O moscow está bem dividido em módulos e contempla de maneira satisfatórias as histórias, entretanto, não possui ligação com o backlog do produto, que é base para essa priorização. Essa falha afeta muito a rastreabilidade, o que o torna inútil para o uso direto.
+
+* **Ponto de Vista 2**
+
+Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou-se questionários com usuários reais para a validação dos dados que se encontram na  tabela.
+
+
+### 1.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
+
+### 1.3.1 Inicial <a name="inicial"></a>
+
+### 1.3.1.1 Cenários <a name="daa"></a>
 
 * **Ponto de Vista 1**
 
 O documento de cenários está quase completo. Existem algumas correções a serem realizadas, principalmente na parte de Restrições e Pré-condições, onde existe uma leve confusão em alguns momentos. Além disso, é preciso referenciar mais léxicos no corpo do documento, com os devidos links, e ainda implementar as ocorrência de sub-cenários que estão faltando. Mas de forma geral, o documento está bom, pois expõe os cenários mais importante da aplicação.
 
-### 1.4. Léxicos <a name="referencias"></a>
+### 1.3.1.2 Léxicos <a name="referencias"></a>
 
 * **Ponto de Vista 1**
 
 O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom.
 
-### 1.5. Priorização - Moscow <a name="priorizacao"></a>
+### 1.3.2 Tradicional <a name="tradicional"></a>
 
-### 1.6. Espeficicação dos casos de uso <a name="especificacao"></a>
+### 1.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
-### 1.9. NFR <a name="nfr"></a>
+### 1.3.2.2 Espeficicação dos casos de uso <a name="especificacao"></a>
 
-* **Ponto de Vista 1**
+### 1.3.2.3 Documentação Suplementar <a name="suplementar"></a>
 
-No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de constribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
+### 1.3.3 Ágil <a name="agil"></a>
 
-### 1.10. Istar <a name="istar"></a>
-
-* **Ponto de Vista 1**
-
-Está bom, mas precisa de algumas correções importantes. No entanto, o documento foi feito com esforço,com muitas relações de dependência, entre todos os atores, o que mostra que o documento está com uma boa abrangência e que muitos pontos e regras de negócio foram consideradas. Os SDs estão bons, mas os SRs podem ficar melhores, pois precisam de algumas correções importantes, como o relacionamento de tasks com hardgoals e mais contribuições em softgoals.
-
-### 1.11. Backlog do Produto <a name="backlog-produto"></a>
+### 1.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
 * **Ponto de Vista 1**
 
@@ -106,7 +124,8 @@ Está próximo ao desejado, uma vez que expressa quase que em totalidade os requ
 
 Essa parte deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não soube montar uma estratégia para onde colocá-las. Também há disparidade entre à tabela e as imagens dos quadros, faltando bastante coisa nos quadros que estão na tabela.
 
-### 1.12. Backlog da Sprint <a name="backlog-sprint"></a>
+
+### 1.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
 * **Ponto de Vista 1**
 
@@ -116,12 +135,16 @@ Encontra-se no formato desejado, possui justificativas para as escolhas feitas e
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
 
-### 1.13. Moscow <a name="moscow"></a>
+### 1.3.4 Intencional <a name="intencional"></a>
+
+### 1.3.4.1 NFR <a name="nfr"></a>
 
 * **Ponto de Vista 1**
 
-O moscow está bem dividido em módulos e contempla de maneira satisfatórias as histórias, entretanto, não possui ligação com o backlog do produto, que é base para essa priorização. Essa falha afeta muito a rastreabilidade, o que o torna inútil para o uso direto.
+No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de constribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
 
-* **Ponto de Vista 2**
+### 1.3.4.2 Istar <a name="istar"></a>
 
-Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou-se questionários com usuários reais para a validação dos dados que se encontram na  tabela.
+* **Ponto de Vista 1**
+
+Está bom, mas precisa de algumas correções importantes. No entanto, o documento foi feito com esforço,com muitas relações de dependência, entre todos os atores, o que mostra que o documento está com uma boa abrangência e que muitos pontos e regras de negócio foram consideradas. Os SDs estão bons, mas os SRs podem ficar melhores, pois precisam de algumas correções importantes, como o relacionamento de tasks com hardgoals e mais contribuições em softgoals.
