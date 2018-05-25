@@ -248,66 +248,66 @@ FP04 - Visualizar Saldo do Restaurante Universitário
 
 ## UC05 - Visualizar Oferta de Disciplinas <a name="UC05"></a>
 
-    FP05 - Visualizar Oferta de Disciplinas
+  FP05 - Visualizar Oferta de Disciplinas
 
-    1.0 Breve Descrição
+  1.0 Breve Descrição
 
-        Fornece a informações sobre as disciplinas que estão
-        sendo ofertadas pela universidade.
+      Fornece a informações sobre as disciplinas que estão
+      sendo ofertadas pela universidade.
 
-    2.0 Breve descrição dos atores
+  2.0 Breve descrição dos atores
 
-        2.1 Aluno
+      2.1 Aluno
 
-    3.0 Pré Condições
+  3.0 Pré Condições
 
-    3.1 Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
-    3.2 Aluno deve estar logado;
+  3.1 Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
+  3.2 Aluno deve estar logado;
 
-    4.0 Fluxo Básico de Eventos
+  4.0 Fluxo Básico de Eventos
 
-        O caso de Uso começa quando o aluno decide visualizar as disciplinas
-        que estão sendo ofertadas na universidade.
+      O caso de Uso começa quando o aluno decide visualizar as disciplinas
+      que estão sendo ofertadas na universidade.
 
-            1. Aluno vai até a aba oferta
-            2. Aluno seleciona um campus
-            3. Aluno seleciona departamento
-            4. Aluno visualiza disciplinas ofertadas.      
-            5. Caso de Uso se encerra.
+          1. Aluno vai até a aba oferta
+          2. Aluno seleciona um campus
+          3. Aluno seleciona departamento
+          4. Aluno visualiza disciplinas ofertadas.      
+          5. Caso de Uso se encerra.
 
-    5.0 Fluxos Alternativos
+  5.0 Fluxos Alternativos
 
-        5.1 FA05 - Pesquisar campus
+      5.1 FA05 - Pesquisar campus
 
-            Se no passo 2 do Fluxo básico o aluno observa
-            que há um grande número de campus, então
+          Se no passo 2 do Fluxo básico o aluno observa
+          que há um grande número de campus, então
 
-                1. Aluno vai até a aba oferta
-                2. Aluno pesquisa por um campus
-                3. Aluno seleciona um campus
-                4. Aluno seleciona departamento
-                5. Aluno visualiza disciplinas ofertadas.      
-                6. Caso de Uso se encerra.
+              1. Aluno vai até a aba oferta
+              2. Aluno pesquisa por um campus
+              3. Aluno seleciona um campus
+              4. Aluno seleciona departamento
+              5. Aluno visualiza disciplinas ofertadas.      
+              6. Caso de Uso se encerra.
 
-        5.2 FA06 - Pesquisar departamento
+      5.2 FA06 - Pesquisar departamento
 
-            Se no passo 3 do Fluxo básico ou 4 fluxo alternativo FA06
-            o aluno observa que há um grande número de departamentos, então
+          Se no passo 3 do Fluxo básico ou 4 fluxo alternativo FA06
+          o aluno observa que há um grande número de departamentos, então
 
-                1. Aluno vai até a aba oferta
-                2. Aluno seleciona um campus
-                3. Aluno pesquisa por um departamento
-                4. Aluno seleciona departamento
-                5. Aluno visualiza disciplinas ofertadas.      
-                6. Caso de Uso se encerra.
+              1. Aluno vai até a aba oferta
+              2. Aluno seleciona um campus
+              3. Aluno pesquisa por um departamento
+              4. Aluno seleciona departamento
+              5. Aluno visualiza disciplinas ofertadas.      
+              6. Caso de Uso se encerra.
 
-    6.0 Fluxo de Excessão
+  6.0 Fluxo de Excessão
 
-        Não se aplica.
+      Não se aplica.
 
-    7.0 Pós Condições
+  7.0 Pós Condições
 
-        7.1 O sistema apresentar a listagem das disciplinas ofertadas.
+      7.1 O sistema apresentar a listagem das disciplinas ofertadas.
 
 ## UC06 - Confirmar Lista de Espera <a name="UC06"></a>
 
@@ -315,8 +315,8 @@ FP06 - Confirmar lista de espera
 
 1.0 Breve Descrição
 
-    Aluno solicitou matricula em determinada disciplina, mas após o período de matrícula
-    ele não conseguiu ser matriculado pois as vagas acabaram.
+    Aluno solicitou matricula em determinada disciplina, mas após o período de
+    matrícula ele não conseguiu ser matriculado pois as vagas acabaram.
     Então essa ação é para permanecer na lista de alunos que concorrem por uma vaga.
 
 2.0 Breve descrição dos atores
@@ -570,7 +570,8 @@ FP12 - Retirar disciplina
 
 1.0 Breve Descrição
 
-    Esta funcionalidade permite que o aluno retire uma disciplina em que ele se matriculou.
+    Esta funcionalidade permite que o aluno retire uma disciplina em que ele se
+    matriculou.
 
 2.0 Breve descrição dos atores
 
@@ -656,7 +657,8 @@ FP13 - Visualizar Resultado da matrícula
 
 7.0 Pós Condições
 
-    7.1 O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
+    7.1 O aluno irá conseguir visualizar o resultado das suas tentativas de
+    matrícula.
 
 ## UC14 - Visualizar Histórico Escolar <a name="UC14"></a>
 
@@ -676,7 +678,8 @@ FP14 - Visualizar Histórico Escolar
 
 4.0 Fluxo Principal de Eventos
 
-    1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
+    1. O caso de uso começa quando a página é recarregada para área restrita a
+        alunos.
     2. Aluno clica em "dados".
     3. Aluno clica em "Histórico Escolar".
     4. Página recarregada com informações pessoais do aluno.
@@ -712,7 +715,8 @@ FP15 - Visualizar Quadro Resumo
 
 4.0 Fluxo Principal de Eventos
 
-    1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
+    1. O caso de uso começa quando a página é recarregada para área restrita a
+        alunos.
     2. Aluno clica em "dados".
     3. Aluno clica em "Quadro Resumo".
     4. Página recarregada com informações pessoais do aluno.
@@ -795,7 +799,8 @@ FP17 - Visualizar Curso
     3. Usuário seleciona o campus do curso desejado.
     4. O sistema informa curso cadastrados ao visitante.
     5. Usuário seleciona o curso desejado.
-    6. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+    6. Página recarregada com informações básicas de grau, créditos e
+        permanência do curso.
     7. Fim do caso de uso.
 
 5.0 Fluxos Alternativos
@@ -907,12 +912,14 @@ FP19 - Confirmar cadastro no Matricula Web
         1. Aluno insere matrícula ou senha erroneamente no momento do login.
         2. Aluno resolve reCaptcha.
         3. Aluno clica em entrar.
-        4. Sistema apresenta erro avisando que o acesso do aluno foi negado ao sistema.
+        4. Sistema apresenta erro avisando que o acesso do aluno foi negado ao
+            sistema.
         5. Caso de Uso se Encerra.
 
     6.2 FE09 - Erro ao redefinir senha
 
-        1. Aluno deixa de inserir algum dos campos ou não insere as informações corretamente.
+        1. Aluno deixa de inserir algum dos campos ou não insere as informações
+            corretamente.
         2. Sistema apresenta mensagem de erro dependendo do que o Aluno informou.
         3. Caso de Uso se Encerra.
 
@@ -944,7 +951,8 @@ FP20 - Recuperar senha no matrícula web
         1. Aluno aperta em Esqueci minha senha.
         2. Sistema redireciona aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha)
         3. Aluno fornece nome completo, matricula, RG e data de nascimento.
-        4. Sistema informa email que a senha sera enviada e espera confirmação do Aluno.
+        4. Sistema informa email que a senha sera enviada e espera confirmação do
+            Aluno.
         5. Aluno clica em "Sim, enviar senha para email alternativo".
         6. Sistema encaminha email com a senha do aluno.
         7. Caso de uso se encerra
@@ -953,10 +961,12 @@ FP20 - Recuperar senha no matrícula web
 
     5.1 FA14 - Alterar senha
 
-        Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha, então
+        Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha,
+        então
 
             1. Sistema redireciona aluno para [Alterar senha](https://aluno.unb.br/alterar-senha)        
-            2. Aluno fornece matricula, senha atual, nova senha e confirma nova senha,
+            2. Aluno fornece matricula, senha atual, nova senha e confirma nova
+                senha.
             3. Aluno aperta em Enviar dados.
             4. Sistema apresenta mensagem de confirmação.
             5. Caso de uso se encerra.
@@ -972,19 +982,23 @@ FP20 - Recuperar senha no matrícula web
 
     6.1 FE10 - Erro ao informar dados
 
-        1. Aluno não digita nome, RG, data de nascimento ou matrícula conforme salva no SAA.
-        2. Sistema apresenta mensagem de erro dependendo da informação inserida erroneamente.
+        1. Aluno não digita nome, RG, data de nascimento ou matrícula conforme salva
+            no SAA.
+        2. Sistema apresenta mensagem de erro dependendo da informação inserida
+            erroneamente.
         5. Caso de Uso se Encerra.
 
     6.2 FE11 - Erro ao redefinir senha
 
-        1. Aluno deixa de inserir algum dos campos ou não insere as informações corretamente.
+        1. Aluno deixa de inserir algum dos campos ou não insere as informações
+            corretamente.
         2. Sistema apresenta mensagem de erro dependendo do que o Aluno informou.
         3. Caso de Uso se Encerra.
 
 7.0 Pós Condições
 
-    7.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
+    7.1 O sistema deve enviar email com a senha atual do aluno, ou redefenir uma
+        nova.
 
 ## UC21 - Editar Dados Pessoais <a name="UC21"></a>
 
@@ -1092,8 +1106,8 @@ FP23 - Resolver reCaptcha
 
     5.1 FA16 - Selecionar opções
 
-        Se após o passo 1 do fluxo básico o sistema apresentar um
-        menu para selecionar as opções, então
+        Se após o passo 1 do fluxo básico o sistema apresentar um menu para
+        selecionar as opções, então
 
             1. Visitante marca as alternativas pedidas pelo sistema     
             2. Visitante aperta em Verificar
@@ -1141,7 +1155,8 @@ FP24 - Visualizar Disciplina
         Se no passo 2 do fluxo principal o visitante aperta na "Lupa", então
 
             1. Usuário informa disciplina desejada a ser buscada.
-            2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
+            2. O sistema informa disciplinas cadastradas com o nome informado ao
+                visitante.
             3. O caso de uso retorna para o passo 3.
 
     5.2. FA18 - Visualizar Disciplina por meio do Fluxo
@@ -1152,7 +1167,8 @@ FP24 - Visualizar Disciplina
             2. Usuário seleciona o campus do curso desejado.
             3. O sistema informa curso cadastrados ao visitante.
             4. Usuário seleciona o curso da disciplina desejada.
-            5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+            5. Página recarregada com informações básicas de grau, créditos e
+                permanência do curso.
             6. Usuário aperta em "Fluxo".
             7. O caso de uso retorna para o passo 5.
 
@@ -1164,7 +1180,8 @@ FP24 - Visualizar Disciplina
             2. Usuário seleciona o campus do curso desejado.
             3. O sistema informa curso cadastrados ao visitante.
             4. Usuário seleciona o curso da disciplina desejada.
-            5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+            5. Página recarregada com informações básicas de grau, créditos e
+                permanência do curso.
             6. Usuário aperta em "Currículo".
             7. O caso de uso retorna para o passo 5.
 
