@@ -1,4 +1,4 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#cenario)
+[reCAPTCHA](#recaptcha)## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#cenario)
 
 ## Sobre a Estratégia
 
@@ -73,7 +73,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 003 |
 | -- | -- |
-| **Título** | Trancamento Geral de matrícula
+| **Título** | [Trancamento Geral](#totalTGM) de matrícula
 | **Objetivo** | Desfazer vínculo com Universidade
 | **Contexto** | Qualquer época do semestre, necessário apenas possuir vínculo de [graduação](Léxico#graduacao) ou [pós-graduação](Léxico#posgraduacao) com a instituição
 | **Atores** | [Aluno](Léxico#aluno) e [Coordenação](#coordenacao)
@@ -83,14 +83,14 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | **Episódios** | [Aluno](Léxico#aluno) decide se afastar da universidade
 | | [Aluno](Léxico#aluno) ENTRA NO MATRÍCULA WEB
 | | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
-| | [Aluno](Léxico#aluno) visita a aba TRANCAMENTO GERAL
+| | [Aluno](Léxico#aluno) visita a aba [TRANCAMENTO GERAL](#totalTGM)
 | | [Aluno](Léxico#aluno) reflete sobre a decisão
-| | [Aluno](Léxico#aluno) clica no botão 'Trancamento Geral'
+| | [Aluno](Léxico#aluno) clica no botão '[Trancamento Geral](#totalTGM)'
 | | [Aluno](Léxico#aluno) se arrepende da decisão
 | | [Aluno](Léxico#aluno) se direciona à [secretaria](Léxico#secretaria)
-| | [Aluno](Léxico#aluno) solicita desfazer [trancamento Geral](Léxico#trancamentogeral)
+| | [Aluno](Léxico#aluno) solicita desfazer [trancamento Geral](Léxico#TGM)
 | | Funcionário da [secretaria](Léxico#secretaria) visita disciplinas em que o [aluno](Léxico#aluno) estava matriculado
-| | Funcionário da [secretaria](Léxico#secretaria) desfaz trancamento Geral
+| | Funcionário da [secretaria](Léxico#secretaria) desfaz [trancamento Geral](#totalTGM)
 | | Funcionário tenta [matricular](Léxico#matriculanasdisciplinas) [aluno](Léxico#aluno) nas disciplinas em que estava matriculado
 | | Se Funcionário conseguir [matricular](Léxico#matriculanasdisciplinas) o [aluno](Léxico#aluno), [aluno](Léxico#aluno) possui estado anterior do [período](Léxico#periodo) em curso
 | | Se Funcionário não conseguir [matricular](Léxico#matriculanasdisciplinas) [aluno](Léxico#aluno), [aluno](Léxico#aluno) possui novo [grade horário](Léxico#gradehoraria) para o [período](Léxico#periodo) em curso.
@@ -113,7 +113,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Cenário 005 |
 | -- | -- |
 | **Título** | Decidir quais disciplinas adicionar no reajuste de [matrícula](Léxico#matriculanasdisciplinas)
-| **Objetivo** | Visualizar quadro Horário e oferta de disciplinas
+| **Objetivo** | Visualizar quadro Horário e [oferta de disciplinas](Léxico#ofertadedisciplina)
 | **Contexto** | Período de reajuste online de [matrícula](Léxico#matriculanasdisciplinas), necessário possuir vínculo com a universidade e não ter ultrapassado o número máximo de créditos permitido no semestre.
 | **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Celular ou computador com internet, tempo
@@ -123,7 +123,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) não sabe que matéria adicionar
 | | [Aluno](Léxico#aluno) ENTRA NO MATRÍCULA WEB
 | | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
-| | [Aluno](Léxico#aluno) VISUALIZA OFERTA DE DISCIPLINAS
+| | [Aluno](Léxico#aluno) VISUALIZA [OFERTA DE DISCIPLINA](Léxico#ofertadedisciplina)
 | | [Aluno](Léxico#aluno) seleciona matérias desejadas
 | | [Aluno](Léxico#aluno) descreve relação de matérias
 | | [Aluno](Léxico#aluno) VISUALIZA QUADRO HORÁRIO
@@ -134,7 +134,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 006 |
 | -- | -- |
-| **Título** | Fazer logout do sistema
+| **Título** | Fazer [logout](Léxico#logout) do sistema
 | **Objetivo** | Sair da conta no sistema
 | **Contexto** | O [aluno](Léxico#aluno) se encontra logado no sistema e deseja se deslogar
 | **Atores** | [Aluno](Léxico#aluno)
@@ -143,8 +143,8 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | **Episódios** | [Aluno](Léxico#aluno) entra no site do Matrícula Web
 | | [Aluno](Léxico#aluno) seleciona o nível em que ele se encontra (Graduação/Pós-graduação)
 | | [Aluno](Léxico#aluno) clica no botão entrar
-| | [Aluno](Léxico#aluno) coloca matrícula e senha válidas no login do Matrícula Web e valida o reCAPTCHA
-| | [Aluno](Léxico#aluno) clica no botão sair e faz o logout do sistema
+| | [Aluno](Léxico#aluno) coloca matrícula e [senha](Léxico#senha) válidas no login do Matrícula Web e valida o [reCAPTCHA](#recaptcha)
+| | [Aluno](Léxico#aluno) clica no botão sair e faz o [logout](Léxico#logout) do sistema
 
 | | Cenário 007 |
 | -- | -- |
@@ -206,19 +206,19 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Cenário 011 |
 | -- | -- |
 | **Título** | Fazer primeiro Login no sistema
-| **Objetivo** | Logar pela primeira vez no Matrícula Web para definir sua senha
-| **Contexto** | Estudante passou no vestibular e acaba de receber sua [matrícula](Léxico#matricula) e senha para logar no sistema
-| **Atores** | [Aluno](Léxico#aluno) e Funcionário da secretaria
-| **Recursos** | Celular ou computador com internet, tempo, matricula e senha
-| **Restrição** | [Aluno](Léxico#aluno) precisa ter pego sua matricula e senha presencialmente
+| **Objetivo** | Logar pela primeira vez no Matrícula Web para definir sua [senha](Léxico#senha)
+| **Contexto** | Estudante passou no vestibular e acaba de receber sua [matrícula](Léxico#matricula) e [senha](Léxico#senha) para logar no sistema
+| **Atores** | [Aluno](Léxico#aluno) e Funcionário da [secretaria](Léxico#secretaria)
+| **Recursos** | Celular ou computador com internet, tempo, matricula e [senha](Léxico#senha)
+| **Restrição** | [Aluno](Léxico#aluno) precisa ter pego sua matricula e [senha](Léxico#senha) presencialmente
 | **Exceção** | Queda do sistema Matrícula Web, falta de internet ou falta de energia
-| **Episódios** | [Aluno](Léxico#aluno) leva os documentos presencialmente e recebe sua matricula e senha do sistema.
+| **Episódios** | [Aluno](Léxico#aluno) leva os documentos presencialmente e recebe sua matricula e [senha](Léxico#senha) do sistema.
 | | [Aluno](Léxico#aluno) ABRE o Matricula Web
 | | [Aluno](Léxico#aluno) Digita sua matricula
-| | [Aluno](Léxico#aluno) digita a senha recebida pela secretaria
-| | [Aluno](Léxico#aluno) resolve o reCAPTCHA
-| | [Aluno](Léxico#aluno) entra no sistema e recebe a opção de redefinir sua senha
-| | [Aluno](Léxico#aluno) pensa na senha que deseja e informa ao sistema
+| | [Aluno](Léxico#aluno) digita a [senha](Léxico#senha) recebida pela [secretaria](Léxico#secretaria)
+| | [Aluno](Léxico#aluno) resolve o [reCAPTCHA](#recaptcha)
+| | [Aluno](Léxico#aluno) entra no sistema e recebe a opção de redefinir sua [senha](Léxico#senha)
+| | [Aluno](Léxico#aluno) pensa na [senha](Léxico#senha) que deseja e informa ao sistema
 
 | | Cenário 012 |
 | -- | -- |
@@ -255,24 +255,24 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 014 |
 | -- | -- |
-| **Título** | Imprimir quadro resumo
-| **Objetivo** | Realizar impressão do quadro resumo
-| **Contexto** | [Aluno](Léxico#aluno) recebe uma proposta de estágio que pede seu quadro resumo impresso
+| **Título** | Imprimir [quadro resumo](#quadroresumo)
+| **Objetivo** | Realizar impressão do [quadro resumo](#quadroresumo)
+| **Contexto** | [Aluno](Léxico#aluno) recebe uma proposta de estágio que pede seu [quadro resumo](#quadroresumo) impresso
 | **Atores** | [Aluno](Léxico#aluno)
 | **Recursos** | Celular ou computador com internet, tempo e impressora
 | **Restrição** | Impressora precisa de tinta e papel
 | **Exceção** | Queda do sistema Matrícula Web, falta de internet, falta de energia, falta de tinta, falta de papel
-| **Episódios** | [Aluno](Léxico#aluno) deseja realizar a impressão de seu quadro resumo
+| **Episódios** | [Aluno](Léxico#aluno) deseja realizar a impressão de seu [quadro resumo](#quadroresumo)
 | | [Aluno](Léxico#aluno) ENTRA NO MATRÍCULA WEB
 | | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
 | | [Aluno](Léxico#aluno) clica na opção de "Dados"
-| | [Aluno](Léxico#aluno) seleciona o menu "Quadro Resumo"
+| | [Aluno](Léxico#aluno) seleciona o menu "[Quadro resumo](#quadroresumo)"
 | | [Aluno](Léxico#aluno) seleciona a opção "Imprimir"
 | | Janela de impressão é aberta
 
 | | Cenário 015 |
 | -- | -- |
-| **Título** | Resolver reCAPTCHA <a name="resolverrecaptcha"></a>
+| **Título** | Resolver [reCAPTCHA](#recaptcha) <a name="resolverrecaptcha"></a>
 | **Objetivo** | Provar para o sistema que não é um robô.
 | **Contexto** | [Aluno](Léxico#aluno) precisa realizar login mas antes precisa provar para o sistema que não é um robô.
 | **Atores** | [Aluno](Léxico#aluno)
@@ -282,7 +282,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | **Episódios** | [Aluno](Léxico#aluno) precisa entrar no sistema rapidamente
 | | [Aluno](Léxico#aluno) ENTRA NO MATRÍCULA WEB
 | | [Aluno](Léxico#aluno) [REALIZA LOGIN](#realizarlogin)
-| | [Aluno](Léxico#aluno) clica em "Resolver reCAPTCHA"
+| | [Aluno](Léxico#aluno) clica em "Resolver [reCAPTCHA](#recaptcha)"
 | | [Aluno](Léxico#aluno) marca as opções corretas(Fachadas de loja, carros, placas de transito, etc)
 | | [Aluno](Léxico#aluno) clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
@@ -371,7 +371,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 021 |
 | -- | -- |
-| **Título** | Visualizar Disciplina por meio da Oferta
+| **Título** | Visualizar Disciplina por meio da [Oferta](Léxico#ofertadedisciplina)
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
 | **Contexto** | O visitante deseja ver alguma informação específica de uma [disciplina](Léxico#disciplina)
 | **Atores** | Visitante e sistema
@@ -420,7 +420,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 | | Cenário 024 |
 | -- | -- |
-| **Título** | Visualizar Quadro Resumo
+| **Título** | Visualizar [Quadro resumo](#quadroresumo)
 | **Objetivo** | Visualizar sua condição na universidade
 | **Pré-Condição** | O [aluno](Léxico#aluno) deve estar logado no sistema
 | **Contexto** | O [aluno](Léxico#aluno) deseja ver alguma informação em seu [quadro resumo](Léxico#quadroresumo)
@@ -440,7 +440,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | -- | -- |
 | **Título** | Pesquisar Disciplina
 | **Objetivo** | Encontrar uma [disciplina](#disciplina) específica.
-| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de oferta e [currículo](Léxico#curriculo) de alguma [disciplina](#disciplina)
+| **Contexto** | O [aluno](Léxico#aluno) deseja visualizar as informações de [oferta](Léxico#ofertadedisciplina) e [currículo](Léxico#curriculo) de alguma [disciplina](#disciplina)
 | | Não há necessidade que o aluno esteja logado na aplicação para utilizar tal funcionalidade
 | **Atores** | [Aluno](Léxico#aluno), MW
 | **Recursos** | Celular ou computador, acesso a internet
