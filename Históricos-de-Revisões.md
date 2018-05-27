@@ -226,6 +226,9 @@ Data | Versão | Descrição | Autor |
 20/05/2018 | 0.31 | Adição de tag para histórico de versões | Adrianne Alves
 23/05/2018 | 0.32 | Correção da numeração dos fluxos alternativos | Mateus de Oliveira e Vinícius Cantuária
 23/05/2018 | 0.33 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
+27/05/2018 | 0.34 | Atualização de palavras estrangeiras | Mateus de Oliveira e Vinícius Cantuária
+27/05/2018 | 0.35 | Correção de links | Mateus de Oliveira e Vinícius Cantuária
+27/05/2018 | 0.36 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
