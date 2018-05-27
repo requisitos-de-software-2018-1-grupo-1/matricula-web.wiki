@@ -982,8 +982,8 @@ FP20 - Recuperar senha no matrícula web
 
     6.1 FE10 - Erro ao informar dados
 
-        1. Aluno não digita nome, RG, data de nascimento ou matrícula conforme salva
-            no SAA.
+        1. Aluno não digita nome, RG, data de nascimento ou matrícula conforme
+            salva no SAA.
         2. Sistema apresenta mensagem de erro dependendo da informação inserida
             erroneamente.
         5. Caso de Uso se Encerra.
