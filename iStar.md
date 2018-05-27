@@ -2,18 +2,18 @@
 
 ## Sobre o Framework
 
-Trata-se de um framework conceitual para condução da Engenharia de Requisitos orientada às propriedades intencionais dos envolvidos.
+Trata-se de um framework conceitual para condução da Engenharia de Requisitos orientada às propriedades intencionais dos envolvidos.
 
 Entende-se por propriedades intencionais:
 
   * Metas ou Goals
-  * Metas-Flexíveis ou Softgoals
-  * outras abstrações
+  * Metas-Flexíveis ou Softgoals
+  * outras abstrações
 
 Baseia-se em dois modelos:
 
-  * Modelo Estratégico de Dependência, ou Strategic Dependency Model (SD)
-  * Modelo de Raciocínio Estratégico, ou Strategic Rationale Model (SR)
+  * Modelo Estratégico de Dependência, ou Strategic Dependency Model (SD)
+  * Modelo de Raciocínio Estratégico, ou Strategic Rationale Model (SR)
 
 [[1](#referencias)]
 
@@ -38,56 +38,70 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 
 ## iStar Completo <a name="istarcompleto"></a>
   * v0.2
+
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Completo%20v0.2.png)
 
   * v0.1
+
   ![IMG](http://i63.tinypic.com/a87qa.png[/IMG])
 
 ## Strategic Dependency Model (SD) <a name="sd"></a>
   * v0.2
+
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Strategic%20Dependency%20Model%20v0.2.png)
 
   * v0.1
+
   ![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
 
 ## Strategic Rationale Model (SR)
 
 ### Aluno <a name="aluno"></a>
   * v0.2
+
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Aluno%20v0.2.png)
 
   * v0.1
+
   ![IMG](http://i68.tinypic.com/5xu13r.png)
 
 ### Aluno Externo <a name="alunoexterno"></a>
   * v0.1
+
   ![Imgur](https://i.imgur.com/VPAiAXV.png)
 
 ### Coordenador <a name="coordenador"></a>
   * v0.1
+
   ![img](https://preview.ibb.co/hXmyoy/Captura_de_tela_de_2018_05_15_18_36_51.png)
 
 ### Matrícula Web <a name="maw"></a>
   * v0.1
+
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Matr%C3%ADcula%20Web%20v0.1.png)
 
 ### Menção Web <a name="mew"></a>
   * v0.1
+
   ![img](https://preview.ibb.co/eWoYMJ/Captura_de_tela_de_2018_05_15_18_29_39.png)
 
 ### Professor <a name="professor"></a>
   * v0.1
+
   ![img](https://preview.ibb.co/dOtWad/Captura_de_tela_de_2018_05_15_18_27_40.png)
 
 ### SAA <a name="saa"></a>
   * v0.2
+
   ![Imgur](https://i.imgur.com/LZgKlIT.png)
 
   * v0.1
+
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/SAA%20v0.1.png)
 
 ### Sigra <a name="sigra"></a>
   * v0.1
+
   ![img](https://image.ibb.co/n4srad/Captura_de_tela_de_2018_05_15_18_23_25.png)
 
 ***
