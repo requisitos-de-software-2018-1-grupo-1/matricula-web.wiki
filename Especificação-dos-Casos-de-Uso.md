@@ -949,7 +949,7 @@ FP20 - Recuperar senha no matrícula web
     O caso de Uso começa quando o aluno entra na janela de login do sistema.
 
         1. Aluno aperta em Esqueci minha senha.
-        2. Sistema redireciona aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha)
+        2. Sistema redireciona aluno para https://aluno.unb.br/solicitar-senha.
         3. Aluno fornece nome completo, matricula, RG e data de nascimento.
         4. Sistema informa email que a senha será enviada e espera confirmação do
             Aluno.
@@ -964,7 +964,7 @@ FP20 - Recuperar senha no matrícula web
         Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha,
         então
 
-            1. Sistema redireciona aluno para [Alterar senha](https://aluno.unb.br/alterar-senha)        
+            1. Sistema redireciona aluno para https://aluno.unb.br/alterar-senha.
             2. Aluno fornece matricula, senha atual, nova senha e confirma nova
                 senha.
             3. Aluno aperta em Enviar dados.
@@ -975,7 +975,7 @@ FP20 - Recuperar senha no matrícula web
 
         Se no passo 5 do fluxo básico o aluno decide cancelar a solicitação, então
 
-            1. Sistema retorna aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha)
+            1. Sistema retorna aluno para https://aluno.unb.br/solicitar-senha.
             2. Caso de uso se encerra.
 
 6.0 Fluxo de Exceção
