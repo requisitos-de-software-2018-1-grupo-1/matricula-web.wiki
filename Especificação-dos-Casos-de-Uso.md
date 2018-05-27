@@ -26,7 +26,7 @@
   * [UC20 - Recuperar Senha](#UC20)
   * [UC21 - Editar dados pessoais](#UC21)
   * [UC22 - Imprimir Quadro Resumo](#UC22)
-  * [UC23 - Resolver reCAPTCHA](#UC23)
+  * [UC23 - Resolver _reCAPTCHA_](#UC23)
   * [UC24 - Visualizar Disciplina](#UC24)
 
 ## UC01 - Matricular em Disciplina <a name="UC01"></a>
@@ -836,7 +836,7 @@ FP18 - Realizar Login
     1. O caso de uso começa quando o aluno seleciona o nível superior desejado.
     2. Aluno seleciona o botão entrar.
     3. Aluno informa suas credenciais.
-    4. Aluno resolver o reCAPTCHA.
+    4. Aluno resolver o _reCAPTCHA_.
     5. O sistema confere credenciais.
     6. Página recarregada para área restrita a alunos.
     7. Fim do caso de uso.
@@ -853,11 +853,11 @@ FP18 - Realizar Login
 
 6.0 Fluxo de Excessão
 
-    6.1. FE07 - reCAPTCHA Inválido
+    6.1. FE07 - _reCAPTCHA_ Inválido
 
-        Se no passo 4 do fluxo principal o aluno não resolver o reCAPTCHA, então
+        Se no passo 4 do fluxo principal o aluno não resolver o _reCAPTCHA_, então
 
-            1. Sistema informa que o reCAPTCHA está inválido.
+            1. Sistema informa que o _reCAPTCHA_ está inválido.
             2. O caso de uso retorna para o passo 3.
 
 7.0 Pós-Condições
@@ -889,7 +889,7 @@ FP19 - Confirmar cadastro no Matricula Web
 
         1. Aluno aperta em Entrar(menu superior direito).
         2. Aluno insere a matrícula e senha informados pela secretaria.
-        3. Aluno resolve o reCaptcha e clica no botão Entrar.
+        3. Aluno resolve o _reCAPTCHA_ e clica no botão Entrar.
         4. Sistema apresenta opção para redefinir senha.
         5. Aluno informa informações necessárias para mudança de senha.
         6. Sistema apresenta mensagem de confirmação.
@@ -910,7 +910,7 @@ FP19 - Confirmar cadastro no Matricula Web
     6.1 FE08 - Erro ao realizar login
 
         1. Aluno insere matrícula ou senha erroneamente no momento do login.
-        2. Aluno resolve reCaptcha.
+        2. Aluno resolve _reCAPTCHA_.
         3. Aluno clica em entrar.
         4. Sistema apresenta erro avisando que o acesso do aluno foi negado ao
             sistema.
@@ -951,7 +951,7 @@ FP20 - Recuperar senha no matrícula web
         1. Aluno aperta em Esqueci minha senha.
         2. Sistema redireciona aluno para [Solicitar senha](https://aluno.unb.br/solicitar-senha)
         3. Aluno fornece nome completo, matricula, RG e data de nascimento.
-        4. Sistema informa email que a senha sera enviada e espera confirmação do
+        4. Sistema informa email que a senha será enviada e espera confirmação do
             Aluno.
         5. Aluno clica em "Sim, enviar senha para email alternativo".
         6. Sistema encaminha email com a senha do aluno.
@@ -1022,7 +1022,7 @@ FP21 - Editar dados pessoais no matrícula web
     O caso de Uso começa quando o aluno realiza login no sistema.
 
         1. Aluno aperta em Dados.
-        2. Sistema seleciona no menu dropdown a opção de Dados Pessoais
+        2. Sistema seleciona no menu _dropdown_ a opção de Dados Pessoais
         3. Aluno digita as informações que deseja alterar.
         4. Aluno clica em Enviar.
         5. Sistema apresenta a mensagem de "Registro alterado".
@@ -1062,7 +1062,7 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
     O caso de Uso começa quando o aluno entra na janela de login do sistema.
 
         1. Aluno aperta em Dados.
-        2. Sistema seleciona no menu dropdown a opção de Quadro Resumo
+        2. Sistema seleciona no menu _dropdown_ a opção de Quadro Resumo
         3. Aluno clica na opção Imprimir.
         4. Caso de uso se encerra
 
@@ -1078,9 +1078,9 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
     7.1 O sistema deve abrir a página de impressão do sistema operacional.
 
-## UC23 - Resolver reCaptcha <a name="UC23"></a>
+## UC23 - Resolver _reCAPTCHA_ <a name="UC23"></a>
 
-FP23 - Resolver reCaptcha
+FP23 - Resolver _reCAPTCHA_
 
 1.0 Breve Descrição
 
