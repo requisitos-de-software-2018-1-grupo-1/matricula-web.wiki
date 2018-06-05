@@ -32,7 +32,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ### === <a name="adrianne"></a>
 
-| | Cenário 001 |
+| | Cenário 001 <a name="cenario001"></a> |
 | -- | -- |
 | **Título** | Cursar [Disciplina](Léxico#disciplina)
 | **Objetivo** | Se matricular em uma [disciplina](Léxico#disciplina)
@@ -52,7 +52,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Se [aluno](Léxico#aluno) não foi chamado, [aluno](Léxico#aluno) vai até o [coordenador](Léxico#coordenador)
 | | Se ainda há vaga em alguma [turma](Léxico#turma) da [disciplina](Léxico#disciplina), COORDENADOR MATRICULA ALUNO
 
-| | Cenário 002 |
+| | Cenário 002 <a name="cenario002"></a> |
 | -- | -- |
 | **Título** | [Solicitar Diploma](Léxico#solicitardiploma)
 | **Objetivo** | Obter Diploma de conclusão de [curso](Léxico#curso)
@@ -71,7 +71,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Se faltar carga horária, aluno prolonga um [semestre](Léxico#semestre) para cumprir com o requisito
 | | Se carga horária estiver completa, aluno abre um processo na [secretaria](Léxico#secretaria)
 
-| | Cenário 003 |
+| | Cenário 003 <a name="cenario003"></a> |
 | -- | -- |
 | **Título** | [Trancamento Geral](#totalTGM) de matrícula
 | **Objetivo** | Desfazer vínculo com Universidade
@@ -95,7 +95,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Se Funcionário conseguir [matricular](Léxico#matriculanasdisciplinas) o [aluno](Léxico#aluno), [aluno](Léxico#aluno) possui estado anterior do [período](Léxico#periodo) em curso
 | | Se Funcionário não conseguir [matricular](Léxico#matriculanasdisciplinas) [aluno](Léxico#aluno), [aluno](Léxico#aluno) possui novo [grade horário](Léxico#gradehoraria) para o [período](Léxico#periodo) em curso.
 
-| | Cenário 004 |
+| | Cenário 004 <a name="cenario004"></a> |
 | -- | -- |
 | **Título** | Almoçar no Restaurante Universitário
 | **Objetivo** | Visualizar Saldo do Restaurante Universitário
@@ -110,7 +110,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) visualiza "Saldo do RU"
 | | Se possui saldo acima de 2,50 o [aluno](Léxico#aluno) poderá consumir uma refeição, senão é preciso que se dirija ao caixa para recarregar
 
-| | Cenário 005 |
+| | Cenário 005 <a name="cenario005"></a> |
 | -- | -- |
 | **Título** | Decidir quais disciplinas adicionar no reajuste de [matrícula](Léxico#matriculanasdisciplinas)
 | **Objetivo** | Visualizar quadro Horário e [oferta de disciplinas](Léxico#ofertadedisciplina)
@@ -132,7 +132,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ### === <a name="matheus"></a>
 
-| | Cenário 006 |
+| | Cenário 006 <a name="cenario006"></a> |
 | -- | -- |
 | **Título** | Fazer [logout](Léxico#logout) do sistema
 | **Objetivo** | Sair da conta no sistema
@@ -146,7 +146,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) coloca matrícula e [senha](Léxico#senha) válidas no login do Matrícula Web e valida o [reCAPTCHA](#recaptcha)
 | | [Aluno](Léxico#aluno) clica no botão sair e faz o [logout](Léxico#logout) do sistema
 
-| | Cenário 007 |
+| | Cenário 007 <a name="cenario007"></a> |
 | -- | -- |
 | **Título** | [Histórico Escolar](Léxico#historicoescolar)
 | **Objetivo** | Imprimir o [histórico escolar](Léxico#historicoescolar)
@@ -159,7 +159,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) clica em [histórico escolar](Léxico#historicoescolar)
 | | O [aluno](Léxico#aluno) vai até o final da página e clica em imprimir
 
-| | Cenário 008 |
+| | Cenário 008 <a name="cenario008"></a> |
 | -- | -- |
 | **Título** | Visualizar [IRA](Léxico#IRA)
 | **Objetivo** | Visualizar o Índice de Rendimento Acadêmico
@@ -173,7 +173,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) clica em quadro de resumo
 | | O [aluno](Léxico#aluno) verifica o Índ. Rend. Acad.([IRA](Léxico#IRA))
 
-| | Cenário 009 |
+| | Cenário 009 <a name="cenario009"></a> |
 | -- | -- |
 | **Título** | Retirar [disciplina](#disciplina)
 | **Objetivo** | Retirar [disciplina](#disciplina) matriculada
@@ -187,7 +187,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) clica em retirar matrícula
 | | O [aluno](Léxico#aluno) seleciona a matéria que deseja retirar e clica em confirmar
 
-| | Cenário 010 |
+| | Cenário 010 <a name="cenario010"></a> |
 | -- | -- |
 | **Título** | Resultado da matrícula
 | **Objetivo** | Visualizar o resultado da matrícula
@@ -203,7 +203,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ### === <a name="mateus"></a>
 
-| | Cenário 011 |
+| | Cenário 011 <a name="cenario011"></a> |
 | -- | -- |
 | **Título** | Fazer primeiro Login no sistema
 | **Objetivo** | Logar pela primeira vez no Matrícula Web para definir sua [senha](Léxico#senha)
@@ -220,7 +220,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) entra no sistema e recebe a opção de redefinir sua [senha](Léxico#senha)
 | | [Aluno](Léxico#aluno) pensa na [senha](Léxico#senha) que deseja e informa ao sistema
 
-| | Cenário 012 |
+| | Cenário 012 <a name="cenario012"></a> |
 | -- | -- |
 | **Título** | Esqueci minha [senha](Léxico#senha)
 | **Objetivo** | Recuperar a [senha](Léxico#senha) do Matrícula Web
@@ -236,7 +236,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) informa seus [dados pessoais](Léxico#dadospessoais) corretamente
 | | [Aluno](Léxico#aluno) pode visualizar sua [senha](Léxico#senha)
 
-| | Cenário 013 |
+| | Cenário 013 <a name="cenario013"></a> |
 | -- | -- |
 | **Título** | Editar dados pessoais
 | **Objetivo** | Atualizar dados pessoais no matricula web
@@ -253,7 +253,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) ENVIA seu requerimento
 | | Sistema atualiza os dados do [aluno](Léxico#aluno)
 
-| | Cenário 014 |
+| | Cenário 014 <a name="cenario014"></a> |
 | -- | -- |
 | **Título** | Imprimir [quadro resumo](#quadroresumo)
 | **Objetivo** | Realizar impressão do [quadro resumo](#quadroresumo)
@@ -270,7 +270,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) seleciona a opção "Imprimir"
 | | Janela de impressão é aberta
 
-| | Cenário 015 |
+| | Cenário 015 <a name="cenario015"></a> |
 | -- | -- |
 | **Título** | Resolver [reCAPTCHA](#recaptcha) <a name="resolverrecaptcha"></a>
 | **Objetivo** | Provar para o sistema que não é um robô.
@@ -289,7 +289,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ### === <a name="vinicius"></a>
 
-| | Cenário 016 |
+| | Cenário 016 <a name="cenario016"></a> |
 | -- | -- |
 | **Título** | Selecionar Nível Superior <a name="selecionarnivelsuperior"></a>
 | **Objetivo** | Visualizar [cursos](Léxico#curso) e [matérias](Léxico#disciplina) de um nível superior específico
@@ -302,7 +302,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Visitante seleciona o nível superior
 | | Uma nova página é carregada com [cursos](Léxico#curso) e [matérias](Léxico#disciplina) do nível superior selecionado
 
-| | Cenário 017 |
+| | Cenário 017 <a name="cenario017"></a> |
 | -- | -- |
 | **Título** | Visualizar Curso
 | **Objetivo** | Visualizar informações de um [curso](Léxico#curso) específico
@@ -316,7 +316,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Visitante seleciona o [curso](Léxico#curso) procurado
 | | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
 
-| | Cenário 018 |
+| | Cenário 018 <a name="cenario018"></a> |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio da Busca
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
@@ -333,7 +333,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-| | Cenário 019 |
+| | Cenário 019 <a name="cenario019"></a> |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio do [Fluxo](Léxico#fluxo)
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
@@ -351,7 +351,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-| | Cenário 020 |
+| | Cenário 020 <a name="cenario020"></a> |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio do [Currículo](Léxico#curriculo)
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
@@ -369,7 +369,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-| | Cenário 021 |
+| | Cenário 021 <a name="cenario021"></a> |
 | -- | -- |
 | **Título** | Visualizar Disciplina por meio da [Oferta](Léxico#ofertadedisciplina)
 | **Objetivo** | Visualizar informações de uma [disciplina](Léxico#disciplina) específica
@@ -386,7 +386,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-| | Cenário 022 |
+| | Cenário 022 <a name="cenario022"></a> |
 | -- | -- |
 | **Título** | Realizar Login <a name="realizarlogin"></a>
 | **Objetivo** | Logar no Matrícula Web para acessar alguma área restrita
@@ -402,7 +402,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) [RESOLVE reCAPTCHA](#resolverrecaptcha)
 | | [Aluno](Léxico#aluno) entra na área restrita a cadastrados
 
-| | Cenário 023 |
+| | Cenário 023 <a name="cenario023"></a> |
 | -- | -- |
 | **Título** | Visualizar [Histórico Escolar](Léxico#historicoescolar)
 | **Objetivo** | Visualizar informações de seu [histórico escolar](Léxico#historicoescolar)
@@ -418,7 +418,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) seleciona "[Histórico Escolar](Léxico#historicoescolar)"
 | | Uma nova página é carregada com seu [histórico escolar](Léxico#historicoescolar)
 
-| | Cenário 024 |
+| | Cenário 024 <a name="cenario024"></a> |
 | -- | -- |
 | **Título** | Visualizar [Quadro resumo](#quadroresumo)
 | **Objetivo** | Visualizar sua condição na universidade
@@ -436,7 +436,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ### === <a name="victor"></a>
 
-| | Cenário 025 |
+| | Cenário 025 <a name="cenario025"></a> |
 | -- | -- |
 | **Título** | Pesquisar Disciplina
 | **Objetivo** | Encontrar uma [disciplina](#disciplina) específica.
@@ -451,7 +451,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
 | | [Aluno](Léxico#aluno) seleciona a [disciplina](#disciplina) desejada
 
-| | Cenário 026 |
+| | Cenário 026 <a name="cenario026"></a> |
 | -- | -- |
 | **Título** | Visualizar Oferta de Disciplina
 | **Objetivo** | Visualizar [oferta](#oferta) de uma [disciplina](#disciplina)
@@ -467,7 +467,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | [Aluno](Léxico#aluno) clica na [disciplina](#disciplina) de que deseja visualizar informações de [oferta](#oferta).
 | | Um nova página é carregada com informações de [oferta](#oferta) da [disciplina](#disciplina), como [turma](Léxico#turma)(s), [professor](Léxico#professor)(es), [sala de aula](#sala), horários, etc.
 
-| | Cenário 030 |
+| | Cenário 033 <a name="cenario033"></a> |
 | -- | -- |
 | **Título** | Solicitar revisão de [menção](#mencao)
 | **Objetivo** | Solicitar que o colegiado revise a [menção](#mencao) que foi atribuída pelo [professor](#professor) ao [aluno](#aluno) em uma determinada [disciplina](#disciplina)
@@ -488,7 +488,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ### === <a name="pedro"></a>
 
-| | Cenário 027 |
+| | Cenário 027 <a name="cenario027"></a> |
 | -- | -- |
 | **Título** | Visualizar Dados
 | **Objetivo** | Visualizar os dados pessoais do [aluno](Léxico#aluno)
@@ -501,7 +501,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) clica em DADOS
 | | O [aluno](Léxico#aluno) clica DADOS PESSOAIS
 
-| | Cenário 028 |
+| | Cenário 028 <a name="cenario028"></a> |
 | -- | -- |
 | **Título** | Trancar [disciplina](#disciplina)
 | **Objetivo** | Se desmatricular de uma [disciplina](#disciplina) que está cursando
@@ -515,7 +515,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | O [aluno](Léxico#aluno) seleciona a [disciplina](#disciplina) que deseja
 | | O [aluno](Léxico#aluno) clica em CONFIRMAR
 
-| | Cenário 029 |
+| | Cenário 029 <a name="cenario029"></a> |
 | -- | -- |
 | **Título** | Confirmar [lista de espera](Léxico#listadeespera)
 | **Objetivo** | Permanecer na lista de alunos que concorrem por uma vaga
@@ -531,7 +531,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 
 ***
 
-| | Cenário 030 |
+| | Cenário 030 <a name="cenario030"></a> |
 | -- | -- |
 | **Título** | Visualizar Disciplinas Optativas
 | **Objetivo** | Visualizar as disciplinas optativas de um curso específico
@@ -548,7 +548,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Aluno seleciona [currículo](Léxico#curriculo)
 | | Aluno tem acesso as disciplinas optativas do curso escolhido
 
-| | Cenário 031 |
+| | Cenário 031 <a name="cenario031"></a> |
 | -- | -- |
 | **Título** | Visualizar Disciplinas Obrigatórias
 | **Objetivo** | Visualizar as disciplinas obrigatórias de um curso específico
@@ -565,7 +565,7 @@ Para maior organização e acesso, segue abaixo uma listagem dos produtores e de
 | | Aluno seleciona [currículo](Léxico#curriculo)
 | | Aluno tem acesso as disciplinas obrigatórias do seu curso
 
-| | Cenário 032 |
+| | Cenário 032 <a name="cenario032"></a> |
 | -- | -- |
 | **Título** | Visualizar Fluxo
 | **Objetivo** | Visualizar o fluxo de um curso específico
