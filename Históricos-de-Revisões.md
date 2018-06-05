@@ -376,4 +376,4 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/06/2018 | 0.0 | Criação do Documento | Pedro Kelvin
 05/06/2018 | 0.1 | Adição de tabelas das primeiras versões | Pedro Kelvin
-
+05/06/2018 | 0.2 | Adição de link para histórico de revisões | Matheus Roberto
