@@ -369,3 +369,10 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.12 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.13 | Atualização linkagem para Histórico de Versão | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.14 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+
+# Matriz de Rastreabilidade <a name = "matriz">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+05/06/2018 | 0.0 | Criação do Documento | Pedro Kelvin
+
