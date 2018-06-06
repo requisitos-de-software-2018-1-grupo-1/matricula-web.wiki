@@ -54,6 +54,7 @@ Data | Versão | Descrição | Autor
 05/06/2018 | 0.8 | Adição de tag para Ver orientações sobre o período de matrícula atual| Adrianne Alves
 05/06/2018 | 0.9 | Adição de tag para Adicionar Disciplina| Adrianne Alves
 05/06/2018 | 0.9 | Adição de tag para Retirar Disciplina| Adrianne Alves
+05/06/2018 | 1.0 | Adição de tag para Resultado| Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
@@ -392,3 +393,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.7 | Adição de Backward From de US04| Adrianne Alves
 05/06/2018 | 0.8 | Adição de Backward From de US05| Adrianne Alves
 05/06/2018 | 0.9 | Adição de Backward From de US06| Adrianne Alves
+05/06/2018 | 1.0 | Adição de Backward From de US07| Adrianne Alves
