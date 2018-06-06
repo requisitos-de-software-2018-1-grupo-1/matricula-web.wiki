@@ -68,7 +68,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 <p align = "justify"> É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.</p>
 
-### Aluno de Graduação
+### Aluno de Graduação <a name = "richAlunoGraduação">
 
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Vinícius Cantuária.</p>
 
