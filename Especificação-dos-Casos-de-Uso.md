@@ -60,9 +60,9 @@ FP01 - Matricular em Disciplina
         4. Sistema apresenta mensagem de solicitação realizada com sucesso.
         5. O caso de uso se encerra.
 
-5.0 Fluxos Alternativos
+5.0 Fluxos Alternativos <a name = "FA01">
 
-    5.1 FA01 - Recusar disciplina <a name = "FA01">
+    5.1 FA01 - Recusar disciplina 
 
         Se no passo 2 do fluxo básico o aluno percebe que a disciplina desejada
         foi ofertada, mas não na turma que ele quer, então
