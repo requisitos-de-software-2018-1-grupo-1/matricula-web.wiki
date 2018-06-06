@@ -392,8 +392,8 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.4 | Adição de Backward From de US01 até US07| Adrianne Alves
 05/06/2018 | 0.5 | Adição de Forward From de US01 até US07| Adrianne Alves
 06/06/2018 | 0.6 | Adição de Backward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.7 | Adição de Foward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+06/06/2018 | 0.7 | Adição de Forward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.8 | Adição de Backward From de 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.9 | Adição links no 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.10 | Correção de alguns links 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.10 | Atualização dos links | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+06/06/2018 | 0.11 | Atualização dos links | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
