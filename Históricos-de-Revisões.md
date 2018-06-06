@@ -389,3 +389,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.4 | Adição de Backward From de US01| Adrianne Alves
 05/06/2018 | 0.5 | Adição de Backward From de US02| Adrianne Alves
 05/06/2018 | 0.6 | Adição de Backward From de US03| Adrianne Alves
+05/06/2018 | 0.7 | Adição de Backward From de US04| Adrianne Alves
