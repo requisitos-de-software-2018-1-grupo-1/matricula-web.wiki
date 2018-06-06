@@ -276,6 +276,7 @@ Data | Versão | Descrição | Autor
 08/05/2018 | 0.7 | Adição do índice e backlog 0.1 | Vinícius Cantuária
 08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
 20/05/2018 | 1.1 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 1.2 | Adição de tag para cada história | Matheus Roberto
 
 # Backlog da Sprint <a name = "backlogSprint">
 
