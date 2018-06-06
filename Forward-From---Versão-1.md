@@ -1,3 +1,4 @@
 ID | Requisito | Diagrama Caso de Uso | Especificação de Casos de Uso | Especificação Suplementar | Épico | História de Usuário | iStar | NFR 
 -- | -- | -- | -- | -- | -- | -- | -- | -- 
 US01 | Visualizar matérias ofertadas | Não consta | Não Consta  | [Interfaces do Usuário](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Documenta%C3%A7%C3%A3o-Suplementar#iu) | EP01 | Eu, como Estudante, gostaria de visualizar as matérias que me foram ofertadas para ter a possibilidade de cursa-lá | Não consta | [Usabilidade-Sistema](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/NFR-Framework) 
+US02 | Visualizar orientações sobre o período de matrícula atual | Não consta | Não Consta  | Não Consta | EP01 | Eu, como Usuário, gostaria de visualizar orientações sobre o período de matrícula atual, a fim de me programar para realizar tal atividade. | Não consta | [Disponibilidade - Dados](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/NFR-Framework) 
