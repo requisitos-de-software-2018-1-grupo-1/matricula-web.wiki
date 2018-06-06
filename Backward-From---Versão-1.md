@@ -1,3 +1,2 @@
-ID | Requisito | Argumentação | Planejamento e Resultados da Elicitação | Cenário | Léxico
--- | -- | -- | -- | -- | --
-01 | - | - | - | - | - 
+ID | Requisito | Rich Picture | Argumentação | Observação Participativa | Análise de Protocolo | Storytelling | Entrevista | Questionário | Cenário | Léxico
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
