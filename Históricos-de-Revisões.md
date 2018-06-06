@@ -18,6 +18,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.7 | Adição de Rich Picture Aluno de Graduação Ilustrativo | Adrianne Alves
 20/05/2018 | 0.8 | Adição de link para pasta de RichPictures no drive | Adrianne Alves
 20/05/2018 | 0.9 | Adição de tag para histórico de versões | Adrianne Alves
+05/06/2018 | 1.0 | Adição de tag para Rich Picture Aluno de Graduação | Adrianne Alves
 
 # Argumentação <a name="historicoArgumentacao"></a>
 
@@ -48,6 +49,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.5 | Corrigindo algumas informações da Observação participativa comentada | Adrianne Alves
 20/05/2018 | 0.6 | Adição de link para pasta que contém as observações participativas desenvolvidas no drive | Adrianne Alves
 20/05/2018 | 0.7 | Adição de tag para histórico de versões | Adrianne Alves
+05/06/2018 | 0.8 | Adição de tag para Observação Catalogada 2| Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
@@ -93,6 +95,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.5 | Adição de resultado da entrevista ao coordenador | Adrianne Alves
 20/05/2018 | 0.6 | Adição de link para pasta de Entrevistas no drive | Adrianne Alves
 20/05/2018 | 0.61 | Adição de tag para histórico de versões | Adrianne Alves
+05/06/2018 | 0.7 | Adição de tag para Entrevista aos desenvolvedores do MW| Adrianne Alves
 
 # Questionário <a name="questionario"></a>
 
@@ -378,3 +381,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.1 | Adição de tabelas das primeiras versões | Pedro Kelvin
 05/06/2018 | 0.2 | Adição de link para histórico de revisões | Matheus Roberto
 05/06/2018 | 0.3 | Adição de novas colunas | Adrianne Alves
+05/06/2018 | 0.4 | Adição de Backward From de US01| Adrianne Alves
