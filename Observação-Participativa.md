@@ -153,7 +153,7 @@ ID | Descrição | Identificador | Comentário
 65 | Confirmar lista de Espera | Adrianne							
 66 | Visualizar resultado da matrícula | Adrianne | Nome, código das disciplinas,turma, etapa e situação (matriculado, processando, não matriculado)						
 67 | Imprimir relatório | Adrianne | Imprimir resultado, histórico, quadro Resumo,						
-68 | Retirar Disciplina | Adrianne | Retirar matrícula de disciplinas durante perído de reajuste						
+68 | Retirar Disciplina <a name = "retirarDisciplina">| Adrianne | Retirar matrícula de disciplinas durante perído de reajuste						
 69 | Trancar Disciplina | Adrianne | Trancar ou desistir da matrícula em uma disciplina após período de ajuste						
 70 | Trancar matrícula do semestre | Adrianne | Tranca assim que clicar na opção						
 71 | Solicitar Diploma | Adrianne | Precisa ser possível formando (semestre que está cursando)						
