@@ -149,7 +149,7 @@ ID | Descrição | Identificador | Comentário
 61 | Pesquisar aluno não atendido por falta de vaga* | Adrianne | Busca por nome						
 62 | Matricular em uma disciplina  | Adrianne | Adicionar disciplinas por código, definir prioridade e turma						
 63 | Gerenciar disciplinas ofertadas individualmente | Adrianne	 | Confirmar ou retirar disciplina, enviar matrícula 						
-64 | Ver oferta individual de disciplinas | Adrianne | ver nome, código e turma das disciplinas ofertadas de acordo ao perfil do aluno						
+64 | Ver oferta individual de disciplinas <a name = "ObservacaoofertaIndividual"> | Adrianne | ver nome, código e turma das disciplinas ofertadas de acordo ao perfil do aluno						
 65 | Confirmar lista de Espera | Adrianne							
 66 | Visualizar resultado da matrícula | Adrianne | Nome, código das disciplinas,turma, etapa e situação (matriculado, processando, não matriculado)						
 67 | Imprimir relatório | Adrianne | Imprimir resultado, histórico, quadro Resumo,						
