@@ -399,3 +399,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 1.2 | Adição de Forward From de US02| Adrianne Alves
 05/06/2018 | 1.3 | Adição de Forward From de US03| Adrianne Alves
 05/06/2018 | 1.4 | Adição de Forward From de US04| Adrianne Alves
+05/06/2018 | 1.5 | Adição de Forward From de US05| Adrianne Alves
