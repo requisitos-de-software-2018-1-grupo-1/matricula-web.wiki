@@ -396,3 +396,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.9 | Adição de Backward From de US06| Adrianne Alves
 05/06/2018 | 1.0 | Adição de Backward From de US07| Adrianne Alves
 05/06/2018 | 1.1 | Adição de Forward From de US01| Adrianne Alves
+05/06/2018 | 1.2 | Adição de Forward From de US02| Adrianne Alves
