@@ -390,3 +390,5 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.3 | Adição de novas colunas | Adrianne Alves
 05/06/2018 | 0.4 | Adição de Backward From de US01 até US07| Adrianne Alves
 05/06/2018 | 0.5 | Adição de Forward From de US01 até US07| Adrianne Alves
+06/06/2018 | 0.6 | Adição de Backward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+
