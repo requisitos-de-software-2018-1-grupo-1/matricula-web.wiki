@@ -50,7 +50,7 @@ Número | Requisito
 30 | O usuário deve ser capaz de imprimir seu quadro resumo
 31 | O sistema deve ofertar disciplinas ao usuário
 32 | O usuário deve ser capaz de se matricular em disciplinas
-33 | O usuário deve ser capaz de visualizar o resultado de matrículas nas matérias
+33 | O usuário deve ser capaz de visualizar o resultado de matrículas nas matérias <a name = "resultado">
 34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula
