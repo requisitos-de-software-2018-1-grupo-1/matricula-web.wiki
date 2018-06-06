@@ -50,6 +50,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.6 | Adição de link para pasta que contém as observações participativas desenvolvidas no drive | Adrianne Alves
 20/05/2018 | 0.7 | Adição de tag para histórico de versões | Adrianne Alves
 05/06/2018 | 0.8 | Adição de tag para Observação Catalogada 2| Adrianne Alves
+05/06/2018 | 0.8 | Adição de tag para Ver orientações sobre o período de matrícula atual| Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
@@ -382,3 +383,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.2 | Adição de link para histórico de revisões | Matheus Roberto
 05/06/2018 | 0.3 | Adição de novas colunas | Adrianne Alves
 05/06/2018 | 0.4 | Adição de Backward From de US01| Adrianne Alves
+05/06/2018 | 0.5 | Adição de Backward From de US02| Adrianne Alves
