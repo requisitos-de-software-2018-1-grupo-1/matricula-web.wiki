@@ -280,6 +280,7 @@ Data | Versão | Descrição | Autor
 08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
 20/05/2018 | 1.1 | Adição de tag para histórico de versões | Adrianne Alves
 20/05/2018 | 1.2 | Adição de tag para cada história | Matheus Roberto
+06/06/2018 | 1.3 | Corrige US27 | Vinícius Cantuária
 
 # Backlog da Sprint <a name = "backlogSprint">
 
@@ -392,4 +393,3 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.5 | Adição de Forward From de US01 até US07| Adrianne Alves
 06/06/2018 | 0.6 | Adição de Backward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.7 | Adição de Foward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-
