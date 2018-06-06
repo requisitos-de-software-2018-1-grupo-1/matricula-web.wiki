@@ -93,7 +93,7 @@ ID | Descrição | Identificador | Comentário
 17 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor, reserva para um curso						
 18 | Ver alunos não atendidos por falta de vagas em uma disciplina* | Adrianne | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR,  se já se matriculou em outra turma e desistente						
 19 | Pesquisar aluno não atendido por falta de vaga* | Adrianne	| Busca por nome						
-20 | Ver orientações sobre o período de matrícula atual | Adrianne | Texto informativo a respeito das datas de matrícula						
+20 | Ver orientações sobre o período de matrícula atual <a name = "periodoAtual">| Adrianne | Texto informativo a respeito das datas de matrícula						
 
 **SubModulo - Pós Graduação(Mestrado/Doutorado)**
 
