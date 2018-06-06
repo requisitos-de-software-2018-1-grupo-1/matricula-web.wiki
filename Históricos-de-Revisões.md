@@ -19,6 +19,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.8 | Adição de link para pasta de RichPictures no drive | Adrianne Alves
 20/05/2018 | 0.9 | Adição de tag para histórico de versões | Adrianne Alves
 05/06/2018 | 1.0 | Adição de tag para Rich Picture Aluno de Graduação | Adrianne Alves
+05/06/2018 | 1.1 | Adição de tag para Rich Picture Matrícula de Aluno | Adrianne Alves
 
 # Argumentação <a name="historicoArgumentacao"></a>
 
@@ -51,6 +52,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.7 | Adição de tag para histórico de versões | Adrianne Alves
 05/06/2018 | 0.8 | Adição de tag para Observação Catalogada 2| Adrianne Alves
 05/06/2018 | 0.8 | Adição de tag para Ver orientações sobre o período de matrícula atual| Adrianne Alves
+05/06/2018 | 0.9 | Adição de tag para Adicionar Disciplina| Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
@@ -384,3 +386,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.3 | Adição de novas colunas | Adrianne Alves
 05/06/2018 | 0.4 | Adição de Backward From de US01| Adrianne Alves
 05/06/2018 | 0.5 | Adição de Backward From de US02| Adrianne Alves
+05/06/2018 | 0.6 | Adição de Backward From de US03| Adrianne Alves
