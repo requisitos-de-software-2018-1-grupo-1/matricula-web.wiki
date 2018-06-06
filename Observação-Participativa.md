@@ -147,7 +147,7 @@ ID | Descrição | Identificador | Comentário
 59 | Visualizar dados da oferta de uma disciplina* | Adrianne | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor, reserva para um curso						
 60 | Ver alunos não atendidos por falta de vagas em uma disciplina* | Adrianne | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR,  se já se matriculou em outra turma e desistente						
 61 | Pesquisar aluno não atendido por falta de vaga* | Adrianne | Busca por nome						
-62 | Matricular em uma disciplina  | Adrianne | Adicionar disciplinas por código, definir prioridade e turma						
+62 | Matricular em uma disciplina <a name = "adicionarDisciplina">  | Adrianne | Adicionar disciplinas por código, definir prioridade e turma						
 63 | Gerenciar disciplinas ofertadas individualmente | Adrianne	 | Confirmar ou retirar disciplina, enviar matrícula 						
 64 | Ver oferta individual de disciplinas <a name = "ObservacaoofertaIndividual"> | Adrianne | ver nome, código e turma das disciplinas ofertadas de acordo ao perfil do aluno						
 65 | Confirmar lista de Espera | Adrianne							
