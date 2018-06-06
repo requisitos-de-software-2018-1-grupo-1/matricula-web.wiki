@@ -237,6 +237,7 @@ Data | Versão | Descrição | Autor |
 27/05/2018 | 0.34 | Atualização de palavras estrangeiras | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.35 | Correção de links | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.36 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
+05/06/2018 | 0.4 | Adição de tag para FA01 | Mateus de Oliveira e Vinícius Cantuária
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
@@ -394,3 +395,4 @@ Data | Versão | Descrição | Autor |
 05/06/2018 | 0.8 | Adição de Backward From de US05| Adrianne Alves
 05/06/2018 | 0.9 | Adição de Backward From de US06| Adrianne Alves
 05/06/2018 | 1.0 | Adição de Backward From de US07| Adrianne Alves
+05/06/2018 | 1.1 | Adição de Forward From de US01| Adrianne Alves
