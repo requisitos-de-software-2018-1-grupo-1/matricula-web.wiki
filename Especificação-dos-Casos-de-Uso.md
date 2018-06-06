@@ -62,7 +62,7 @@ FP01 - Matricular em Disciplina
 
 5.0 Fluxos Alternativos
 
-    5.1 FA01 - Recusar disciplina
+    5.1 FA01 - Recusar disciplina <a name = "FA01">
 
         Se no passo 2 do fluxo básico o aluno percebe que a disciplina desejada
         foi ofertada, mas não na turma que ele quer, então
