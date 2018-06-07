@@ -412,3 +412,4 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.18 | Adicionando versão 2 do Forward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 07/06/2018 | 0.19 | Adicionando tags nos Cenários| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 07/06/2018 | 0.20 | Adicionando tags nos Léxicos| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+07/06/2018 | 0.21 | Atualizando storytelling das US's 24, 25 e 27| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
