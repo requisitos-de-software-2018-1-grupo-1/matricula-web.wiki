@@ -402,3 +402,5 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.14 | Adição de Forward From de 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.15 | Adição links no 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.16 | Atualização dos links | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+06/06/2018 | 0.17 | Adicionando versão 2 do Backward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+06/06/2018 | 0.18 | Adicionando versão 2 do Forward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
