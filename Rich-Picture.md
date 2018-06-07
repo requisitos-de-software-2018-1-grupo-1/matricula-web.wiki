@@ -15,6 +15,7 @@ Estudando os rich pictures elaborados, percebeu-se que a atividade de realizaç�
 Produzido por toda equipe, consiste em um modelo inicial do sistema.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Modelo%20Inicial.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Modelo%20Inicial.jpg)
 
 <p align = "justify"> Nessa imagem temos quatro diferentes atores : A secretaria, coordenador, professor e aluno. Nessa modelagem foram representados os fatores levantados através de divagação dos membros do grupo a respeito das necessidades e problemas enfrentados anteriormente ao surgimento do matrícula web. O Coordenador sempre lotado de atividades relacionadas ao reajuste de matrículas, assim como o gerenciamento da lista de espera, o professor com preocupações a respeito do controle de menção e matrícula de alunos, sendo essa atividade posteriormente relacionada ao menção Web, sistema utilizado por eles para responder a essa demanda.
 
@@ -27,12 +28,14 @@ Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é 
 Produzido por toda equipe, consiste em um modelo geral inicial do sistema.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Geral%20Versão%201.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Geral%20Versão%201.jpg)
 
 ## Modelo geral segunda versão
 
 Produzido por toda equipe, consiste na evolução do modelo geral do sistema apresentado anteriormente.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Geral.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Geral.jpg)
 
 <p align = "justify"> Esse modelo ilustra o matrícula web em sua totalidade, reconhecendo personagens diferenciados como graduação, pós graduação e aluno especial que podem desempenhar ou realizar atividades específicas no sistema. De maneira geral, procurou-se ilustrar toda a logística demonstrando a relação da aplicação com sistemas externos reconhecidos ou não reconhecidos como SAA e SAEWEB que apresentam grande dúvida pra equipe por não ficar explícito de que maneira ocorre a interação. Por suposição do grupo, adotou-se que a secretaria desempenha um papel importante nessa relação, que através do processamento do sistema deixa algumas funções bem definidas.
 
@@ -43,6 +46,7 @@ A graduação pode visualizar seus dados por meio de relatórios como histórico
 #### Matrícula de Aluno <a name = "richmatriculaAluno">
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Aluno.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Aluno.jpg)
 
 <p align = "justify"> O rich picture destinado a matrícula de aluno consiste em um rich picture que traduz o fluxo de matrícula, assim, como o esperado, no centro encontra-se o ator aluno. Além disso, ele se relaciona diretamente com o coordenador em casos de condição, reintegrados ou PNE e indireta ao necessitar da realização do ajuste de matrícula. Para o coordenador existem as tarefas de matrícula e adição à fila em caso de solicitação de matrícula em disciplinas sem vaga.
 
@@ -55,12 +59,14 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves tendo como foco uma maior descontração para o Rich Picture geral do sistema.</p>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Geral.jpeg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Geral.jpeg)
 
 ### Coordenador
 
 <p align = "justify"> Rich Picture desenvolvido pela aluna Adrianne Alves da Silva a fim de compreender a função do coordenador de curso no matrícula web. Entretanto, observa-se que existem ainda muitas informações a serem descobertas a partir da atividade desenvolvida por este ator.</p>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Coordenador.jpeg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Coordenador.jpeg)
 
 <p align = "justify"> É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.</p>
 
@@ -69,7 +75,9 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Vinícius Cantuária.</p>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Vin%C3%ADcius%20Aluno%20Graduação.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Vin%C3%ADcius%20Aluno%20Graduação.jpg)
 
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves como uma versão ilustrativa das atividades do aluno de graduação dentro do sistema.</p>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Aluno.jpeg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Aluno.jpeg)

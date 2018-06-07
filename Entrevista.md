@@ -1,6 +1,6 @@
 #### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#entrevista)
 
-#### [Pasta do drive com as Entrevistas](https://drive.google.com/open?id=1vwbLPShMva0YX9CG9mw0PaUVXq6idfCS)
+#### [Entrevistas no Repositório da Equipe](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Elicitação%20de%20Requisitos/Entrevista/Perguntas)
 
 ## Entrevista
 
@@ -18,7 +18,7 @@ As entrevistas destinaram-se aos seguintes atores: Coordenador, usuários do R.U
 
 A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mateus Oliveira** , com o objetivo de validar o suposto desenvolvimento de uma nova funcionalidade de realizar recarga na carteirinha do R.U pelo matrícula web.
 
-![img](https://preview.ibb.co/i3HuX7/entrevista_Geral1.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Entrevista/Imagens/Geral%201.jpg)
 
 As questões dessa versão da entrevista, são:
 
@@ -36,7 +36,7 @@ Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como
 
 A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mateus Oliveira** , com o objetivo de coletar informações desconhecidas a respeito do sistema Matrícula Web, aquelas que não conseguimos ter acesso apenas através da internet.
 
-![img](https://preview.ibb.co/bBNgen/entrevista_Cpd2.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Entrevista/Imagens/Cpd%202.jpg)
 
 As questões dessa entrevista são:
 
@@ -80,7 +80,7 @@ Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especi
 
 ### Na época da Postagem
 
-Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato com os atores listados mas até o momento não existem respostas. Foi enviado um email para a coordenação e para o atual coordenador de engenharia de software, além disso, procurou-se por meio de outras mídias, como whatsapp,  ex-coordenadores de curso, a fim de obter a visão destes. 
+Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato com os atores listados mas até o momento não existem respostas. Foi enviado um email para a coordenação e para o atual coordenador de engenharia de software, além disso, procurou-se por meio de outras mídias, como whatsapp,  ex-coordenadores de curso, a fim de obter a visão destes.
 
 ### Após 1 mês
 
@@ -89,7 +89,7 @@ Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato co
 Tendo em vista a dificuldade em marcar horário para a entrevista, **Adrianne Alves** enviou um email para o coordenador André, checando se, visto o tempo ocupado dele, poderia responder às perguntas por email. O corpo do email, foi o seguinte:
 
 """
-Boa tarde, Meu nome é Adrianne, sou estudante de engenharia de software e gostaria de sanar algumas dúvidas a respeito do matrícula web para um trabalho da matéria de Requisitos de software. Segue abaixo um compilado de 5 perguntas abertas, ficaria extremamente grata caso respondesse. 
+Boa tarde, Meu nome é Adrianne, sou estudante de engenharia de software e gostaria de sanar algumas dúvidas a respeito do matrícula web para um trabalho da matéria de Requisitos de software. Segue abaixo um compilado de 5 perguntas abertas, ficaria extremamente grata caso respondesse.
 
 Propósito: Entender a participação do(a) coordenador(a) no Matrícula Web, especialmente no processo de oferta de disciplinas.
 
@@ -97,13 +97,13 @@ Quais são as atividades relacionadas ao matrícula web as quais só você, como
 Qual é a sua participação na oferta de disciplinas? Como esse processo acontece?
 Quais são as principais regras para formulação da oferta de disciplinas? E para a oferta individual (pré-matrícula)?
 Quais são os critérios importantes para que uma disciplina seja ofertada? E como você recebe as informações de quantidade de professores, salas disponíveis, etc?
-É você mesmo quem faz o “lançamento” da oferta de disciplinas? Se sim, você utiliza o Matrícula Web para isso, como? Se não, qual sistema e como ele se integra ao Matrícula Web? 
+É você mesmo quem faz o “lançamento” da oferta de disciplinas? Se sim, você utiliza o Matrícula Web para isso, como? Se não, qual sistema e como ele se integra ao Matrícula Web?
 
-Adrianne Alves 
+Adrianne Alves
 Estudante de Engenharia de Software - UnB
 """
 
-**A resposta do coordenador foi a seguinte:** 
+**A resposta do coordenador foi a seguinte:**
 
 """
 Bom dia Adrianne,
@@ -117,13 +117,8 @@ Cordialmente,
 André Barros de Sales.
 """
 
-Dessa forma, na quarta feira, o aluno **Mateus Oliveira** foi à sala dele e realizou a entrevista. 
+Dessa forma, na quarta feira, o aluno **Mateus Oliveira** foi à sala dele e realizou a entrevista.
 
 Os resultados obtidos, de maneira sintetizada, foram os seguintes:
 
 O coordenador não tem acesso nenhum ao matrícula web, não possui login ou senha no sistema. Para atividades de reajuste de matrícula ele utiliza um sistema específico chamado SIGRA, que não se comunica diretamente com o matrícula web. Além disso, quando precisa de informações específicas de uma disciplina ou oferta ele precisa acessar o matrícula web no perfil de aluno. A partir de então ficou mais claro como ocorre a participação do coordenador no ambiente do sistema estudado.
-
-
-
-
-
