@@ -18,7 +18,7 @@ As entrevistas destinaram-se aos seguintes atores: Coordenador, usuários do R.U
 
 A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mateus Oliveira** , com o objetivo de validar o suposto desenvolvimento de uma nova funcionalidade de realizar recarga na carteirinha do R.U pelo matrícula web.
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Entrevista/Geral%201.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Entrevista/Imagens/Geral%201.jpg)
 
 As questões dessa versão da entrevista, são:
 
@@ -36,7 +36,7 @@ Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como
 
 A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mateus Oliveira** , com o objetivo de coletar informações desconhecidas a respeito do sistema Matrícula Web, aquelas que não conseguimos ter acesso apenas através da internet.
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Entrevista/Cpd%202.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Entrevista/Imagens/Cpd%202.jpg)
 
 As questões dessa entrevista são:
 
