@@ -1,6 +1,6 @@
 #### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#entrevista)
 
-#### [Pasta do drive com as Entrevistas](https://drive.google.com/open?id=1vwbLPShMva0YX9CG9mw0PaUVXq6idfCS)
+#### [Entrevistas no Repositório da Equipe](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Elicitação%20de%20Requisitos/Entrevista/Perguntas)
 
 ## Entrevista
 
