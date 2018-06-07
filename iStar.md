@@ -40,6 +40,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.2
 
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Completo%20v0.2.jpg)
+  [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Completo%20v0.2.jpg)
 
   * v0.1
 
@@ -49,6 +50,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.2
 
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Strategic%20Dependency%20Model%20v0.2.jpg)
+  [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Strategic%20Dependency%20Model%20v0.2.jpg)
 
   * v0.1
 
@@ -60,6 +62,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.2
 
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Aluno%20v0.2.jpg)
+  [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Aluno%20v0.2.jpg)
 
   * v0.1
 
@@ -79,6 +82,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.1
 
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Matr%C3%ADcula%20Web%20v0.1.jpg)
+  [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Matr%C3%ADcula%20Web%20v0.1.jpg)
 
 ### Menção Web <a name="mew"></a>
   * v0.1
@@ -98,6 +102,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
   * v0.1
 
   ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/SAA%20v0.1.png)
+  [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/SAA%20v0.1.png)
 
 ### Sigra <a name="sigra"></a>
   * v0.1
