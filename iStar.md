@@ -39,7 +39,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 ## iStar Completo <a name="istarcompleto"></a>
   * v0.2
 
-  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Completo%20v0.2.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Completo%20v0.2.jpg)
 
   * v0.1
 
@@ -48,7 +48,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 ## Strategic Dependency Model (SD) <a name="sd"></a>
   * v0.2
 
-  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Strategic%20Dependency%20Model%20v0.2.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Strategic%20Dependency%20Model%20v0.2.jpg)
 
   * v0.1
 
@@ -59,7 +59,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 ### Aluno <a name="aluno"></a>
   * v0.2
 
-  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Aluno%20v0.2.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Aluno%20v0.2.jpg)
 
   * v0.1
 
@@ -78,7 +78,7 @@ O software final para elaboração deste artefato foi o piStar, disponível onli
 ### Matrícula Web <a name="maw"></a>
   * v0.1
 
-  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/imagens/Matr%C3%ADcula%20Web%20v0.1.png)
+  ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/iStar/Imagens/Matr%C3%ADcula%20Web%20v0.1.jpg)
 
 ### Menção Web <a name="mew"></a>
   * v0.1
