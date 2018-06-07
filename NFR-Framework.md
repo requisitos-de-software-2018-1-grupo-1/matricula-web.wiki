@@ -21,6 +21,7 @@ As principais abstrações do SIG são:
 ## Aplicação da Estratégia
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Completo%20v0.1.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Completo%20v0.1.png)
 
 ### Contribuições
   * NFR de Confiabilidade: Matheus Roberto
