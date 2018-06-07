@@ -59,7 +59,14 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves tendo como foco uma maior descontração para o Rich Picture geral do sistema.</p>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Geral.jpeg)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Geral.jpeg)
+
+
+<p align = "justify"> O Rich Picture abaixo foi desenvolvido por Matheus Roberto.</p>
+
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/RichPicMatheus.png)
+
 
 ### Coordenador
 
@@ -76,6 +83,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Vin%C3%ADcius%20Aluno%20Graduação.jpg)
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Vin%C3%ADcius%20Aluno%20Graduação.jpg)
+
 
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves como uma versão ilustrativa das atividades do aluno de graduação dentro do sistema.</p>
 
