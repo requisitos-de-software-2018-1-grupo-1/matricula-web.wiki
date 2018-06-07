@@ -4,7 +4,7 @@
 
 ## Questionário
 
-Consiste numa técnica de elicitação de requisitos capaz de lidar com um número elevado de pessoas e em locais com acesso dificultado. Dessa maneira, é utilizada em casos de indisponibilidade física ou quando se deseja levantar quesitos estatísticos envolvendo os interessados. Além disso, é uma técnica interessante para identificar problemas nas organizações e propor melhorias ao sistema. 
+Consiste numa técnica de elicitação de requisitos capaz de lidar com um número elevado de pessoas e em locais com acesso dificultado. Dessa maneira, é utilizada em casos de indisponibilidade física ou quando se deseja levantar quesitos estatísticos envolvendo os interessados. Além disso, é uma técnica interessante para identificar problemas nas organizações e propor melhorias ao sistema.
 
 Na elaboração de um questionário é preciso considerar metodologias de formulação de acordo ao perfil daqueles que irão responder as questões, a fim de ter cuidados com a linguagem e sondar perguntas específicas para traçar o perfil estudado. É importante ainda planejar o conteúdo e valorizar a simplicidade e clareza, prevendo as dúvidas que podem sugir. Um ponto principal é o cuidado com o tamanho do questionário para que não sejam longos nem cansativos
 
@@ -14,13 +14,13 @@ Na elaboração de um questionário é preciso considerar metodologias de formul
 
 Os questionários elaborados pela equipe tiveram como objetivo básico validação de novas funcionalidades a serem incorporadas no sistema em estudo, o matrícula Web.
 
-### Validação da funcionalidade Recarga do R.U pelo MW 
+### Validação da funcionalidade Recarga do R.U pelo MW
 
-![img](https://preview.ibb.co/kzucKn/questionarioruf1.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%201.jpg)
 
-Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi realizado na segunda página a seguir: 
+Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi realizado na segunda página a seguir:
 
-![img](https://preview.ibb.co/iKHEzn/questionarioruf2.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%202.jpg)
 
 De maneira geral o questionário se apresenta da seguinte maneira:
 
@@ -30,77 +30,85 @@ Texto explicativo : Este questionário está sendo realizado como proposta da di
 
 Questões:
 
-1. Quanto você frequenta o R.U ? 
+1. Quanto você frequenta o R.U ?
 ---
-1. Nunca 
-2. Raramente 
-3. Às vezes 
-4. Quase sempre 
-5. Todos os dias 
+1. Nunca
+2. Raramente
+3. Às vezes
+4. Quase sempre
+5. Todos os dias
 ---
 
 2. Se você frequenta, quantas refeições vocês faz no R.U?
 ---
-1. Uma 
-2. Duas 
+1. Uma
+2. Duas
 3. Três
 ---
 
 3. Você possui auxílio alimentação?
 ---
-1. Sim 
+1. Sim
 2. Não
 ---
 
 4. Caso não possua, quantas recargas você faz por mês?
 ---
-1. Zero  
-2. 1 à 5  
-3. 5 à 10  
-4. 10 à 15  
+1. Zero
+1. Zero
+1. Zero
+2. 1 à 5
+2. 1 à 5
+2. 1 à 5
+3. 5 à 10
+3. 5 à 10
+3. 5 à 10
+4. 10 à 15
+4. 10 à 15
+4. 10 à 15
 5. Mais que 15
 ---
 
 5. Quantas vezes você utiliza o Matrícula Web para verificar seu saldo?
 ---
-1. Nunca 
-2. Raramente 
-3. Às vezes 
-4. Quase sempre 
+1. Nunca
+2. Raramente
+3. Às vezes
+4. Quase sempre
 5. Todos os dias
 ---
 
-6. Vocẽ possui cartão de crédito? 
+6. Vocẽ possui cartão de crédito?
 ---
-1. Sim 
+1. Sim
 2. Não
 ---
 
-7. Quanto você costuma utilizar seu cartão de crédito para comprar online? 
+7. Quanto você costuma utilizar seu cartão de crédito para comprar online?
 ---
-1. Nunca 
-2. Raramente 
-3. Ás vezes 
-4. Quase sempre 
+1. Nunca
+2. Raramente
+3. Ás vezes
+4. Quase sempre
 5. Sempre
 ---
 
 8. Quanto facilitaria sua vida caso fosse possivel recarregar seu saldo pelo MW?
 ---
-1. Nada 
-2. Pouco 
+1. Nada
+2. Pouco
 3. Muito
 ---
 
 9. Você possui vale alimentação?
 ---
-1. Sim 
+1. Sim
 2. Não
 ---
 
 10. Você gostaria de usar seu vale alimentação para carregar a carteirinha do R.U?
 ---
-1. Sim 
+1. Sim
 2. Não
 ---
 
@@ -108,52 +116,59 @@ Questões:
 ---
 ---
 
-### Validação de novas funcionalidades 
+### Validação de novas funcionalidades
 
 Título : Novas funcionalidades para o matrícula Web
 
 Texto explicativo : Olá, cursamos a matéria Requisitos de Software e precisamos da sua ajuda para o nosso trabalho. Dê a sua visão sobre algumas novas ideias de funcionalidades para o matrícula web.
 
-Questões: 
+Questões:
 
 1. Acha incômodo precisar do coordenador para entrar ou sair da fila de espera?
 ---
-1. Sim 
+1. Sim
 2. Não
 ---
 
 2. Gostaria de entrar ou sair da fila de espera pelo matricula web?
 ---
-1. Entrar e sair  
-2. Somente entrar  
-3. Somente sair 
+1. Entrar e sair
+1. Entrar e sair
+1. Entrar e sair
+2. Somente entrar
+2. Somente entrar
+2. Somente entrar
+3. Somente sair
 4. Nenhum dos anteriores
 ---
 
 3. Seria interessante se você pudesse se candidatar a monitoria diretamente pelo matrícula web?
 ---
-0. Desnecessário  
-2. Interessante  
+0. Desnecessário
+0. Desnecessário
+0. Desnecessário
+2. Interessante
+2. Interessante
 3. Necessário
 ---
 
 4. Acha que seria interessante poder imprimir documentos com certificado digital pelo matrícula web? (Não precisando ir a secretária.)
 ---
-0. Desnecessário 
-2. Interessante  
+0. Desnecessário
+2. Interessante
 3. Necessário
 ---
 
 5. Já solicitou uma mudança de curso?
 ---
-1. Sim   
+1. Sim
 2. Não
 ---
 
 6. Acha que seria interessante poder solicitar a mudança diretamente pelo matrícula web?
 ---
-0. Desnecessário  
-2. Interessante  
+0. Desnecessário
+2. Interessante
 3. Necessário
 ---
 
@@ -176,7 +191,7 @@ Título : Prioridades - Matricula Web
 
 Texto explicativo : No questionário abaixo dê sua opinião sobre o nível de importância de cada funcionalidade citada no Matricula Web.
 
-Questões: 
+Questões:
 
 1. Visualizar os cursos presentes nos quatro campus da Universidade para saber dados como limite de permanência e relação de créditos.
 ---
@@ -208,7 +223,7 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-6. Visualizar fila de espera em determinada disciplina. 
+6. Visualizar fila de espera em determinada disciplina.
 ---
                                  1  2  3  4  5
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
@@ -252,7 +267,7 @@ Questões:
 
 #### Resultados das pesquisas
 
-O questionário em questão teve a participação de cerca de 88 pessoas, alunos e alunas da UNB. Esse questionário foi apresentado em um grupo da Universidade no facebook, seu resultado foi mostrado durante a apresentação do grupo na aula de Requisitos de Software. 
+O questionário em questão teve a participação de cerca de 88 pessoas, alunos e alunas da UNB. Esse questionário foi apresentado em um grupo da Universidade no facebook, seu resultado foi mostrado durante a apresentação do grupo na aula de Requisitos de Software.
 
 ____________________________________________________________________________________
 
