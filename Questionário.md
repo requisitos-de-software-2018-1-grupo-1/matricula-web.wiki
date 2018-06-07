@@ -17,10 +17,12 @@ Os questionários elaborados pela equipe tiveram como objetivo básico validaç�
 ### Validação da funcionalidade Recarga do R.U pelo MW
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%201.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%201.jpg)
 
 Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi realizado na segunda página a seguir:
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%202.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%202.jpg)
 
 De maneira geral o questionário se apresenta da seguinte maneira:
 
