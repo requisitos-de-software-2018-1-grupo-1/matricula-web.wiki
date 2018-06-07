@@ -95,7 +95,7 @@ Número | Requisito
 
 ***
 
-### Ver grade horária
+### Ver grade horária <a name="gradehoraria"><a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Matheus Roberto** . A persona desta história é o Ronaldo.
 
