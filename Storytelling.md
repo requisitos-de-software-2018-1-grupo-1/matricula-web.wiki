@@ -99,11 +99,16 @@ Número | Requisito
 
 Abaixo, segue o resultado da aplicação da técnica por **Matheus Roberto** . A persona desta história é o Ronaldo.
 
-	Ronaldo é um aluno de Engenharia da computação e tem dificulade de lembrar quais as salas e horários das disciplinas que ele se matricula. Ronaldo tem o costume de sempre acessar o matrícula web e verificar a sua grade horária para se recordar.
-	Para acessar o matrícula web, o Ronaldo conecta o seu smartphone com o wifi da UNB e em seguida digita o endereço da página em seu navegador, ao carregar a página ele seleciona o nível graduação e em seguida clica em entrar.
-	Ronaldo coloca a sua matrícula e a senha e clica em entrar, percebe uma mensagem “captcha inválido”, com isso clica na caixa “Não sou um robô”, espera aparecer um sinal positivo verde, e clica em entrar.
-	Ao entrar no matrícula web, ele clica em dados e em seguida clica em grade horária. Com isso a sua grade horária aparece e ele pode verificar todas as disciplinas e horários, além disso, ele também verifica com qual professor ele pegou as matérias.
-	Ronaldo clica no nome de uma disciplina chamada “Requisitos de Software” para verificar se na ementa existe o conteúdo “Medições de requisitos” que é do seu interesse. Ao clicar, ele entra em uma nova página e verifica que este conteúdo está presente no programa da disciplina.
+Ronaldo é um aluno de Engenharia da computação e tem dificulade de lembrar quais as salas e horários das disciplinas que ele se matricula. Ronaldo tem o costume de sempre acessar o matrícula web e verificar a sua grade horária para se recordar.
+
+Para acessar o matrícula web, o Ronaldo conecta o seu smartphone com o wifi da UNB e em seguida digita o endereço da página em seu navegador, ao carregar a página ele seleciona o nível graduação e em seguida clica em entrar.
+
+Ronaldo coloca a sua matrícula e a senha e clica em entrar, percebe uma mensagem “captcha inválido”, com isso clica na caixa “Não sou um robô”, espera aparecer um sinal positivo verde, e clica em entrar.
+
+Ao entrar no matrícula web, ele clica em dados e em seguida clica em grade horária. Com isso a sua grade horária aparece e ele pode verificar todas as disciplinas e horários, além disso, ele também verifica com qual professor ele pegou as matérias.
+
+Ronaldo clica no nome de uma disciplina chamada “Requisitos de Software” para verificar se na ementa existe o conteúdo “Medições de requisitos” que é do seu interesse. Ao clicar, ele entra em uma nova página e verifica que este conteúdo está presente no programa da disciplina.
+
 Após fazer o que gostaria Ronaldo clica em sair para fazer o logout do sistema.
 
 Número | Requisito
