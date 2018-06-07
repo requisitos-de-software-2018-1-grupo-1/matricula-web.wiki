@@ -20,6 +20,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.9 | Adição de tag para histórico de versões | Adrianne Alves
 05/06/2018 | 1.0 | Adição de tag para Rich Picture Aluno de Graduação | Adrianne Alves
 05/06/2018 | 1.1 | Adição de tag para Rich Picture Matrícula de Aluno | Adrianne Alves
+07/06/2018 | 1.2 | Adição de Rich Picture Geral do sistema | Matheus Roberto
 
 # Argumentação <a name="historicoArgumentacao"></a>
 
