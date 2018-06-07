@@ -269,6 +269,53 @@ Questões:
 
 O questionário em questão teve a participação de cerca de 88 pessoas, alunos e alunas da UNB. Esse questionário foi apresentado em um grupo da Universidade no facebook, seu resultado foi mostrado durante a apresentação do grupo na aula de Requisitos de Software.
 
+### Questionário sobre identificação de problemas com matrícula
+
+Título : Identificação de problemas com matrícula - Matricula Web
+
+1. Já passou por algum problema na hora de fazer a matrícula no matrícula web?
+---
+1. Sim
+2. Não
+---
+
+2. Se sim, o problema está relacionado a qual período?
+---
+- [ ] Confimação de pré-matrícula
+- [ ] Confimação de permanência em fila de espera
+- [ ] Ajuste de matrícula
+---
+
+3. O matrícula web já retirou alguma disciplina sem que você solicitasse?
+---
+1. Sim
+2. Não
+---
+
+4. Já teve problemas da hora de adicionar disciplinas?
+---
+1. Sim
+2. Não
+---
+
+5. Se sim, qual foi a mensagem de erro que apareceu?
+---
+- [ ] Existe fila de espera
+- [ ] Existe um pré-requisito para esta matéria
+- [ ] Quantidade de créditos excedida
+- [ ] Outro:__________________
+---
+
+6. Os problemas que teve no matrícula web se localizaram:
+---
+- [ ] Na visualização dos cursos existentes
+- [ ] Na visualização das ofertas de disciplinas
+- [ ] Na matrícula de disciplinas (Resultado, matricula em disciplina, matricula vinculada)
+- [ ] No trancamento ou na retirada de disciplinas 
+- [ ] Na visualização dos meus dados (Grade horária, quadro de resumo, histórico escolar) 
+---
+
 ____________________________________________________________________________________
+
 
 * Após **revisão por todo o grupo**, com as devidas correções, esses questionários foram lançado à público e estão disponíveis no link [questionario](https://docs.google.com/forms/d/e/1FAIpQLScN5RLrfh7ZXNyN2LVtV3ObpHCRz6mc8vXJuwKzkEGuMSr5Jw/viewform)
