@@ -1,5 +1,5 @@
 ID | Requisito | Diagrama Caso de Uso | Especificação de Casos de Uso | Documentação Suplementar | Épico | História de Usuário
--- | -- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- 
 US01 | Visualizar matérias ofertadas | Não consta | Não Consta  | [Interfaces do Usuário](Documenta%C3%A7%C3%A3o-Suplementar#iu) | EP01 | Eu, como Estudante, gostaria de visualizar as matérias que me foram ofertadas para ter a possibilidade de cursa-lá
 US02 | Visualizar orientações sobre o período de matrícula atual | Não consta | Não Consta  | Não Consta | EP01 | Eu, como Usuário, gostaria de visualizar orientações sobre o período de matrícula atual, a fim de me programar para realizar tal atividade.
 US03 | Adicionar disciplina à matrícula | [Diagrama - Penúltima elipse](Diagrama-de-Casos-de-Uso) | [UC01](Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso#UC01) | Não Consta | EP01 | Eu, como Estudante, gostaria de adicionar uma disciplina para obter conhecimento e créditos
