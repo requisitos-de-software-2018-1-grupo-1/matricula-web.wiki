@@ -29,7 +29,7 @@ Abaixo, segue a aplicação da técnica por **Victor Leite e Vinícius Cantuári
 
 * Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/3%20reCAPTCHA.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/3%20reCAPTCHA.jpg)
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/4%20Autenticação.png)
 
 * Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
