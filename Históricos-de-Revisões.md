@@ -404,3 +404,5 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.16 | Atualização dos links | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.17 | Adicionando versão 2 do Backward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 06/06/2018 | 0.18 | Adicionando versão 2 do Forward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+07/06/2018 | 0.19 | Adicionando tags nos Cenários| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+07/06/2018 | 0.20 | Adicionando tags nos Léxicos| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
