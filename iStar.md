@@ -34,7 +34,7 @@ Baseia-se em dois modelos:
 
 ## Aplicação da Estratégia
 
-O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). As imagens das versões e o código gerado pelo próprio site, em JSON, estão [aqui](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Modelagem%20de%20Requisitos/Intencional/iStar). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
+O software final para elaboração deste artefato foi o piStar, disponível online [aqui](http://www.cin.ufpe.br/~jhcp/pistar/tool/). As imagens das versões e o código gerado pelo próprio site, em JSON, estão [aqui](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Modelagem%20de%20Requisitos/Intencional/iStar/jsons). Basta baixar o arquivo e acessar a ferramenta e carregá-lo em upload.
 
 ## iStar Completo <a name="istarcompleto"></a>
   * v0.2
