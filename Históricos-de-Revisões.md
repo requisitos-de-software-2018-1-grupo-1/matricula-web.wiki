@@ -88,6 +88,9 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.8 | Adição do resultado do Storytelling Ver limite de permanência de um curso | Adrianne Alves
 20/05/2018 | 0.9 | Adição de link para pasta de Storytelling no drive | Adrianne Alves
 20/05/2018 | 0.91 | Adição de tag para histórico de versões | Adrianne Alves
+07/06/2018 | 0.10 | Criação do Storytelling de Ver grade horária  | Matheus Roberto
+07/06/2018 | 0.11 | Adição de Pré-Rastreabilidade em Ver grade horária | Matheus Roberto
+
 
 # Entrevista <a name="entrevista"></a>
 
