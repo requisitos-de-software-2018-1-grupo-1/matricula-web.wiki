@@ -91,6 +91,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.91 | Adição de tag para histórico de versões | Adrianne Alves
 07/06/2018 | 0.10 | Criação do Storytelling de Ver grade horária  | Matheus Roberto
 07/06/2018 | 0.11 | Adição de Pré-Rastreabilidade em Ver grade horária | Matheus Roberto
+07/06/2018 | 0.12 | Adição de tag para grade horária | Matheus Roberto
 
 
 # Entrevista <a name="entrevista"></a>
