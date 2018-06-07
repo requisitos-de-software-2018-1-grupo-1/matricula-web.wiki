@@ -112,6 +112,7 @@ Data | Versão | Descrição | Autor
 07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin |
 20/05/2018 | 0.5 | Adição de link para pasta de Questionários no drive | Adrianne Alves
 20/05/2018 | 0.51 | Adição de tag para histórico de versões | Adrianne Alves
+07/06/2018 | 0.6 | Questionário sobre identificação de problemas com a matrícula do matriculaweb | Matheus Roberto
 
 # Moscow <a name="moscow"></a>
 
