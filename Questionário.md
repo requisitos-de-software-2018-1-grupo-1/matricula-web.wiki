@@ -1,7 +1,5 @@
 #### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#questionario)
 
-#### [Pasta do drive com os Questionários Aplicados](https://drive.google.com/open?id=1EMZBMvd6syzJDOE2SACrH7V22gKZ637P)
-
 ## Questionário
 
 Consiste numa técnica de elicitação de requisitos capaz de lidar com um número elevado de pessoas e em locais com acesso dificultado. Dessa maneira, é utilizada em casos de indisponibilidade física ou quando se deseja levantar quesitos estatísticos envolvendo os interessados. Além disso, é uma técnica interessante para identificar problemas nas organizações e propor melhorias ao sistema.
