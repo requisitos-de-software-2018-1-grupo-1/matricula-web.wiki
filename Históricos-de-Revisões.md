@@ -135,8 +135,6 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
 18/04/2018 | 0.1 | Adição do Diagrama de Casos de Uso do Matrícula Web | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-18/04/2018 | 0.11 | Adição de link para modelo | Adrianne Alves da Silva
-20/05/2018 | 0.2 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
 
