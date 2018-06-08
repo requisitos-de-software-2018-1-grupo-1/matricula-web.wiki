@@ -9,7 +9,7 @@ Data | Versão | Descrição | Autor
 16/03/2018 | 0.4 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 16/03/2018 | 0.5 | Explicação do Rich Picture Geral versão 1 e comparação com o atualizado | Adrianne Alves
 16/03/2018 | 0.6 | Adição do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-18/03/2018| 0.7 | Adição do Rich Picture e explicação de Aluno de Graduação e Coordenador | Adrianne Alves
+18/03/2018 | 0.7 | Adição do Rich Picture e explicação de Aluno de Graduação e Coordenador | Adrianne Alves
 20/05/2018 | 0.8 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
 07/06/2018 | 0.9 | Adição de Rich Picture Geral do sistema | Matheus Roberto
 
@@ -50,23 +50,12 @@ Data | Versão | Descrição | Autor
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 13/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
-13/03/2018 | 0.01 | Explicação sobre Storytelling | Vinícius Cantuária
-28/03/2018 | 0.1 | Criação do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
+28/03/2018 | 0.1 | Adição do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
 02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
 04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
-06/04/2018 | 0.4 | Criação do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
-06/04/2018 | 0.41 | Adição de Pré-Rastreabilidade em Ver cursos de graduação de um campus | Adrianne Alves
-06/04/2018 | 0.5 | Criação do Storytelling Ver limite de permanência de um curso | Adrianne Alves
-06/04/2018 | 0.51 | Adição de Pré-Rastreabilidade em Ver limite de permanência de um curso | Adrianne Alves
-12/04/2018 | 0.6 | Adição de tags para os Storytellings individuais | Vinícius Cantuária
-20/05/2018 | 0.7 | Adição do resultado do Storytelling Ver cursos de graduação | Adrianne Alves
-20/05/2018 | 0.8 | Adição do resultado do Storytelling Ver limite de permanência de um curso | Adrianne Alves
-20/05/2018 | 0.9 | Adição de link para pasta de Storytelling no drive | Adrianne Alves
-20/05/2018 | 0.91 | Adição de tag para histórico de versões | Adrianne Alves
-07/06/2018 | 0.10 | Criação do Storytelling de Ver grade horária  | Matheus Roberto
-07/06/2018 | 0.11 | Adição de Pré-Rastreabilidade em Ver grade horária | Matheus Roberto
-07/06/2018 | 0.12 | Adição de tag para grade horária | Matheus Roberto
-
+06/04/2018 | 0.4 | Adição do Storytelling com Pré-Rastreabilidade de Ver cursos de graduação de um campus e Ver limite de permanência de um curso | Adrianne Alves
+20/05/2018 | 0.5 | Adição do resultado do Storytelling Ver cursos de graduação e Ver limite de permanência de um curso  | Adrianne Alves
+07/06/2018 | 0.6 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
 
 # Entrevista <a name="entrevista"></a>
 
