@@ -222,37 +222,14 @@ Data | Versão | Descrição | Autor |
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 22/05/2018 | 0.0 | Criação do Documento | Mateus de Oliveira e Matheus Roberto
-22/05/2018 | 0.1 | Adição de tag para histórico de versões | Mateus de Oliveira e Matheus Roberto
-23/05/2018 | 0.2 | Adição de checklist do cenário | Matheus Roberto e Victor Leite
-23/05/2018 | 0.3 | Adição de checklist da documentação suplementar | Mateus de Oliveira e Vinícius Cantuária
-23/05/2018 | 0.4 | Adição de checklist do diagrama do caso de uso | Mateus de Oliveira e Vinícius Cantuária
-23/05/2018 | 0.5 | Adição de checklist da especificação do caso de uso | Mateus de Oliveira e Vinícius Cantuária
-23/05/2018 | 0.6 | Adição de checklist do iStar | Matheus Roberto e Victor Leite
-23/05/2018 | 0.7 | Adição checklist de RichPicture | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.8 | Adição checklist de Argumentação | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.9 | Adição checklist de Backlog do Produto | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.10 | Adição checklist de Backlog da Sprint | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.11 | Adição checklist de Moscow | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.12 | Adição do planejamento | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.13 | Adição da preparação | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.14 | Correção de algumas âncoras | Adrianne Alves
-23/05/2018 | 0.15 | Adição de checklist de NFR | Victor Leite e Mateus Roberto
-23/05/2018 | 0.16 | Adição de checklist de Léxicos | Victor Leite e Mateus Roberto
-24/05/2018 | 0.17 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.18 | Atualização linkagem para Histórico de Versão | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.19 | Atualização do planejamento com linkagens | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.20 | Atualização do Índice Analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.21 | Adição de link para Pré-Rastreabilidade | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.22 | Adição de link para Priorização e reordenamento | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.23 | Atualização da ordenação de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.24 | Adição de links para Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.25 | Correção da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.26 | Correção do planejamento com linkagens | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.27 | Correção da numeração de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.28 | Correção da numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.29 | Marcação do checkbox de nomes diferentes em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
-24/05/2018 | 0.30 | Marcação do checkbox de Fluxos Alternativos com a numerações erradas em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
-24/05/2018 | 0.31 | Marcação do checkbox de correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
+23/05/2018 | 0.1 | Adição de checklist do cenário, léxicos, iStar e NFR Framework | Matheus Roberto e Victor Leite
+23/05/2018 | 0.2 | Adição de checklist da documentação suplementar, diagrama do caso de uso e especificação do caso de uso | Mateus de Oliveira e Vinícius Cantuária
+23/05/2018 | 0.3 | Adição checklist de Rich Picture, Argumentação, Backlog do Produto, Backlog da Sprint e Moscow | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.4 | Adição do planejamento e preparação | Adrianne Alves e Pedro Kelvin
+24/05/2018 | 0.5 | Atualização da tabela com divisão dos artefatos, Índice Analítico e ordenação de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.6 | Correção da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.7 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.8 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 
