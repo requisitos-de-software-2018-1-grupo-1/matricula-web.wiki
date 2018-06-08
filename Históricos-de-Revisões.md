@@ -202,7 +202,6 @@ Data | Versão | Descrição | Autor |
 06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
-20/05/2018 | 0.3 | Adição de tag para histórico de versões | Adrianne Alves
 
 # iStar <a name = "iStar">
 
