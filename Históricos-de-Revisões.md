@@ -2,25 +2,16 @@
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
-13/03/2018 | 0.0 | Criação do Documento | Adrianne Alves da Silva
-13/03/2018 | 0.01 | Explicação sobre Rich Picture | Adrianne Alves da Silva
-14/03/2018 | 0.1 | Criação do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-14/03/2018 | 0.11 | Explicação do Rich Picture Inicial | Adrianne Alves
-15/03/2018 | 0.1 | Criação do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-16/03/2018 | 0.2 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-16/03/2018 | 0.21 | Explicação do Rich Picture Geral versão 1 e comparação com o atualizado | Adrianne Alves
-16/03/2018 | 0.3 | Criação do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-18/03/2018| 0.4 | Criação do Rich Picture Coordenador | Adrianne Alves
-18/03/2018| 0.41 | Adição de explicação acerca do Rich Picture Coordenador | Adrianne Alves
-18/03/2018| 0.5 | Criação do Rich Picture Aluno de Graduação | Adrianne Alves
-12/04/2018 | 0.51 | Adição de tags para os Rich Pictures individuais | Vinícius Cantuária
-20/05/2018 | 0.6 | Adição de Rich Picture Geral Ilustrativo do sistema | Adrianne Alves
-20/05/2018 | 0.7 | Adição de Rich Picture Aluno de Graduação Ilustrativo | Adrianne Alves
-20/05/2018 | 0.8 | Adição de link para pasta de RichPictures no drive | Adrianne Alves
-20/05/2018 | 0.9 | Adição de tag para histórico de versões | Adrianne Alves
-05/06/2018 | 1.0 | Adição de tag para Rich Picture Aluno de Graduação | Adrianne Alves
-05/06/2018 | 1.1 | Adição de tag para Rich Picture Matrícula de Aluno | Adrianne Alves
-07/06/2018 | 1.2 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+13/03/2018 | 0.0 | Criação do Documento | Matheus Roberto
+14/03/2018 | 0.1 | Adição do Rich Picture Modelo Inicial | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+14/03/2018 | 0.2 | Explicação do Rich Picture Inicial | Adrianne Alves
+15/03/2018 | 0.3 | Adição do Rich Picture Modelo Geral versão 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+16/03/2018 | 0.4 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+16/03/2018 | 0.5 | Explicação do Rich Picture Geral versão 1 e comparação com o atualizado | Adrianne Alves
+16/03/2018 | 0.6 | Adição do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+18/03/2018| 0.7 | Adição do Rich Picture e explicação de Aluno de Graduação e Coordenador | Adrianne Alves
+20/05/2018 | 0.8 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
+07/06/2018 | 0.9 | Adição de Rich Picture Geral do sistema | Matheus Roberto
 
 # Argumentação <a name="historicoArgumentacao"></a>
 
