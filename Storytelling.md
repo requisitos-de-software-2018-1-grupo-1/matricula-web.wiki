@@ -120,6 +120,22 @@ Número | Requisito
 5 | O usuário deve ser capaz de fazer o logout
 
 
+### Solicitar diploma <a name="solicitardiploma"><a>
+
+Abaixo, segue o resultado da aplicação da técnica por **Mateus de Oliveira** . Através de uma conversa com a recém formada Jéssica.
+
+Jéssica é uma estudante de graduação do 10º de Arquitetura que irá se formar neste semestre. Mesmo estando em seu último semestre Jessica ainda pegou outras matérias para completar seus créditos de módulo livre e agregar valor ao seu currículo como Libras e Programação. 
+ 
+Por ser formanda a opção de Solicitar Diploma foi liberada para Jéssica, ao entrar no sistema na aba "SERVIÇOS" da sidebar a única opção era esta. Jéssica resolveu clicar nesta opção e descobriu que parte da sua documentação ainda estava pendente para levar ao SAA, o documento em questão era o comprovante de votação. 
+ 
+Jéssica então levou toda a documentação necessária ao SAA, e confirmou com os funcionários se era necessário mais alguma coisa, os funcionários disseram que não, pois ao solicitar o diploma o sistema automaticamente faz a requisição, e com a documentação em dia não é necessário refazer o pedido. 
+ 
+Após ter defendido seu TCC e recebido sua nota Jéssica se lembra que ainda precisa checar se suas menções de Libras e Programação constam no sistema, porém ao tentar realizar seu login no Matrícula Web, o sistema apresenta uma mensagem de erro “Acesso negado.” Jéssica fica sem entender pois sua matrícula e senha já estavam salvos na plataforma, e o captcha estava marcado, e resolve entrar em contato com o coordenador de seu curso. O coordenador a informa que ao estar formado o sistema desativa a matrícula dela automaticamente, e com isso ela não conseguiria ter mais acesso aos seus dados que se encontravam no matrícula web.
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de solicitar um diploma
+2 | O usuário deve ser capaz de visualizar a menção 
 
 #### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
