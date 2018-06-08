@@ -44,6 +44,8 @@
 * **Intencional**
   * [NFR Framework](NFR-Framework)
   * [iStar](iStar)
+    * [Strategic Dependency Model](Strategic-Dependency-Model)
+    * [Strategic Rationale Model](Strategic-Rationale-Model)
 
 * **Análise**
   * [**Verificação**](Verificação)
