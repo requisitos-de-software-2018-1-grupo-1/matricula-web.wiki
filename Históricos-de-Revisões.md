@@ -17,17 +17,12 @@ Data | Versão | Descrição | Autor
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
-13/03/2018 | 0.0 | Criação do Documento | Adrianne Alves da Silva
-13/03/2018 | 0.01 | Explicação sobre Argumentação | Adrianne Alves da Silva
-14/03/2018 | 0.1 | Criação do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-14/03/2018 | 0.11 | Criação de versão Digital da primeira versão do ACE Reunião 1 | Adrianne Alves
-19/03/2018 | 0.2 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-14/03/2018 | 0.21 | Criação de versão Digital da segunda versão do ACE Reunião 1 | Adrianne Alves
-25/03/2018 | 0.3 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
-12/04/2018 | 0.4 | Adição de Argumentações individual | Vinícius Cantuária
-12/04/2018 | 0.5 | Adição de tags para as Argumentações individuais | Vinícius Cantuária
-20/05/2018 | 0.8 | Adição de link para pasta de argumentações no drive | Adrianne Alves
-20/05/2018 | 0.6 | Adição de tag para histórico de versões | Adrianne Alves
+13/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
+14/03/2018 | 0.1 | Adição do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+14/03/2018 | 0.2 | Adição de versão digital da primeira e segunda versão do ACE Reunião 1 | Adrianne Alves
+19/03/2018 | 0.3 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+25/03/2018 | 0.4 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
+12/04/2018 | 0.5 | Adição de Argumentações individual | Vinícius Cantuária
 
 # Observação Participativa <a name="historicoObservacaoParticipativa"></a>
 
