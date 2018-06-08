@@ -194,7 +194,6 @@ Data | Versão | Descrição | Autor
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
 24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-20/05/2018 | 0.3 | Adição de tag para histórico de versões | Adrianne Alves
 
 # NFR Framework <a name = "nfrFramework">
 
