@@ -241,7 +241,7 @@ Número | Requisito
 7 | O usuário deve ser capaz de visualizar histórico escolar
 8 | O usuário deve ser capaz de imprimir o seu histórico escolar
 
-***### Visualização do Saldo do RU e Sair do Sistema
+### Visualização do Saldo do RU e Sair do Sistema
 
 Abaixo, segue a aplicação da técnica por **Mateus de Oliveira e Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
 
