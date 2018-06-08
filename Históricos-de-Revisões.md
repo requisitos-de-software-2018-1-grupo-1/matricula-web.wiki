@@ -116,28 +116,18 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/04/2018 | 0.1 | Adição de 16 Léxicos | Adrianne Alves
-08/04/2018 | 0.2 | Melhora de alguns entre os 16 léxicos adicionados | Adrianne Alves
-08/04/2018 | 0.3 | Linkagem entre cenários | Adrianne Alves
-08/04/2018 | 0.4 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
-08/04/2018 | 0.5 | Adição de 15 Léxicos | Matheus Roberto
-08/04/2018 | 0.6 | Adição de tags para os léxicos já colocados | Matheus Roberto
-08/04/2018 | 0.7 | Adição de 16 Léxicos | Mateus de Oliveira
-09/04/2018 | 0.8 | Adição de 15 Léxicos | Vinícius Cantuária
-09/04/2018 | 0.9 | Adição de 18 Léxicos | Victor Leite
-09/04/2018 | 0.10 | Adição de 15 Léxicos e tags | Pedro Kelvin
-09/04/2018 | 0.11 | Correção de 15 Léxicos | Vinícius Cantuária
-10/04/2018 | 0.12 | Adição de tags em alguns Léxicos | Vinícius Cantuária
-10/04/2018 | 0.13 | Correção de algumas tags | Vinícius Cantuária
-10/04/2018 | 0.14 | Adição de tags em alguns Léxicos | Matheus Roberto
-10/04/2018 | 0.15 | Adição e correção de tags em alguns Léxicos | Mateus de Oliveira
-11/04/2018 | 0.16 | Correção de léxicos | Victor Leite
-11/04/2018 | 0.17 | Correção e melhoria do léxico 'Aluno' | Victor Leite
-11/04/2018 | 0.18 | Correção e melhoria do léxico 'Disciplina' | Victor Leite
-11/04/2018 | 0.19 | Adição e correção de tags em alguns Léxicos | Vinícius Cantuária
-11/04/2018 | 0.20 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
-12/04/2018 | 0.21 | Correção da ordem dos Léxicos | Vinícius Cantuária
-12/04/2018 | 0.22 | Correção de Léxicos | Vinícius Cantuária
-20/05/2018 | 0.23 | Adição de tag para histórico de versões | Adrianne Alves
+08/04/2018 | 0.2 | Correção de alguns léxicos | Adrianne Alves
+08/04/2018 | 0.3 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
+08/04/2018 | 0.4 | Adição de 15 Léxicos | Matheus Roberto
+08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
+09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
+09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
+09/04/2018 | 0.8 | Adição de 15 Léxicos | Pedro Kelvin
+09/04/2018 | 0.9 | Correção de 15 Léxicos | Vinícius Cantuária
+11/04/2018 | 0.10 | Correção de léxicos | Victor Leite
+11/04/2018 | 0.11 | Correção e melhoria do léxico Aluno e Disciplina | Victor Leite
+11/04/2018 | 0.12 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
+12/04/2018 | 0.13 | Correção da ordem e de Léxicos | Vinícius Cantuária
 
 # Diagrama de Casos de Uso <a name = "diagramaCasosUso">
 
