@@ -9,7 +9,7 @@
 ## Backlog 2.0 <a name="b2"></a>
 
 | Tema | Épico | Identificador | Nome | Prioridade |
-|--|--|--|--|--|--|--|
+|--|--|--|--|--|
 | Matrícula | [EP01](Épico) | US01<a name="us01"></a> | Visualizar as matérias ofertadas | Alta |
 | | | US02<a name="us02"></a> | Visualizar orientações sobre o período de matrícula atual | Baixa |
 | | | US03<a name="us03"></a> | Adicionar disciplina | Alta |
