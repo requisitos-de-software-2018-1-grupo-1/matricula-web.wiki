@@ -39,6 +39,7 @@
 * **Ágil**
   * [Card](Card)
   * [Backlog do Produto](Backlog-do-Produto)
+  * [Épico](Épico)
   * [Backlog da Sprint](Backlog-da-Sprint)
 
 * **Intencional**
