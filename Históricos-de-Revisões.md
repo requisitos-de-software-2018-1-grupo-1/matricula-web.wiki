@@ -164,14 +164,12 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
 04/05/2018 | 0.1 | Adição de Introdução, Referências, Funcionalidade e Usabilidade | Adrianne Alves
-04/05/2018 | 0.2 | Correção do índice | Vinícius Cantuária
+04/05/2018 | 0.2 | Correção do índice, Confiabilidade e Copyrights | Vinícius Cantuária
 04/05/2018 | 0.3 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
-05/05/2018 | 0.4 | Adição de Confiabilidade | Vinícius Cantuária
-05/05/2018 | 0.5 | Adição de Interfaces | Matheus Roberto
-05/05/2018 | 0.6 | Adição de Copyrights | Vinícius Cantuária
-05/05/2018 | 0.7 | Adição de Desempenho, Restrições de Design, Requisitos de Sistema de Ajuda, Componentes Adquiridos e Licenciamento | Adrianne Alves
-06/05/2018 | 0.8 | Adição de Suportabilidade | Mateus de Oliveira
-06/05/2018 | 0.9 | Correção de Suportabilidade | Vinícius Cantuária
+05/05/2018 | 0.4 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.5 | Adição de Desempenho, Restrições de Design, Requisitos de Sistema de Ajuda, Componentes Adquiridos e Licenciamento | Adrianne Alves
+06/05/2018 | 0.6 | Adição de Suportabilidade | Mateus de Oliveira
+06/05/2018 | 0.7 | Correção de Suportabilidade | Vinícius Cantuária
 
 # Backlog do Produto <a name = "backlogProduto">
 
