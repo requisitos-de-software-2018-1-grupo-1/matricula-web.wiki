@@ -40,6 +40,7 @@
   * [Card](Card)
   * [Backlog do Produto](Backlog-do-Produto)
   * [Épico](Épico)
+  * [História de Usuário](História-de-Usuário)
   * [Backlog da Sprint](Backlog-da-Sprint)
 
 * **Intencional**
