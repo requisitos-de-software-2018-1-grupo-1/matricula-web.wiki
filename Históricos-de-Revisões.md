@@ -115,17 +115,16 @@ Data | Versão | Descrição | Autor |
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/04/2018 | 0.1 | Adição de 16 Léxicos | Adrianne Alves
 08/04/2018 | 0.2 | Correção de alguns léxicos | Adrianne Alves
-08/04/2018 | 0.3 | Formatação e ordenação dos Léxicos | Vinícius Cantuária
-08/04/2018 | 0.4 | Adição de 15 Léxicos | Matheus Roberto
-08/04/2018 | 0.5 | Adição de 16 Léxicos | Mateus de Oliveira
-09/04/2018 | 0.6 | Adição de 15 Léxicos | Vinícius Cantuária
-09/04/2018 | 0.7 | Adição de 18 Léxicos | Victor Leite
-09/04/2018 | 0.8 | Adição de 15 Léxicos | Pedro Kelvin
-09/04/2018 | 0.9 | Correção de 15 Léxicos | Vinícius Cantuária
-11/04/2018 | 0.10 | Correção de léxicos | Victor Leite
-11/04/2018 | 0.11 | Correção e melhoria do léxico Aluno e Disciplina | Victor Leite
-11/04/2018 | 0.12 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
-12/04/2018 | 0.13 | Correção da ordem e de Léxicos | Vinícius Cantuária
+08/04/2018 | 0.3 | Adição de 15 Léxicos | Matheus Roberto
+08/04/2018 | 0.4 | Adição de 16 Léxicos | Mateus de Oliveira
+09/04/2018 | 0.5 | Adição de 15 Léxicos | Vinícius Cantuária
+09/04/2018 | 0.6 | Adição de 18 Léxicos | Victor Leite
+09/04/2018 | 0.7 | Adição de 15 Léxicos | Pedro Kelvin
+09/04/2018 | 0.8 | Correção de 15 Léxicos | Vinícius Cantuária
+11/04/2018 | 0.9 | Correção de léxicos | Victor Leite
+11/04/2018 | 0.10 | Correção e melhoria do léxico Aluno e Disciplina | Victor Leite
+11/04/2018 | 0.11 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
+12/04/2018 | 0.12 | Correção da ordem e de Léxicos | Vinícius Cantuária
 
 # Diagrama de Casos de Uso <a name = "diagramaCasosUso">
 
