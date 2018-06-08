@@ -77,20 +77,19 @@ Data | Versão | Descrição | Autor
 04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin
 04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin
 07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin
-07/06/2018 | 0.6 | Questionário sobre identificação de problemas com a matrícula do Matrícula Web | Matheus Roberto
+07/06/2018 | 0.5 | Questionário sobre identificação de problemas com a matrícula do Matrícula Web | Matheus Roberto
 
-# Moscow <a name="moscow"></a>
+# MoSCoW <a name="moscow"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
+28/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 28/03/2018 | 0.1 | Criação do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Victor Leite e Vinícius Cantuária
 28/03/2018 | 0.2 | Atualização do MoSCoW com Requisitos do Análise de Protocolo e Storytelling | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Victor Leite
 04/04/2018 | 0.3 | Adição de novos requisitos ao MoSCoW | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
 12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
 12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
-12/04/2018 | 0.7 | Adição de tags para os MoSCoWs individuais | Vinícius Cantuária
-20/05/2018 | 0.8 | Adição de tag para histórico de versões | Adrianne Alves
 
 # Cenário <a name="cenario"></a>
 
