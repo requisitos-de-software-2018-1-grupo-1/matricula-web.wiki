@@ -241,29 +241,28 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.3 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.4 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 
-# Matriz de Rastreabilidade <a name = "matriz">
+# Backward From <a name = "bf">
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/06/2018 | 0.0 | Criação do Documento | Pedro Kelvin
-05/06/2018 | 0.1 | Adição de tabelas das primeiras versões | Pedro Kelvin
-05/06/2018 | 0.2 | Adição de link para histórico de revisões | Matheus Roberto
-05/06/2018 | 0.3 | Adição de novas colunas | Adrianne Alves
-05/06/2018 | 0.4 | Adição de Backward From de US01 até US07| Adrianne Alves
-05/06/2018 | 0.5 | Adição de Forward From de US01 até US07| Adrianne Alves
-06/06/2018 | 0.6 | Adição de Backward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.7 | Adição de Forward From de 8 até 14| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.8 | Adição de Backward From de 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.9 | Adição links no 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.10 | Correção de alguns links 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.11 | Atualização dos links | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.12 | Adição de Forward From de 15 até 21 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.13 | Adição de Backward From de 15 até 21 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.14 | Adição de Forward From de 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.15 | Adição links no 22 até 28 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.16 | Atualização dos links | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.17 | Adicionando versão 2 do Backward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-06/06/2018 | 0.18 | Adicionando versão 2 do Forward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-07/06/2018 | 0.19 | Adicionando tags nos Cenários| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-07/06/2018 | 0.20 | Adicionando tags nos Léxicos| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-07/06/2018 | 0.21 | Atualizando storytelling das US's 24, 25 e 27| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+05/06/2018 | 0.1 | Adição de novas colunas | Adrianne Alves
+05/06/2018 | 0.2 | Adição de Backward From de US01 até US07| Adrianne Alves
+06/06/2018 | 0.3 | Adição de Backward From de 8 até 14| Matheus Roberto
+06/06/2018 | 0.4 | Adição de Backward From de 22 até 28 | Vinícius Cantuária
+06/06/2018 | 0.5 | Adição de Backward From de 15 até 21 | Pedro Kelvin
+06/06/2018 | 0.6 | Adição de Backward From de 29 até 35 | Mateus de Oliveira
+06/06/2018 | 0.7 | Adição da versão 2 do Backward From| Pedro Kelvin
+07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27| Pedro Kelvin
+
+# Forward From <a name = "ff">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
+05/06/2018 | 0.0 | Criação do Documento | Pedro Kelvin
+05/06/2018 | 0.1 | Adição de Forward From de US01 até US07| Adrianne Alves
+06/06/2018 | 0.2 | Adição de Forward From de 8 até 14| Matheus Roberto
+06/06/2018 | 0.3 | Adição de Forward From de 15 até 21 | Pedro Kelvin
+06/06/2018 | 0.4 | Adição de Forward From de 22 até 28 | Vinícius Cantuária
+06/06/2018 | 0.5 | Adição de Backward From de 29 até 35 | Mateus de Oliveira
+06/06/2018 | 0.6 | Adição da versão 2 do Forward From| Pedro Kelvin
