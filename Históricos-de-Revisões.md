@@ -211,21 +211,11 @@ Data | Versão | Descrição | Autor |
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.2 | Adição da Versão 1 Completo | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.3 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.4 | Produção do SR de SIGRA 0.1| Adrianne Alves da Silva
-15/05/2018 | 0.5 | Produção do SR de Professor 0.1 | Adrianne Alves da Silva
-15/05/2018 | 0.6 | Produção do SR de MençãoWeb 0.1 | Adrianne Alves da Silva
-15/05/2018 | 0.7 | Produção do SR de Coordenador 0.1 | Adrianne Alves da Silva
-16/05/2018 | 0.8 | Adição do SR do SAA 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.9 | Adição do SR do Matrícula Web 0.1| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.10 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.11 | Adição do iStar Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.12 | Adição do SD 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.13 | Adição do SR 0.1 de Aluno Externo e 0.2 de SAA | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-17/05/2018 | 0.14 | Adição da ampliação de algumas imagens | Vinícius Cantuária
-17/05/2018 | 0.15 | Adição de índice | Vinícius Cantuária
-20/05/2018 | 0.16 | Adição de tag para histórico de versões | Adrianne Alves
-20/05/2018 | 0.17 | Adição do SD de Portal Aluno para Aluno | Victor Leite
-23/05/2018 | 1.0 | Adição do iStar Completo V0.3 | Victor Leite
+15/05/2018 | 0.4 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
+16/05/2018 | 0.5 | Adição do SR do SAA 0.1, Matrícula Web 0.1, Aluno 0.2, Completo 0.2, SD 0.2, Aluno Externo 0.1 e SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+17/05/2018 | 0.6 | Adição da ampliação de algumas imagens | Vinícius Cantuária
+20/05/2018 | 0.7 | Adição do SD de Portal Aluno para Aluno | Victor Leite
+23/05/2018 | 0.8 | Adição do iStar Completo V0.3 | Victor Leite
 
 # Inspeção <a name = "inspecao">
 
