@@ -6,7 +6,7 @@
     * [1.0](#b1)
     * [0.1](#b01)
 
-## Backlog 2.0 <a name="b2"></a>
+## Versão 2.0 <a name="b2"></a>
 
 | Tema | Épico | Identificador | Nome | Prioridade |
 |--|--|--|--|--|
@@ -57,7 +57,7 @@
 | | | | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | |
 | | | | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | | |
 
-## Backlog 1.0 <a name="b1"></a>
+## Versão 1.0 <a name="b1"></a>
 
 | Identificador | Tema | Épico | Histórias | Tarefas | Prioridade | Pontuação |
 |--|--|--|--|--|--|--|
@@ -128,7 +128,7 @@
 | | | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | | | | |
 | | | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | | | | |
 
-## Backlog 0.1 <a name="b01"></a>
+## Versão 0.1 <a name="b01"></a>
 
 | Prioridade | ID | Descrição | Comentários | Valor do Negócio | Size | Sprint | Status |
 |--|--|--|--|--|--|--|--|

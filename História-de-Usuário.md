@@ -1,4 +1,6 @@
-##### [Histórico de Versões](Históricos-de-Revisões#backlogProduto)
+##### [Histórico de Versões](Históricos-de-Revisões#historicoUsuario)
+
+# Versão 1.0
 
 | Identificador | História | Tarefas | Pontuação |
 |--|--|--|--|

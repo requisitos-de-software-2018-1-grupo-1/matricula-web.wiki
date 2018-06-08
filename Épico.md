@@ -1,3 +1,7 @@
+##### [Histórico de Versões](Históricos-de-Revisões#epico)
+
+# Versão 1.0
+
 Épico | Descrição
 -- | --
 [EP01](Backlog-do-Produto#ep01) | Eu, como Estudante, gostaria de gerenciar as matérias que irei cursar no semestre para montar minha grade horária.
