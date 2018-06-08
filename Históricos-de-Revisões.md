@@ -50,11 +50,10 @@ Data | Versão | Descrição | Autor
 -- | -- | -- | --
 13/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 28/03/2018 | 0.1 | Adição do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
-02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Pesquisar informações do curso | Vinícius Cantuária
-04/04/2018 | 0.3 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
-06/04/2018 | 0.4 | Adição do Storytelling com Pré-Rastreabilidade de Ver cursos de graduação de um campus e Ver limite de permanência de um curso | Adrianne Alves
-20/05/2018 | 0.5 | Adição do resultado do Storytelling Ver cursos de graduação e Ver limite de permanência de um curso  | Adrianne Alves
-07/06/2018 | 0.6 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
+04/04/2018 | 0.2 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
+06/04/2018 | 0.3 | Adição do Storytelling com Pré-Rastreabilidade de Ver cursos de graduação de um campus e Ver limite de permanência de um curso | Adrianne Alves
+20/05/2018 | 0.4 | Adição do resultado do Storytelling Ver cursos de graduação e Ver limite de permanência de um curso  | Adrianne Alves
+07/06/2018 | 0.5 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
 
 # Entrevista <a name="entrevista"></a>
 
