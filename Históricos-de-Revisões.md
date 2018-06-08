@@ -190,12 +190,14 @@ Data | Versão | Descrição | Autor
 08/06/2018 | 0.5 | Adição da versão 2.0 | Vinícius Cantuária
 
 # Épico <a name = "epico">
+
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
 08/06/2018 | 0.1 | Adição da versão 1.0 | Vinícius Cantuária
 
 # História de Usuário <a name = "historicoUsuario">
+
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
@@ -226,11 +228,13 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.2 | Adição do iStar Completo V0.3 | Victor Leite
 
 # Strategic Dependency Model <a name = "sd">
+
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 20/05/2018 | 0.2 | Adição do SD de Portal Aluno para Aluno | Victor Leite
 
 # Strategic Rationale Model <a name = "sr">
+
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
