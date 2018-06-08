@@ -236,20 +236,10 @@ Data | Versão | Descrição | Autor |
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 23/05/2018 | 0.0 | Criação do Documento | Adrianne Alves
-23/05/2018 | 0.1 | Adição de tag para histórico de versões | Adrianne Alves
-23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista RichPicture | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.3 | Adição de validação parcial por ponto de vista Argumentação | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.4 | Adição de validação parcial por ponto de vista Backlog do Produto | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.5 | Adição de validação parcial por ponto de vista Backlog da Sprint | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.6 | Adição de validação parcial por ponto de vista Backlog da Moscow | Adrianne Alves e Pedro Kelvin
-23/05/2018 | 0.7 | Adição de validação parcial por ponto de vista do documento NFR | Victor Leite e Mateus Roberto
-23/05/2018 | 0.8 | Adição de validação parcial por ponto de vista do documento iStar | Victor Leite e Mateus Roberto
-23/05/2018 | 0.9 | Adição de validação parcial por ponto de vista do documento Léxicos | Victor Leite e Mateus Roberto
-23/05/2018 | 0.10 | Adição de validação parcial por ponto de vista do documento Cenários | Victor Leite e Mateus Roberto
-23/05/2018 | 0.11 | Correções ortográficas em alguns pontos do documento | Victor Leite
-24/05/2018 | 0.12 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.13 | Atualização linkagem para Histórico de Versão | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.14 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+23/05/2018 | 0.1 | Adição de validação parcial por ponto de vista RichPicture, Argumentação, Backlog do Produto, Backlog da Sprint e Backlog de MoSCoW | Adrianne Alves e Pedro Kelvin
+23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista do documento Léxicos, Cenários, NFR Framework e iStar | Victor Leite e Mateus Roberto
+24/05/2018 | 0.3 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.4 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 
 # Matriz de Rastreabilidade <a name = "matriz">
 
