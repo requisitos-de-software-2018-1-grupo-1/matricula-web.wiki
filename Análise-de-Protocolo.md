@@ -125,6 +125,168 @@ Número | Requisito
 7 | O usuário deve ser capaz de visualizar histórico escolar
 8 | O usuário deve ser capaz de imprimir o seu histórico escolar
 
+### Visualização do Histórico Escolar
+
+Abaixo, segue a aplicação da técnica por **Adrianne Alves** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
+
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+* Passo 3: “A tela aberta solicita a inserção da minha matrícula e senha, além disso,
+preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
+
+![img](https://preview.ibb.co/cS9sao/image.png)
+
+* Passo 4: “Após clicar em ‘Entrar’ é aberta uma página personalizada e eu clico na seta à
+direita de ‘Dados’”
+
+![img](https://preview.ibb.co/jzf4o8/image.png)
+
+* Passo 5 : “É aberto um menu suspenso e eu clico em ‘Histórico Escolar’”
+
+![img](https://preview.ibb.co/cR98Fo/image.png)
+
+* Passo 6: "Depois de clicar nessa opção, sou redirecionado à uma página onde visualizo
+inicialmente os meus dados quanto aluno"
+
+![img](https://preview.ibb.co/fyc61T/image.png)
+
+* Passo 7: “Após rolar a tela consigo visualizar o meu histórico escolar”
+
+![img](https://preview.ibb.co/k0PEo8/image.png)
+
+* Passo 8: “Ao rolar ainda mais a página posso ver o total de créditos obtidos e a legenda
+para correto entendimento”
+
+![img](https://preview.ibb.co/mvtkvo/image.png)
+
+* Passo 9: “Ao final da página há a opção de imprimir o histórico que desejo visualizar”
+
+![img](https://preview.ibb.co/b9YqT8/image.png)
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer _login_ no sistema
+4 | O usuário deve ser capaz de fazer confirmação de _login_ por reCaptcha
+5 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial
+6 | O usuário deve ser capaz de escolher uma opção de dados
+7 | O usuário deve ser capaz de visualizar histórico escolar
+8 | O usuário deve ser capaz de imprimir o seu histórico escolar
+
+***### Visualização do Histórico Escolar
+
+Abaixo, segue a aplicação da técnica por **Adrianne Alves** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
+
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+* Passo 3: “A tela aberta solicita a inserção da minha matrícula e senha, além disso,
+preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
+
+![img](https://preview.ibb.co/cS9sao/image.png)
+
+* Passo 4: “Após clicar em ‘Entrar’ é aberta uma página personalizada e eu clico na seta à
+direita de ‘Dados’”
+
+![img](https://preview.ibb.co/jzf4o8/image.png)
+
+* Passo 5 : “É aberto um menu suspenso e eu clico em ‘Histórico Escolar’”
+
+![img](https://preview.ibb.co/cR98Fo/image.png)
+
+* Passo 6: "Depois de clicar nessa opção, sou redirecionado à uma página onde visualizo
+inicialmente os meus dados quanto aluno"
+
+![img](https://preview.ibb.co/fyc61T/image.png)
+
+* Passo 7: “Após rolar a tela consigo visualizar o meu histórico escolar”
+
+![img](https://preview.ibb.co/k0PEo8/image.png)
+
+* Passo 8: “Ao rolar ainda mais a página posso ver o total de créditos obtidos e a legenda
+para correto entendimento”
+
+![img](https://preview.ibb.co/mvtkvo/image.png)
+
+* Passo 9: “Ao final da página há a opção de imprimir o histórico que desejo visualizar”
+
+![img](https://preview.ibb.co/b9YqT8/image.png)
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer _login_ no sistema
+4 | O usuário deve ser capaz de fazer confirmação de _login_ por reCaptcha
+5 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial
+6 | O usuário deve ser capaz de escolher uma opção de dados
+7 | O usuário deve ser capaz de visualizar histórico escolar
+8 | O usuário deve ser capaz de imprimir o seu histórico escolar
+
+***### Visualização do Saldo do RU e Sair do Sistema
+
+Abaixo, segue a aplicação da técnica por **Mateus de Oliveira e Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
+
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+* Passo 3: “A tela aberta solicita a inserção da minha matrícula e senha, além disso,
+preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
+
+![img](https://preview.ibb.co/cS9sao/image.png)
+
+* Passo 4: “Após clicar em ‘Entrar’ é aberta a página inicial do Matricula Web, e eu clico no botão de recarregar na aba de visualizar saldo”
+
+![img]()
+
+* Passo 5 : “Ao apertar no recarregar o sistema apresentou a quantidade de créditos no RU e o saldo em dinheiro”
+
+![img]()
+
+* Passo 6 : “Após visualizar o Saldo RU eu aperto no botão de "Sair" que é apresentado ao lado do período atual”
+
+![img]()
+
+* Passo 7 : “O sistema me leva de volta para a tela de Login”
+
+![img]()
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer _login_ no sistema
+4 | O sistema deve realizar confirmação por ReCAPTCHA
+5 | O usuário deve ser capaz de visualizar saldo do RU
+6 | O usuário deve ser capaz de deslogar do sistema
+
+
 ***
 
 #### Referências <a name="referencias"></a>
