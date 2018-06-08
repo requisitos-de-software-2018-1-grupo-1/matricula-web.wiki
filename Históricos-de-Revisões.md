@@ -168,19 +168,25 @@ Data | Versão | Descrição | Autor |
 06/05/2018 | 0.6 | Adição de Suportabilidade | Mateus de Oliveira
 06/05/2018 | 0.7 | Correção de Suportabilidade | Vinícius Cantuária
 
+# Card <a name = "card">
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
+24/04/2018 | 0.1 | Adição do tema Curso | Adrianne Alves
+24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
+25/04/2018 | 0.3 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
+25/04/2018 | 0.4 | Adição do tema Autenticação | Pedro Kelvin
+
 # Backlog do Produto <a name = "backlogProduto">
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
-24/04/2018 | 0.1 | Adição do tema Curso | Adrianne Alves
-24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
-25/04/2018 | 0.3 | Adição do Backlog do Produto | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
-25/04/2018 | 0.4 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
-25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
-07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
-08/05/2018 | 0.7 | Adição do índice e backlog 0.1 | Vinícius Cantuária
-06/06/2018 | 0.8 | Correção do US27 | Vinícius Cantuária
+25/04/2018 | 0.1 | Adição do Backlog do Produto | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
+07/05/2018 | 0.2 | Adição de identificador as histórias e aos épicos | Matheus Roberto
+08/05/2018 | 0.3 | Adição do índice e backlog 0.1 | Vinícius Cantuária
+06/06/2018 | 0.4 | Correção do US27 | Vinícius Cantuária
 
 # Backlog da Sprint <a name = "backlogSprint">
 

@@ -38,6 +38,7 @@
   * [Documentação Suplementar](Documentação-Suplementar)
 
 * **Ágil**
+  * [Card](Card)
   * [Backlog do Produto](Backlog-do-Produto)
   * [Backlog da Sprint](Backlog-da-Sprint)
 

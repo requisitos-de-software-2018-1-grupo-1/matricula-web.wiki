@@ -1,24 +1,8 @@
 ## [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#backlogProduto)
 
 ## Índice
-
-  * [Quadros por Níveis](#quadros)
   * [Backlog 1.0](#b1)
   * [Backlog 0.1](#b01)
-
-## Quadros por Níveis <a name="quadros"></a>
-
-### Autenticação
-![autenticacao](https://i.imgur.com/tguCL7Z.png)
-
-### Curso
-![curso](https://preview.ibb.co/fYVcBx/oi.png)
-
-### Matrícula
-![matricula1](http://i67.tinypic.com/zld751.png)
-
-### Oferta
-![oferta](https://i.imgur.com/7sYKR6v.jpg)
 
 ## Backlog 1.0 <a name="b1"></a>
 
