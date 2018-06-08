@@ -22,37 +22,37 @@ Abaixo, segue a aplicação da técnica por **Victor Leite e Vinícius Cantuári
 
 * Passo 1: "Na página inicial, depois de selecionar a gradução, eu preciso clicar em 'Entrar'."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/1%20Seleciona%20N%C3%ADvel.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/1%20Seleciona%20N%C3%ADvel.png)
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/2%20Página%20Inicial.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/2%20Página%20Inicial.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/1%20Seleciona%20N%C3%ADvel.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/1%20Seleciona%20N%C3%ADvel.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/2%20Página%20Inicial.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/2%20Página%20Inicial.png)
 
 * Passo 2: "Eu sou redirecionado à página de login, que me solicita o usuário e senha, e uma confirmação por reCaptcha."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/3%20reCAPTCHA.jpg)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/3%20reCAPTCHA.jpg)
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/4%20Autenticação.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/4%20Autenticação.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/3%20reCAPTCHA.jpg)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/3%20reCAPTCHA.jpg)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/4%20Autenticação.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/4%20Autenticação.png)
 
 * Passo 3: "Após inserir meus dados e clicar em 'Entrar', sou redirecionado pra página inicial que tem mensagens e/ou informações em geral."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/5%20Página%20Inicial%20Logado.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/5%20Página%20Inicial%20Logado.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/5%20Página%20Inicial%20Logado.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/5%20Página%20Inicial%20Logado.png)
 
 * Passo 4: "Eu clico em dados, ao lado do meu nome, e uma aba é aberta, mostrando algumas opções, dentre elas a opção 'Grade Horária'."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/6%20Aba.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/6%20Aba.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/6%20Aba.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/6%20Aba.png)
 
 * Passo 5: "Depois de clicar nessa opção, sou redirecionado à uma página onde posso visualizar minha grade horária."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/7%20Grade%20Horária.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/7%20Grade%20Horária.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/7%20Grade%20Horária.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/7%20Grade%20Horária.png)
 
 * Passo 6: "No final da página, observo a opção de imprimir a grade horária."
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/8%20Imprimir%20Grade%20Horária.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/8%20Imprimir%20Grade%20Horária.png)
+![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/8%20Imprimir%20Grade%20Horária.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/Visualização%20da%20Grade%20Horária/8%20Imprimir%20Grade%20Horária.png)
 
 #### Resultado Obtido
 
