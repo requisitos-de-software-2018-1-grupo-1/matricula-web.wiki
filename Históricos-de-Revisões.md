@@ -39,14 +39,11 @@ Data | Versão | Descrição | Autor
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 27/03/2018 | 0.0 | Criação do Documento | Victor Leite
-27/03/2018 | 0.01 | Breve explicação sobre Análise de Protocolo | Vinícius Cantuária
 28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária
 02/04/2018 | 0.2 | Adição de Pré-Rastreabilidade em Visualização da Grade Horária | Vinícius Cantuária
 04/04/2018 | 0.3 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
 05/04/2018 | 0.4 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
-20/05/2018 | 0.41 | Adição de resultado da Análise de Protocolo Visualizar Histórico Escolar | Adrianne Alves
-20/05/2018 | 0.5 | Adição de link para pasta de Análise de Protocolo no drive | Adrianne Alves
-20/05/2018 | 0.6 | Adição de tag para histórico de versões | Adrianne Alves
+20/05/2018 | 0.5 | Adição de resultado da Análise de Protocolo Visualizar Histórico Escolar | Adrianne Alves
 
 # Storytelling <a name="storytelling"></a>
 
