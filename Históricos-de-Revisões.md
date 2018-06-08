@@ -59,25 +59,23 @@ Data | Versão | Descrição | Autor
 
 # Entrevista <a name="entrevista"></a>
 
-| Data | Versão | Descrição | Autor |
---------- | ------ | ------- | -------
-29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira |
-30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira |
-01/04/2018 | 0.3 | Entrevista Coordenador | Victor Leite |
-01/04/2018 | 0.4 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite |
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+29/03/2018 | 0.0 | Criação do Documento | Adrianne Alves
+29/03/2018 | 0.1 | Entrevista versão 1 - Geral | Adrianne Alves e Mateus de Oliveira
+30/03/2018 | 0.2 | Entrevista versão 2 - CPD matrícula WEB | Adrianne Alves e Mateus de Oliveira
+01/04/2018 | 0.3 | Entrevista Coordenador | Victor Leite
+01/04/2018 | 0.4 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite
 20/05/2018 | 0.5 | Adição de resultado da entrevista ao coordenador | Adrianne Alves
-20/05/2018 | 0.6 | Adição de link para pasta de Entrevistas no drive | Adrianne Alves
-20/05/2018 | 0.61 | Adição de tag para histórico de versões | Adrianne Alves
-05/06/2018 | 0.7 | Adição de tag para Entrevista aos desenvolvedores do MW| Adrianne Alves
 
 # Questionário <a name="questionario"></a>
 
-| Data | Versão | Descrição | Autor |
---------- | ------ | ------- | -------
-29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira |
-04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
-04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin |
-07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin |
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+29/03/2018 | 0.1 | Questionário - Validação de funcionalidade recarga do R.U no MW| Adrianne Alves e Mateus de Oliveira
+04/04/2018 | 0.2 | Questionário - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin
+04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin
+07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin
 20/05/2018 | 0.5 | Adição de link para pasta de Questionários no drive | Adrianne Alves
 20/05/2018 | 0.51 | Adição de tag para histórico de versões | Adrianne Alves
 07/06/2018 | 0.6 | Questionário sobre identificação de problemas com a matrícula do matriculaweb | Matheus Roberto
