@@ -185,10 +185,7 @@ Data | Versão | Descrição | Autor
 25/04/2018 | 0.5 | Adição do tema Autenticação | Pedro Kelvin
 07/05/2018 | 0.6 | Adição de identificador as histórias e aos épicos | Matheus Roberto
 08/05/2018 | 0.7 | Adição do índice e backlog 0.1 | Vinícius Cantuária
-08/05/2018 | 1.0 | RELEASE | Vinícius Cantuária
-20/05/2018 | 1.1 | Adição de tag para histórico de versões | Adrianne Alves
-20/05/2018 | 1.2 | Adição de tag para cada história | Matheus Roberto
-06/06/2018 | 1.3 | Corrige US27 | Vinícius Cantuária
+06/06/2018 | 0.8 | Correção do US27 | Vinícius Cantuária
 
 # Backlog da Sprint <a name = "backlogSprint">
 
