@@ -142,9 +142,8 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.2 | Adição do UC16 - Selecionar Nível Superior | Vinícius Cantuária
 17/04/2018 | 0.3 | Adição dos Casos de uso de UC06 até UC08 | Pedro Kelvin
 17/04/2018 | 0.4 | Adição dos Casos de uso de UC09 até UC13 | Matheus Roberto
-18/04/2018 | 0.5 | Adição dos Casos de uso de UC17 até  | Vinícius Cantuária
 18/04/2018 | 0.6 | Atualização de numeração dos casos de Uso | Adrianne Alves da Silva
-18/04/2018 | 0.7 | Adição dos Casos de uso UC14, UC15, UC18 e UC24 | Vinícius Cantuária
+18/04/2018 | 0.7 | Adição dos Casos de uso UC14, UC15, US17, UC18 e UC24 | Vinícius Cantuária
 18/04/2018 | 0.8 | Adição dos Casos de uso de UC19 até UC23 | Mateus de Oliveira
 18/04/2018 | 0.9 | Adição de atores a alguns casos de uso | Vinícius Cantuária
 18/04/2018 | 0.10 | Alteração das chaves primárias | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
