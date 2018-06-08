@@ -30,7 +30,6 @@
 * **Inicial**
   * [Cenário](Cenário)
   * [Léxico](Léxico)
-  * [Cenário & Léxico](Cenários-&-Léxicos)
 
 * **Tradicional**
   * [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
