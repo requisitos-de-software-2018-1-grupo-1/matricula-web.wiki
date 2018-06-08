@@ -54,6 +54,7 @@ Data | Versão | Descrição | Autor
 06/04/2018 | 0.3 | Adição do Storytelling com Pré-Rastreabilidade de Ver cursos de graduação de um campus e Ver limite de permanência de um curso | Adrianne Alves
 20/05/2018 | 0.4 | Adição do resultado do Storytelling Ver cursos de graduação e Ver limite de permanência de um curso  | Adrianne Alves
 07/06/2018 | 0.5 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
+08/06/2018 | 0.6 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
 
 # Entrevista <a name="entrevista"></a>
 
