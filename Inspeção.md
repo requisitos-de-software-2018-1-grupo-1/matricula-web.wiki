@@ -11,26 +11,27 @@ Assim, o objetivo básico da aplicação de uma inspeção é verificar se o mod
   - 1 [Metodologia](#metodologiaIns)
   - 2 [Planejamento](#planejamento)
   - 3 [Preparação](#preparacao)
-  - 4 [Checklist](#checklist)
-    - 4.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
-      - 4.1.1 [Rich Picture](#richpicture)
-      - 4.1.2 [Argumentação](#argumentacao)
-    - 4.2 [Priorização](#priorizacao)
-      - 4.2.1 [MoSCoW](#moscow)
-    - 4.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
-      - 4.3.1 [Inicial](#inicial)
-        - 4.3.1.1 [Cenário](#cenario)
-        - 4.3.1.2 [Léxico](#lexico)
-      - 4.3.2 [Tradicional](#tradicional)
-        - 4.3.2.1 [Diagrama de Casos de Uso](#diagrama)
-        - 4.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
-        - 4.3.2.3 [Documentação Suplementar](#suplementar)
-      - 4.3.3 [Ágil](#agil)
-        - 4.3.3.1 [Backlog do Produto](#backlog-produto)
-        - 4.3.3.2 [Backlog da Sprint](#backlog-sprint)
-      - 4.3.4 [Intencional](#intencional)
-        - 4.3.4.1 [NFR Framework](#nfr)
-        - 4.3.4.2 [iStar](#istar)
+  - 4 [Visão Geral](#visaoGeral)
+  - 5 [Checklist](#checklist)
+    - 5.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
+      - 5.1.1 [Rich Picture](#richpicture)
+      - 5.1.2 [Argumentação](#argumentacao)
+    - 5.2 [Priorização](#priorizacao)
+      - 5.2.1 [MoSCoW](#moscow)
+    - 5.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
+      - 5.3.1 [Inicial](#inicial)
+        - 5.3.1.1 [Cenário](#cenario)
+        - 5.3.1.2 [Léxico](#lexico)
+      - 5.3.2 [Tradicional](#tradicional)
+        - 5.3.2.1 [Diagrama de Casos de Uso](#diagrama)
+        - 5.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
+        - 5.3.2.3 [Documentação Suplementar](#suplementar)
+      - 5.3.3 [Ágil](#agil)
+        - 5.3.3.1 [Backlog do Produto](#backlog-produto)
+        - 5.3.3.2 [Backlog da Sprint](#backlog-sprint)
+      - 5.3.4 [Intencional](#intencional)
+        - 5.3.4.1 [NFR Framework](#nfr)
+        - 5.3.4.2 [iStar](#istar)
 
 ## 1. Metodologia <a name = "metodologiaIns"></a>
 
@@ -60,7 +61,7 @@ A alocação de recursos e pessoal envolvido se deu conforme a tabela abaixo:
 | | NFR Framework
 | | iStar
 
-## 3. Visão Geral ## Visão Geral <a name="visaoGeral"></a>
+## 3. Visão Geral <a name="visaoGeral"></a>
 
 A equipe possui um total de 20 artefatos, a partir dos quais pretende-se analisar os 13 principais deles de modo a procurar inconsistências e erros. O processo de inspeção a ser realizado tem como parâmetros de avaliação a adequação do artefato produzido ao modelo deste e regras estabelecidas e a adequação do documento produzido com os objetivos dentro da plataforma matrícula web. Espera-se que a equipe, desempenhando os papeis estabelecidos, possa alcançar a avaliação em sua totalidade, pontuando e corrigindo os erros, dando origem à novas versões dos artefatos. 
 
