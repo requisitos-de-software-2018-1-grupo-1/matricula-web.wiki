@@ -9,9 +9,10 @@ Data | Versão | Descrição | Autor
 16/03/2018 | 0.4 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 16/03/2018 | 0.5 | Explicação do Rich Picture Geral versão 1 e comparação com o atualizado | Adrianne Alves
 16/03/2018 | 0.6 | Adição do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-18/03/2018 | 0.7 | Adição do Rich Picture e explicação de Aluno de Graduação e Coordenador | Adrianne Alves
-20/05/2018 | 0.8 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
-07/06/2018 | 0.9 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+18/03/2018 | 0.7 | Adição e explicação do Rich Picture Coordenador | Adrianne Alves
+18/03/2018 | 0.8 | Adição e explicação do Rich Picture Aluno de Graduação | Adrianne Alves
+20/05/2018 | 0.9 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
+07/06/2018 | 1.0 | Adição de Rich Picture Geral do sistema | Matheus Roberto
 
 # Argumentação <a name="argumentacao"></a>
 
@@ -21,8 +22,9 @@ Data | Versão | Descrição | Autor
 14/03/2018 | 0.1 | Adição do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 14/03/2018 | 0.2 | Adição de versão digital da primeira e segunda versão do ACE Reunião 1 | Adrianne Alves
 19/03/2018 | 0.3 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-25/03/2018 | 0.4 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
-12/04/2018 | 0.5 | Adição de Argumentações individual | Vinícius Cantuária
+20/03/2018 | 0.4 | Criação de versão Digital da segunda versão do ACE Reunião 1 | Adrianne Alves
+25/03/2018 | 0.5 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
+12/04/2018 | 0.6 | Adição de Argumentações individual | Vinícius Cantuária
 
 # Observação Participativa <a name="observacaoParticipativa"></a>
 
@@ -38,7 +40,7 @@ Data | Versão | Descrição | Autor
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
-27/03/2018 | 0.0 | Criação do Documento | Victor Leite
+27/03/2018 | 0.0 | Criação do Documento | Victor Leite 
 28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária
 04/04/2018 | 0.2 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
 05/04/2018 | 0.3 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
@@ -51,10 +53,12 @@ Data | Versão | Descrição | Autor
 13/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 28/03/2018 | 0.1 | Adição do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
 04/04/2018 | 0.2 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
-06/04/2018 | 0.3 | Adição do Storytelling com Pré-Rastreabilidade de Ver cursos de graduação de um campus e Ver limite de permanência de um curso | Adrianne Alves
-20/05/2018 | 0.4 | Adição do resultado do Storytelling Ver cursos de graduação e Ver limite de permanência de um curso  | Adrianne Alves
-07/06/2018 | 0.5 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
-08/06/2018 | 0.6 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
+06/04/2018 | 0.3 | Adição do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
+07/04/2018 | 0.4 | Adição do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+20/05/2018 | 0.5 | Adição do resultado do Storytelling Ver cursos de graduação | Adrianne Alves
+21/05/2018 | 0.6 | Adição do resultado do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+07/06/2018 | 0.7 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
+08/06/2018 | 0.8 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
 
 # Entrevista <a name="entrevista"></a>
 
@@ -153,20 +157,21 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.13 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.14 | Atualização de palavras estrangeiras | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.15 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
-05/06/2018 | 0.16 | Adição de tag para FA01 | Mateus de Oliveira e Vinícius Cantuária
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
-04/05/2018 | 0.1 | Adição de Introdução, Referências, Funcionalidade e Usabilidade | Adrianne Alves
-04/05/2018 | 0.2 | Correção do índice, Confiabilidade e Copyrights | Vinícius Cantuária
-04/05/2018 | 0.3 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
-05/05/2018 | 0.4 | Adição de Interfaces | Matheus Roberto
-05/05/2018 | 0.5 | Adição de Desempenho, Restrições de Design, Requisitos de Sistema de Ajuda, Componentes Adquiridos e Licenciamento | Adrianne Alves
-06/05/2018 | 0.6 | Adição de Suportabilidade | Mateus de Oliveira
-06/05/2018 | 0.7 | Correção de Suportabilidade | Vinícius Cantuária
+04/05/2018 | 0.1 | Adição de Introdução, Referências, Funcionalidade | Adrianne Alves
+04/05/2018 | 0.2 | Adição de Usabilidade | Adrianne Alves
+04/05/2018 | 0.3 | Correção do índice, Confiabilidade e Copyrights | Vinícius Cantuária
+04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
+05/05/2018 | 0.5 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.6 | Adição de Desempenho, Restrições de Design, Requisitos de Sistema de Ajuda | Adrianne Alves
+05/05/2018 | 0.7 | Adição de Componentes Adquiridos e Licenciamento | Adrianne Alves
+06/05/2018 | 0.8 | Adição de Suportabilidade | Mateus de Oliveira
+06/05/2018 | 0.9 | Correção de Suportabilidade | Vinícius Cantuária
 
 # Card <a name = "card">
 
@@ -237,10 +242,11 @@ Data | Versão | Descrição | Autor |
 
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.2 | Produção do SR de Coordenador 0.1 | Adrianne Alves da Silva
 16/05/2018 | 0.3 | Adição do SR do SAA 0.1, Matrícula Web 0.1, Aluno 0.2, Completo 0.2, SD 0.2, Aluno Externo 0.1 e SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
-# Verificação <a name = "inspecao">
+# Inspeção <a name = "inspecao">
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
@@ -252,8 +258,9 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.5 | Atualização da tabela com divisão dos artefatos, Índice Analítico e ordenação de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.6 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.7 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
-25/05/2018 | 0.8 | Correção de conceitos de Verificação | Adrianne Alves
-09/06/2018 | 0.9 | Adição de Referências | Adrianne Alves
+25/05/2018 | 0.8 | Correção Verificação e Inspeção | Adrianne Alves
+09/06/2018 | 0.9 | Adição da metodologia e referências | Adrianne Alves
+09/06/2018 | 1.0 | Correção do índice analítico | Adrianne Alves
 
 # Validação <a name = "validacao">
 
