@@ -16,9 +16,10 @@ Cada símbolo é descrito com noção e impacto.
 
 A equipe se dividiu de modo que contemplasse o maior número de léxicos possíveis, assim, segue abaixo os léxicos.
 
+### Letras <a name="letras">
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
-### A
+### [A](#letras)
 
 | Aluno <a name="aluno"></a>|
 | -- |
@@ -84,9 +85,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Determinar o [fluxo de matérias](#fluxo).
 | Limitar o escopo do [curso](#curso).
 
-### B
+### [B](#letras)
 
-### C
+### [C](#letras)
 
 | Cadeias para a integralização curricular <a name="integralizacaocurricular"> |
 | -- |
@@ -204,7 +205,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | É necessário escolher um curso para ingressar na UNB
 | O curso definirá qual será a sua formação
 
-### D
+### [D](#letras)
 
 | Dados Pessoais <a name="dadospessoais"></a> |
 | -- |
@@ -259,7 +260,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | As [disciplinas](#disciplina) optativas cursadas são contabilizadas no [histórico escolar].
 | As [disciplinas](#disciplina) optativas cursadas são contabilizadas no [quadro resumo](#quadroresumo).
 
-### E
+### [E](#letras)
 
 | Ementa <a name="ementa"> |
 | -- |
@@ -291,7 +292,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | A obtenção de equivalência das [matérias](#disciplina) cursadas são contabilizadas no [histórico escolar](#historicoescolar).
 | A obtenção de equivalência das [matérias](#disciplina) cursadas são contabilizadas no [quadro resumo](#quadroresumo).
 
-### F
+### [F](#letras)
 
 | Falta de Vagas <a name="faltadevagas"></a>|
 | -- |
@@ -325,7 +326,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
 
-### G
+### [G](#letras)
 
 | Grade Horária <a name="gradehoraria"></a> |
 | -- |
@@ -357,7 +358,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Diferencia número de créditos obrigatórios para uma formação.
 | O grau da formação define áreas de concentração de estudo.
 
-### H
+### [H](#letras)
 
 | Habilitação <a name="habilitacao"></a> |
 | -- |
@@ -377,7 +378,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O histórico escolar produz uma linha do tempo que relaciona o desempenho do [aluno](#aluno) ao longo dos semestres cursados.
 | Comprovação do conhecimento obtido em determinadas [matérias](#disciplina).
 
-### I
+### [I](#letras)
 
 | II <a name="ii"> |
 | -- |
@@ -432,11 +433,11 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Interfere na tentativa de conseguir bolsas de projetos, entre outros fatores.
 | É afetado pelas [menções](#menções) que o estudante obtém.
 
-### J
+### [J](#letras)
 
-### K
+### [K](#letras)
 
-### L
+### [L](#letras)
 
 | Lista de Espera <a name="listadeespera"></a>|
 | -- |
@@ -463,7 +464,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O usuário não poderá ver os seus dados sem antes logar no sistema novamente
 | O usuário volta a ter as opções de um visitante no sistema
 
-### M
+### [M](#letras)
 
 | Matrícula <a name="matricula"></a>|
 | -- |
@@ -530,7 +531,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
-### N
+### [N](#letras)
 
 | Nr.Per.Opção <a name="nrperopcao"> |
 | -- |
@@ -546,7 +547,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Restringe a quantidade de [alunos](#aluno) que podem cursar uma determinada disciplina, não podendo exceder aquele limite
 
-### O
+### [O](#letras)
 
 | OBR <a name="obr"></a>|
 | -- |
@@ -594,7 +595,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O [órgão](#orgao) determina uma área de conhecimento.
 | O [órgão](#orgao) permite a classificação de áreas de concentração das disciplinas.
 
-### P
+### [P](#letras)
 
 | Período <a name="periodo"></a> |
 | -- |
@@ -674,7 +675,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Ao escolher a opção pós-graduação o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-graduação
 | Não é possível fazer uma pós-graduação sem antes fazer a [graduação](#graduação)
 
-### Q
+### [Q](#letras)
 
 | Quadro de Resumo <a name="quadroresumo"></a> |
 | -- |
@@ -694,7 +695,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O quadro resumo possibilita o [aluno](#aluno) saber a [permanência mínima](#permanenciaminima) e [máxima](#permanenciamaxima) que ele pode ficar no [curso](Léxico#curso).
 | O quadro resumo possibilita o [aluno](#aluno) saber a quantidade mínima e máxima de créditos a ser cursado por [semestre](#semestre).
 
-### R
+### [R](#letras)
 
 | ReCAPTCHA <a name="recaptcha"></a>|
 | -- |
@@ -719,7 +720,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se [aluno](#aluno) retira a disciplina ofertada na [matrícula](#matricula) vínculada, pode escolher outra [turma](#turma).
 | Se [aluno](#aluno) retira a disciplina, o número de créditos no [semestre](#semestre) é reduzido.
 
-### S
+### [S](#letras)
 
 | Sala de Aula <a name="sala"> |
 | -- |
@@ -801,7 +802,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 | [Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
-### T
+### [T](#letras)
 
 | TJ <a name="tj"></a>|
 | -- |
@@ -883,9 +884,9 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | O [aluno](#aluno) só pode fazer uma refeição por turno.
 
-### U
+### [U](#letras)
 
-### V
+### [V](#letras)
 
 | Vagas Reservadas <a name="vagasreservadas"></a> |
 | -- |
@@ -907,13 +908,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Quando o currículo de um [curso](#curso) está vigente uma nova lista de disciplinas obrigatórias e optativas fica disponível
 | O currículo vigente gera uma nova [oferta de disciplinas](#oferta de disciplina) e professores alocados
 
-### W
+### [W](#letras)
 
-### X
+### [X](#letras)
 
-### Y
+### [Y](#letras)
 
-### Z
+### [Z](#letras)
 
 ***
 
