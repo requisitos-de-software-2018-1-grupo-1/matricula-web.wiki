@@ -253,6 +253,7 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.6 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.7 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
 25/05/2018 | 0.8 | Correção de conceitos de Verificação | Adrianne Alves
+09/06/2018 | 0.9 | Adição de Referências | Adrianne Alves
 
 # Validação <a name = "validacao">
 
