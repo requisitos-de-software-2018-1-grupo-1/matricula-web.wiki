@@ -21,8 +21,8 @@ Faz uso de algumas abstrações específicas. São elas:
 
 A equipe se dividiu de modo que contemplasse o mínimo de cinco cenários por pessoa, assim, a fim de cobrir uma boa quantidade de características do sistema Matrícula Web.
 
-<a name="table"></a>
-ID | Título
+
+ID<a name="table"></a> | Título
 -- | --
 [C01](#cenario01) | Cursar Disciplina
 [C02](#cenario02) | Solicitar Diploma
