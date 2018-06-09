@@ -240,7 +240,7 @@ Data | Versão | Descrição | Autor |
 15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
 16/05/2018 | 0.3 | Adição do SR do SAA 0.1, Matrícula Web 0.1, Aluno 0.2, Completo 0.2, SD 0.2, Aluno Externo 0.1 e SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
-# Inspeção <a name = "inspecao">
+# Verificação <a name = "inspecao">
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
@@ -250,9 +250,9 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.3 | Adição checklist de Rich Picture, Argumentação, Backlog do Produto, Backlog da Sprint e Moscow | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.4 | Adição do planejamento e preparação | Adrianne Alves e Pedro Kelvin
 24/05/2018 | 0.5 | Atualização da tabela com divisão dos artefatos, Índice Analítico e ordenação de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.6 | Correção da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.7 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.8 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
+24/05/2018 | 0.6 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.7 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
+25/05/2018 | 0.8 | Correção de conceitos de Verificação | Adrianne Alves
 
 # Validação <a name = "validacao">
 
