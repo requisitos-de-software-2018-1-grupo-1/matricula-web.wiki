@@ -262,6 +262,7 @@ Data | Versão | Descrição | Autor |
 09/06/2018 | 0.9 | Adição da metodologia e referências | Adrianne Alves
 09/06/2018 | 1.0 | Correção do índice analítico, planejamento e preparação | Adrianne Alves
 09/06/2018 | 1.1 | Adição da visão geral e tópico de aplicação da inspeção | Adrianne Alves
+09/06/2018 | 1.2 | Conclusão da aplicação dos checklists (relação de correções a serem feitas)  | Adrianne Alves
 
 # Validação <a name = "validacao">
 
