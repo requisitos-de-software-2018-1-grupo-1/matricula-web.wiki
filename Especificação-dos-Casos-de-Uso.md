@@ -1,33 +1,33 @@
 [Histórico de Versões](Históricos-de-Revisões#especificacaoCasosUso)
 
-### Índice dos Casos de Uso
+ID <a name="table"></a>| Título
+-- | --
+[UC01](#UC01) | Matricular em Disciplina
+[UC02](#UC02) | Solicitar Diploma
+[UC03](#UC03) | Trancar Matrícula Geral
+[UC04](#UC04) | Visualizar Saldo do Restaurante Universitário
+[UC05](#UC05) | Visualizar Oferta de Disciplinas
+[UC06](#UC06) | Confirmar Lista de Espera
+[UC07](#UC07) | Visualizar Dados
+[UC08](#UC08) | Trancar Disciplina
+[UC09](#UC09) | Fazer Logout do Sistema
+[UC10](#UC10) | Visualizar histórico escolar
+[UC11](#UC11) | Visualizar IRA
+[UC12](#UC12) | Retirar Disciplina
+[UC13](#UC13) | Visualizar resultado da matrícula
+[UC14](#UC14) | Visualizar Histórico Escolar
+[UC15](#UC15) | Visualizar Quadro Resumo
+[UC16](#UC16) | Selecionar Nível Superior
+[UC17](#UC17) | Visualizar Curso
+[UC18](#UC18) | Realizar Login
+[UC19](#UC19) | Confirmar Cadastro no MW
+[UC20](#UC20) | Recuperar Senha
+[UC21](#UC21) | Editar dados pessoais
+[UC22](#UC22) | Imprimir Quadro Resumo
+[UC23](#UC23) | Resolver _reCAPTCHA_
+[UC24](#UC24) | Visualizar Disciplina
 
-  * [UC01 - Matricular em Disciplina](#UC01)
-  * [UC02 - Solicitar Diploma](#UC02)
-  * [UC03 - Trancar Matrícula Geral](#UC03)
-  * [UC04 - Visualizar Saldo do Restaurante Universitário](#UC04)
-  * [UC05 - Visualizar Oferta de Disciplinas](#UC05)
-  * [UC06 - Confirmar Lista de Espera](#UC06)
-  * [UC07 - Visualizar Dados](#UC07)
-  * [UC08 - Trancar Disciplina](#UC08)
-  * [UC09 - Fazer Logout do Sistema](#UC09)
-  * [UC10 - Visualizar histórico escolar](#UC10)
-  * [UC11 - Visualizar IRA](#UC11)
-  * [UC12 - Retirar Disciplina](#UC12)
-  * [UC13 - Visualizar resultado da matrícula](#UC13)
-  * [UC14 - Visualizar Histórico Escolar](#UC14)
-  * [UC15 - Visualizar Quadro Resumo](#UC15)
-  * [UC16 - Selecionar Nível Superior](#UC16)
-  * [UC17 - Visualizar Curso](#UC17)
-  * [UC18 - Realizar Login](#UC18)
-  * [UC19 - Confirmar Cadastro no MW](#UC19)
-  * [UC20 - Recuperar Senha](#UC20)
-  * [UC21 - Editar dados pessoais](#UC21)
-  * [UC22 - Imprimir Quadro Resumo](#UC22)
-  * [UC23 - Resolver _reCAPTCHA_](#UC23)
-  * [UC24 - Visualizar Disciplina](#UC24)
-
-## UC01 - Matricular em Disciplina <a name="UC01"></a>
+## [UC01](#table) - Matricular em Disciplina <a name="UC01"></a>
 
 FP01 - Matricular em Disciplina
 
@@ -109,7 +109,7 @@ FP01 - Matricular em Disciplina
 
   * O sistema apresentar mensagem informando sucesso na matrícula do aluno.
 
-## UC02 - Solicitar Diploma <a name="UC02"></a>
+## [UC02](#table) - Solicitar Diploma <a name="UC02"></a>
 
 FP02 - Solicitar Diploma
 
@@ -154,7 +154,7 @@ FP02 - Solicitar Diploma
 
   * O sistema apresentar mensagem informando sucesso na solicitação de diploma.
 
-## UC03 - Trancar Matrícula Geral <a name="UC03"></a>
+## [UC03](#table) - Trancar Matrícula Geral <a name="UC03"></a>
 
 FP03 - Trancar Matrícula Geral
 
@@ -193,7 +193,7 @@ FP03 - Trancar Matrícula Geral
 
   * O sistema apresentar mensagem informando sucesso no trancamento geral.
 
-## UC04 - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
+## [UC04](#table) - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
 
 FP04 - Visualizar Saldo do Restaurante Universitário
 
@@ -234,7 +234,7 @@ FP04 - Visualizar Saldo do Restaurante Universitário
 
   * O sistema apresentar o saldo disponível.
 
-## UC05 - Visualizar Oferta de Disciplinas <a name="UC05"></a>
+## [UC05](#table) - Visualizar Oferta de Disciplinas <a name="UC05"></a>
 
   FP05 - Visualizar Oferta de Disciplinas
 
@@ -293,7 +293,7 @@ FP04 - Visualizar Saldo do Restaurante Universitário
 
   * O sistema apresentar a listagem das disciplinas ofertadas.
 
-## UC06 - Confirmar Lista de Espera <a name="UC06"></a>
+## [UC06](#table) - Confirmar Lista de Espera <a name="UC06"></a>
 
 FP06 - Confirmar lista de espera
 
@@ -338,7 +338,7 @@ FP06 - Confirmar lista de espera
 
   * O sistema inserir o aluno na fila de espera.
 
-## UC07 - Visualizar dados <a name="UC07"></a>
+## [UC07](#table) - Visualizar dados <a name="UC07"></a>
 
 FP07 - Visualizar dados
 
@@ -376,7 +376,7 @@ FP07 - Visualizar dados
 
   * O aluno ter visualizado seus dados com sucesso.
 
-## UC08 - Trancar disciplina <a name="UC08"></a>
+## [UC08](#table) - Trancar disciplina <a name="UC08"></a>
 
 FP08 - Visualizar dados
 
@@ -422,7 +422,7 @@ FP08 - Visualizar dados
   * O aluno estará desmatriculado de uma disciplina
 
 
-## UC09 - Fazer logout do sistema <a name="UC09"></a>
+## [UC09](#table) - Fazer logout do sistema <a name="UC09"></a>
 
 FP09 - Fazer logout do sistema
 
@@ -456,7 +456,7 @@ FP09 - Fazer logout do sistema
 * O aluno está deslogado do sistema.
 
 
-## UC10 - Visualizar histórico escolar <a name="UC10"></a>
+## [UC10](#table) - Visualizar histórico escolar <a name="UC10"></a>
 
 FP10 - Visualizar histórico escolar
 
@@ -504,7 +504,7 @@ FP10 - Visualizar histórico escolar
 
   * O Visualização do histórico escolar.
 
-## UC11 - Visualizar IRA <a name="UC11"></a>
+## [UC11](#table) - Visualizar IRA <a name="UC11"></a>
 
 FP11 - Visualizar IRA
 
@@ -539,7 +539,7 @@ FP11 - Visualizar IRA
 
   * O Visualização do Índice de Rendimento Acadêmico do aluno.
 
-## UC12 - Retirar disciplina <a name="UC12"></a>
+## [UC12](#table) - Retirar disciplina <a name="UC12"></a>
 
 FP12 - Retirar disciplina
 
@@ -589,7 +589,7 @@ FP12 - Retirar disciplina
 
   * O aluno irá conseguir retirar a matrícula indesejada.
 
-## UC13 - Visualizar Resultado da matrícula <a name="UC13"></a>
+## [UC13](#table) - Visualizar Resultado da matrícula <a name="UC13"></a>
 
 FP13 - Visualizar Resultado da matrícula
 
@@ -629,7 +629,7 @@ FP13 - Visualizar Resultado da matrícula
 
   * O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
 
-## UC14 - Visualizar Histórico Escolar <a name="UC14"></a>
+## [UC14](#table) - Visualizar Histórico Escolar <a name="UC14"></a>
 
 FP14 - Visualizar Histórico Escolar
 
@@ -665,7 +665,7 @@ FP14 - Visualizar Histórico Escolar
 
   * Não se aplica.
 
-## UC15 - Visualizar Quadro Resumo <a name="UC15"></a>
+## [UC15](#table) - Visualizar Quadro Resumo <a name="UC15"></a>
 
 FP15 - Visualizar Quadro Resumo
 
@@ -701,7 +701,7 @@ FP15 - Visualizar Quadro Resumo
 
   * Não se aplica.
 
-## UC16 - Selecionar Nível Superior <a name="UC16"></a>
+## [UC16](#table) - Selecionar Nível Superior <a name="UC16"></a>
 
 FP16 - Selecionar Nível Superior
 
@@ -743,7 +743,7 @@ FP16 - Selecionar Nível Superior
 
   * Não se aplica.
 
-## UC17 - Visualizar Curso <a name="UC17"></a>
+## [UC17](#table) - Visualizar Curso <a name="UC17"></a>
 
 FP17 - Visualizar Curso
 
@@ -781,7 +781,7 @@ FP17 - Visualizar Curso
 
   * Não se aplica.
 
-## UC18 - Realizar Login <a name="UC18"></a>
+## [UC18](#table) - Realizar Login <a name="UC18"></a>
 
 FP18 - Realizar Login
 
@@ -830,7 +830,7 @@ FP18 - Realizar Login
 
   * Não se aplica.
 
-## UC19 - Confirmar cadastro no Matricula Web <a name="UC19"></a>
+## [UC19](#table) - Confirmar cadastro no Matricula Web <a name="UC19"></a>
 
 FP19 - Confirmar cadastro no Matricula Web
 
@@ -890,7 +890,7 @@ FP19 - Confirmar cadastro no Matricula Web
 
   * O sistema salvar as alterações feitas pelo aluno.
 
-## UC20 - Recuperar Senha <a name="UC20"></a>
+## [UC20](#table) - Recuperar Senha <a name="UC20"></a>
 
 FP20 - Recuperar senha no matrícula web
 
@@ -956,7 +956,7 @@ FP20 - Recuperar senha no matrícula web
 
   * O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
 
-## UC21 - Editar Dados Pessoais <a name="UC21"></a>
+## [UC21](#table) - Editar Dados Pessoais <a name="UC21"></a>
 
 FP21 - Editar dados pessoais no matrícula web
 
@@ -996,7 +996,7 @@ FP21 - Editar dados pessoais no matrícula web
 
   * O sistema deve guardar as novas informações enviadas pelo aluno.
 
-## UC22 - Imprimir Quadro Resumo <a name="UC22"></a>
+## [UC22](#table) - Imprimir Quadro Resumo <a name="UC22"></a>
 
 FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
@@ -1034,7 +1034,7 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
   * O sistema deve abrir a página de impressão do sistema operacional.
 
-## UC23 - Resolver _reCAPTCHA_ <a name="UC23"></a>
+## [UC23](#table) - Resolver _reCAPTCHA_ <a name="UC23"></a>
 
 FP23 - Resolver _reCAPTCHA_
 
@@ -1077,7 +1077,7 @@ FP23 - Resolver _reCAPTCHA_
 
   * O sistema deve permitir que o usuário faça o login.
 
-## UC24 - Visualizar Disciplina <a name="UC24"></a>
+## [UC24](#table) - Visualizar Disciplina <a name="UC24"></a>
 
 FP24 - Visualizar Disciplina
 
