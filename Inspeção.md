@@ -12,26 +12,29 @@ Assim, o objetivo básico da aplicação de uma inspeção é verificar se o mod
   - 2 [Planejamento](#planejamento)
   - 3 [Preparação](#preparacao)
   - 4 [Visão Geral](#visaoGeral)
-  - 5 [Checklist](#checklist)
-    - 5.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
-      - 5.1.1 [Rich Picture](#richpicture)
-      - 5.1.2 [Argumentação](#argumentacao)
-    - 5.2 [Priorização](#priorizacao)
-      - 5.2.1 [MoSCoW](#moscow)
-    - 5.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
-      - 5.3.1 [Inicial](#inicial)
-        - 5.3.1.1 [Cenário](#cenario)
-        - 5.3.1.2 [Léxico](#lexico)
-      - 5.3.2 [Tradicional](#tradicional)
-        - 5.3.2.1 [Diagrama de Casos de Uso](#diagrama)
-        - 5.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
-        - 5.3.2.3 [Documentação Suplementar](#suplementar)
-      - 5.3.3 [Ágil](#agil)
-        - 5.3.3.1 [Backlog do Produto](#backlog-produto)
-        - 5.3.3.2 [Backlog da Sprint](#backlog-sprint)
-      - 5.3.4 [Intencional](#intencional)
-        - 5.3.4.1 [NFR Framework](#nfr)
-        - 5.3.4.2 [iStar](#istar)
+  - 5 [Inspeção](#apInspecao) 
+  - 5.1 [Checklist](#checklist)
+    - 5.1.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
+      - 5.1.1.2 [Rich Picture](#richpicture)
+      - 5.1.1.3 [Argumentação](#argumentacao)
+    - 5.1.2 [Priorização](#priorizacao)
+      - 5.1.2.1 [MoSCoW](#moscow)
+    - 5.1.3[Modelagem de Requisitos](#modelagem-de-requisitos)
+      - 5.1.3.1 [Inicial](#inicial)
+        - 5.1.3.1.1 [Cenário](#cenario)
+        - 5.1.3.1.2 [Léxico](#lexico)
+      - 5.1.3.2 [Tradicional](#tradicional)
+        - 5.1.3.2.1 [Diagrama de Casos de Uso](#diagrama)
+        - 5.1.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
+        - 5.1.3.2.3 [Documentação Suplementar](#suplementar)
+      - 5.1.3.3 [Ágil](#agil)
+        - 5.1.3.3.1 [Backlog do Produto](#backlog-produto)
+        - 5.1.3.3.2 [Backlog da Sprint](#backlog-sprint)
+      - 5.1.3.4 [Intencional](#intencional)
+        - 5.1.3.4.1 [NFR Framework](#nfr)
+        - 5.1.3.4.2 [iStar](#istar)
+  - 6 [Correção](#correcao)
+    
 
 ## 1. Metodologia <a name = "metodologiaIns"></a>
 
@@ -68,6 +71,10 @@ A equipe possui um total de 20 artefatos, a partir dos quais pretende-se analisa
 ## 4. Preparação <a name="preparacao"></a>
 
 Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica de todos os artefatos criados, para possibilitar um melhor entendimento a respeito da forma como estes funcionam a fim de aplicar as técnicas de forma mais coerente aos artefatos produzidos pelo grupo. Tendo em vista essa necessidade, as fontes de informação principais são os materiais da disciplina que serviram de apoio, inclusive, para a elaboração dos checklists.
+
+## 5. Inspeção <a name="apInspecao"></a>
+
+Como dito anteriormente, a inspeção foi realizada por meio da aplicação de checklists destinados a cada artefato a ser observado. Abaixo seguem os checklist e o resultado final da sua aplicação, advindo do consenso entre cada dupla e avaliação dos demais. 
 
 ## 5. Checklist <a name="checklist"></a>
 
@@ -295,5 +302,57 @@ que exija ação direta de um dos atores envolvidos;
 - [ ] Tentar utilizar herança no diagrama (Ex.: De aluno de graduação para aluno de pós-graduação); # verificar utilidade para tal
 - [ ] O maior número possível de impactos de tarefas em softgoals deve estar presente no diagrama;
 
+## 6 Correção 
+
+Conforme aplicação do questionário obtermos os seguintes pontos a serem melhorados : 
+
+| Artefato | Aspectos a serem melhorados ou corrigidos
+| -- | --
+| Rich Picture Modelo Inicial | * Representar atores faltantes 
+| | * Dar foco maior aos processos importantes para o negócio
+| | * Dar um sentido maior de fluxo
+| Rich Picture Modelo Geral| * Representar atores faltantes 
+| | * Criar richpictures mais específicos
+| Rich Picture Matrícula do Aluno| * Representar atores faltantes 
+| | * Representar um problema central 
+| Argumentação | * Sem inconsistências observadas, mas seria interessante a elaboração de outros
+| MoSCoW | * Adicionar rastreabilidade requisito e história do backlog do produto
+| Backlog do produto | * Representar features que sejam necessárias 
+| | * Adicionar tasks às histórias
+| | * Adicionar código de identificação às histórias de usuário 
+| Backlog da sprint | * Corrigir correspondência entre código da história no backlog do produto e da sprint 
+| Diagrama de Casos de Uso | * Especificar os 5 casos de uso que não se encontram no diagrama 
+| | * Adicionar os atores coordenador, visitante e secretaria ao diagrama
+| | * Fazer modificações para produzir equivalência com os cenários produzidos
+| | * Adicionar novos diagramas para funcionalidades específicas
+| Especificações dos Casos de Uso | * Adicionar casos de uso que estão faltando
+| | * Padronizar as descrições
+| | * Descrever pós condições faltantes
+| Documentação Suplementar | * Adicionar requisitos de manutenabilidade
+| | * Aprofundar descrição de alguns requisitos
+| | * Adicionar subtópicos para melhor organização
+| Cenário | * Definir usuários faltantes
+| | * Distinguir usuários que exercem funções diferentes no sistema
+| | * Adicionar cenários faltantes :  Mudar a senha, Reajuste com o Coordenador, Filtrar Disciplina por horário disponível, Solicitação de mudança de curso, Visualizar menções, Verificar Alunos não atendidos por falta de vagas, Visualizar posição no fluxo, Visualizar turno da disciplina
+| | * Melhorar denominação de alguns cenários
+| | * Adicionar links para os léxicos faltantes: logout, oferta de disciplinas, quadro de resumo, reCAPTCHA, 
+ secretaria, senha e trancamento geral
+| | * Corrigir erros de digitação
+| Léxico | * Detalhar noção dos léxicos
+| | * Atualizar impactos englobando todas as ocorrências do mesmo na aplicação
+| | * Adicionar versão plural dos léxicos
+| | * Referenciar ocorrências de cada léxico no próprio documento
+| | * Referenciar léxicos faltantes nos cenários
+| NFR Framework | * Colocar nomes mais claros em softgoals
+| | * Incluir impactos faltantes entre softgoals
+| | * Adicionar Claims sobre altos impactos
+| | * Enumerar Operacionalizações no softgoal de Interface [Sistema], indicando ações concretas a ser realizadas
+| | * Homogeneizar uso de ands e ors entre tipos de operacionalizações e softgoals
+| iStar | * Conectar tasks que não estejam ligadas à  nenhuma hardgoal ou softgoal
+| | * Colocar dependências faltantes dos atores
+| | * Clarificar os textos das labels 
+| | * Adicionar herança necessária
+
+Tendo isso em mente, a equipe destinou um esforço para refatoração dos artefatos. A parte de acompanhamento consiste em apenas uma fase após a inspeção, referente à entrega do trabalho final para a disciplina de requisitos, motivadora do desenvolvimento de todos os artefatos apresentados nesse github.
 
 [**Drive do artefato**](https://drive.google.com/open?id=1ONjm1mgpvbHTXtS-X0ywv8qxTU9VVymeB67Ac_wyfWs)
