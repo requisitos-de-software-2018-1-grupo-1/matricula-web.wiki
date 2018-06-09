@@ -1,5 +1,4 @@
 [Histórico de Revisão](Históricos-de-Revisões#inspecao)
-[Drive](https://drive.google.com/open?id=1ONjm1mgpvbHTXtS-X0ywv8qxTU9VVymeB67Ac_wyfWs)
 
 # Inspeção
 
@@ -35,7 +34,16 @@ Assim, o objetivo básico da aplicação de uma inspeção é verificar se o mod
 
 ## 1. Metodologia <a name = "metodologiaIns"></a>
 
-Tendo em vista a natureza das atividades da equipe destina a realizar essa verificação, o grupo acordou a necessidade de uma metodologia própria, fugindo um pouco das figuras bem estabelecidas de avaliador e inspetor, de modo que todos puderam executar esse papel. Assim, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre eles, conforme expresso na tabela abaixo.
+Tendo em vista a natureza das atividades da equipe destinada a realizar essa verificação, o grupo acordou a necessidade de uma metodologia própria, fugindo um pouco das figuras bem estabelecidas de avaliador e inspetor, de modo que todos puderam executar esse papel. Assim, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre eles, como é possível visualizar no planejamento.
+
+Cada par montou o próprio checklist, de modo que entre os dois membros um revisasse e sugerisse alterações. Estando consolidados os checklists, cada dupla aplicou individualmente o checklist nos documentos referentes e os resultados de ambos foram consolidados nos expressos abaixo. Essa dinâmica pode ser vista de modo mais pontual no [drive](https://drive.google.com/drive/folders/1rjSv8j5UpKjUcqe4ghOG6f7fXBTFAGfs). Com essa etapa concluída, houve um esforço da equipe para atualizar ou corrigir os problemas levantados. É preciso salientar que o exercício dessa atividade foi completamente aberto, de modo que uma dupla revisou também a atuação da outra.
+
+## 2. Planejamento <a name="planejamento"></a>
+
+O planejamento da inspeção se deu conforme explicitado na metodologia acima, de modo que a equipe se dividiu em duplas e cada dupla representou, nessa atividade, o papel do moderador. Assim, a inspeção foi realizada sobre artefatos gerados pela equipe a respeito do sistema matrícula web, com o objetivo de levantar possíveis erros cometidos no processo. São eles: [Rich Picture](Rich-Picture), [Argumentação](Argumentação), [MoSCoW](MoSCoW), [Cenário](Cenário), [Léxico](Léxico), [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso), [Especificações dos Casos de Uso](Especificação-dos-Casos-de-Uso), [Documentação Suplementar](Documentação-Suplementar), [Backlog do Produto](Backlog-do-Produto), [Backlog da Sprint](Backlog-da-Sprint), [NFR Framework](NFR-Framework) e [iStar](iStar). Definiu-se que a inspeção a ser realizada utilizaria de checklists para obter as informações, como expresso na metodologia.
+
+A alocação de recursos e pessoal envolvido se deu conforme a tabela abaixo:
+
 
 | Par | Documentos
 | -- | --
@@ -52,15 +60,12 @@ Tendo em vista a natureza das atividades da equipe destina a realizar essa verif
 | | NFR Framework
 | | iStar
 
-Cada par montou o próprio checklist, de modo que entre os dois membros um revisasse e sugerisse alterações. Estando consolidados os checklists, cada dupla aplicou individualmente o checklist nos documentos referentes e os resultados de ambos foram consolidados nos expressos abaixo. Essa dinâmica pode ser vista de modo mais pontual no [drive](https://drive.google.com/drive/folders/1rjSv8j5UpKjUcqe4ghOG6f7fXBTFAGfs). Com essa etapa concluída, houve um esforço da equipe para atualizar ou corrigir os problemas levantados. É preciso salientar que o exercício dessa atividade foi completamente aberto, de modo que uma dupla revisou também a atuação da outra.
-
-## 2. Planejamento <a name="planejamento"></a>
-
-O planejamento da inspeção se deu conforme explicitado na metodologia acima, de modo que a equipe se dividiu em duplas e cada dupla representou, nessa atividade, o papel do moderador. Assim, a inspeção foi realizada sobre artefatos gerados pela equipe a respeito do sistema matrícula web, com o objetivo de levantar possíveis erros cometidos no processo. São eles: [Rich Picture](Rich-Picture), [Argumentação](Argumentação), [MoSCoW](MoSCoW), [Cenário](Cenário), [Léxico](Léxico), [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso), [Especificações dos Casos de Uso](Especificação-dos-Casos-de-Uso), [Documentação Suplementar](Documentação-Suplementar), [Backlog do Produto](Backlog-do-Produto), [Backlog da Sprint](Backlog-da-Sprint), [NFR Framework](NFR-Framework) e [iStar](iStar). Definiu-se que a inspeção a ser realizada utilizaria de checklists para obter as informações, como dito na metodologia.
-
 ## 3. Preparação <a name="preparacao"></a>
 
 Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica de todos os artefatos criados, para possibilitar um melhor entendimento a respeito da forma como estes funcionam a fim de aplicar as técnicas de forma mais coerente aos artefatos produzidos pelo grupo. Tendo em vista essa necessidade, as fontes de informação principais são os materiais da disciplina que serviram de apoio, inclusive, para a elaboração dos checklists.
+
+## Visão Geral <a name="visaoGeral"></a>
+
 
 ## 4. Checklist <a name="checklist"></a>
 
@@ -287,3 +292,6 @@ que exija ação direta de um dos atores envolvidos;
 - [ ] Todas as labels devem ter textos claros e concisos;
 - [ ] Tentar utilizar herança no diagrama (Ex.: De aluno de graduação para aluno de pós-graduação); # verificar utilidade para tal
 - [ ] O maior número possível de impactos de tarefas em softgoals deve estar presente no diagrama;
+
+
+[**Drive do artefato**](https://drive.google.com/open?id=1ONjm1mgpvbHTXtS-X0ywv8qxTU9VVymeB67Ac_wyfWs)
