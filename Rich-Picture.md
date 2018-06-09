@@ -1,5 +1,4 @@
 [Histórico de Revisões](Históricos-de-Revisões#richPicture)
-[Drive](https://drive.google.com/drive/folders/1EjhDMxKUJuw_elg6WrM4dNyHC9GyeAlt)
 
 <p align = "justify"> Na modelagem de um programa existem muitos aspectos envolvidos e, sendo essa atividade intimamente ligada ao cliente, é preciso que o mesmo expresse suas ideias, sendo assim, é necessário que não seja utilizada linguagem técnica com um cliente que não é técnico, pois não o permite compreender os aspectos envolvidos na concepção do sistema. Nesse sentido, o rich picture consiste em um artefato de pré-rastreabilidade focado na representação de ideias de maneira menos formal, o que deixa mais claro pro cliente o que está sendo concebido e o possibilita introduzir novas ideias e auxiliar a equipe de desenvolvimento no entendimento do problema e aspectos obscuros à ele.
 
@@ -89,4 +88,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Adrianne Alves como uma versão ilustrativa das atividades do aluno de graduação dentro do sistema.</p>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Aluno.jpeg)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Aluno.jpeg)
+
+-- [Link para o drive](https://drive.google.com/drive/folders/1EjhDMxKUJuw_elg6WrM4dNyHC9GyeAlt)
