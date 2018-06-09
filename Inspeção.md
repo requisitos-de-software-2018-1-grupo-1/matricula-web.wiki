@@ -335,8 +335,7 @@ Conforme aplicação do questionário obtermos os seguintes pontos a serem melho
 | | * Distinguir usuários que exercem funções diferentes no sistema
 | | * Adicionar cenários faltantes :  Mudar a senha, Reajuste com o Coordenador, Filtrar Disciplina por horário disponível, Solicitação de mudança de curso, Visualizar menções, Verificar Alunos não atendidos por falta de vagas, Visualizar posição no fluxo, Visualizar turno da disciplina
 | | * Melhorar denominação de alguns cenários
-| | * Adicionar links para os léxicos faltantes: logout, oferta de disciplinas, quadro de resumo, reCAPTCHA, 
- secretaria, senha e trancamento geral
+| | * Adicionar links para os léxicos faltantes: logout, oferta de disciplinas, quadro de resumo, reCAPTCHA, secretaria, senha e trancamento geral
 | | * Corrigir erros de digitação
 | Léxico | * Detalhar noção dos léxicos
 | | * Atualizar impactos englobando todas as ocorrências do mesmo na aplicação
