@@ -1,14 +1,13 @@
 [Histórico de Revisão](Históricos-de-Revisões#inspecao)
+[Drive](https://drive.google.com/open?id=1ONjm1mgpvbHTXtS-X0ywv8qxTU9VVymeB67Ac_wyfWs)
 
 # Inspeção
 
-Para fazer a verificação do trabalho realizado até agora, utilizamos a estratégia de inspeções.
+Para fazer a verificação do trabalho realizado até agora, utilizamos o método de inspeção, que segundo Fagan, possui seis passos principais: Planejamento, visão Geral, preparação, inspeção, correção e Acompanhamento. Neste documento está contemplado o passo da inspeção propriamente dito. Esse tipo de abordagem, no que diz respeito à definição dos requisitos, atua na verificação de artefatos de elicitação ou não que os envolvam, quer eles sejam produzidos por clientes, e sem uma estrutura própria, ou produzidos por Engenheiros de Software/Requisitos, o que o configura, nesse caso, como uma lista de requisitos.
 
-Inspeções podem ser aplicadas na definição de requisitos para a verificação em documentos de requisitos, quer eles sejam produzidos por clientes, e sem uma estrutura própria, ou produzidos por Engenheiros de Software/Requisitos, sendo, nesse caso, uma lista de requisitos.
+Assim, o objetivo básico da aplicação de uma inspeção é verificar se o modelo de requisitos está de acordo com a notação do modelo e com o que se espera deste. No que tange a disciplina de requisitos, a equipe adotou uma metodologia própria de aplicação, como será relatado abaixo.
 
-O objetivo básico das Inspeções é verificar se o modelo de requisitos está de acordo com a notação do modelo e com o que se espera desse modelo.
-
-Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre os pares.
+o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre eles, conforme expresso na tabela abaixo.
 
 | Par | Documentos
 | -- | --
@@ -24,6 +23,7 @@ Para realizar esta atividade, o grupo foi separado em 3 pares e todos os documen
 | | Léxico
 | | NFR Framework
 | | iStar
+
 
 ## Índice Analítico
 
