@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#backlogProduto)
+[Histórico de Versões](Históricos-de-Revisões#backlogProduto)
 
 ### Índice
   * Versão

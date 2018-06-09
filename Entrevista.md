@@ -1,4 +1,4 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#entrevista)
+[Histórico de Versões](Históricos-de-Revisões#entrevista)
 
 #### [Entrevistas no Repositório da Equipe](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Elicitação%20de%20Requisitos/Entrevista/Perguntas)
 

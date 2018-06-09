@@ -1,6 +1,4 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoArgumentacao)
-
-#### [Pasta do drive com os ACE's](https://drive.google.com/open?id=1vPFxZiiJnNSrncgHqNWcFSkHm3dDb_9b)
+[Histórico de Versões](Históricos-de-Revisões#argumentacao)
 
 ## Framework de Avaliação da Aceitabilidade (ACE)
 

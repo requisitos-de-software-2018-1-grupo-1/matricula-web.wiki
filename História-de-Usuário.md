@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#historicoUsuario)
+[Histórico de Versões](Históricos-de-Revisões#historicoUsuario)
 
 # Versão 1.0
 

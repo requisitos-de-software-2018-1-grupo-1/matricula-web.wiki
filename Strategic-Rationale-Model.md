@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#sr)
+[Histórico de Versões](Históricos-de-Revisões#sr)
 
 ## Índice
   * 1 [Aluno](#aluno)

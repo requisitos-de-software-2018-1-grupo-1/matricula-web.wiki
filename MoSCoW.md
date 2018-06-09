@@ -1,4 +1,4 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#moscow)
+[Histórico de Versões](Históricos-de-Revisões#moscow)
 
 ## Sobre a Técnica
 

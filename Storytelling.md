@@ -1,4 +1,4 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#storytelling)
+[Histórico de Versões](Históricos-de-Revisões#storytelling)
 
 #### [Pasta do drive com os Storytelling](https://drive.google.com/open?id=1nr3g36micAZ8QeVRnTeoBk_7py8a-B78)
 
@@ -50,11 +50,11 @@ Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A 
 
 Marina é uma moça que está no segundo ano do ensino médio numa escola pública do Distrito Federal e ainda não sabe para qual o curso deseja utilizar a sua nota do enem no próximo ano. Sua mãe disse que não deixará que ela ela saia do Gama para fazer um curso superior, então Marina tem uma decisão a tomar : Deve estudar no Gama em uma universidade pública. Ela pesquisou e viu que a melhor universidade da região é a Universidade de Brasília, entretanto, está numa situação complicada pois nem mesmo sabe quais são os cursos oferecidos pela Faculdade do Gama.
 
-Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só demonstram as disciplinas ofertadas. 
+Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só demonstram as disciplinas ofertadas.
 
 Olhando mais um pouco, para sua sorte ela encontrou de cara uma aba chamada ‘curso’ e percebeu que ao clicar no símbolo ‘+’ ao lado aparecia exatamente o que ela procurava, o campus do Gama.
 
-Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do campus ‘Gama’, como ela queria. 
+Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do campus ‘Gama’, como ela queria.
 
 Percebeu que havia um total de 6 cursos existentes no campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com informações sobre a ‘modalidade’ e o ‘turno’.
 
@@ -63,9 +63,9 @@ Percebeu que havia um total de 6 cursos existentes no campus e que apesar de exi
 
 Número | Requisito
 -- | --
-1 | O usuário deve ser capaz de pesquisar por um curso 
+1 | O usuário deve ser capaz de pesquisar por um curso
 2 | O usuário deve ser capaz de selecionar um campus a qualquer momento
-3 | O usuário deve ser capaz de visualizar os cursos de um campus 
+3 | O usuário deve ser capaz de visualizar os cursos de um campus
 4 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
 5 | O usuário deve ser capaz de visualizar as informações de um curso
 
@@ -75,12 +75,12 @@ Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A 
 
 Marina conseguiu visualizar os cursos de graduação do campus do Gama, mas saiu da plataforma sem saber qual o tempo de duração de nenhum deles. Ela tinha ouvido dizer que engenharia durava 6 anos, mas não estava certa disso. Ela visitou novamente o matrícula web, foi em ‘Curso’ e selecionou o ‘Gama’.
 
-Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa, mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’. Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda assim não sabia ao certo que curso fazer. 
+Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa, mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’. Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda assim não sabia ao certo que curso fazer.
 
 Ela clicou sobre o nome do curso de engenharia de energia, viu que na nova página havia um botão de ‘fluxo’ e outro de ‘currículo’, além de uma tabela com informações sobre créditos a serem cursados e quantidade de horas
 de extensão.
 
-Procurando na tabela de informações observou que havia ‘Limite de permanência mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade se encontrava essa informação. 
+Procurando na tabela de informações observou que havia ‘Limite de permanência mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade se encontrava essa informação.
 
 Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela concluiu o que significa 5 anos.
 
@@ -88,10 +88,10 @@ Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplin
 
 Número | Requisito
 -- | --
-1 | O usuário deve ser capaz de pesquisar por um curso 
-2 | O usuário deve ser capaz de selecionar o curso de um campus 
+1 | O usuário deve ser capaz de pesquisar por um curso
+2 | O usuário deve ser capaz de selecionar o curso de um campus
 3 | O usuário deve ser capaz de visualizar as informações de um curso
-4 | O usuário deve ser capaz de visualizar o fluxo de um curso 
+4 | O usuário deve ser capaz de visualizar o fluxo de um curso
 
 ***
 
@@ -113,8 +113,8 @@ Após fazer o que gostaria Ronaldo clica em sair para fazer o logout do sistema.
 
 Número | Requisito
 -- | --
-1 | O sistema deve ser capaz de autenticar o usuário 
-2 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação 
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
 3 | O usuário deve ser capaz de visualizar a sua grade horária
 4 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 5 | O usuário deve ser capaz de fazer o logout
@@ -124,18 +124,18 @@ Número | Requisito
 
 Abaixo, segue o resultado da aplicação da técnica por **Mateus de Oliveira** . Através de uma conversa com a recém formada Jéssica.
 
-Jéssica é uma estudante de graduação do 10º de Arquitetura que irá se formar neste semestre. Mesmo estando em seu último semestre Jessica ainda pegou outras matérias para completar seus créditos de módulo livre e agregar valor ao seu currículo como Libras e Programação. 
- 
-Por ser formanda a opção de Solicitar Diploma foi liberada para Jéssica, ao entrar no sistema na aba "SERVIÇOS" da sidebar a única opção era esta. Jéssica resolveu clicar nesta opção e descobriu que parte da sua documentação ainda estava pendente para levar ao SAA, o documento em questão era o comprovante de votação. 
- 
-Jéssica então levou toda a documentação necessária ao SAA, e confirmou com os funcionários se era necessário mais alguma coisa, os funcionários disseram que não, pois ao solicitar o diploma o sistema automaticamente faz a requisição, e com a documentação em dia não é necessário refazer o pedido. 
- 
+Jéssica é uma estudante de graduação do 10º de Arquitetura que irá se formar neste semestre. Mesmo estando em seu último semestre Jessica ainda pegou outras matérias para completar seus créditos de módulo livre e agregar valor ao seu currículo como Libras e Programação.
+
+Por ser formanda a opção de Solicitar Diploma foi liberada para Jéssica, ao entrar no sistema na aba "SERVIÇOS" da sidebar a única opção era esta. Jéssica resolveu clicar nesta opção e descobriu que parte da sua documentação ainda estava pendente para levar ao SAA, o documento em questão era o comprovante de votação.
+
+Jéssica então levou toda a documentação necessária ao SAA, e confirmou com os funcionários se era necessário mais alguma coisa, os funcionários disseram que não, pois ao solicitar o diploma o sistema automaticamente faz a requisição, e com a documentação em dia não é necessário refazer o pedido.
+
 Após ter defendido seu TCC e recebido sua nota Jéssica se lembra que ainda precisa checar se suas menções de Libras e Programação constam no sistema, porém ao tentar realizar seu login no Matrícula Web, o sistema apresenta uma mensagem de erro “Acesso negado.” Jéssica fica sem entender pois sua matrícula e senha já estavam salvos na plataforma, e o captcha estava marcado, e resolve entrar em contato com o coordenador de seu curso. O coordenador a informa que ao estar formado o sistema desativa a matrícula dela automaticamente, e com isso ela não conseguiria ter mais acesso aos seus dados que se encontravam no matrícula web.
 
 Número | Requisito
 -- | --
 1 | O usuário deve ser capaz de solicitar um diploma
-2 | O usuário deve ser capaz de visualizar a menção 
+2 | O usuário deve ser capaz de visualizar a menção
 
 #### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.

@@ -1,4 +1,4 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#historicoObservacaoParticipativa)
+[Histórico de Versões](Históricos-de-Revisões#observacaoParticipativa)
 
 #### [Pasta do drive com os Observações Participativas](https://drive.google.com/drive/folders/1nr3g36micAZ8QeVRnTeoBk_7py8a-B78?usp=sharing)
 

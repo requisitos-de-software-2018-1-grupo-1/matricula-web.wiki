@@ -1,4 +1,4 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#questionario)
+[Histórico de Versões](Históricos-de-Revisões#questionario)
 
 ## Questionário
 
@@ -311,8 +311,8 @@ Título : Identificação de problemas com matrícula - Matricula Web
 - [ ] Na visualização dos cursos existentes
 - [ ] Na visualização das ofertas de disciplinas
 - [ ] Na matrícula de disciplinas (Resultado, matricula em disciplina, matricula vinculada)
-- [ ] No trancamento ou na retirada de disciplinas 
-- [ ] Na visualização dos meus dados (Grade horária, quadro de resumo, histórico escolar) 
+- [ ] No trancamento ou na retirada de disciplinas
+- [ ] Na visualização dos meus dados (Grade horária, quadro de resumo, histórico escolar)
 ---
 
 ____________________________________________________________________________________

@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#especificacaoCasosUso)
+[Histórico de Versões](Históricos-de-Revisões#especificacaoCasosUso)
 
 ### Índice dos Casos de Uso
 

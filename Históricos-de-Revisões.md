@@ -1,4 +1,4 @@
-# Rich Picture <a name="historicoRichPicture"></a>
+# Rich Picture <a name="richPicture"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -13,7 +13,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.8 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
 07/06/2018 | 0.9 | Adição de Rich Picture Geral do sistema | Matheus Roberto
 
-# Argumentação <a name="historicoArgumentacao"></a>
+# Argumentação <a name="argumentacao"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -24,7 +24,7 @@ Data | Versão | Descrição | Autor
 25/03/2018 | 0.4 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
 12/04/2018 | 0.5 | Adição de Argumentações individual | Vinícius Cantuária
 
-# Observação Participativa <a name="historicoObservacaoParticipativa"></a>
+# Observação Participativa <a name="observacaoParticipativa"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --

@@ -1,4 +1,4 @@
-# [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#backlogSprint)
+[Histórico de Versões](Históricos-de-Revisões#backlogSprint)
 
 # Planejamento da Sprint 1
 

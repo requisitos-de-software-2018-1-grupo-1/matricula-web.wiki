@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#card)
+[Histórico de Versões](Históricos-de-Revisões#card)
 
 ## Autenticação
 ![autenticacao](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Ágil/Pedro%20Autenticação.png)

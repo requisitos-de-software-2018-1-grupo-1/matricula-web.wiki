@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#sd)
+[Histórico de Versões](Históricos-de-Revisões#sd)
 
 * v0.2
 

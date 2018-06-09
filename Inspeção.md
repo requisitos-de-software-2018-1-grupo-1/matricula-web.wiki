@@ -1,4 +1,4 @@
-## [Histórico de Revisão](Históricos-de-Revisões#inspecao)
+[Histórico de Revisão](Históricos-de-Revisões#inspecao)
 
 # Inspeção
 

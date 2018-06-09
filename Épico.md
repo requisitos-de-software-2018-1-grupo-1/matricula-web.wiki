@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#epico)
+[Histórico de Versões](Históricos-de-Revisões#epico)
 
 # Versão 1.0
 

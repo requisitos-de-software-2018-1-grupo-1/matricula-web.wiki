@@ -1,4 +1,4 @@
-## [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#nfrFramework)
+[Histórico de Versões](Históricos-de-Revisões#nfrFramework)
 
 ## Sobre o Framework
 

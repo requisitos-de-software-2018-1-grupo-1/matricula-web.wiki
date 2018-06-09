@@ -1,6 +1,4 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#analiseDeProtocolo)
-
-## Análise de Protocolo
+[Histórico de Versões](Históricos-de-Revisões#analiseDeProtocolo)
 
 Análise de protocolo solicita ao sujeito que engaje em alguma tarefa e concorrentemente, em voz alta, explique o processo que realiza.
 
