@@ -60,18 +60,19 @@ A alocação de recursos e pessoal envolvido se deu conforme a tabela abaixo:
 | | NFR Framework
 | | iStar
 
-## 3. Preparação <a name="preparacao"></a>
+## 3. Visão Geral ## Visão Geral <a name="visaoGeral"></a>
+
+A equipe possui um total de 20 artefatos, a partir dos quais pretende-se analisar os 13 principais deles de modo a procurar inconsistências e erros. O processo de inspeção a ser realizado tem como parâmetros de avaliação a adequação do artefato produzido ao modelo deste e regras estabelecidas e a adequação do documento produzido com os objetivos dentro da plataforma matrícula web. Espera-se que a equipe, desempenhando os papeis estabelecidos, possa alcançar a avaliação em sua totalidade, pontuando e corrigindo os erros, dando origem à novas versões dos artefatos. 
+
+## 4. Preparação <a name="preparacao"></a>
 
 Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica de todos os artefatos criados, para possibilitar um melhor entendimento a respeito da forma como estes funcionam a fim de aplicar as técnicas de forma mais coerente aos artefatos produzidos pelo grupo. Tendo em vista essa necessidade, as fontes de informação principais são os materiais da disciplina que serviram de apoio, inclusive, para a elaboração dos checklists.
 
-## Visão Geral <a name="visaoGeral"></a>
+## 5. Checklist <a name="checklist"></a>
 
+### 5.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
 
-## 4. Checklist <a name="checklist"></a>
-
-### 4.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
-
-#### 4.1.1 Rich Picture <a name="richpicture"></a>
+#### 5.1.1 Rich Picture <a name="richpicture"></a>
 
 - [ ] Representação correta do modelo inicial (antes do Matricula Web)
   - [ ] Todos os atores são representados no modelo.
@@ -101,7 +102,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - [x] Possui escopo do problema bem delimitado
 
 
-#### 4.1.2 Argumentação <a name="argumentacao"></a>
+#### 5.1.2 Argumentação <a name="argumentacao"></a>
 
 - [x] O modelo de argumentação é abrangente.
 - [x] Possui legendas explicativas para fácil entendimento.
@@ -114,9 +115,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Conflitos entre pontos de vistas opostos estão bem representados
 - [x] Preferências geram conflito com os conflitos corretamente
 
-### 4.2 Priorização <a name="priorizacao"></a>
+### 5.2 Priorização <a name="priorizacao"></a>
 
-#### 4.2.1 MoSCoW <a name="moscow"></a>
+#### 5.2.1 MoSCoW <a name="moscow"></a>
 
 - [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto
 - [x] Possui código de identificação de requisito
@@ -128,11 +129,11 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Existe justificativa para a priorização de cada história
 - [x] Priorização foi parcialmente validada pela visão de usuários
 
-### 4.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
+### 5.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
 
-### 4.3.1 Inicial <a name="inicial"></a>
+### 5.3.1 Inicial <a name="inicial"></a>
 
-#### 4.3.1.1 Cenário <a name="cenario"></a>
+#### 5.3.1.1 Cenário <a name="cenario"></a>
 
 - [x] Todos os cenários possuem título
 - [x] Todos os cenários possuem objetivo
@@ -183,7 +184,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Corrigir erros de digitação
   - [ ] grade horário
 
-#### 4.3.1.2 Léxico <a name="lexico"></a>
+#### 5.3.1.2 Léxico <a name="lexico"></a>
 
 - [x] Existe uma quantidade significante de léxicos, visto o tamanho do universo de informações e domínio da aplicação;
 - [ ] Léxicos possuem ‘noção’ detalhada e auto explicativa;
@@ -195,9 +196,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Não existe redundância e/ou conflitos de léxicos;
 - [ ] Corrigir erros de ortografia e erros gramaticais nos textos;
 
-### 4.3.2 Tradicional <a name="tradicional"></a>
+### 5.3.2 Tradicional <a name="tradicional"></a>
 
-#### 4.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
+#### 5.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
 - [ ] Todos os casos de uso especificados se encontram no diagrama.
 - 5 casos de uso não se encontram no diagrama.
@@ -208,7 +209,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] O diagrama de cada escopo do projeto está definido.
 - Adicionar novos diagramas para funcionalidades específicas.
 
-#### 4.3.2.2 Especificações dos Casos de Uso <a name="especificacoes"></a>
+#### 5.3.2.2 Especificações dos Casos de Uso <a name="especificacoes"></a>
 
 - [ ] Todos os casos de uso estão especificados.
   - Há casos de uso faltantes.
@@ -227,7 +228,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - Algumas pós condições não se encontram descritas.
 - [x] Os fluxos alternativos, de exceção e básicos se encontram devidamente indexados.
 
-#### 4.3.2.3 Documentação Suplementar <a name="suplementar"></a>
+#### 5.3.2.3 Documentação Suplementar <a name="suplementar"></a>
 
 - [X] A especificação suplementar segue o modelo FURPS+.
 - [ ] Os requisitos não funcionais estão bem definidos.
@@ -237,9 +238,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Todos os tópicos estão bem definidos e enumerados.
 - Há tópicos com necessidade de sub tópicos.
 
-### 4.3.3 Ágil <a name="agil"></a>
+### 5.3.3 Ágil <a name="agil"></a>
 
-#### 4.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
+#### 5.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
 - [x] Todas as histórias estão representadas seguindo um padrão de escrita.
 - [x] As histórias são especificadas tendo em vista o que e não como fazer.
@@ -254,7 +255,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] A descrição dos temas, épicos e histórias de usuários e tarefas são coerentes.
 - [ ] As histórias possuem códigos de especificação (ex: US01)
 
-#### 4.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
+#### 5.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
 - [x] Os itens do backlog da Sprint encontram-se no backlog do produto.
 - [x] Os itens do backlog da Sprint foram escolhidos conforme prioridades
@@ -263,9 +264,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
 - [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
 
-### 4.3.4 Intencional <a name="intencional"></a>
+### 5.3.4 Intencional <a name="intencional"></a>
 
-#### 4.3.4.1 NFR Framework <a name="nfr"></a>
+#### 5.3.4.1 NFR Framework <a name="nfr"></a>
 
 - [x] Todos os requisitos não funcionais possuem softgoal;
 - [x] Todas as softgoals e operacionalizações possuem labels;
@@ -276,7 +277,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Impactos devem ser de um único tipo de operacionalizações/softgoals para softgoals (Ex.: Contribuição AND não pode existir junto com +);
 - [ ] As contribuições (impactos positivos ou negativos, ou mesmo as contribuições OR ou AND) precisam existir, ou seja, não pode haver ligação sem um impacto;
 
-#### 4.3.4.1 iStar <a name="istar"></a>
+#### 5.3.4.1 iStar <a name="istar"></a>
 
 - [x] Os atores estão bem definidos
 - [x] Hardgoal estão bem definidos
