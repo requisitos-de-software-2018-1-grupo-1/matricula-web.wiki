@@ -1,7 +1,5 @@
 [Histórico de Versões](Históricos-de-Revisões#observacaoParticipativa)
 
-#### [Pasta do drive com os Observações Participativas](https://drive.google.com/drive/folders/1nr3g36micAZ8QeVRnTeoBk_7py8a-B78?usp=sharing)
-
 ## Observação Participativa
 
 <p align="justify"> Observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtem-se, dessa forma, os requisitos com base nas tarefas realizadas pelos interessados.</p>

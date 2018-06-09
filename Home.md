@@ -8,9 +8,7 @@ Este repositório contém todos os artefatos desenvolvidos na disciplina de [Req
 
 ## Sobre o Projeto
 
-O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de [elicitação de requisitos](http://www.okconcursos.com.br/apostilas/apostila-gratis/133-metodologia-de-desenvonvimento-de-sistemas/455-elicitacao-de-requisitos#.WsjyEJ-nG00) abrangendo as primeiras especulações da ideia com o uso de artefatos como [RichPictures](https://www.sswm.info/planning-and-programming/exploring-tools/preliminary-assessment-current-status/rich-pictures) ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
-
-É possível ver todo o material intermediário produzido armazenado no drive através do link : [artefatos](https://drive.google.com/drive/folders/1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO?usp=sharing)
+O projeto desenvolvido consiste na aplicação dos conceitos aprendidos na disciplina sobre uma aplicação já existente, sendo de interesse da equipe, nessa situação, a utilização da engenharia reversa. Isto porque, pretende-se realizar toda a fase de [Elicitação de Requisitos](http://www.okconcursos.com.br/apostilas/apostila-gratis/133-metodologia-de-desenvonvimento-de-sistemas/455-elicitacao-de-requisitos#.WsjyEJ-nG00) abrangendo as primeiras especulações da ideia com o uso de artefatos como [Rich Pictures](https://www.sswm.info/planning-and-programming/exploring-tools/preliminary-assessment-current-status/rich-pictures) ou ACE. A aplicação escolhida pelo grupo foi o Matrícula Web, uma importante ferramenta, no âmbito universitário, para a Universidade de Brasília.
 
 ## Sobre a Aplicação
 

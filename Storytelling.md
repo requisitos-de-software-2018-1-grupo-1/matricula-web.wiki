@@ -1,7 +1,5 @@
 [Histórico de Versões](Históricos-de-Revisões#storytelling)
 
-#### [Pasta do drive com os Storytelling](https://drive.google.com/open?id=1nr3g36micAZ8QeVRnTeoBk_7py8a-B78)
-
 ## Storytelling
 
 Storytelling é uma técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.
