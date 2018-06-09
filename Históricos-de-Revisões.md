@@ -260,7 +260,7 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.7 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
 25/05/2018 | 0.8 | Correção Verificação e Inspeção | Adrianne Alves
 09/06/2018 | 0.9 | Adição da metodologia e referências | Adrianne Alves
-09/06/2018 | 1.0 | Correção do índice analítico | Adrianne Alves
+09/06/2018 | 1.0 | Correção do índice analítico e planejamento | Adrianne Alves
 
 # Validação <a name = "validacao">
 
