@@ -7,24 +7,6 @@ Para fazer a verificação do trabalho realizado até agora, utilizamos o métod
 
 Assim, o objetivo básico da aplicação de uma inspeção é verificar se o modelo de requisitos está de acordo com a notação do modelo e com o que se espera deste. No que tange a disciplina de requisitos, a equipe adotou uma metodologia própria de aplicação, como será relatado abaixo.
 
-o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre eles, conforme expresso na tabela abaixo.
-
-| Par | Documentos
-| -- | --
-| Adrianne e Pedro | Rich Picture
-| | Argumentação
-| | MoSCoW
-| | Backlog do produto
-| | Backlog da sprint
-| Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
-| | Especificações dos Casos de Uso
-| | Documentação Suplementar
-| Matheus Roberto e Victor | Cenário
-| | Léxico
-| | NFR Framework
-| | iStar
-
-
 ## Índice Analítico
 
   - 1 [Planejamento](#planejamento)
@@ -49,6 +31,27 @@ o grupo foi separado em 3 pares e todos os documentos apresentados até então f
       - 3.3.4 [Intencional](#intencional)
         - 3.3.4.1 [NFR Framework](#nfr)
         - 3.3.4.2 [iStar](#istar)
+
+## Metodologia
+
+Tendo em vista a natureza das atividades da equipe destina a realizar essa verificação, o grupo acordou a necessidade de uma metodologia própria, fugindo um pouco das figuras bem estabelecidas de avaliador e inspetor, de modo que todos puderam executar esse papel. Assim, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre eles, conforme expresso na tabela abaixo.
+
+| Par | Documentos
+| -- | --
+| Adrianne e Pedro | Rich Picture
+| | Argumentação
+| | MoSCoW
+| | Backlog do produto
+| | Backlog da sprint
+| Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
+| | Especificações dos Casos de Uso
+| | Documentação Suplementar
+| Matheus Roberto e Victor | Cenário
+| | Léxico
+| | NFR Framework
+| | iStar
+
+Cada par montou o próprio checklist, de modo que entre os dois membros um revisasse e sugerisse alterações. Estando consolidados os checklists, cada dupla aplicou individualmente o checklist nos documentos referentes e os resultados de ambos foram consolidados nos expressos abaixo. Essa dinâmica pode ser vista de modo mais pontual no [drive](https://drive.google.com/drive/folders/1rjSv8j5UpKjUcqe4ghOG6f7fXBTFAGfs). Com essa etapa concluída, houve um esforço da equipe para atualizar ou corrigir os problemas levantados. É preciso salientar que o exercício dessa atividade foi completamente aberto, de modo que uma dupla revisou também a atuação da outra.
 
 ## 1. Planejamento <a name="planejamento"></a>
 
