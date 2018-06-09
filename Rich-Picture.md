@@ -91,4 +91,4 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Aluno.jpeg)
 
--- [Link para o drive](https://drive.google.com/drive/folders/1EjhDMxKUJuw_elg6WrM4dNyHC9GyeAlt)
+-- [Drive do artefato](https://drive.google.com/drive/folders/1EjhDMxKUJuw_elg6WrM4dNyHC9GyeAlt)
