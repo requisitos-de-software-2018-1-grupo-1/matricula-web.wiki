@@ -9,30 +9,31 @@ Assim, o objetivo básico da aplicação de uma inspeção é verificar se o mod
 
 ## Índice Analítico
 
-  - 1 [Planejamento](#planejamento)
-  - 2 [Preparação](#preparacao)
-  - 3 [Checklist](#checklist)
-    - 3.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
-      - 3.1.1 [Rich Picture](#richpicture)
-      - 3.1.2 [Argumentação](#argumentacao)
-    - 3.2 [Priorização](#priorizacao)
-      - 3.2.1 [MoSCoW](#moscow)
-    - 3.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
-      - 3.3.1 [Inicial](#inicial)
-        - 3.3.1.1 [Cenário](#cenario)
-        - 3.3.1.2 [Léxico](#lexico)
-      - 3.3.2 [Tradicional](#tradicional)
-        - 3.3.2.1 [Diagrama de Casos de Uso](#diagrama)
-        - 3.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
-        - 3.3.2.3 [Documentação Suplementar](#suplementar)
-      - 3.3.3 [Ágil](#agil)
-        - 3.3.3.1 [Backlog do Produto](#backlog-produto)
-        - 3.3.3.2 [Backlog da Sprint](#backlog-sprint)
-      - 3.3.4 [Intencional](#intencional)
-        - 3.3.4.1 [NFR Framework](#nfr)
-        - 3.3.4.2 [iStar](#istar)
+  - 1 [Metodologia](#metodologiaIns)
+  - 2 [Planejamento](#planejamento)
+  - 3 [Preparação](#preparacao)
+  - 4 [Checklist](#checklist)
+    - 4.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
+      - 4.1.1 [Rich Picture](#richpicture)
+      - 4.1.2 [Argumentação](#argumentacao)
+    - 4.2 [Priorização](#priorizacao)
+      - 4.2.1 [MoSCoW](#moscow)
+    - 4.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
+      - 4.3.1 [Inicial](#inicial)
+        - 4.3.1.1 [Cenário](#cenario)
+        - 4.3.1.2 [Léxico](#lexico)
+      - 4.3.2 [Tradicional](#tradicional)
+        - 4.3.2.1 [Diagrama de Casos de Uso](#diagrama)
+        - 4.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
+        - 4.3.2.3 [Documentação Suplementar](#suplementar)
+      - 4.3.3 [Ágil](#agil)
+        - 4.3.3.1 [Backlog do Produto](#backlog-produto)
+        - 4.3.3.2 [Backlog da Sprint](#backlog-sprint)
+      - 4.3.4 [Intencional](#intencional)
+        - 4.3.4.1 [NFR Framework](#nfr)
+        - 4.3.4.2 [iStar](#istar)
 
-## Metodologia
+## 1. Metodologia <a name = "metodologiaIns"></a>
 
 Tendo em vista a natureza das atividades da equipe destina a realizar essa verificação, o grupo acordou a necessidade de uma metodologia própria, fugindo um pouco das figuras bem estabelecidas de avaliador e inspetor, de modo que todos puderam executar esse papel. Assim, o grupo foi separado em 3 pares e todos os documentos apresentados até então foram divididos entre eles, conforme expresso na tabela abaixo.
 
@@ -53,19 +54,19 @@ Tendo em vista a natureza das atividades da equipe destina a realizar essa verif
 
 Cada par montou o próprio checklist, de modo que entre os dois membros um revisasse e sugerisse alterações. Estando consolidados os checklists, cada dupla aplicou individualmente o checklist nos documentos referentes e os resultados de ambos foram consolidados nos expressos abaixo. Essa dinâmica pode ser vista de modo mais pontual no [drive](https://drive.google.com/drive/folders/1rjSv8j5UpKjUcqe4ghOG6f7fXBTFAGfs). Com essa etapa concluída, houve um esforço da equipe para atualizar ou corrigir os problemas levantados. É preciso salientar que o exercício dessa atividade foi completamente aberto, de modo que uma dupla revisou também a atuação da outra.
 
-## 1. Planejamento <a name="planejamento"></a>
+## 2. Planejamento <a name="planejamento"></a>
 
 Como dito anteriormente, a equipe se dividiu em duplas e cada dupla representou, nessa atividade, o papel do moderador. Tendo isso em mente, a inspeção foi realizada sobre artefatos gerados pela equipe a respeito do sistema matrícula web, com o objetivo de levantar possíveis erros cometidos no processo. São eles: [Rich Picture](Rich-Picture), [Argumentação](Argumentação), [MoSCoW](MoSCoW), [Cenário](Cenário), [Léxico](Léxico), [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso), [Especificações dos Casos de Uso](Especificação-dos-Casos-de-Uso), [Documentação Suplementar](Documentação-Suplementar), [Backlog do Produto](Backlog-do-Produto), [Backlog da Sprint](Backlog-da-Sprint), [NFR Framework](NFR-Framework) e [iStar](iStar). A inspeção consistiu na aplicação de checklists definidos por cada dupla sobre cada um dos artefatos a serem analisados, dessa forma, cada componente da dupla aplicou individualmente e os resultados forma comparados.
 
-## 2. Preparação <a name="preparacao"></a>
+## 3. Preparação <a name="preparacao"></a>
 
 Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica de todos os artefatos criados, para possibilitar um melhor entendimento a respeito da forma como estes funcionam a fim de aplicar as técnicas de forma mais coerente aos artefatos produzidos pelo grupo. Tendo em vista essa necessidade, as fontes de informação principais são os materiais da disciplina que serviram de apoio, inclusive, para a elaboração dos checklists.
 
-## 3. Checklist <a name="checklist"></a>
+## 4. Checklist <a name="checklist"></a>
 
-### 3.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
+### 4.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
 
-#### 3.1.1 Rich Picture <a name="richpicture"></a>
+#### 4.1.1 Rich Picture <a name="richpicture"></a>
 
 - [ ] Representação correta do modelo inicial (antes do Matricula Web)
   - [ ] Todos os atores são representados no modelo.
@@ -95,7 +96,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - [x] Possui escopo do problema bem delimitado
 
 
-#### 3.1.2 Argumentação <a name="argumentacao"></a>
+#### 4.1.2 Argumentação <a name="argumentacao"></a>
 
 - [x] O modelo de argumentação é abrangente.
 - [x] Possui legendas explicativas para fácil entendimento.
@@ -108,9 +109,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Conflitos entre pontos de vistas opostos estão bem representados
 - [x] Preferências geram conflito com os conflitos corretamente
 
-### 3.2 Priorização <a name="priorizacao"></a>
+### 4.2 Priorização <a name="priorizacao"></a>
 
-#### 3.2.1 MoSCoW <a name="moscow"></a>
+#### 4.2.1 MoSCoW <a name="moscow"></a>
 
 - [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto
 - [x] Possui código de identificação de requisito
@@ -122,11 +123,11 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Existe justificativa para a priorização de cada história
 - [x] Priorização foi parcialmente validada pela visão de usuários
 
-### 3.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
+### 4.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
 
-### 3.3.1 Inicial <a name="inicial"></a>
+### 4.3.1 Inicial <a name="inicial"></a>
 
-#### 3.3.1.1 Cenário <a name="cenario"></a>
+#### 4.3.1.1 Cenário <a name="cenario"></a>
 
 - [x] Todos os cenários possuem título
 - [x] Todos os cenários possuem objetivo
@@ -177,7 +178,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Corrigir erros de digitação
   - [ ] grade horário
 
-#### 3.3.1.2 Léxico <a name="lexico"></a>
+#### 4.3.1.2 Léxico <a name="lexico"></a>
 
 - [x] Existe uma quantidade significante de léxicos, visto o tamanho do universo de informações e domínio da aplicação;
 - [ ] Léxicos possuem ‘noção’ detalhada e auto explicativa;
@@ -189,9 +190,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] Não existe redundância e/ou conflitos de léxicos;
 - [ ] Corrigir erros de ortografia e erros gramaticais nos textos;
 
-### 3.3.2 Tradicional <a name="tradicional"></a>
+### 4.3.2 Tradicional <a name="tradicional"></a>
 
-#### 3.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
+#### 4.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
 - [ ] Todos os casos de uso especificados se encontram no diagrama.
 - 5 casos de uso não se encontram no diagrama.
@@ -202,7 +203,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] O diagrama de cada escopo do projeto está definido.
 - Adicionar novos diagramas para funcionalidades específicas.
 
-#### 3.3.2.2 Especificações dos Casos de Uso <a name="especificacoes"></a>
+#### 4.3.2.2 Especificações dos Casos de Uso <a name="especificacoes"></a>
 
 - [ ] Todos os casos de uso estão especificados.
   - Há casos de uso faltantes.
@@ -221,7 +222,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
   - Algumas pós condições não se encontram descritas.
 - [x] Os fluxos alternativos, de exceção e básicos se encontram devidamente indexados.
 
-#### 3.3.2.3 Documentação Suplementar <a name="suplementar"></a>
+#### 4.3.2.3 Documentação Suplementar <a name="suplementar"></a>
 
 - [X] A especificação suplementar segue o modelo FURPS+.
 - [ ] Os requisitos não funcionais estão bem definidos.
@@ -231,9 +232,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Todos os tópicos estão bem definidos e enumerados.
 - Há tópicos com necessidade de sub tópicos.
 
-### 3.3.3 Ágil <a name="agil"></a>
+### 4.3.3 Ágil <a name="agil"></a>
 
-#### 3.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
+#### 4.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
 - [x] Todas as histórias estão representadas seguindo um padrão de escrita.
 - [x] As histórias são especificadas tendo em vista o que e não como fazer.
@@ -248,7 +249,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] A descrição dos temas, épicos e histórias de usuários e tarefas são coerentes.
 - [ ] As histórias possuem códigos de especificação (ex: US01)
 
-#### 3.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
+#### 4.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
 - [x] Os itens do backlog da Sprint encontram-se no backlog do produto.
 - [x] Os itens do backlog da Sprint foram escolhidos conforme prioridades
@@ -257,9 +258,9 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [x] O número de pontos do backlog da sprint condiz com o velocity da equipe
 - [ ] O código da história no backlog da Sprint corresponde ao código do backlog do produto.
 
-### 3.3.4 Intencional <a name="intencional"></a>
+### 4.3.4 Intencional <a name="intencional"></a>
 
-#### 3.3.4.1 NFR Framework <a name="nfr"></a>
+#### 4.3.4.1 NFR Framework <a name="nfr"></a>
 
 - [x] Todos os requisitos não funcionais possuem softgoal;
 - [x] Todas as softgoals e operacionalizações possuem labels;
@@ -270,7 +271,7 @@ Essa etapa consiste em um estudo por parte das duplas do grupo da parte teórica
 - [ ] Impactos devem ser de um único tipo de operacionalizações/softgoals para softgoals (Ex.: Contribuição AND não pode existir junto com +);
 - [ ] As contribuições (impactos positivos ou negativos, ou mesmo as contribuições OR ou AND) precisam existir, ou seja, não pode haver ligação sem um impacto;
 
-#### 3.3.4.1 iStar <a name="istar"></a>
+#### 4.3.4.1 iStar <a name="istar"></a>
 
 - [x] Os atores estão bem definidos
 - [x] Hardgoal estão bem definidos
