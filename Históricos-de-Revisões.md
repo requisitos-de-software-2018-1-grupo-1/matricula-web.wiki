@@ -95,19 +95,19 @@ Data | Versão | Descrição | Autor
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
-07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
+07/04/2018 | 0.1 | Adição dos Cenários de 01 até 05 | Adrianne Alves
 08/04/2018 | 0.2 | Correção dos 5 cenários adicionados | Adrianne Alves
-08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
-08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
-09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
-09/04/2018 | 0.6 | Adição de 2 cenários | Victor Leite
-09/04/2018 | 0.7 | Adição de 3 cenários | Pedro Kelvin
-11/04/2018 | 0.8 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
+08/04/2018 | 0.3 | Adição dos Cenários de 06 até 10 | Matheus Roberto
+08/04/2018 | 0.4 | Adição dos 11 até 15 | Mateus de Oliveira
+09/04/2018 | 0.5 | Adição dos Cenários de 16 até 24 | Vinícius Cantuária
+09/04/2018 | 0.6 | Adição dos Cenários 25 e 26 | Victor Leite
+09/04/2018 | 0.7 | Adição dos Cenários de 27 até 29 | Pedro Kelvin
+11/04/2018 | 0.8 | Adição do Cenário 33 | Victor Leite
 11/04/2018 | 0.9 | Correção de alguns Cenários | Vinícius Cantuária
 12/04/2018 | 0.10 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
 17/04/2018 | 0.11 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
 18/04/2018 | 0.12 | Correção dos Cenários 25, 26 e 30 | Victor Leite
-23/05/2018 | 0.13 | Adição do cenário Visualizar Fluxo , disciplinas optativas e obrigatórias | Matheus Roberto e Victor Leite
+23/05/2018 | 0.13 | Adição dos Cenários de 30 até 32 | Matheus Roberto e Victor Leite
 
 # Léxico <a name="lexico"></a>
 
