@@ -45,6 +45,8 @@ Data | Versão | Descrição | Autor
 04/04/2018 | 0.2 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
 05/04/2018 | 0.3 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
 20/05/2018 | 0.4 | Adição de resultado da Análise de Protocolo Visualizar Histórico Escolar | Adrianne Alves
+09/06/2018 | 0.5 | Análise de protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
+09/06/2018 | 0.6 | Adição de resultado da Análise de Protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
 
 # Storytelling <a name="storytelling"></a>
 
