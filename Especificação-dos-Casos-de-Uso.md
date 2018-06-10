@@ -10,19 +10,19 @@ ID <a name="table"></a>| Título
 [UC06](#UC06) | Confirmar Lista de Espera
 [UC07](#UC07) | Visualizar Dados
 [UC08](#UC08) | Trancar Disciplina
-[UC09](#UC09) | Fazer Logout do Sistema
-[UC10](#UC10) | Visualizar histórico escolar
+[UC09](#UC09) | Realizar Logout do Sistema
+[UC10](#UC10) | Visualizar Histórico Escolar
 [UC11](#UC11) | Visualizar IRA
 [UC12](#UC12) | Retirar Disciplina
-[UC13](#UC13) | Visualizar resultado da matrícula
+[UC13](#UC13) | Visualizar Resultado da Matrícula
 [UC14](#UC14) | Visualizar Histórico Escolar
 [UC15](#UC15) | Visualizar Quadro Resumo
 [UC16](#UC16) | Selecionar Nível Superior
 [UC17](#UC17) | Visualizar Curso
-[UC18](#UC18) | Realizar Login
+[UC18](#UC18) | Realizar Login do Sistema
 [UC19](#UC19) | Confirmar Cadastro no MW
 [UC20](#UC20) | Recuperar Senha
-[UC21](#UC21) | Editar dados pessoais
+[UC21](#UC21) | Editar Dados Pessoais
 [UC22](#UC22) | Imprimir Quadro Resumo
 [UC23](#UC23) | Resolver _reCAPTCHA_
 [UC24](#UC24) | Visualizar Disciplina
@@ -50,26 +50,26 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o aluno decide se matricular em uma disciplina e realiza login na plataforma.
 
-  1. Aluno acessa a opção matrícula vínculada.
-  2. Aluno aperta em confirmar matrícula na matéria desejada.
+  1. Aluno acessa a opção matrícula vínculada. [\[FA02\]](FA02)
+  2. Aluno aperta em confirmar matrícula na matéria desejada. [\[FA01\]](FA01) [\[FA04\]](FA04)
   3. Aluno clica em enviar solicitação.
   4. Sistema apresenta mensagem de solicitação realizada com sucesso.
-  5. O caso de uso se encerra.
+  5. O caso de uso se encerra. [\[FA03\]](FA03)
 
-### 5. Fluxos Alternativos <a name = "FA01">
+### 5. Fluxos Alternativos
 
-  5.1 FA01 - Recusar disciplina
+  5.1 FA01 <a name = "FA01"> - Recusar disciplina
 
-  * Se no passo 2 do fluxo básico o aluno percebe que a disciplina desejada foi ofertada, mas não na turma que ele quer, então
+  * Se no passo 2 do fluxo principal o aluno perceber que a disciplina desejada foi ofertada, mas não na turma que ele quer, então
 
   1. Aluno aperta em recusar matrícula na turma indesejada
   2. Aluno clica em enviar solicitação.
   3. Sistema apresenta mensagem de solicitação realizada com sucesso.
   4. O caso de uso se encerra.
 
-  5.2 FA02 - Adicionar Disciplina
+  5.2 FA02 <a name = "FA02"> - Adicionar Disciplina
 
-  * Se no passo 1 do fluxo básico o aluno percebe que a disciplina desejada não foi ofertada, então
+  * Se no passo 1 do fluxo principal o aluno perceber que a disciplina desejada não foi ofertada, então
 
   1. Aluno acessa a área Adicionar Disciplina
   2. Aluno Preenche os campos turma, código da disciplina e prioridade
@@ -78,14 +78,14 @@ ID <a name="table"></a>| Título
   5. Sistema apresenta mensagem de solicitação realizada com sucesso.
   6. Aluno acessa a opção Resultado e observa a matrícula na disciplina.
 
-  5.3 FA03 - Entrar na lista de espera
+  5.3 FA03 <a name = "FA03"> - Entrar na lista de espera
 
-  * Se no passo 6 o aluno observa que a matrícula não pôde ser concluída, então
+  * Se no passo 5 o aluno observa que a matrícula não pôde ser concluída, então
 
   1. Aluno seleciona a opção confirmar lista de espera.
   2. Aluno consulta opção Resultado e observa que foi matriculado.
 
-  5.4 FA04 - Matricular com o coordenador
+  5.4 FA04 <a name = "FA04"> - Matricular com o coordenador
 
   * Se no passo 2 aluno observa que não foi matriculado na disciplina que deseja, então
 
@@ -97,7 +97,7 @@ ID <a name="table"></a>| Título
 
 ### 6. Fluxo de Excessão
 
-  6.1 FE01 - Erro ao solicitar Disciplina
+  6.1 FE01 <a name = "FE01"> - Erro ao solicitar Disciplina
 
   1. Aluno acessa a opção matrícula vínculada.
   2. Aluno aperta em confirmar matrícula na matéria desejada.
@@ -256,27 +256,27 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
 
   1. Aluno vai até a aba oferta
-  2. Aluno seleciona um campus
-  3. Aluno seleciona departamento
+  2. Aluno seleciona um campus [\[FA05\]](FA05)
+  3. Aluno seleciona departamento [\[FA06\]](FA06)
   4. Aluno visualiza disciplinas ofertadas.
   5. Caso de Uso se encerra.
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA05 - Pesquisar campus
+  5.1 FA05 <a name = "FA05"> - Pesquisar campus
 
-  * Se no passo 2 do Fluxo básico o aluno observa que há um grande número de campus, então
+  * Se no passo 2 do fluxo principal o aluno observar que há um grande número de campus, então
 
   1. Aluno vai até a aba oferta
   2. Aluno pesquisa por um campus
   3. Aluno seleciona um campus
-  4. Aluno seleciona departamento
+  4. Aluno seleciona departamento [\[FA06\]](FA06)
   5. Aluno visualiza disciplinas ofertadas.
   6. Caso de Uso se encerra.
 
-  5.2 FA06 - Pesquisar departamento
+  5.2 FA06 <a name = "FA06"> - Pesquisar departamento
 
-  * Se no passo 3 do Fluxo básico ou 4 fluxo alternativo FA06 o aluno observa que há um grande número de departamentos, então
+  * Se no passo 3 do fluxo principal ou 4 fluxo alternativo [\[FA05\]](FA05) o aluno observa que há um grande número de departamentos, então
 
   1. Aluno vai até a aba oferta
   2. Aluno seleciona um campus
@@ -316,14 +316,14 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
 
   1. O aluno faz o login no sistema
-  2. O aluno clica em confirmar lista
+  2. O aluno clica em confirmar lista [\[FA07\]](FA07)
   3. O aluno seleciona a disciplina
   4. O aluno clica em permanecer na lista
   5. Caso de Uso se encerra.
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA07 - Recusar fila de espera
+  5.1 FA07 <a name = "FA07"> - Recusar fila de espera
 
   * Se no passo 2 o aluno quiser não confirmar o nome dele na fila de espera, ele pode seguir os seguintes:
 
@@ -422,7 +422,7 @@ ID <a name="table"></a>| Título
   * O aluno estará desmatriculado de uma disciplina
 
 
-## [UC09](#table) - Fazer logout do sistema <a name="UC09"></a>
+## [UC09](#table) - Realizar Logout do Sistema <a name="UC09"></a>
 
 ### 1. Descrição
 
@@ -438,7 +438,7 @@ ID <a name="table"></a>| Título
 
 ### 4. Fluxo Principal
 
-  4.1 FP09 - Fazer logout do sistema
+  4.1 FP09 - Realizar Logout do Sistema
 
   * O caso de uso começa quando o aluno decide sair do sistema.
 
@@ -481,24 +481,22 @@ ID <a name="table"></a>| Título
   1. O aluno faz o login no sistema
   2. Clica em "DADOS"
   3. Seleciona a opção histórico escolar
-  4. O sistema irá apresentar o histórico escolar
+  4. O sistema irá apresentar o histórico escolar [\[FA08\]](FA08) [\[FA09\]](FA09)
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA08 - Impressão do histórico escolar
+  5.1 FA08 <a name = "FA08"> - Impressão do histórico escolar
 
-  1. O aluno faz o login no sistema
-  2. Clica em "DADOS"
-  3. Seleciona a opção histórico escolar
-  4. Clica em "IMPRIMIR" que se encontra ao final da página
+  * Se no passo 4 do fluxo principal o aluno decidir imprimir histórico escolar, então
 
-  5.2 FA09 - Ver informações sobre disciplinas já cursadas
+  1. Clica em "IMPRIMIR" que se encontra ao final da página
 
-  1. O aluno faz o login no sistema
-  2. Clica em "DADOS"
-  3. Seleciona a opção histórico escolar
-  4. Clica na matéria que deseja ver as informações
-  5. O sistema irá apresentar informações sobre a disciplina
+  5.2 FA09 <a name = "FA09"> - Ver informações sobre disciplinas já cursadas
+
+  * Se no passo 4 do fluxo principal o aluno decidir ver informações sobre disciplinas já cursadas, então
+
+  1. Clica na matéria que deseja ver as informações
+  2. O sistema irá apresentar informações sobre a disciplina
 
 ### 6. Fluxo de Excessão
 
@@ -620,16 +618,15 @@ ID <a name="table"></a>| Título
   1. O aluno faz o login no sistema
   2. Clica em "MATRÍCULA"
   3. Seleciona a opção "RESULTADO"
-  4. O sistema irá apresentar o resultado, com todas as disciplinas que ocorreu a tentativa de se matricular.
+  4. O sistema irá apresentar o resultado, com todas as disciplinas que ocorreu a tentativa de se matricular. [\[FA10\]](FA10)
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA10 - Impressão do Resultado
+  5.1 FA10 <a name = "FA10"> - Impressão do Resultado
 
-  1. O aluno faz o login no sistema
-  2. Clica em "MATRÍCULA"
-  3. Seleciona a opção "RESULTADO"
-  4. Clica em "IMPRIMIR", que se encontra no final da página
+  * Se no passo 4 do fluxo principal o aluno decidir imprimir os resultados, então:
+
+  1. Clica em "IMPRIMIR", que se encontra no final da página
 
 ### 6. Fluxo de Excessão
 
@@ -733,7 +730,7 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o Matrícula Web é acessado.
 
-  1. O sistema informa níveis superiores ao visitante.
+  1. O sistema informa níveis superiores ao visitante. [\[FA11\]](FA11)
   2. Usuário seleciona o nível superior desejado.
   3. O nível superior selecionado foi graduação.
   4. Página recarregada com os cursos e as matérias do nível selecionado.
@@ -741,7 +738,7 @@ ID <a name="table"></a>| Título
 
 ### 5. Fluxos Alternativos
 
-  5.1. FA11 - Selecionar Pós-Graduação
+  5.1. FA11 <a name = "FA11"> - Selecionar Pós-Graduação
 
   * Se no passo 1 do fluxo principal o visitante selecionar pós-graduação, então
 
@@ -795,7 +792,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-## [UC18](#table) - Realizar Login <a name="UC18"></a>
+## [UC18](#table) - Realizar Login do Sistema <a name="UC18"></a>
 
 ### 1. Descrição
 
@@ -811,12 +808,12 @@ ID <a name="table"></a>| Título
 
 ### 4. Fluxo Principal
 
-  4.1 FP18 - Realizar Login
+  4.1 FP18 - Realizar Login do Sistema
 
   * O caso de uso começa quando o aluno seleciona o nível superior desejado.
 
   1. Aluno seleciona o botão entrar.
-  2. Aluno informa suas credenciais.
+  2. Aluno informa suas credenciais. [\[FA12\]](FA12)
   3. Aluno resolver o _reCAPTCHA_.
   4. O sistema confere credenciais.
   5. Página recarregada para área restrita a alunos.
@@ -824,7 +821,7 @@ ID <a name="table"></a>| Título
 
 ### 5. Fluxos Alternativos
 
-  5.1. FA12 - Recuperar Senha
+  5.1. FA12 <a name = "FA12"> - Recuperar Senha
 
   * Se no passo 2 do fluxo principal o aluno esquecer a senha, então
 
@@ -871,16 +868,16 @@ ID <a name="table"></a>| Título
   1. Aluno aperta em Entrar(menu superior direito).
   2. Aluno insere a matrícula e senha informados pela secretaria.
   3. Aluno resolve o _reCAPTCHA_ e clica no botão Entrar.
-  4. Sistema apresenta opção para redefinir senha.
+  4. Sistema apresenta opção para redefinir senha. [\[FA13\]](FA13)
   5. Aluno informa informações necessárias para mudança de senha.
   6. Sistema apresenta mensagem de confirmação.
   7. Caso de uso se encerra
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA13 - Senha não redefinida
+  5.1 FA13 <a name = "FA13"> - Senha não redefinida
 
-  * Se no passo 4 do fluxo básico o aluno decide não redefinir sua senha neste momento, então
+  * Se no passo 4 do fluxo principal o aluno decidir não redefinir sua senha neste momento, então
 
   1. Sistema segue apresentando mensagem de redefinição de senha.
   2. O caso de uso se encerra.
@@ -927,18 +924,18 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno entra na janela de login do sistema.
 
   1. Aluno aperta em Esqueci minha senha.
-  2. Sistema redireciona aluno para https://aluno.unb.br/solicitar-senha.
+  2. Sistema redireciona aluno para https://aluno.unb.br/solicitar-senha. [\[FA14\]](FA14)
   3. Aluno fornece nome completo, matricula, RG e data de nascimento.
   4. Sistema informa email que a senha será enviada e espera confirmação do Aluno.
-  5. Aluno clica em "Sim, enviar senha para email alternativo".
+  5. Aluno clica em "Sim, enviar senha para email alternativo". [\[FA15\]](FA15)
   6. Sistema encaminha email com a senha do aluno.
   7. Caso de uso se encerra
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA14 - Alterar senha
+  5.1 FA14 <a name = "FA14"> - Alterar senha
 
-  * Se no passo 2 do fluxo básico o aluno decide ir para a opção Alterar Senha, então
+  * Se no passo 2 do fluxo principal o aluno decidir ir para a opção Alterar Senha, então
 
   1. Sistema redireciona aluno para https://aluno.unb.br/alterar-senha.
   2. Aluno fornece matricula, senha atual, nova senha e confirma nova senha.
@@ -946,9 +943,9 @@ ID <a name="table"></a>| Título
   4. Sistema apresenta mensagem de confirmação.
   5. Caso de uso se encerra.
 
-  5.2 FA15 - Cancelar solicitação
+  5.2 FA15 <a name = "FA15"> - Cancelar solicitação
 
-  * Se no passo 5 do fluxo básico o aluno decide cancelar a solicitação, então
+  * Se no passo 5 do fluxo principal o aluno decidir cancelar a solicitação, então
 
   1. Sistema retorna aluno para https://aluno.unb.br/solicitar-senha.
   2. Caso de uso se encerra.
@@ -1069,15 +1066,15 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o visitante entra na janela de login do sistema.
 
-  1. Visitante marca a opção "Não sou um robô".
+  1. Visitante marca a opção "Não sou um robô". [\[FA16\]](FA16)
   2. Sistema processa e exibe confirmação
   3. Caso de uso se encerra
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA16 - Selecionar opções
+  5.1 FA16 <a name = "FA16"> - Selecionar opções
 
-  Se após o passo 1 do fluxo básico o sistema apresentar um menu para selecionar as opções, então
+  Se após o passo 1 do fluxo principal o sistema apresentar um menu para selecionar as opções, então
 
   1. Visitante marca as alternativas pedidas pelo sistema
   2. Visitante aperta em Verificar
@@ -1112,7 +1109,7 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o visitante seleciona o nível superior desejado.
 
-  1. Usuário aperta em "Oferta".
+  1. Usuário aperta em "Oferta". [\[FA17\]](FA17) [\[FA18\]](FA18) [\[FA19\]](FA19)
   2. Usuário seleciona o campus da disciplina desejada.
   3. Usuário seleciona o departamento da disciplina desejada.
   4. Usuário seleciona disciplina desejada.
@@ -1121,7 +1118,7 @@ ID <a name="table"></a>| Título
 
 ### 5. Fluxos Alternativos
 
-  5.1. FA17 - Visualizar Disciplina por meio da Busca
+  5.1. FA17 <a name = "FA17"> - Visualizar Disciplina por meio da Busca
 
   * Se no passo 1 do fluxo principal o visitante aperta na "Lupa", então
 
@@ -1129,7 +1126,7 @@ ID <a name="table"></a>| Título
   2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
   3. O caso de uso retorna para o passo 2.
 
-  5.2. FA18 - Visualizar Disciplina por meio do Fluxo
+  5.2. FA18 <a name = "FA18"> - Visualizar Disciplina por meio do Fluxo
 
   * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
 
@@ -1141,7 +1138,7 @@ ID <a name="table"></a>| Título
   6. Usuário aperta em "Fluxo".
   7. O caso de uso retorna para o passo 4.
 
-  5.3. FA19 - Visualizar Disciplina por meio do Currículo
+  5.3. FA19 <a name = "FA19"> - Visualizar Disciplina por meio do Currículo
 
   * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
 
