@@ -16,7 +16,7 @@ ID<a name="table"></a> | Título
 [AP2](#analiseprotocolo02) | Visualização do Histórico Escolar
 [AP3](#analiseprotocolo03) | Visualização do Saldo do RU e Sair do Sistema
 [AP4](#analiseprotocolo04) | Resolver reCAPTCHA
-
+[AP5](#analiseprotocolo05) | Editar dados pessoais
 
 ## Matrícula Web
 
@@ -221,6 +221,56 @@ Número | Requisito
 2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
 3 | O sistema deve apresentar o reCAPTCHA
 
+### [Editar dados pessoais](#table) <a name="analiseprotocolo05">
+
+Abaixo, segue a aplicação da técnica por **Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
+
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+* Passo 2: “Sou redirecionado à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+* Passo 3: “A tela aberta solicita a inserção da minha matrícula e senha, além disso,
+preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
+
+![img](https://preview.ibb.co/cS9sao/image.png)
+
+* Passo 4: “Após clicar em ‘Entrar’ é aberta uma página personalizada”
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/P%C3%A1ginaInicial.png)
+
+* Passo 5 : “Em seguida eu clico em dados e aparece as seguintes opções”
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/Dados.png)
+
+* Passo 6: "Seleciono a opção dados pessoais e a tela de dados pesssoais aparece"
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/DadosPessoais.png)
+
+* Passo 7: “Clico na opção Logradouro e altero para EDITANDO”
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/Editando.png)
+
+* Passo 8: “Clico em enviar e recebo a mensagem de que meu registro foi alterado”
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/Enviando.png)
+
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer _login_ no sistema
+4 | O usuário deve ser capaz de fazer confirmação de _login_ por reCaptcha
+5 | O usuário deve ser capaz de escolher uma opção de dados
+6 | O usuário deve ser capaz de visualizar os seus dados pessoais
+7 | O usuário deve ser capaz de editar os seus dados
 
 
 
