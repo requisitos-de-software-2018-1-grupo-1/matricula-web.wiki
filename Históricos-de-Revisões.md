@@ -281,8 +281,8 @@ Data | Versão | Descrição | Autor |
 24/05/2018 | 0.4 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 09/06/2018 | 0.5 | Adição da metodologia e referências | Adrianne Alves
 09/06/2018 | 0.6 | Correção do índice analítico e melhora da navegabilidade | Adrianne Alves
-10/06/2018 | 0.7 | Correção do ponto de vista de Rich Picture e argumentação | Adrianne Alves
-10/06/2018 | 0.8 | Adição do colapso de pontos de vistas RichPicture | Adrianne Alves
+10/06/2018 | 0.7 | Correção do ponto de vista de Rich Picture, argumentação e moscow | Adrianne Alves
+10/06/2018 | 0.8 | Adição do colapso de pontos de vistas RichPicture, argumentação e moscow | Adrianne Alves
 
 # Backward From <a name = "bf">
 
