@@ -2,22 +2,7 @@
 
 ## Validação
 
-A validação de software diz respeito à adequação ou não do produto ao desejo do usuário. Quando se trata de sistemas, os testes são conhecidos como uma forma de validação. Mas, a título dessa atividade, visto que propõe-se a validar artefatos, a mesma será realizada por meio da análise dos pontos de vistas por dupla, de acordo com a divisão abaixo:
-
-| Par | Documentos
-| -- | --
-| Adrianne e Pedro | Rich Picture
-| | Argumentação
-| | MoSCoW
-| | Backlog do produto
-| | Backlog da sprint
-| Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
-| | Especificações dos Casos de Uso
-| | Documentação Suplementar
-| Matheus Roberto e Victor | Cenário
-| | Léxico
-| | NFR Framework
-| | iStar
+A validação de software diz respeito à adequação ou não do produto ao desejo do usuário. Quando se trata de sistemas, os testes são conhecidos como uma forma de validação. Mas, a título dessa atividade, visto que propõe-se a validar artefatos, a mesma será realizada por meio da análise dos pontos de vistas por dupla. No tópico 1 está explícita a metodologia adotada pela equipe.
 
 ## Índice Analítico
   - 1 Validações Parciais
@@ -41,7 +26,30 @@ A validação de software diz respeito à adequação ou não do produto ao dese
         - 1.3.4.1 [NFR Framework](#nfr)
         - 1.3.4.2 [iStar](#istar)
 
+## 1 Metodologia
+
+Dado que o processo de validação é complexo e deve ser realizado pelos próprios usuários ao longo de um tempo considerável, a equipe irá desenvolver uma validação parcial, fundamentada por pontos de vistas diferentes. Para isso, a equipe será dividida em duplas e, assim como realizado no processo de verificação, cada componente deverá expor o seu ponto de vista a respeito de cada artefato pelo qual ficou responsável. O resultado deste processo é a consolidação destes pontos de vistas, gerando uma validação parcial final, por assim dizer. 
+
+Dentro dos 20 artefatos disponíveis, foram escolhidos 12 principais para validar, conforme expresso na alocação contida na tabela abaixo.
+
+| Par | Documentos
+| -- | --
+| Adrianne e Pedro | Rich Picture
+| | Argumentação
+| | MoSCoW
+| | Backlog do produto
+| | Backlog da sprint
+| Mateus de Oliveira e Vinícius | Diagrama de Casos de Uso
+| | Especificações dos Casos de Uso
+| | Documentação Suplementar
+| Matheus Roberto e Victor | Cenário
+| | Léxico
+| | NFR Framework
+| | iStar
+
 ## 1 Validações Parciais
+
+Como explicitado anteriormente a validação obtida por essa atividade é apenas parcial, pois uma validação total demanda tempo superior ao disposto nessa disciplina. Assim, segue abaixo a expressão dos pontos de vistas e compilação resultante. 
 
 ### 1.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
 
