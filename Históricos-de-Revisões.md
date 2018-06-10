@@ -28,6 +28,7 @@ Data | Versão | Descrição | Autor
 20/03/2018 | 0.4 | Criação de versão Digital da segunda versão do ACE Reunião 1 | Adrianne Alves
 25/03/2018 | 0.5 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
 12/04/2018 | 0.6 | Adição de Argumentações individual | Vinícius Cantuária
+10/06/2018 | 0.7 | Adição de versão digitalizada do ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
 
 # plano de Elicitação de Requisitos <a name="planoElicitacao"></a>
 
