@@ -279,6 +279,8 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista do documento Léxicos, Cenários, NFR Framework e iStar | Victor Leite e Mateus Roberto
 24/05/2018 | 0.3 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.4 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+09/06/2018 | 0.5 | Adição da metodologia e referências | Adrianne Alves
+09/06/2018 | 0.6 | Correção do índice analítico e melhora da navegabilidade | Adrianne Alves
 
 # Backward From <a name = "bf">
 
