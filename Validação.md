@@ -353,9 +353,21 @@ Apesar de conter os requisitos não funcionais mais importantes para a aplicaç�
 
 #### 2.3.4.2 iStar <a name="istar"></a>
 
-* **Ponto de Vista 1**
+##### 2.3.4.2.1 Ponto de Vista 1 
+
+Elaborado pelo observador Matheus Roberto.
 
 Está bom, mas precisa de algumas correções importantes. No entanto, o documento foi feito com esforço,com muitas relações de dependência, entre todos os atores, o que mostra que o documento está com uma boa abrangência e que muitos pontos e regras de negócio foram consideradas. Os SDs estão bons, mas os SRs podem ficar melhores, pois precisam de algumas correções importantes, como o relacionamento de tasks com hardgoals e mais contribuições em softgoals.
+
+##### 2.3.4.2.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne Alves.
+
+Possui SD's bem completos demonstrando todos os atores que interagem com o sistema, levando em consideração a análise das regras de negócio do sistema. Entretanto, nem todas as dependências estão demonstradas entre eles, de modo que seria necessário esforço para completá-lo. Os SR's possuem alguns erros graves, em que alguns deles apresentam semelhanças com o NFR framework, ao invés da notação SR. Entretanto, de maneira geral é um documento bastante completo, por esse motivo, agrega bastante valor para o cliente. 
+
+##### 2.3.4.2.3 Colapso dos pontos de vistas
+
+O artefato abrange várias regras de negócio do sistema, de modo que os SD's apresentados estão bastante completos demonstrando os atores que interagem de fato com o sistema. No entanto, é necessário que algumas dependências faltantes sejam adicionadas, além disso, os SR's possuem erros graves de notação, se assemelhando ao NFR framework. Entretanto, o documento está bem completo e agrega muito valor ao cliente.
 
 [<--](#indiceValida)
 
