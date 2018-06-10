@@ -47,6 +47,11 @@ Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricu
   * FP - Fluxo Principal
   * FA - Fluxo Alternativo
   * FE - Fluxo de Exceção
+  * RU - Requisitos de Usabilidade
+  * RI - Requisitos de Interface
+  * RD - Requisitos de Desempenho
+  * RC - Requisitos de Confiabilidade
+  * RU - Requisitos de Usabilidade
 
 ### 1.4. Referências <a name="referencias"></a>
 
@@ -60,49 +65,67 @@ Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricu
 
 ## 3. Usabilidade <a name="usabilidade"></a>
 
+ID<a name="tableUsabilidade"></a> | Título
+-- | --
+[RU01](#usabilidade01) | Tempo mínimo para a execução de uma atividade
+[RU02](#usabilidade02) | Recuperação à falhas
+[RU03](#usabilidade03) | Baixo número de erros na execução de uma tarefa
+[RU04](#usabilidade04) | Número pequeno de passos para realização de um processo
+[RU05](#usabilidade05) | Facilidade de Uso
+
+
   Esta seção inclui os requisitos não funcionais do matrícula web que estão relacionados com a usabilidade deste.
 
-  * RU01 - Tempo mínimo para a execução de uma atividade
+  * [RU01 - Tempo mínimo para a execução de uma atividade](#tableUsabilidade) <a name="usabilidade01"></a>
 
     É preciso que o tempo de execução das atividades no matrícula web não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
 
-  * RU02 - Recuperação à falhas
+  * [RU02 - Recuperação à falhas](#tableUsabilidade) <a name="usabilidade02"></a>
 
-    É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
+    É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.tableConfiabilidade)
 
-  * RU03 - Baixo número de erros na execução de uma tarefa
+  * [RU03 - Baixo número de erros na execução de uma tarefa](#tableUsabilidade) <a name="usabilidade03"></a>
 
     Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
 
-  * RU04 - Número pequeno de passos para realização de um processo
+  * [RU04 - Número pequeno de passos para realização de um processo](#tableUsabilidade) <a name="usabilidade04"></a>
 
     Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
 
-  * RU5 - Facilidade de Uso
+  * [RU05 - Facilidade de Uso](#tableUsabilidade) <a name="usabilidade05"></a>
 
     Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
 
 ## 4. Confiabilidade <a name="confiabilidade"></a>
 
-  * Segurança
+ID<a name="tableConfiabilidade"></a> | Título
+-- | --
+[RC01](#confiabilidade01) | Segurança
+[RC02](#confiabilidade02) | Disponibilidade
+[RC03](#confiabilidade03) | Tempo Médio entre Falhas (MTBF)
+[RC04](#confiabilidade04) | Tempo Médio para Reparo (MTTR)
+[RC05](#confiabilidade05) | Taxa de erros ou defeitos
+
+
+  * [RC01 Segurança](#tableConfiabilidade) <a name="confiabilidade01"></a>
 
     Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
 
-  * Disponibilidade
+  * [RC02 Disponibilidade](#tableConfiabilidade) <a name="confiabilidade02"></a>
 
     O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos.
 
     A manutenção deve ser feita em um período fora do horário de pico, pela madrugada, e fora do período de matrícula e ajustes, no início do semestre.
 
-  * Tempo Médio entre Falhas (MTBF)
+  * [RC03 Tempo Médio entre Falhas (MTBF)](#tableConfiabilidade) <a name="confiabilidade03"></a>
 
     O tempo médio entre falhas do sistema de ser de um mês.
 
-  * Tempo Médio para Reparo (MTTR)
+  * [RC04 Tempo Médio para Reparo (MTTR)](#tableConfiabilidade) <a name="confiabilidade04"></a>
 
     O tempo médio de reparo de ser de um dia.
 
-  * Taxa de erros ou defeitos
+  * [RC05 Taxa de erros ou defeitos](#tableConfiabilidade) <a name="confiabilidade05"></a>
 
 | Categoria | Erro |
 | -- | --
@@ -115,15 +138,22 @@ Este artefato documenta requisitos não-funcionais a serem supridos pelo Matricu
 
 ## 5. Desempenho <a name="desempenho"></a>
 
-  * RD01 - Otimização de acessos
+ID<a name="tableDesempenho"></a> | Título
+-- | --
+[RD01](#desempenho01) | Otimização de acessos
+[RD02](#desempenho02) | Tempo de processamento
+[RD03](#desempenho03) | Tempo de resposta
+
+
+  * [RD01 - Otimização de acessos](#tableDesempenho) <a name="desempenho01"></a>
 
   Devido o grande número de acessos durante o período de matrícula, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
 
-  * RD02 - Tempo de processamento
+  * [RD02 - Tempo de processamento](#tableDesempenho) <a name="desempenho02"></a>
 
   O sistema não deve ultrapassar 30 segundos para processar a requisição de uma atividade.
 
-  * RD03 - Tempo de resposta
+  * [RD03 - Tempo de resposta](#tableDesempenho) <a name="desempenho03"></a>
 
   O tempo de resposta de uma pesquisa no sistema não deve ultrapassar o prazo máximo de 1 minuto.
 
@@ -173,27 +203,37 @@ O sistema deve ser compatível com todos os navegadores existentes, a fim de per
 
 ### 10.1. Interfaces do Usuário <a name="iu"></a>
 
-  * Tela Inicial
+ID<a name="tableInterface"></a> | Título
+-- | --
+[RI01](#interface01) | Tela Inicial
+[RI02](#interface02) | Interface de login
+[RI03](#interface03) | Interface pós-login
+[RI04](#interface04) | Interface de Curso
+[RI05](#interface05) | Interface de Oferta
+[RI06](#interface06) | Interface de Matricula
+
+
+  * [RI01 Tela Inicial](#tableInterface) <a name="interface01"></a>
 
     Permite que o usuário visualize as informações sobre as ofertas e sobre o curso, sem que o usuário faça o login, podendo selecionar a opção "Graduação" ou "Pós-Graduação".
 
-  * Interface de Login
+  * [RI02 Interface de Login](#tableInterface) <a name="interface02"></a>
 
     Permite que o usuário acesse os seus dados que estão no sistema, também permitindo a recuperação de senha.
 
-  * Interface pós-login
+  * [RI03 Interface pós-login](#tableInterface) <a name="interface03"></a>
 
     Visualização de informações sobre o usuário, assim como, uma mensagem do SAA e opções para o usuário visualizar curso, oferta ou se matricular.
 
-  * Interface de Curso
+  * [RI04 Interface de Curso](#tableInterface) <a name="interface04"></a>
 
     Permite que o usuário verifique o fluxo e o currículo do curso que ele desejar.
 
-  * Interface de Oferta
+  * [RI05 Interface de Oferta](#tableInterface) <a name="interface05"></a>
 
     Permite que o usuário veja as ofertas das disciplinas desejadas.
 
-  * Interface de matrícula
+  * [RI06 Interface de matrícula](#tableInterface) <a name="interface06"></a>
 
     Permite que o usuário se matricule na matéria que ele desejar.
 
