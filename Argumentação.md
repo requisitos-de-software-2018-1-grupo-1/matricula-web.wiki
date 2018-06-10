@@ -44,6 +44,8 @@ Argumentos:
   * P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
   * P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
+[<--](#aces)
+
   * Segunda versão do ACE produzido <a name="ace3"></a>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2%20Papel.jpg)
@@ -52,11 +54,15 @@ Argumentos:
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
+[<--](#aces)
+
 <a name="ace4"></a>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
+
+[<--](#aces)
 
 ### Discussão sobre a implantação da nova funcionalidade Recarga RU <a name="ace5"></a>
 
@@ -75,11 +81,15 @@ Argumentos:
   * P5 : Entretanto, algumas pessoas ainda possuem receio de realizar transações/compras online (Mateus LeBron)
   * P6 : Mas hoje em dia, compra online é comum entre jovens e adolescentes, mas podemos aplicar um questionário para validar essa ideia (Adrianne)
 
+[<--](#aces)
+
 Uma versão visual deste artefato encontra-se abaixo:
 
 <a name="ace6"></a>
 
 ![img](https://preview.ibb.co/dyrL3T/exto.png)
+
+[<--](#aces)
 
 ### Agendamento da Reunião 1 <a name="ace7"></a>
 
@@ -89,6 +99,8 @@ O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à d
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%201.png)
 
+[<--](#aces)
+
 ### Agendamento da Reunião 3 <a name="ace8"></a>
 
 O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da terceira reunião.
@@ -96,6 +108,8 @@ O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à d
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
+
+[<--](#aces)
 
 #### Referências <a name="inspecReferencias"></a>
 
