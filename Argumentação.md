@@ -38,6 +38,7 @@ Argumentos:
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
 
 ### Discussão sobre a implantação da nova funcionalidade Recarga RU
@@ -56,6 +57,10 @@ Argumentos:
   * P4 : Podemos utilizar o paypal que também possibilita colocar o saldo por meio do boleto bancário. (Adrianne)
   * P5 : Entretanto, algumas pessoas ainda possuem receio de realizar transações/compras online (Mateus LeBron)
   * P6 : Mas hoje em dia, compra online é comum entre jovens e adolescentes, mas podemos aplicar um questionário para validar essa ideia (Adrianne)
+
+Uma versão visual deste artefato encontra-se abaixo:
+
+![img](https://preview.ibb.co/dyrL3T/exto.png)
 
 ### Agendamento da Reunião 1
 
