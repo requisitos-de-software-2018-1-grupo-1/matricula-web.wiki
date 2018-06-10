@@ -6,17 +6,32 @@ A argumentação é essencial para a existência da sociedade e isso é facilmen
 
 Dada a importância da atividade de argumentar, foram criados diversos modelos ao longo do tempo a fim de melhorar esse processo, um exemplo é o IBIS, através da visualização dos argumentos por meio de uma estrutura que permite a tomada de decisões. Outro exemplo, foi o ACE, tratado nesse documento, por meio do qual obtém-se critérios para identificar ou aceitar argumentos. Nesse caso, toda a discussão é representada por um grafo, em que as proposições representam as informações, conflitos e regras de inferência ou preferência.
 
+Os tabela abaixo mostra os ACE's produzidos:
+
+ID<a name="aces"></a> | Título
+-- | --
+[ACE1](#ace1) | Reunião 1 versão 1 
+[ACE2](#ace2) | Reunião 1 versão 1 digital
+[ACE3](#ace3) | Reunião 1 versão 2
+[ACE4](#ace4) | Reunião 1 versão 2 digital
+[ACE5](#ace5) | Implantação da nova funcionalidade Recarga RU 
+[ACE6](#ace6) | Implantação da nova funcionalidade Recarga RU Digital
+[ACE7](#ace7) | Agendamento da Reunião 1
+[ACE8](#ace8) | Agendamento da Reunião 3 
+
 ## ACE'S
 
 ### Reunião 1
 
-  * Primeira versão do ACE produzido
+  * Primeira versão do ACE produzido <a name="ace1"></a>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1%20Papel.jpg)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1%20Papel.jpg)
 
-Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
+Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo. 
+
+<a name="ace2"></a>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1.png)
 
@@ -29,7 +44,7 @@ Argumentos:
   * P3 : Só posso quinta, pois exclusivamente na sexta tenho um compromisso marcado há muito tempo. (Adrianne)
   * P4 : Façamos em ambos os dias, assim todos participam. (Mateus Oliveira - Lebron)
 
-  * Segunda versão do ACE produzido
+  * Segunda versão do ACE produzido <a name="ace3"></a>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2%20Papel.jpg)
 
@@ -37,11 +52,13 @@ Argumentos:
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
 
+<a name="ace4"></a>
+
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2.png)
 
-### Discussão sobre a implantação da nova funcionalidade Recarga RU
+### Discussão sobre a implantação da nova funcionalidade Recarga RU <a name="ace5"></a>
 
 O ACE apresentado abaixo foi produzido por Adrianne Alves da Silva e diz respeito à diz respeito à discussão com o membro Lebron acerca da implementação da nova funcionalidade Recarregar RU através do matrícula Web.
 
@@ -60,9 +77,11 @@ Argumentos:
 
 Uma versão visual deste artefato encontra-se abaixo:
 
+<a name="ace6"></a>
+
 ![img](https://preview.ibb.co/dyrL3T/exto.png)
 
-### Agendamento da Reunião 1
+### Agendamento da Reunião 1 <a name="ace7"></a>
 
 O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da primeira reunião.
 
@@ -70,10 +89,16 @@ O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à d
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%201.png)
 
-### Agendamento da Reunião 3
+### Agendamento da Reunião 3 <a name="ace8"></a>
 
 O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da terceira reunião.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
+
+#### Referências <a name="inspecReferencias"></a>
+
+  * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 04. 2018. 37 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
+[**Drive do artefato**](https://drive.google.com/drive/folders/1vPFxZiiJnNSrncgHqNWcFSkHm3dDb_9b?usp=sharing)
