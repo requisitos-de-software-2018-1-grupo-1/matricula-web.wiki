@@ -8,7 +8,7 @@
 
 ## Versão 2.0 <a name="b2"></a>
 
-  * A [priorização](Priorização) foi feita com base no [MoSCow](MoSCow#sobre-a-técnica).
+  * A [priorização](Priorização) foi feita com base no [MoSCoW](MoSCow#sobre-a-técnica).
 
 | Tema | Épico | Identificador | Nome | Prioridade |
 |--|--|--|--|--|
@@ -49,15 +49,12 @@
 | | | [US35](História-de-Usuário#us35)<a name="us35"></a> | Pesquisar por curso em um campus | Should Have |
 | | | [US36](História-de-Usuário#us36)<a name="us36"></a> | Visualizar o fluxo de um curso | Must Have |
 | | | [US37](História-de-Usuário#us37)<a name="us37"></a> | Visualizar o currículo de um curso | Should Have |
-| | | | | |
-| | | | Histórias Soltas | |
-| | | [US38](História-de-Usuário#us38)<a name="us38"></a> | Visualizar a relação de campus da Universidade | |
-| | | [US39](História-de-Usuário#us39)<a name="us39"></a> | Visualizar período atual para verificar a qual semestre as informações estão relacionadas | |
-| | | [US40](História-de-Usuário#us40)<a name="us40"></a> | Pesquisar pelo departamento de um campus, para visualizar informações exclusivas deste. | |
-| | | | | |
-| Tasks Soltas | | | | |
-| | | | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | |
-| | | | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | | |
+| | | | **Histórias Soltas** | |
+| | | [US38](História-de-Usuário#us38)<a name="us38"></a> | Visualizar a relação de campus da Universidade | Could Have |
+| | | [US39](História-de-Usuário#us39)<a name="us39"></a> | Visualizar período atual para verificar a qual semestre as informações estão relacionadas | Could Have |
+| | | [US40](História-de-Usuário#us40)<a name="us40"></a> | Pesquisar pelo departamento de um campus, para visualizar informações exclusivas deste. | Could Have |
+| | | [US41](História-de-Usuário#us40)<a name="us41"></a> | Visualizar o site geral da UnB | Could Have |
+| | | [US42](História-de-Usuário#us40)<a name="us42"></a> | Solicitar o diploma | Could Have |
 
 ## Versão 1.0 <a name="b1"></a>
 
