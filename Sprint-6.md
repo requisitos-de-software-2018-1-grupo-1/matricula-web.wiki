@@ -9,7 +9,6 @@
 **Pontos Planejados:** 14 pontos.
 
 ## Introdução
-<p align = "justify"> </p>
 O objetivo desta sprint é desenolver novas funcionalidades priorizadas segundo a escala estabelecida no [backlog do produto](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto).
 
 ## Papéis Scrum
@@ -24,7 +23,7 @@ O objetivo desta sprint é desenolver novas funcionalidades priorizadas segundo 
 | História | É Dívida Técnica? |
 | -------- | :----: |
 | US14	Trancar matrícula | :x: |
-| US20	Visualizar lista de espera de uma disciplina | :white_check_mark: |
+| US20	Visualizar lista de espera de uma disciplina | :x: |
 | US24	Validar que não sou um robô | :x: |
 | US12	Retirar disciplina | :x: |
 | US26	Acessar dados pessoais| :x: |
