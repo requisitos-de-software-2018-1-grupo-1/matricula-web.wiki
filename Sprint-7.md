@@ -23,7 +23,7 @@ O objetivo desta sprint é desenvolver novas funcionalidades priorizadas segundo
 | História | É Dívida Técnica? |
 | -------- | :----: |
 | US30	Visualizar saldo no RU| :x: |
-| US35	Pesquisar por curso em um campus | :white_check_mark: |
+| US35	Pesquisar por curso em um campus | :x: |
 | US37	Visualizar o currículo de um curso | :x: |
 | US02	Visualizar orientações sobre o período de matrícula atual | :x: |
 | US08	Visualizar lista de espera| :x: |
