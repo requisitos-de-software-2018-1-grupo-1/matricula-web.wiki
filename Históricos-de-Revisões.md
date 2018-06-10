@@ -252,6 +252,7 @@ Data | Versão | Descrição | Autor |
 06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
+10/05/2018 | 0.3 | Adição da especificação de interface ao NFR e edição da especificação Confiabilidade | Matheus Roberto
 
 # iStar <a name = "iStar">
 
