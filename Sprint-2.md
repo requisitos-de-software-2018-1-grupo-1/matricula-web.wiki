@@ -6,9 +6,7 @@
 
 **Data de Término:** 05/05/2018
 
-**Pontos Planejados:**
-
-* A pontuação se deu por meio da escala Fibonacci, de modo que cada componente da equipe pontuou e teve a pontuação sugerida pelos demais integrantes. Foi feito então uma média de cada conjunto de pontuações e o arredondamento se deu para o maior valor.
+**Pontos Planejados:** 15
 
 ## Introdução
 <p align = "justify"> </p>
