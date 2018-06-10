@@ -12,11 +12,20 @@ Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramen
 
 A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
 
+ID<a name="table"></a> | Título
+-- | --
+[ST1](#storytelling01) | Pesquisar Informações do Curso
+[ST2](#storytelling02) | Ver cursos de graduação de um campus
+[ST3](#storytelling03) | Ver limite de permanência de um curso
+[ST4](#storytelling04) | Ver grade horária
+[ST5](#storytelling05) | Solicitar diploma
+
+
 ## Matrícula Web
 
 A produção de storytelling para o matrícula web tem como origem as funcionalidades absorvidas nas técnicas anteriores.
 
-### Pesquisar Informações do Curso
+### [Pesquisar Informações do Curso](#table) <a name="storytelling01"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Victor Leite e Vinícius Cantuária** através de uma vídeo conferência.
 
@@ -42,7 +51,7 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 
-### Ver cursos de graduação de um campus
+### [Ver cursos de graduação de um campus](#table) <a name="storytelling02"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona é a Marina.
 
@@ -67,7 +76,7 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
 5 | O usuário deve ser capaz de visualizar as informações de um curso
 
-### Ver limite de permanência de um curso
+### [Ver limite de permanência de um curso](#table) <a name="storytelling03"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona desta história também é a Marina.
 
@@ -93,7 +102,7 @@ Número | Requisito
 
 ***
 
-### Ver grade horária <a name="gradehoraria"><a>
+### [Ver grade horária](#table) <a name="gradehoraria"><a><a name="storytelling04"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Matheus Roberto** . A persona desta história é o Ronaldo.
 
@@ -118,7 +127,7 @@ Número | Requisito
 5 | O usuário deve ser capaz de fazer o logout
 
 
-### Solicitar diploma <a name="solicitardiploma"><a>
+### [Solicitar diploma](#table) <a name="solicitardiploma"><a> <a name="storytelling05"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Mateus de Oliveira** . Através de uma conversa com a recém formada Jéssica.
 
