@@ -41,6 +41,9 @@ A validação de software diz respeito à adequação ou não do produto ao dese
           - 2.3.2.2.2 Ponto de Vista 2
           - 2.3.2.2.3 Colapso dos pontos de vistas
         - 2.3.2.3 [Documentação Suplementar](#suplementar)
+          - 2.3.2.3.1 Ponto de Vista 1 
+          - 2.3.2.3.2 Ponto de Vista 2
+          - 2.3.2.3.3 Colapso dos pontos de vistas
       - 2.3.3 [Ágil](#agil)
         - 2.3.3.1 [Backlog do Produto](#backlog-produto)
         - 2.3.3.2 [Backlog da Sprint](#backlog-sprint)
@@ -255,6 +258,22 @@ O documento abrange os principais casos de uso do sistema estando este bem espec
 [<--](#indiceValida)
 
 #### 2.3.2.3 Documentação Suplementar <a name="suplementar"></a>
+
+##### 2.3.2.3.1 Ponto de Vista 1 
+
+Elaborado pela observadora Adrianne. 
+
+Abrange os principais aspectos críticos do sistema, que são : Usabilidade, confiabilidade, desempenho, suportabilidade, design, sistema de Ajuda e interfaces. Apresenta definições relativamente claras e bem organizadas. Por esse motivo, agrega muito valor para o cliente.
+
+##### 2.3.2.3.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne. 
+
+Existem alguns requisitos não funcionais faltantes, como por exemplo a disponibilidade. Além disso, faltam requisitos não funcionais focados na utilidade das funcionalidades, como por exemplo: Mostrar dados corretos sobre o fluxo do curso, visto os diferentes fluxos existentes de cada curso. Nesse exemplo, um aluno pode estar em um fluxo cuja vigência para novos alunos sejam até 2016 e outro em um fluxo formado a partir daí. 
+
+##### 2.3.2.3.3 Colapso dos pontos de vistas
+
+De maneira geral, a especificação dos casos de uso está bem elaborada. Entretanto, faltam requisitos funcionais específicos como disponibilidade e específicos das regras de negócio. Contudo, devido à sua abrangência agrega muito valor ao cliente.
 
 [<--](#indiceValida)
 
