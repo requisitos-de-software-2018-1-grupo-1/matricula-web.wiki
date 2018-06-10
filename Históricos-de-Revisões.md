@@ -114,6 +114,7 @@ Data | Versão | Descrição | Autor |
 17/04/2018 | 0.11 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
 18/04/2018 | 0.12 | Correção dos Cenários 25, 26 e 30 | Victor Leite
 23/05/2018 | 0.13 | Adição dos Cenários de 30 até 32 | Matheus Roberto e Victor Leite
+23/05/2018 | 0.14 | Adição do Cenário 34 | Matheus Roberto
 
 # Léxico <a name="lexico"></a>
 
