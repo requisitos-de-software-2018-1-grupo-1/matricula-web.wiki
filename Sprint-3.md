@@ -9,7 +9,6 @@
 **Pontos Planejados:** 16 pontos.
 
 ## Introdução
-<p align = "justify"> </p>
 O objetivo desta sprint é desenvolver a história dívida e novas funcionalidades priorizadas segundo a escala estabelecida no [backlog do produto](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto).
 
 ## Papéis Scrum
