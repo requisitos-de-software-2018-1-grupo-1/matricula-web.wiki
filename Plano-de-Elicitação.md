@@ -30,5 +30,3 @@ Por fim, com os requisitos em mãos o sexto e último passo engloba a **verifica
 * [Moscow](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/MoSCoW)
 * [Validação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Valida%C3%A7%C3%A3o)
 * [Verificação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Verifica%C3%A7%C3%A3o)
-
-### 1.3 Personas <a name="personas"></a>
