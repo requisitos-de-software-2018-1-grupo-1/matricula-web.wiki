@@ -25,6 +25,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Sujeito
+| **Sinônimos**
+| Alunos, estudante, estudantes
 | **Noção**
 | Indivíduo que possui uma [matrícula](#matricula) na UnB.
 | Indivíduo membro da comunidade acadêmica da UnB, mais especificamente do corpo discente.
@@ -40,8 +42,6 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Aluno pode cursar um [curso](#curso) de cada vez, ou cursar [curso](#curso) com dupla-habilitação.
 | Aluno pode [matricular-se](#matricular) em no mínimo 16 [créditos](#creditos) e no máximo em 32 [créditos](#creditos) por [semestre](#semestre).
 | Aluno pode realizar até 2 [trancamentos gerais](#trancamento-geral) no período de seu [curso](#curso).
-| **Sinônimos**
-| Estudante
 
 | Aluno não atendido <a name="alunonaoatendido"></a>|
 | -- |
@@ -78,6 +78,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Verbo
+| **Sinônimos**
+| Verificação
 | **Noção**
 | Responsável por verificar se a [matrícula](#matricula) do usuário existe |
 | Verificar se a [senha](#senha) corresponde a [matrícula](#matricula) do usuário
@@ -131,10 +133,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, créditos são concedidos.
 | Quando o [aluno](#aluno) comprova que participou de projeto de extensão, créditos são concedidos.
 
-| Coordenador / Coordenadores <a name="coordenador"> |
+| Coordenador <a name="coordenador"> |
 | -- |
 | **Classificação**
 | Sujeito
+| **Sinônimos**
+| Coordenadores
 | **Noção**
 | Pessoa que representa um [curso](#curso) em uma instituição
 | Responsável por gerenciar processos que envolvem [alunos](#aluno) de um determinado [curso](#curso).
@@ -268,6 +272,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Objeto
+| **Sinônimos**
+| Disciplinas
 | **Noção**
 | Matéria em que se estuda um assunto mais específico de um [curso](#curso).
 | Estudo de um assunto do [curso](#curso) pelo período de um [semestre](#semestre).
@@ -491,6 +497,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Objeto
+| **Sinônimos**
+| Índice de redimento acadêmico
 | **Noção**
 | Índice de Rendimento Acadêmico
 | Número calculado por meio de uma fórmula que relaciona aspectos da [graduação](#graduação) de um aluno
@@ -558,6 +566,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Objeto
+| **Sinônimos**
+| Registro
 | **Noção**
 | Responsável por identificar um [aluno](#aluno) na universidade |
 | A matrícula é composta por números, no qual, os 4 primeiros dígitos representam o ano e [semestre](#semestre) de entrada
@@ -685,6 +695,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Objeto
+| **Sinônimos**
+| Optativa, optativas
 | **Noção**
 | Sigla utiliza para representar a palavra "optativa".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
@@ -793,6 +805,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Sujeito
+| **Sinônimos**
+| Professores
 | **Noção**
 | Indivíduo responsável por ministrar [aulas](#aulas) aos [alunos](#aluno).
 | **Impacto**
@@ -913,6 +927,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | -- |
 | **Classificação**
 | Objeto
+| **Sinônimos**
+| Palavra-chave
 | **Noção**
 | Chave que, juntamente com a [matrícula](#matricula), permite o acesso de um usuário ao sistema |
 | Responsável por garantir segurança ao sistema
