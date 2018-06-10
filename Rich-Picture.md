@@ -2,7 +2,7 @@
 
 # Rich Picture
 
-<p align = "justify"> Na modelagem de um programa existem muitos aspectos envolvidos e, sendo essa atividade intimamente ligada ao cliente, é preciso que o mesmo expresse suas ideias, sendo assim, é necessário que não seja utilizada linguagem técnica com um cliente que não é técnico, pois não o permite compreender os aspectos envolvidos na concepção do sistema. Nesse sentido, o rich picture consiste em um artefato de pré-rastreabilidade focado na representação de ideias de maneira menos formal, o que deixa mais claro pro cliente o que está sendo concebido e o possibilita introduzir novas ideias e auxiliar a equipe de desenvolvimento no entendimento do problema e aspectos obscuros à ele.
+<p align = "justify"> Na modelagem de um programa existem muitos aspectos envolvidos e, sendo essa atividade intimamente ligada ao cliente, é preciso que o mesmo expresse suas ideias, sendo assim, é necessário que não seja utilizada linguagem técnica com um cliente que não é técnico, pois não o permite compreender os aspectos envolvidos na concepção do sistema. Nesse sentido, o **rich picture** consiste em um artefato de **pré-rastreabilidade** focado na representação de ideias de maneira menos formal, o que deixa mais claro pro cliente o que está sendo concebido e o possibilita introduzir novas ideias e auxiliar a equipe de desenvolvimento no entendimento do problema e aspectos obscuros à ele.
 
 É um artefato importante para a compilação de ideias, assim como a observação clara de atividades desempenhadas por papeis bem determinados no ecossistema que abrange o problema estudado. É flexível e permite a participação direta do cliente, o que o deixa mais confortável sobre o resultado do projeto que está em produção. Além disso, é de produção livre, permitindo que possa ser feito à mão livre e em qualquer ambiente que seja conveniente.</p>
 
@@ -24,7 +24,7 @@ ID<a name="Richs"></a> | Título
 
 ## Metodologia Adotada
 
-Os RichPictures foram desenvolvidos em grupo, com todos da equipe em brainstorms de ideias, a partir dos quais iniciavam-se com o relato de todas as ideias possíveis, partindo de um ator ou de uma regra de negócio, até se obter algo próximo da totalidade. Após esse processo, na mesma reunião a equipe montava em conjunto o RichPicture, relacionando os elementos de maneira lógica e que fizesse sentido para todos. Levando em consideração as regras de negócio, o richPicture mais importante para o correto entendimento de acordo às regras de negócio é o de matrícula do aluno.
+Os RichPictures foram desenvolvidos em grupo, com todos da equipe em **brainstorms** de ideias, a partir dos quais iniciavam-se com o relato de todas as ideias possíveis, partindo de um ator ou de uma regra de negócio, até se obter algo próximo da totalidade. Após esse processo, na mesma reunião a equipe montava em conjunto o RichPicture, relacionando os elementos de maneira lógica e que fizesse sentido para todos. Levando em consideração as regras de negócio, o richPicture mais importante para o correto entendimento de acordo às regras de negócio é o de matrícula do aluno.
 
 [<--](#Richs)
 
