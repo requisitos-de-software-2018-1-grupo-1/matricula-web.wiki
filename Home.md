@@ -4,7 +4,7 @@
 
 ## Sobre o Repositório
 
-Este repositório contém todos os artefatos desenvolvidos na disciplina de [Requisitos de Software](https://www.devmedia.com.br/introducao-a-requisitos-de-software/29580), da Universidade de Brasília, Faculdade do Gama. Sua organização gira em torno principalmente da [Wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki), pois decorre da produção de documentação, não envolvendo desenvolvimento de código. Através do uso de abas é disponibilizado, em ordem cronológica, tudo o que foi levantado, apresentando as diversas versões produzidas ao longo dos módulos. Dessa forma, para acompanhar o desenvolvimento do projeto, basta acessar os links à direita.
+Este repositório contém todos os artefatos desenvolvidos na disciplina de [Requisitos de Software](https://www.devmedia.com.br/introducao-a-requisitos-de-software/29580), da Universidade de Brasília, Faculdade do Gama. Sua organização gira em torno principalmente da [Wiki](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki), pois decorre da produção de documentação, não envolvendo desenvolvimento de código. Através do uso de abas é disponibilizado, em ordem cronológica, tudo o que foi levantado, apresentando as diversas versões produzidas ao longo dos módulos. Dessa forma, para acompanhar o desenvolvimento do projeto, basta acessar os links à direita e para saber mais a respeito da dinâmica de documentação, basta acessar o [drive](https://drive.google.com/open?id=1tDBsPy-FgCLAuoXJaBfUDWuHbyJ6QRDO) da equipe.
 
 ## Sobre o Projeto
 
