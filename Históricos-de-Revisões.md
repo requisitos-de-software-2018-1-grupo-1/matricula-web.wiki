@@ -139,6 +139,7 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.11 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
 12/04/2018 | 0.12 | Correção da ordem e de Léxicos | Vinícius Cantuária
 10/06/2018 | 0.13 | Adição de classificações | Vinícius Cantuária
+10/06/2018 | 0.14 | Adição de sinônimos em alguns léxicos | Matheus Roberto
 
 # Diagrama de Casos de Uso <a name = "diagramaCasosUso">
 
