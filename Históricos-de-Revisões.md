@@ -195,6 +195,7 @@ Data | Versão | Descrição | Autor |
 05/05/2018 | 0.7 | Adição de Componentes Adquiridos e Licenciamento | Adrianne Alves
 06/05/2018 | 0.8 | Adição de Suportabilidade | Mateus de Oliveira
 06/05/2018 | 0.9 | Correção de Suportabilidade | Vinícius Cantuária
+10/06/2018 | 0.10 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 
 # Card <a name = "card">
 
