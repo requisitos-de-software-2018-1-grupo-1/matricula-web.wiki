@@ -286,9 +286,9 @@ Data | Versão | Descrição | Autor |
 10/06/2018 | 0.9 | Correção do ponto de vista de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
 10/06/2018 | 1.0 | Adição de novos pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
 10/06/2018 | 1.1 | Adição do colapso de pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
-10/06/2018 | 1.2 | Correção do ponto de vista de especificação de casos de uso | Adrianne Alves
-10/06/2018 | 1.3 | Adição de novos pontos de vistas de especificação de casos de uso | Adrianne Alves
-10/06/2018 | 1.4 | Adição do colapso de pontos de vistas de especificação de casos de uso | Adrianne Alves
+10/06/2018 | 1.2 | Correção do ponto de vista de especificação de casos de uso e documentação suplementar | Adrianne Alves
+10/06/2018 | 1.3 | Adição de novos pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
+10/06/2018 | 1.4 | Adição do colapso de pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
 
 # Backward From <a name = "bf">
 
