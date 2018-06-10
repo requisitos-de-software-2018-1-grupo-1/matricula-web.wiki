@@ -139,7 +139,7 @@ Abaixo, segue a aplicação da técnica por **Mateus de Oliveira e Matheus Rober
 
 ![img](https://preview.ibb.co/bMdeMT/image.png)
 
-* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+* Passo 2: “Sou redirecionado à tela com mensagem da SAA e preciso agora clicar em
 ‘Entrar’, no lado superior direito da tela”
 
 ![img](https://preview.ibb.co/dp8JFo/image.png)
@@ -184,7 +184,7 @@ Abaixo, segue a aplicação da técnica por **Mateus Oliveira e Matheus Roberto*
 
 ![img](https://preview.ibb.co/bMdeMT/image.png)
 
-* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+* Passo 2: “Sou redirecionado à tela com mensagem da SAA e preciso agora clicar em
 ‘Entrar’, no lado superior direito da tela”
 
 ![img](https://preview.ibb.co/dp8JFo/image.png)
