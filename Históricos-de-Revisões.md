@@ -13,6 +13,7 @@ Data | Versão | Descrição | Autor
 18/03/2018 | 0.8 | Adição e explicação do Rich Picture Aluno de Graduação | Adrianne Alves
 20/05/2018 | 0.9 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
 07/06/2018 | 1.0 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+10/06/2018 | 1.1 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 
 # Argumentação <a name="argumentacao"></a>
 
