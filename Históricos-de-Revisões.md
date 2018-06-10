@@ -74,6 +74,7 @@ Data | Versão | Descrição | Autor
 01/04/2018 | 0.3 | Entrevista Coordenador | Victor Leite
 01/04/2018 | 0.4 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite
 20/05/2018 | 0.5 | Adição de resultado da entrevista ao coordenador | Adrianne Alves
+10/06/2018 | 0.6 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 
 # Questionário <a name="questionario"></a>
 
