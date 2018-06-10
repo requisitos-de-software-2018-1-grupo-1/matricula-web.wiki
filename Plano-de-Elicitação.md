@@ -21,12 +21,12 @@ Por fim, com os requisitos em mãos o sexto e último passo engloba a **[verific
 
 ### 1.1 Técnicas Utilizadas <a name="tecnicasUtilizadas"></a>
 
-* [RichPicture](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Rich-Picture)
-* [Argumentação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Argumenta%C3%A7%C3%A3o)
-* [Análise de Protocolo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/An%C3%A1lise-de-Protocolo)
-* [Storytelling](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/An%C3%A1lise-de-Protocolo)
-* [Entrevistas](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Entrevista)
-* [Questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Question%C3%A1rio)
-* [Moscow](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/MoSCoW)
-* [Validação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Valida%C3%A7%C3%A3o)
-* [Verificação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Verifica%C3%A7%C3%A3o)
+* [Rich Picture](Rich-Picture)
+* [Argumentação](Argumentação)
+* [Análise de Protocolo](Análise-de-Protocolo)
+* [Storytelling](Storytelling)
+* [Entrevistas](Entrevista)
+* [Questionários](Questionário)
+* [MoSCoW](MoSCoW)
+* [Validação](Validação)
+* [Verificação](Verificação)
