@@ -236,12 +236,16 @@ Data | Versão | Descrição | Autor |
 
 # Strategic Dependency Model <a name = "sd">
 
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 20/05/2018 | 0.2 | Adição do SD de Portal Aluno para Aluno | Victor Leite
 
 # Strategic Rationale Model <a name = "sr">
 
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 | Adrianne Alves da Silva
