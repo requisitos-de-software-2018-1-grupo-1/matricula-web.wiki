@@ -62,6 +62,7 @@ Data | Versão | Descrição | Autor
 21/05/2018 | 0.6 | Adição do resultado do Storytelling Ver limite de permanência de um curso | Adrianne Alves
 07/06/2018 | 0.7 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
 08/06/2018 | 0.8 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
+10/06/2018 | 0.9 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 
 # Entrevista <a name="entrevista"></a>
 
