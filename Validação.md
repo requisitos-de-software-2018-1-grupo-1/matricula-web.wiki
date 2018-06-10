@@ -9,12 +9,18 @@ A validação de software diz respeito à adequação ou não do produto ao dese
   - 2 [Validações Parciais](#parcial)
     - 2.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
       - 2.1.1 [Rich Picture](#richpicture)
-        - 2.1.1.1 Ponto de Vista 1
+        - 2.1.1.1 Ponto de Vista 1 
         - 2.1.1.2 Ponto de Vista 2
         - 2.1.1.3 Colapso dos pontos de vistas
       - 2.1.2 [Argumentação](#argumentacao)
+        - 2.1.2.1 Ponto de Vista 1 
+        - 2.1.2.2 Ponto de Vista 2
+        - 2.1.2.3 Colapso dos pontos de vistas
     - 2.2 [Priorização](#priorizacao)
       - 2.2.1 [Moscow](#moscow)
+        - 2.1.2.1 Ponto de Vista 1 
+        - 2.1.2.2 Ponto de Vista 2
+        - 2.1.2.3 Colapso dos pontos de vistas
     - 2.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
       - 2.3.1 [Inicial](#incial)
         - 2.3.1.1 [Cenário](#cenarios)
@@ -64,7 +70,7 @@ Como explicitado anteriormente a validação obtida por essa atividade é apenas
 
 #### 2.1.1 Rich Picture <a name="richpicture"></a>
 
-2.1.1.1 Ponto de Vista 1 
+##### 2.1.1.1 Ponto de Vista 1 
 
 Elaborado pela observadora Adrianne. 
 
@@ -82,7 +88,7 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
 [<--](#indiceValida)
 
-2.1.1.2 Ponto de Vista 2 
+##### 2.1.1.2 Ponto de Vista 2 
 
 Elaborado pelo observador Pedro.
 
@@ -100,7 +106,7 @@ O interessante desse modelo é que ele representa um fluxo bastante observável 
 
 [<--](#indiceValida)
 
-2.1.1.3 Colapso dos pontos de vistas
+##### 2.1.1.3 Colapso dos pontos de vistas
 
 **RichPicture Inicial**
 
@@ -116,15 +122,17 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
 #### 2.1.2 Argumentação <a name="argumentacao"></a>
 
-* **Ponto de Vista 1**
+##### 2.1.2.1 Ponto de Vista 1
 
 A argumentação apresentada, apesar de estar dentro dos padrões, não agrega valor nenhum para o cliente pois expressa uma discussão interna e não possui qualquer vínculo real com o sistema ou as regras de negócio envolvidas por ele.
 
-* **Ponto de Vista 2**
+##### 2.1.2.2 Ponto de Vista 2
 
-Este documento também está muito bom. É possível ver que o grupo tentou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não tem como olhar muito bem.
+Este documento está bem estruturado, e é possível ver que o grupo procurou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não possuem uma resolução tão boa. 
 
+##### 2.1.2.3 Colapso dos pontos de vistas
 
+Apesar do documento possuir uma boa estrutura, apresentando explicações a respeito de cada um dos richpictures adicionados, não agrega valor pro cliente por não possui vínculo direto do sistema. Além disso, não expressa as regras de negócio importantes para descrevê-lo. Entretanto, as discussões apresentadas estão bem detalhadas. 
 
 ### 2.2 Priorização <a name="priorizacao"></a>
 #### 2.2.1 Moscow <a name="moscow"></a>
