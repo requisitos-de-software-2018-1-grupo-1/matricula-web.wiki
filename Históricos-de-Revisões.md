@@ -47,7 +47,7 @@ Data | Versão | Descrição | Autor
 20/05/2018 | 0.4 | Adição de resultado da Análise de Protocolo Visualizar Histórico Escolar | Adrianne Alves
 09/06/2018 | 0.5 | Análise de protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
 09/06/2018 | 0.6 | Adição de resultado da Análise de Protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
-10/06/2018 | 0.7 | Adição do link e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.7 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 
 # Storytelling <a name="storytelling"></a>
 
