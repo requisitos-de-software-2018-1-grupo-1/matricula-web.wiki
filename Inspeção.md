@@ -34,6 +34,7 @@ Assim, o objetivo básico da aplicação de uma inspeção é verificar se o mod
         - 5.1.3.4.1 [NFR Framework](#nfr)
         - 5.1.3.4.2 [iStar](#istar)
   - 6 [Correção](#correcao)
+  - 7 [Referências](#inspecReferencias)
     
 
 ## 1. Metodologia <a name = "metodologiaIns"></a>
@@ -385,5 +386,11 @@ Conforme aplicação do questionário obtermos os seguintes pontos a serem melho
 Tendo isso em mente, a equipe destinou um esforço para refatoração dos artefatos. A parte de acompanhamento consiste em apenas uma fase após a inspeção, referente à entrega do trabalho final para a disciplina de requisitos, motivadora do desenvolvimento de todos os artefatos apresentados nesse github.
 
 [<-](#indiceInspecao)
+
+#### Referências <a name="inspecReferencias"></a>
+
+  * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 22. 2018. 53 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
+  * [2]   Importância da validação e da verificação. Disponível em : <https://www.devmedia.com.br/a-importancia-da-validacao-e-da-verificacao/24559> 
 
 [**Drive do artefato**](https://drive.google.com/open?id=1ONjm1mgpvbHTXtS-X0ywv8qxTU9VVymeB67Ac_wyfWs)
