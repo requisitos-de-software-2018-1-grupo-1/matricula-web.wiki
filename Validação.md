@@ -46,7 +46,13 @@ A validação de software diz respeito à adequação ou não do produto ao dese
           - 2.3.2.3.3 Colapso dos pontos de vistas
       - 2.3.3 [Ágil](#agil)
         - 2.3.3.1 [Backlog do Produto](#backlog-produto)
+          - 2.3.3.1.1 Ponto de Vista 1 
+          - 2.3.3.1.2 Ponto de Vista 2
+          - 2.3.3.1.3 Colapso dos pontos de vistas
         - 2.3.3.2 [Backlog da Sprint](#backlog-sprint)
+          - 2.3.3.2.1 Ponto de Vista 1 
+          - 2.3.3.2 .2 Ponto de Vista 2
+          - 2.3.3.2.3 Colapso dos pontos de vistas
       - 2.3.4 [Intencional](#intencional)
         - 2.3.4.1 [NFR Framework](#nfr)
         - 2.3.4.2 [iStar](#istar)
@@ -281,25 +287,37 @@ De maneira geral, a especificação dos casos de uso está bem elaborada. Entret
 
 #### 2.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
-* **Ponto de Vista 1**
+##### 2.3.3.1.1 Ponto de Vista 1 
 
-Está próximo ao desejado, uma vez que expressa quase que em totalidade os requisitos do sistema. Dessa forma, é um artefato que agrega muito valor ao cliente e é essencial para as etapas subsequentes. Entretanto, deve-se salientar que possui códigos identificadores que possibilitam uma maior rastreabilidade das histórias.
+Elaborado pela observadora Adrianne. 
 
-* **Ponto de Vista 2**
+Está próximo ao desejado, uma vez que expressa quase que em totalidade os requisitos do sistema. Dessa forma, é um artefato que agrega muito valor ao cliente e é essencial para as etapas subsequentes. Além disso, deve-se salientar que possui códigos identificadores que possibilitam uma maior rastreabilidade das histórias.
 
-Essa parte deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não soube montar uma estratégia para onde colocá-las. Também há disparidade entre à tabela e as imagens dos quadros, faltando bastante coisa nos quadros que estão na tabela.
+##### 2.3.3.1.2 Ponto de Vista 2
+
+Elaborado pelo observador Pedro. 
+
+Esse artefato deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não as alocou corretamente na estrutura hierárquica montada. Também há disparidade entre à tabela e as imagens dos quadros, faltando algumas coisas nos quadros que estão na tabela.
+
+##### 2.3.3.1.3 Colapso dos pontos de vistas
+
+Contém grande quantidade dos requisitos reais do sistema e possui correspondência com os requisitos elicitados nas etapas anteriores. Entretanto, deixa um pouco a desejar devido a existência de requisitos soltos, demonstrando falta de maturidade da equipe para alocá-las adequadamente. Além disso, há diferenças entre as tabelas e quadros o que revela certa instabilidade. Entretanto, agrega muito valor ao cliente pois necessita de apenas algumas correções e demonstra-se completo no que tem.
 
 [<--](#indiceValida)
 
 #### 2.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
-* **Ponto de Vista 1**
+##### 2.3.3.2.1 Ponto de Vista 1 
 
 Encontra-se no formato desejado, possui justificativas para as escolhas feitas e respaldo no desempenho da equipe em módulos anteriores, além de mostrar o status da história selecionada (Se dívida técnica ou não),  logo agrega valor ao trabalho.
 
-* **Ponto de Vista 2**
+##### 2.3.3.2 .2 Ponto de Vista 2
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
+
+##### 2.3.3.2.3 Colapso dos pontos de vistas
+
+O backlog da sprint foi bem planejado e bem estruturado pois possui justificativas para as escolhas feitas e se respalda no desempenho anterior da equipe. Além disso, mostra o status da história selecionada pela sprint, informando se está é dívida técnica ou não. Tem ainda uma boa divisão de papéis e pontuações, de maneira que agrega bastante valor ao cliente em termos de acompanhamento do processo de desenvolvimento.
 
 [<--](#indiceValida)
 
