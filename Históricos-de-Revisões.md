@@ -232,8 +232,11 @@ Data | Versão | Descrição | Autor
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
-24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
+24/04/2018 | 0.1 | Adição da estrutura de Planejamento da Sprint 1 | Adrianne Alves
 24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/04/2018 | 0.3 | Planejamento da Sprint 2, 3 e 4 | Adrianne Alves
+10/06/2018 | 0.4 | Planejamento da Sprint 5, 6 e 7 | Adrianne Alves
+10/06/2018 | 0.5 | Planejamento da Sprint 8 | Adrianne Alves
 
 # NFR Framework <a name = "nfrFramework">
 
