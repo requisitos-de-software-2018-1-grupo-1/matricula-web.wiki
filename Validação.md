@@ -193,37 +193,37 @@ O moscow contempla as histórias de maneira satisfatória, obedecendo as notaç�
 
 #### 2.3.1.1 Cenários <a name="daa"></a>
 
-##### 2.3.1.1.1 Ponto de Vista 1 <a name="pv1Cenarios></a>
+##### 2.3.1.1.1 Ponto de Vista 1 <a name="pv1Cenarios"></a>
 
 Elaborado pelo observador Matheus Roberto.
 
 O documento de cenários está quase completo. Existem algumas correções a serem realizadas, principalmente na parte de Restrições e Pré-condições, onde existe uma leve confusão em alguns momentos. Além disso, é preciso referenciar mais léxicos no corpo do documento, com os devidos links, e ainda implementar as ocorrência de sub-cenários que estão faltando. Mas de forma geral, o documento está bom, pois expõe os cenários mais importante da aplicação.
 
-##### 2.3.1.1.2 Ponto de Vista 2 <a name="pv2Cenarios></a>
+##### 2.3.1.1.2 Ponto de Vista 2 <a name="pv2Cenarios"></a>
 
 Elaborado pela observadora Adrianne Alves.
 
 A maioria dos cenários estão presentes, possuem objetivos claros e contextos e atores bem estabelecidos, entretanto possui exceções confusas em alguns casos. Uma coisa a ser observada é a boa estruturação dos episódios que englobam grande parte dos que deveriam ser expressos. Nesses termos, o artefato tem grande relevância para o cliente, pois deixa claro o funcionamento do sistema em termos de envolvidos e dá até mesmo uma noção de fluxo de execução e etapas.
 
-##### 2.3.1.1.2 Colapso dos pontos de vistas <a name="colapsoCenarios">
+##### 2.3.1.1.2 Colapso dos pontos de vistas <a name="colapsoCenarios"></a>
 
 Há certa aproximação da completude no artefato, de modo que os cenários mais importantes às regras de negócio estão expressos. Há problemas nas restrições e pré-condições de alguns deles, mas os objetivos, contextos e atores foram bem estabelecidos. Apesar dos episódios englobarem grande parte dos que deveriam ser expressos em cada cenário, há sub-cenários faltantes, assim como as referências entre eles. Dessa forma, o artefato atende sim às necessidades do cliente, mas necessita de algumas correções.
 
 #### 2.3.1.2 Léxicos <a name="referencias"></a>
 
-##### 2.3.1.2.1 Ponto de Vista 1 <a name="pv1Lexicos></a>
+##### 2.3.1.2.1 Ponto de Vista 1 <a name="pv1Lexicos"></a>
 
 Elaborado pelo observador Matheus Roberto. 
 
 O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom para as necessidades do cliente.
 
-##### 2.3.1.2.2 Ponto de Vista 2 <a name="pv2Lexicos></a>
+##### 2.3.1.2.2 Ponto de Vista 2 <a name="pv2Lexicos"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Foram identificados e construídos um grande número de léxicos, abordando os principais dentro do universo de informações da aplicação. Nesse sentido, possui noções e impactos bem estruturados e possui grande relevância para o correto entendimento das demais documentações elaboradas. Dessa maneira, atende às necessidades do cliente e as regras de negócio envolvidas.
 
-##### 2.3.1.2.3 Colapso dos pontos de vistas <a name="colapsoLexicos></a>
+##### 2.3.1.2.3 Colapso dos pontos de vistas <a name="colapsoLexicos"></a>
 
 O documento por si só possui uma boa estruturação, abrangendo um grande número de léxicos importantes e principais no universo de informações referente. A maioria dos léxicos possui diferentes impactos e noções bem explicativas o que é de enorme relevância para o correto entendimento das demais documentações. Conclui-se assim, que ela agrega valor ao cliente. 
 
@@ -233,19 +233,19 @@ O documento por si só possui uma boa estruturação, abrangendo um grande núme
 
 #### 2.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
-##### 2.3.2.1.1 Ponto de Vista 1  <a name="pv1Diagrama></a>
+##### 2.3.2.1.1 Ponto de Vista 1  <a name="pv1Diagrama"></a>
 
 Elaborado pela observadora Adrianne. 
 
 O diagrama encontra-se incompleto e não abrange todas as funcionalidades do sistema, além disso, não representa todos os atores e está bastante simplificado. Tendo em vista esses pontos observados, têm-se que o diagrama desenvolvido não condiz com a realidade e, por tanto, não agrega valor algum para o cliente. 
 
-##### 2.3.2.1.2 Ponto de Vista 2 <a name="pv2Diagrama></a>
+##### 2.3.2.1.2 Ponto de Vista 2 <a name="pv2Diagrama"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Apesar de bastante incompleto, o diagrama envolve as principais funcionalidades do matrícula web e representa também os atores que possuem maior envolvimento com o seu funcionamento. Por tanto, se considerado como um artefato inicial, tende a agregar valor ao cliente.
 
-##### 2.3.2.1.3 Colapso dos pontos de vistas <a name="colapsoDiagrama></a>
+##### 2.3.2.1.3 Colapso dos pontos de vistas <a name="colapsoDiagrama"></a>
 
 O artefato desenvolvido precisa ser completado com as demais funcionalidades do sistema, da mesma forma, devem ser representados os demais atores envolvidos. Entretanto, do modo como se encontra o mesmo não condiz com a realidade, a menos que considerado como um artefato de início de projeto, assim, não agrega valor algum para o cliente.
 
@@ -253,19 +253,19 @@ O artefato desenvolvido precisa ser completado com as demais funcionalidades do 
 
 #### 2.3.2.2 Especificação dos casos de uso <a name="especificacao"></a>
 
-##### 2.3.2.2.1 Ponto de Vista 1 <a name="pv1Especificacao></a>
+##### 2.3.2.2.1 Ponto de Vista 1 <a name="pv1Especificacao"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Abrange os principais casos de uso do sistema, possui fluxos principais e alternativos bem especificados, assim como os atores, definições e pré condições relacionadas. Agrega muito valor ao cliente pois abrange bem o funcionamento da plataforma.
 
-##### 2.3.2.1.2 Ponto de Vista 2 <a name="pv2Especificacao></a>
+##### 2.3.2.1.2 Ponto de Vista 2 <a name="pv2Especificacao"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Há alguns nomes confusos para os casos de uso e também, o documento ou artefato não abrange todos os casos de usos do sistema, o que o torna incompleto. Entretanto, ainda assim, agrega valor ao cliente.
 
-##### 2.3.2.1.3 Colapso dos pontos de vistas <a name="colapsoEspecificacao></a>
+##### 2.3.2.1.3 Colapso dos pontos de vistas <a name="colapsoEspecificacao"></a>
  
 O documento abrange os principais casos de uso do sistema estando este bem especificado através das definições, pré condições, atores e fluxos. Entretanto, há alguns nomes confusos e casos de uso faltantes. Assim, agrega valor ao cliente mas necessita de uma nova versão mais completa.
 
@@ -273,19 +273,19 @@ O documento abrange os principais casos de uso do sistema estando este bem espec
 
 #### 2.3.2.3 Documentação Suplementar <a name="suplementar"></a>
 
-##### 2.3.2.3.1 Ponto de Vista 1 <a name="pv1DocumentacaoSuplementar></a>
+##### 2.3.2.3.1 Ponto de Vista 1 <a name="pv1DocumentacaoSuplementar"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Abrange os principais aspectos críticos do sistema, que são : Usabilidade, confiabilidade, desempenho, suportabilidade, design, sistema de Ajuda e interfaces. Apresenta definições relativamente claras e bem organizadas. Por esse motivo, agrega muito valor para o cliente.
 
-##### 2.3.2.3.2 Ponto de Vista 2 <a name="pv2DocumentacaoSuplementar></a>
+##### 2.3.2.3.2 Ponto de Vista 2 <a name="pv2DocumentacaoSuplementar"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Existem alguns requisitos não funcionais faltantes, como por exemplo a disponibilidade. Além disso, faltam requisitos não funcionais focados na utilidade das funcionalidades, como por exemplo: Mostrar dados corretos sobre o fluxo do curso, visto os diferentes fluxos existentes de cada curso. Nesse exemplo, um aluno pode estar em um fluxo cuja vigência para novos alunos sejam até 2016 e outro em um fluxo formado a partir daí. 
 
-##### 2.3.2.3.3 Colapso dos pontos de vistas <a name="colapsoDocumentacaoSuplementar></a>
+##### 2.3.2.3.3 Colapso dos pontos de vistas <a name="colapsoDocumentacaoSuplementar"></a>
 
 De maneira geral, a especificação dos casos de uso está bem elaborada. Entretanto, faltam requisitos funcionais específicos como disponibilidade e específicos das regras de negócio. Contudo, devido à sua abrangência agrega muito valor ao cliente.
 
@@ -295,19 +295,19 @@ De maneira geral, a especificação dos casos de uso está bem elaborada. Entret
 
 #### 2.3.3.1 Backlog do Produto <a name="backlog-produto"></a>
 
-##### 2.3.3.1.1 Ponto de Vista 1 <a name="pv1BacklogProduto></a>
+##### 2.3.3.1.1 Ponto de Vista 1 <a name="pv1BacklogProduto"></a>
 
 Elaborado pela observadora Adrianne. 
 
 Está próximo ao desejado, uma vez que expressa quase que em totalidade os requisitos do sistema. Dessa forma, é um artefato que agrega muito valor ao cliente e é essencial para as etapas subsequentes. Além disso, deve-se salientar que possui códigos identificadores que possibilitam uma maior rastreabilidade das histórias.
 
-##### 2.3.3.1.2 Ponto de Vista 2 <a name="pv2BacklogProduto></a>
+##### 2.3.3.1.2 Ponto de Vista 2 <a name="pv2BacklogProduto"></a>
 
 Elaborado pelo observador Pedro. 
 
 Esse artefato deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não as alocou corretamente na estrutura hierárquica montada. Também há disparidade entre à tabela e as imagens dos quadros, faltando algumas coisas nos quadros que estão na tabela.
 
-##### 2.3.3.1.3 Colapso dos pontos de vistas <a name="colapsoBacklogProduto></a>
+##### 2.3.3.1.3 Colapso dos pontos de vistas <a name="colapsoBacklogProduto"></a>
 
 Contém grande quantidade dos requisitos reais do sistema e possui correspondência com os requisitos elicitados nas etapas anteriores. Entretanto, deixa um pouco a desejar devido a existência de requisitos soltos, demonstrando falta de maturidade da equipe para alocá-las adequadamente. Além disso, há diferenças entre as tabelas e quadros o que revela certa instabilidade. Entretanto, agrega muito valor ao cliente pois necessita de apenas algumas correções e demonstra-se completo no que tem.
 
@@ -315,19 +315,19 @@ Contém grande quantidade dos requisitos reais do sistema e possui correspondên
 
 #### 2.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
-##### 2.3.3.2.1 Ponto de Vista 1 <a name="pv1BacklogSprint></a>
+##### 2.3.3.2.1 Ponto de Vista 1 <a name="pv1BacklogSprint"></a>
 
 Elaborado pela observadora Adrianne.
 
 Encontra-se no formato desejado, possui justificativas para as escolhas feitas e respaldo no desempenho da equipe em módulos anteriores, além de mostrar o status da história selecionada (Se dívida técnica ou não),  logo agrega valor ao trabalho.
 
-##### 2.3.3.2 .2 Ponto de Vista 2 <a name="pv2BacklogSprint></a>
+##### 2.3.3.2 .2 Ponto de Vista 2 <a name="pv2BacklogSprint"></a>
 
 Elaborado pelo observador Pedro. 
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
 
-##### 2.3.3.2.3 Colapso dos pontos de vistas <a name="colapsoBacklogSprint></a>
+##### 2.3.3.2.3 Colapso dos pontos de vistas <a name="colapsoBacklogSprint"></a>
 
 O backlog da sprint foi bem planejado e bem estruturado pois possui justificativas para as escolhas feitas e se respalda no desempenho anterior da equipe. Além disso, mostra o status da história selecionada pela sprint, informando se está é dívida técnica ou não. Tem ainda uma boa divisão de papéis e pontuações, de maneira que agrega bastante valor ao cliente em termos de acompanhamento do processo de desenvolvimento.
 
@@ -337,37 +337,37 @@ O backlog da sprint foi bem planejado e bem estruturado pois possui justificativ
 
 #### 2.3.4.1 NFR <a name="nfr"></a>
 
-##### 2.3.4.1.1 Ponto de Vista 1 <a name="pv1Nfr></a>
+##### 2.3.4.1.1 Ponto de Vista 1 <a name="pv1Nfr"></a>
 
 Elaborado pelo observador Matheus Roberto.
 
 No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de contribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
 
-##### 2.3.4.1.2 Ponto de Vista 2 <a name="pv2Nfr></a>
+##### 2.3.4.1.2 Ponto de Vista 2 <a name="pv2Nfr"></a>
 
 Elaborado pela observadora Adrianne Alves.
 
 Engloba os requisitos não funcionais mais importantes para o sistema, mas é pobre em detalhamento e não possui interação entre os softgoals e operacionalizações de maneira total. Demandaria um esforço para complementá-lo, pois também faltam aspectos do sistema mais específicos relacionados às atividades. Dessa forma, agrega pouco valor para o cliente.
 
-##### 2.3.4.1.3 Colapso dos pontos de vistas <a name="colapsoNfr></a>
+##### 2.3.4.1.3 Colapso dos pontos de vistas <a name="colapsoNfr"></a>
 
 Apesar de conter os requisitos não funcionais mais importantes para a aplicação MW com labels, impactos e relacionamentos de contribuições entre os softgoals especificados, é pobre em detalhamento e poderia ter representado um maior número de operacionalizações. Além disso, faltam aspectos mais específicos relacionados às atividades do sistema. Tendo isso em vista, agrega pouco ou baixo valor ao cliente.
 
 #### 2.3.4.2 iStar <a name="istar"></a>
 
-##### 2.3.4.2.1 Ponto de Vista 1 <a name="pv1Istar></a>
+##### 2.3.4.2.1 Ponto de Vista 1 <a name="pv1Istar"></a>
 
 Elaborado pelo observador Matheus Roberto.
 
 Está bom, mas precisa de algumas correções importantes. No entanto, o documento foi feito com esforço,com muitas relações de dependência, entre todos os atores, o que mostra que o documento está com uma boa abrangência e que muitos pontos e regras de negócio foram consideradas. Os SDs estão bons, mas os SRs podem ficar melhores, pois precisam de algumas correções importantes, como o relacionamento de tasks com hardgoals e mais contribuições em softgoals.
 
-##### 2.3.4.2.2 Ponto de Vista 2 <a name="pv2Istar></a>
+##### 2.3.4.2.2 Ponto de Vista 2 <a name="pv2Istar"></a>
 
 Elaborado pela observadora Adrianne Alves.
 
 Possui SD's bem completos demonstrando todos os atores que interagem com o sistema, levando em consideração a análise das regras de negócio do sistema. Entretanto, nem todas as dependências estão demonstradas entre eles, de modo que seria necessário esforço para completá-lo. Os SR's possuem alguns erros graves, em que alguns deles apresentam semelhanças com o NFR framework, ao invés da notação SR. Entretanto, de maneira geral é um documento bastante completo, por esse motivo, agrega bastante valor para o cliente. 
 
-##### 2.3.4.2.3 Colapso dos pontos de vistas <a name="colapsoIstar></a>
+##### 2.3.4.2.3 Colapso dos pontos de vistas <a name="colapsoIstar"></a>
 
 O artefato abrange várias regras de negócio do sistema, de modo que os SD's apresentados estão bastante completos demonstrando os atores que interagem de fato com o sistema. No entanto, é necessário que algumas dependências faltantes sejam adicionadas, além disso, os SR's possuem erros graves de notação, se assemelhando ao NFR framework. Entretanto, o documento está bem completo e agrega muito valor ao cliente.
 
