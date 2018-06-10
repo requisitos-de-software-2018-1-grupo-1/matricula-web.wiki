@@ -9,6 +9,9 @@ A validação de software diz respeito à adequação ou não do produto ao dese
   - 2 [Validações Parciais](#parcial)
     - 2.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
       - 2.1.1 [Rich Picture](#richpicture)
+        - 2.1.1.1 Ponto de Vista 1
+        - 2.1.1.2 Ponto de Vista 2
+        - 2.1.1.3 Colapso dos pontos de vistas
       - 2.1.2 [Argumentação](#argumentacao)
     - 2.2 [Priorização](#priorizacao)
       - 2.2.1 [Moscow](#moscow)
@@ -61,7 +64,9 @@ Como explicitado anteriormente a validação obtida por essa atividade é apenas
 
 #### 2.1.1 Rich Picture <a name="richpicture"></a>
 
-* **Ponto de Vista 1 - Adrianne **
+2.1.1.1 Ponto de Vista 1 
+
+Elaborado pela observadora Adrianne. 
 
 **RichPicture Inicial**
 
@@ -75,7 +80,11 @@ O RichPicture geral possui uma melhor abordagem de todo o sistema pois represent
 
 O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras iterações diferentes da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator.
 
-* **Ponto de Vista 2 - Pedro**
+[<--](#indiceValida)
+
+2.1.1.2 Ponto de Vista 2 
+
+Elaborado pelo observador Pedro.
 
 **RichPicture Inicial**
 
@@ -89,6 +98,21 @@ A única omissão foi a parte do usuário comum, aquele que não tem vínculo ne
 
 O interessante desse modelo é que ele representa um fluxo bastante observável e importante para as regras de negócio, deixando bem explícito o papel do aluno no processo, entretanto, talvez pudesse ser melhor elaborado. Dessa forma, é possível concluir que o modelo atende as necessidades dos clientes.
 
+[<--](#indiceValida)
+
+2.1.1.3 Colapso dos pontos de vistas
+
+**RichPicture Inicial**
+
+O RichPicture inicial não atende completamente as necessidade dos stakeholders pois, apesar do seu objetivo de demonstrar as necessidades anteriores ao desenvolvimento do sistema, não faz isso com compromisso à realidade das pendências da época. A principal justificativa da ocorrência disto decorre do déficit ou falta de conhecimento geral do universo de conhecimento na época relatada. Além disso, observa-se a falta de alguns atores como o usuário comum, que não realiza login no sistema.
+
+**RichPicture Geral**
+
+O RichPicture geral possui uma melhor abordagem de todo o sistema pois representa os atores e seus perfis envolvidos , entretanto, não possui ideia de fluxo ou sequência de atividades, o que compromete a necessidade do cliente de definir de maneira mais sólida o principal processo do sistema, que é a matrícula do aluno. Além disso, os inúmeros dados faltantes a respeito dos sistemas desconhecidos que interagem com o matrícula web torna difícil ao cliente perceber a relevância desse sistema para a secretaria acadêmica, por exemplo. É preciso relatar entretanto, que se observa um melhor compromisso da equipe em representar a diferenciação entre os atores, como o que acontece com a figura do aluno de graduação e pós graduação.
+
+**RichPicture  Aluno**
+
+O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras interações além da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator. O interessante de ser observado é a definição clara do papel do aluno no processo, que atende à necessidade do cliente. 
 
 #### 2.1.2 Argumentação <a name="argumentacao"></a>
 
@@ -99,6 +123,7 @@ A argumentação apresentada, apesar de estar dentro dos padrões, não agrega v
 * **Ponto de Vista 2**
 
 Este documento também está muito bom. É possível ver que o grupo tentou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não tem como olhar muito bem.
+
 
 
 ### 2.2 Priorização <a name="priorizacao"></a>
