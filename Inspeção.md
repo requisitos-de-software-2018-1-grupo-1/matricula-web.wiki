@@ -168,7 +168,7 @@ Como dito anteriormente, a inspeção foi realizada por meio da aplicação de c
 - [ ] Todos os cenários foram adicionados.
   - [ ] Mudar a senha.
   - [ ] Reajuste com o Coordenador.
-  - [ ] Filtrar Disciplina por horário disponível.
+  - [x] Filtrar Disciplina por horário disponível.
   - [ ] Solicitação de mudança de curso.
   - [ ] Visualizar menções.
   - [x] Visualizar todas as disciplinas optativas do curso.
