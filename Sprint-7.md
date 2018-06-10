@@ -9,7 +9,6 @@
 **Pontos Planejados:** 17 pontos.
 
 ## Introdução
-<p align = "justify"> </p>
 O objetivo desta sprint é desenvolver novas funcionalidades priorizadas segundo a escala estabelecida no [backlog do produto](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto).
 
 ## Papéis Scrum
@@ -30,15 +29,15 @@ O objetivo desta sprint é desenvolver novas funcionalidades priorizadas segundo
 | US08	Visualizar lista de espera| :x: |
 
 ### [US30 Visualizar saldo no RU]
-* **Responsáveis:** Pedro Kelvin, Victor Leite e Adrianne Alves
+* **Responsáveis:**  Victor Leite 
 * **Pontuação:** 2
 
 ### [US35 Pesquisar por curso em um campus]
-* **Responsáveis:**  Matheus Roberto 
+* **Responsáveis:**  Matheus Roberto e Adrianne Alves
 * **Pontuação:** 5
 
 ### [US37 Visualizar o currículo de um curso]
-* **Responsáveis:** Mateus de Oliveira
+* **Responsáveis:** Mateus de Oliveira e Pedro Kelvin
 * **Pontuação:** 5
 
 ### [US02 Visualizar orientações sobre o período de matrícula atual]
