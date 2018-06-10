@@ -67,7 +67,7 @@ A graduação pode visualizar seus dados por meio de relatórios como histórico
 
 [<--](#Richs)
 
-#### [Matrícula de Aluno](#Richs) <a name = "richmatriculaAluno"> <a name="richpicture04"></a>
+## [Matrícula de Aluno](#Richs) <a name = "richmatriculaAluno"> <a name="richpicture04"></a>
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Aluno.jpg)
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Aluno.jpg)
