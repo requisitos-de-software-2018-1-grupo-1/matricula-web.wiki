@@ -289,6 +289,7 @@ Data | Versão | Descrição | Autor |
 10/06/2018 | 1.2 | Correção do ponto de vista de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
 10/06/2018 | 1.3 | Adição de novos pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
 10/06/2018 | 1.4 | Adição do colapso de pontos de vistas de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
+10/06/2018 | 1.7 | Adição do colapso de pontos de vistas do backlog da sprint | Adrianne Alves
 
 # Backward From <a name = "bf">
 
