@@ -17,11 +17,9 @@
 
 * [Plano de Elicitação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 
-##### Técnicas aplicadas
-
 #### Elicitação de Requisitos
 
-* **Técnicas**
+* **Técnicas Aplicadas**
   * [Observação Participativa](Observação-Participativa)
   * [Análise de Protocolo](Análise-de-Protocolo)
   * [Storytelling](Storytelling)
