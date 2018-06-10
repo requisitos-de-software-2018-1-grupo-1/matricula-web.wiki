@@ -30,7 +30,7 @@ A validação de software diz respeito à adequação ou não do produto ao dese
 
 ## 1 Metodologia <a name="validaMetodologia"></a>
 
-Dado que o processo de validação é complexo e deve ser realizado pelos próprios usuários ao longo de um tempo considerável, a equipe irá desenvolver uma validação parcial, fundamentada por pontos de vistas diferentes. Para isso, a equipe será dividida em duplas e, assim como realizado no processo de verificação, cada componente deverá expor o seu ponto de vista a respeito de cada artefato pelo qual ficou responsável. O resultado deste processo é a consolidação destes pontos de vistas, gerando uma validação parcial final, por assim dizer. 
+Dado que o processo de validação é complexo e deve ser realizado pelos próprios usuários ao longo de um tempo considerável, a equipe irá desenvolver uma validação parcial, fundamentada por pontos de vistas diferentes. Para isso, a equipe será dividida em duplas e, assim como realizado no processo de verificação, cada componente deverá expor o seu ponto de vista a respeito de cada artefato pelo qual ficou responsável, abrangendo algumas das versões produzidas, a critério de cada dupla. O resultado deste processo é a consolidação destes pontos de vistas, gerando uma validação parcial final, por assim dizer. 
 
 Dentro dos 20 artefatos disponíveis, foram escolhidos 12 principais para validar, conforme expresso na alocação contida na tabela abaixo.
 
@@ -61,7 +61,7 @@ Como explicitado anteriormente a validação obtida por essa atividade é apenas
 
 #### 2.1.1 Rich Picture <a name="richpicture"></a>
 
-* **Ponto de Vista 1**
+* **Ponto de Vista 1 - Adrianne **
 
 **RichPicture Inicial**
 
@@ -75,9 +75,20 @@ O RichPicture geral possui uma melhor abordagem de todo o sistema pois represent
 
 O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras iterações diferentes da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator.
 
-* **Ponto de Vista 2**
+* **Ponto de Vista 2 - Pedro**
 
- A representação do sistemas através dos desenhos está muito boa, foram produzidos diversos modelos pelos integrantes do grupo, o que dá uma ideia de abrangência muito boa. A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado.
+**RichPicture Inicial**
+
+ A representação do sistemas através dos desenhos está muito boa, foram produzidos diversos modelos pelos integrantes do grupo, o que dá uma ideia de abrangência muito boa. Entretanto, pode ser observada a falta do usuário comum, que não possui vínculo com a universidade, o mesmo, não foi representado.
+
+**RichPicture Geral**
+
+A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado, um problema que persistiu a partir do primeiro richpicture, entretanto, já é possível observar um compromisso maior da equipe com a especificação e diferenciação dos usuários, como por exemplo, o aluno de graduação e de pós graduação. 
+
+**RichPicture  Aluno**
+
+O interessante desse modelo é que ele representa um fluxo bastante observável e importante para as regras de negócio, deixando bem explícito o papel do aluno no processo, entretanto, talvez pudesse ser melhor elaborado. Dessa forma, é possível concluir que o modelo atende as necessidades dos clientes.
+
 
 #### 2.1.2 Argumentação <a name="argumentacao"></a>
 
