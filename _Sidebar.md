@@ -13,6 +13,12 @@
 * [Rich Picture](Rich-Picture)
 * [Argumentação](Argumentação)
 
+#### Plano de Elicitação de Requisitos
+
+* [Plano de Elicitação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
+
+##### Técnicas aplicadas
+
 #### Elicitação de Requisitos
 
 * **Técnicas**
