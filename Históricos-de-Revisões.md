@@ -40,7 +40,7 @@ Data | Versão | Descrição | Autor
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
-27/03/2018 | 0.0 | Criação do Documento | Victor Leite 
+27/03/2018 | 0.0 | Criação do Documento | Victor Leite
 28/03/2018 | 0.1 | Criação da Análise de Protocolo de Visualização da Grade Horária | Victor Leite e Vinícius Cantuária
 04/04/2018 | 0.2 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
 05/04/2018 | 0.3 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
@@ -198,6 +198,7 @@ Data | Versão | Descrição | Autor
 08/05/2018 | 0.3 | Adição do índice e backlog 0.1 | Vinícius Cantuária
 06/06/2018 | 0.4 | Correção do US27 | Vinícius Cantuária
 08/06/2018 | 0.5 | Adição da versão 2.0 | Vinícius Cantuária
+10/06/2018 | 0.6 | Correção da versão 2.0 | Vinícius Cantuária
 
 # Épico <a name = "epico">
 
@@ -212,6 +213,7 @@ Data | Versão | Descrição | Autor
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
 08/06/2018 | 0.1 | Adição da versão 1.0 | Vinícius Cantuária
+10/06/2018 | 0.2 | Correção da versão 1.0 | Vinícius Cantuária
 
 # Backlog da Sprint <a name = "backlogSprint">
 
