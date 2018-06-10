@@ -8,6 +8,8 @@
 
 ## Versão 2.0 <a name="b2"></a>
 
+  * A [priorização](Priorização) foi feita com base no [MoSCow](MoSCow#sobre-a-técnica).
+
 | Tema | Épico | Identificador | Nome | Prioridade |
 |--|--|--|--|--|
 | Matrícula | [EP01](Épico)<a name="ep01"></a> | [US01](História-de-Usuário#us01)<a name="us01"></a> | Visualizar as matérias ofertadas | Must Have |
