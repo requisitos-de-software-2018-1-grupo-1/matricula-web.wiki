@@ -4,7 +4,7 @@
 
 A validação de software diz respeito à adequação ou não do produto ao desejo do usuário. Quando se trata de sistemas, os testes são conhecidos como uma forma de validação. Mas, a título dessa atividade, visto que propõe-se a validar artefatos, a mesma será realizada por meio da análise dos pontos de vistas por dupla. No tópico 1 está explícita a metodologia adotada pela equipe.
 
-## Índice Analítico
+## Índice Analítico <a name="indiceValida"></a>
   - 1 [Metodologia](#validaMetodologia)
   - 2 [Validações Parciais](#parcial)
     - 2.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
@@ -49,9 +49,13 @@ Dentro dos 20 artefatos disponíveis, foram escolhidos 12 principais para valida
 | | NFR Framework
 | | iStar
 
+[<--](#indiceValida)
+
 ## 2 Validações Parciais <a name = "parcial"></a>
 
 Como explicitado anteriormente a validação obtida por essa atividade é apenas parcial, pois uma validação total demanda tempo superior ao disposto nessa disciplina. Assim, segue abaixo a expressão dos pontos de vistas e compilação resultante. 
+
+[<--](#indiceValida)
 
 ### 2.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
 
@@ -96,6 +100,7 @@ O moscow está bem dividido em módulos e contempla de maneira satisfatórias as
 
 Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou-se questionários com usuários reais para a validação dos dados que se encontram na  tabela.
 
+[<--](#indiceValida)
 
 ### 2.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
 
@@ -113,13 +118,21 @@ O documento de cenários está quase completo. Existem algumas correções a ser
 
 O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom.
 
+[<--](#indiceValida)
+
 ### 2.3.2 Tradicional <a name="tradicional"></a>
 
 #### 2.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
+[<--](#indiceValida)
+
 #### 2.3.2.2 Espeficicação dos casos de uso <a name="especificacao"></a>
 
+[<--](#indiceValida)
+
 #### 2.3.2.3 Documentação Suplementar <a name="suplementar"></a>
+
+[<--](#indiceValida)
 
 ### 2.3.3 Ágil <a name="agil"></a>
 
@@ -133,6 +146,7 @@ Está próximo ao desejado, uma vez que expressa quase que em totalidade os requ
 
 Essa parte deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não soube montar uma estratégia para onde colocá-las. Também há disparidade entre à tabela e as imagens dos quadros, faltando bastante coisa nos quadros que estão na tabela.
 
+[<--](#indiceValida)
 
 #### 2.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
@@ -143,6 +157,8 @@ Encontra-se no formato desejado, possui justificativas para as escolhas feitas e
 * **Ponto de Vista 2**
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
+
+[<--](#indiceValida)
 
 ### 2.3.4 Intencional <a name="intencional"></a>
 
@@ -158,6 +174,10 @@ No geral, o documento está bom. Apresenta a modelagem dos requisitos não funci
 
 Está bom, mas precisa de algumas correções importantes. No entanto, o documento foi feito com esforço,com muitas relações de dependência, entre todos os atores, o que mostra que o documento está com uma boa abrangência e que muitos pontos e regras de negócio foram consideradas. Os SDs estão bons, mas os SRs podem ficar melhores, pois precisam de algumas correções importantes, como o relacionamento de tasks com hardgoals e mais contribuições em softgoals.
 
+[<--](#indiceValida)
+
 #### 3 Referências <a name="validaReferencias"></a>
 
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 22. 2018. 53 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
+[**Drive do artefato**](https://drive.google.com/open?id=1ONjm1mgpvbHTXtS-X0ywv8qxTU9VVymeB67Ac_wyfWs)
