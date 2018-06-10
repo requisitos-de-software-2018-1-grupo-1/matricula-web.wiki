@@ -37,6 +37,9 @@ A validação de software diz respeito à adequação ou não do produto ao dese
           - 2.3.2.1.2 Ponto de Vista 2
           - 2.3.2.1.3 Colapso dos pontos de vistas
         - 2.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
+          - 2.3.2.2.1 Ponto de Vista 1 
+          - 2.3.2.2.2 Ponto de Vista 2
+          - 2.3.2.2.3 Colapso dos pontos de vistas
         - 2.3.2.3 [Documentação Suplementar](#suplementar)
       - 2.3.3 [Ágil](#agil)
         - 2.3.3.1 [Backlog do Produto](#backlog-produto)
@@ -213,9 +216,41 @@ O documento por si só possui uma boa estruturação, abrangendo um grande núme
 
 #### 2.3.2.1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
+##### 2.3.2.1.1 Ponto de Vista 1 
+
+Elaborado pela observadora Adrianne. 
+
+O diagrama encontra-se incompleto e não abrange todas as funcionalidades do sistema, além disso, não representa todos os atores e está bastante simplificado. Tendo em vista esses pontos observados, têm-se que o diagrama desenvolvido não condiz com a realidade e, por tanto, não agrega valor algum para o cliente. 
+
+##### 2.3.2.1.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne. 
+
+Apesar de bastante incompleto, o diagrama envolve as principais funcionalidades do matrícula web e representa também os atores que possuem maior envolvimento com o seu funcionamento. Por tanto, se considerado como um artefato inicial, tende a agregar valor ao cliente.
+
+##### 2.3.2.1.3 Colapso dos pontos de vistas
+
+O artefato desenvolvido precisa ser completado com as demais funcionalidades do sistema, da mesma forma, devem ser representados os demais atores envolvidos. Entretanto, do modo como se encontra o mesmo não condiz com a realidade, a menos que considerado como um artefato de início de projeto, assim, não agrega valor algum para o cliente.
+
 [<--](#indiceValida)
 
-#### 2.3.2.2 Espeficicação dos casos de uso <a name="especificacao"></a>
+#### 2.3.2.2 Especificação dos casos de uso <a name="especificacao"></a>
+
+##### 2.3.2.2.1 Ponto de Vista 1 
+
+Elaborado pela observadora Adrianne. 
+
+Abrange os principais casos de uso do sistema, possui fluxos principais e alternativos bem especificados, assim como os atores, definições e pré condições relacionadas. Agrega muito valor ao cliente pois abrange bem o funcionamento da plataforma.
+
+##### 2.3.2.1.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne. 
+
+Há alguns nomes confusos para os casos de uso e também, o documento ou artefato não abrange todos os casos de usos do sistema, o que o torna incompleto. Entretanto, ainda assim, agrega valor ao cliente.
+
+##### 2.3.2.1.3 Colapso dos pontos de vistas
+
+O documento abrange os principais casos de uso do sistema estando este bem especificado através das definições, pré condições, atores e fluxos. Entretanto, há alguns nomes confusos e casos de uso faltantes. Assim, agrega valor ao cliente mas necessita de uma nova versão mais completa.
 
 [<--](#indiceValida)
 
