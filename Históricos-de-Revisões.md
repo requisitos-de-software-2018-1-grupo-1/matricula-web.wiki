@@ -290,8 +290,8 @@ Data | Versão | Descrição | Autor |
 10/06/2018 | 1.2 | Correção do ponto de vista de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
 10/06/2018 | 1.3 | Adição de novos pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
 10/06/2018 | 1.4 | Adição do colapso de pontos de vistas de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
-10/06/2018 | 1.5 | Adição de ponto de vista do iStar | Adrianne Alves
-10/06/2018 | 1.6 | Adição do colapso de pontos de vistas do backlog da sprint e iStar| Adrianne Alves
+10/06/2018 | 1.5 | Adição de ponto de vista do iStar e NFR | Adrianne Alves
+10/06/2018 | 1.6 | Adição do colapso de pontos de vistas do backlog da sprint, iStar e NFR| Adrianne Alves
 
 # Backward From <a name = "bf">
 
