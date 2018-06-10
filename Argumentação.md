@@ -13,11 +13,13 @@ Dada a importância da atividade de argumentar, foram criados diversos modelos a
   * Primeira versão do ACE produzido
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1%20Papel.jpg)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1%20Papel.jpg)
 
 Este primeiro ACE consistiu na tentativa de transformar uma pequena discussão da primeira reunião do grupo em uma argumentação, de modo que os diferentes pontos de vistas tornaram-se argumentos. O assunto contido diz respeito a decisão a respeito da reunião de grupo. A imagem acima é o ACE feito à mão, abaixo podemos observar uma versão mais visual do mesmo.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1.png)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.1.png)
 
 Argumentos:
@@ -30,6 +32,7 @@ Argumentos:
   * Segunda versão do ACE produzido
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2%20Papel.jpg)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Reunião%201%20v0.2%20Papel.jpg)
 
 A segunda versão representa o esforço do grupo em compreender o modelo, corrigindo os erros oriundos do primeiro ACE gerado. Algumas observações ficam claras, como por exemplo, o uso incorreto de conflito entre conflitos e a necessidade da utilização de preferências. Do mesmo modo que o primeiro, essa figura representa a versão feita em mãos, assim, para torná-lo mais visual, é possível observá-lo a seguir:
@@ -42,6 +45,7 @@ A segunda versão representa o esforço do grupo em compreender o modelo, corrig
 O ACE apresentado abaixo foi produzido por Adrianne Alves da Silva e diz respeito à diz respeito à discussão com o membro Lebron acerca da implementação da nova funcionalidade Recarregar RU através do matrícula Web.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Adrianne%201.jpeg)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Adrianne%201.jpeg)
 
 Argumentos:
@@ -58,6 +62,7 @@ Argumentos:
 O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da primeira reunião.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%201.png)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%201.png)
 
 ### Agendamento da Reunião 3
@@ -65,4 +70,5 @@ O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à d
 O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à discussão a respeito do agendamento da terceira reunião.
 
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
+
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
