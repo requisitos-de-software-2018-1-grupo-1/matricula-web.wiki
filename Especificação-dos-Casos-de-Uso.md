@@ -50,11 +50,11 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o aluno decide se matricular em uma disciplina e realiza login na plataforma.
 
-  1. Aluno acessa a opção matrícula vínculada. [\[FA02\]](FA02)
-  2. Aluno aperta em confirmar matrícula na matéria desejada. [\[FA01\]](FA01) [\[FA04\]](FA04)
+  1. Aluno acessa a opção matrícula vínculada. [\[FA02\]](#FA02)
+  2. Aluno aperta em confirmar matrícula na matéria desejada. [\[FA01\]](#FA01) [\[FA04\]](#FA04)
   3. Aluno clica em enviar solicitação.
   4. Sistema apresenta mensagem de solicitação realizada com sucesso.
-  5. O caso de uso se encerra. [\[FA03\]](FA03)
+  5. O caso de uso se encerra. [\[FA03\]](#FA03)
 
 ### 5. Fluxos Alternativos
 
@@ -256,8 +256,8 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
 
   1. Aluno vai até a aba oferta
-  2. Aluno seleciona um campus [\[FA05\]](FA05)
-  3. Aluno seleciona departamento [\[FA06\]](FA06)
+  2. Aluno seleciona um campus [\[FA05\]](#FA05)
+  3. Aluno seleciona departamento [\[FA06\]](#FA06)
   4. Aluno visualiza disciplinas ofertadas.
   5. Caso de Uso se encerra.
 
@@ -270,13 +270,13 @@ ID <a name="table"></a>| Título
   1. Aluno vai até a aba oferta
   2. Aluno pesquisa por um campus
   3. Aluno seleciona um campus
-  4. Aluno seleciona departamento [\[FA06\]](FA06)
+  4. Aluno seleciona departamento [\[FA06\]](#FA06)
   5. Aluno visualiza disciplinas ofertadas.
   6. Caso de Uso se encerra.
 
   5.2 FA06 <a name = "FA06"> - Pesquisar departamento
 
-  * Se no passo 3 do fluxo principal ou 4 fluxo alternativo [\[FA05\]](FA05) o aluno observa que há um grande número de departamentos, então
+  * Se no passo 3 do fluxo principal ou 4 fluxo alternativo [\[FA05\]](#FA05) o aluno observa que há um grande número de departamentos, então
 
   1. Aluno vai até a aba oferta
   2. Aluno seleciona um campus
@@ -316,7 +316,7 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
 
   1. O aluno faz o login no sistema
-  2. O aluno clica em confirmar lista [\[FA07\]](FA07)
+  2. O aluno clica em confirmar lista [\[FA07\]](#FA07)
   3. O aluno seleciona a disciplina
   4. O aluno clica em permanecer na lista
   5. Caso de Uso se encerra.
@@ -481,7 +481,7 @@ ID <a name="table"></a>| Título
   1. O aluno faz o login no sistema
   2. Clica em "DADOS"
   3. Seleciona a opção histórico escolar
-  4. O sistema irá apresentar o histórico escolar [\[FA08\]](FA08) [\[FA09\]](FA09)
+  4. O sistema irá apresentar o histórico escolar [\[FA08\]](#FA08) [\[FA09\]](#FA09)
 
 ### 5. Fluxos Alternativos
 
@@ -618,7 +618,7 @@ ID <a name="table"></a>| Título
   1. O aluno faz o login no sistema
   2. Clica em "MATRÍCULA"
   3. Seleciona a opção "RESULTADO"
-  4. O sistema irá apresentar o resultado, com todas as disciplinas que ocorreu a tentativa de se matricular. [\[FA10\]](FA10)
+  4. O sistema irá apresentar o resultado, com todas as disciplinas que ocorreu a tentativa de se matricular. [\[FA10\]](#FA10)
 
 ### 5. Fluxos Alternativos
 
@@ -730,7 +730,7 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o Matrícula Web é acessado.
 
-  1. O sistema informa níveis superiores ao visitante. [\[FA11\]](FA11)
+  1. O sistema informa níveis superiores ao visitante. [\[FA11\]](#FA11)
   2. Usuário seleciona o nível superior desejado.
   3. O nível superior selecionado foi graduação.
   4. Página recarregada com os cursos e as matérias do nível selecionado.
@@ -813,7 +813,7 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno seleciona o nível superior desejado.
 
   1. Aluno seleciona o botão entrar.
-  2. Aluno informa suas credenciais. [\[FA12\]](FA12)
+  2. Aluno informa suas credenciais. [\[FA12\]](#FA12)
   3. Aluno resolver o _reCAPTCHA_.
   4. O sistema confere credenciais.
   5. Página recarregada para área restrita a alunos.
@@ -868,7 +868,7 @@ ID <a name="table"></a>| Título
   1. Aluno aperta em Entrar(menu superior direito).
   2. Aluno insere a matrícula e senha informados pela secretaria.
   3. Aluno resolve o _reCAPTCHA_ e clica no botão Entrar.
-  4. Sistema apresenta opção para redefinir senha. [\[FA13\]](FA13)
+  4. Sistema apresenta opção para redefinir senha. [\[FA13\]](#FA13)
   5. Aluno informa informações necessárias para mudança de senha.
   6. Sistema apresenta mensagem de confirmação.
   7. Caso de uso se encerra
@@ -924,10 +924,10 @@ ID <a name="table"></a>| Título
   * O caso de uso começa quando o aluno entra na janela de login do sistema.
 
   1. Aluno aperta em Esqueci minha senha.
-  2. Sistema redireciona aluno para https://aluno.unb.br/solicitar-senha. [\[FA14\]](FA14)
+  2. Sistema redireciona aluno para https://aluno.unb.br/solicitar-senha. [\[FA14\]](#FA14)
   3. Aluno fornece nome completo, matricula, RG e data de nascimento.
   4. Sistema informa email que a senha será enviada e espera confirmação do Aluno.
-  5. Aluno clica em "Sim, enviar senha para email alternativo". [\[FA15\]](FA15)
+  5. Aluno clica em "Sim, enviar senha para email alternativo". [\[FA15\]](#FA15)
   6. Sistema encaminha email com a senha do aluno.
   7. Caso de uso se encerra
 
@@ -1066,7 +1066,7 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o visitante entra na janela de login do sistema.
 
-  1. Visitante marca a opção "Não sou um robô". [\[FA16\]](FA16)
+  1. Visitante marca a opção "Não sou um robô". [\[FA16\]](#FA16)
   2. Sistema processa e exibe confirmação
   3. Caso de uso se encerra
 
@@ -1109,7 +1109,7 @@ ID <a name="table"></a>| Título
 
   * O caso de uso começa quando o visitante seleciona o nível superior desejado.
 
-  1. Usuário aperta em "Oferta". [\[FA17\]](FA17) [\[FA18\]](FA18) [\[FA19\]](FA19)
+  1. Usuário aperta em "Oferta". [\[FA17\]](#FA17) [\[FA18\]](#FA18) [\[FA19\]](#FA19)
   2. Usuário seleciona o campus da disciplina desejada.
   3. Usuário seleciona o departamento da disciplina desejada.
   4. Usuário seleciona disciplina desejada.
