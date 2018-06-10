@@ -283,9 +283,9 @@ Data | Versão | Descrição | Autor |
 09/06/2018 | 0.6 | Correção do índice analítico e melhora da navegabilidade | Adrianne Alves
 09/06/2018 | 0.7 | Correção do ponto de vista de Rich Picture, argumentação e moscow | Adrianne Alves
 09/06/2018 | 0.8 | Adição do colapso de pontos de vistas RichPicture, argumentação e moscow | Adrianne Alves
-10/06/2018 | 0.9 | Correção do ponto de vista de cenários e léxicos | Adrianne Alves
-10/06/2018 | 1.0 | Adição de novos pontos de vistas de cenários e léxicos | Adrianne Alves
-10/06/2018 | 1.1 | Adição do colapso de pontos de vistas de cenários e léxicos | Adrianne Alves
+10/06/2018 | 0.9 | Correção do ponto de vista de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 1.0 | Adição de novos pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 1.1 | Adição do colapso de pontos de vistas decenários, léxicos e diagrama de casos de uso | Adrianne Alves
 
 # Backward From <a name = "bf">
 
