@@ -85,6 +85,8 @@ Dentro dos 20 artefatos disponíveis, foram escolhidos 12 principais para valida
 | | NFR Framework
 | | iStar
 
+Em casos em que os observadores não estavam presentes os pontos de vistas foram feitos por um integrante com dois diferentes viés : Positivamente e negativamente. Além disso, os pontos principais a serem avaliados foram : Totalidade do artefato em termos de abrangência, relação com as regras de negócio, clareza e relevância para o cliente e para o sistema.
+
 [<--](#indiceValida)
 
 ## 2 Validações Parciais <a name = "parcial"></a>
