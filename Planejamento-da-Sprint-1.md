@@ -25,29 +25,28 @@ O objetivo desta sprint foi dar início às funcionalidades mais básicas do mat
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
-| US01 - Realizar Login | :x: |
-| US02 - Realizar Logout| :x: |
-| US03 - Visualizar Dados Pessoais | :x: |
-| US04 - Editar Dados Pessoais | :x: |
-| US05 -Integrar com SIGRA | :x: |
+| US21 - Realizar Login | :x: |
+| US25 - Realizar Logout| :x: |
+| US26 - Visualizar Dados Pessoais | :x: |
+| US29 - Editar Dados Pessoais | :x: |
+| TS05 -Integrar com SIGRA | :x: |
 
-
-### [US01 - Realizar Login]
+### [US21 - Realizar Login]
 * **Responsáveis:** Pedro Kelvin
 * **Pontuação:** 3
 
-### [US02 - Realizar Logout]
+### [US25 - Realizar Logout]
 * **Responsáveis:** Pedro Kelvin
 * **Pontuação:** 2
 
-### [US03 - Visualizar Dados Pessoais]
+### [US26 - Visualizar Dados Pessoais]
 * **Responsáveis:** Mateus de Oliveira
 * **Pontuação:** 3
 
-### [US04 - Editar Dados Pessoais]
+### [US29 - Editar Dados Pessoais]
 * **Responsáveis:** Vinicius Cantuária
 * **Pontuação:** 5
 
-### [US05 - Integrar com SIGRA]
+### [TS05 - Integrar com SIGRA]
 * **Responsáveis:** Adrianne Alves, Matheus Roberto e Victor Leite
 * **Pontuação:** 8
