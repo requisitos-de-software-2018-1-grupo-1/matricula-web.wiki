@@ -10,11 +10,19 @@ Pode ser bastante útil, se bem aplicada, mas pode também causar timidez no ora
 
 A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas, além do uso do áudio[[1](#referencias)].
 
+ID<a name="table"></a> | Título
+-- | --
+[AP1](#analiseprotocolo01) | Visualização da Grade Horária
+[AP2](#analiseprotocolo02) | Visualização do Histórico Escolar
+[AP3](#analiseprotocolo03) | Visualização do Saldo do RU e Sair do Sistema
+[AP4](#analiseprotocolo04) | Resolver reCAPTCHA
+
+
 ## Matrícula Web
 
 A aplicação da técnica no Matrícula Web, consistiu na atividade dos próprios integrantes da equipe realizando as atividades, uma vez que são eles mesmos, atores importantes do sistema.
 
-### Visualização da Grade Horária
+### [Visualização da Grade Horária](#table) <a name="analiseprotocolo01">
 
 Abaixo, segue a aplicação da técnica por **Victor Leite e Vinícius Cantuária** através de uma vídeo conferência, com a narração e _prints_ feitos pelo Vinícius e a transcrição feita por Victor.
 
@@ -65,7 +73,7 @@ Número | Requisito
 7 | O usuário deve ser capaz de visualizar sua grade horária
 8 | O usuário deve ser capaz de imprimir sua grade horária
 
-### Visualização do Histórico Escolar
+### [Visualização do Histórico Escolar](#table) <a name="analiseprotocolo02">
 
 Abaixo, segue a aplicação da técnica por **Adrianne Alves** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
 
@@ -123,7 +131,7 @@ Número | Requisito
 7 | O usuário deve ser capaz de visualizar histórico escolar
 8 | O usuário deve ser capaz de imprimir o seu histórico escolar
 
-### Visualização do Saldo do RU e Sair do Sistema
+### [Visualização do Saldo do RU e Sair do Sistema](#table) <a name="analiseprotocolo03">
 
 Abaixo, segue a aplicação da técnica por **Mateus de Oliveira e Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
 
@@ -168,7 +176,7 @@ Número | Requisito
 5 | O usuário deve ser capaz de visualizar saldo do RU
 6 | O usuário deve ser capaz de deslogar do sistema
 
-### Resolver reCAPTCHA
+### [Resolver reCAPTCHA](#table) <a name="analiseprotocolo04">
 
 Abaixo, segue a aplicação da técnica por **Mateus Oliveira e Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
 
