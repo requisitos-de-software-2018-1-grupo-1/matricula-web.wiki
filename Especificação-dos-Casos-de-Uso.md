@@ -29,8 +29,6 @@ ID <a name="table"></a>| Título
 
 ## [UC01](#table) - Matricular em Disciplina <a name="UC01"></a>
 
-FP01 - Matricular em Disciplina
-
 ### 1. Descrição
 
   * Tem como objetivo incluir uma disciplina na matrícula do aluno, para que este consiga cursá-la durante o semestre corrente.
@@ -46,9 +44,11 @@ FP01 - Matricular em Disciplina
   * Deve haver vaga nas turmas da disciplina de interesse;
   * Aluno deve estar logado no sistema.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide se matricular em uma disciplina e realiza login na plataforma.
+  4.1 FP01 - Matricular em Disciplina
+
+  * O caso de uso começa quando o aluno decide se matricular em uma disciplina e realiza login na plataforma.
 
   1. Aluno acessa a opção matrícula vínculada.
   2. Aluno aperta em confirmar matrícula na matéria desejada.
@@ -111,8 +111,6 @@ FP01 - Matricular em Disciplina
 
 ## [UC02](#table) - Solicitar Diploma <a name="UC02"></a>
 
-FP02 - Solicitar Diploma
-
 ### 1. Descrição
 
   * Tem como objetivo fornecer ao aluno a possibilidade de solicitar o diploma por meio do sistema web.
@@ -127,9 +125,11 @@ FP02 - Solicitar Diploma
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
   * Aluno deve ser provável formando
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno está em situação de possível formando e decide solicitar o seu diploma.
+  4.1 FP02 - Solicitar Diploma
+
+  * O caso de uso começa quando o aluno está em situação de possível formando e decide solicitar o seu diploma.
 
   1. Aluno acessa o menu Serviços;
   2. Aluno seleciona a opção solicitar diploma;
@@ -156,8 +156,6 @@ FP02 - Solicitar Diploma
 
 ## [UC03](#table) - Trancar Matrícula Geral <a name="UC03"></a>
 
-FP03 - Trancar Matrícula Geral
-
 ### 1. Descrição
 
   * Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo.
@@ -171,9 +169,11 @@ FP03 - Trancar Matrícula Geral
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
   * Aluno deve estar logado no sistema.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide se desvincular da universidade e realiza login na plataforma.
+  4.1 FP03 - Trancar Matrícula Geral
+
+  * O caso de uso começa quando o aluno decide se desvincular da universidade e realiza login na plataforma.
 
   1. Aluno acessa a opção matrícula;
   2. Aluno aperta em Trancamento Geral, aparecerá um botão com o mesmo nome;
@@ -195,8 +195,6 @@ FP03 - Trancar Matrícula Geral
 
 ## [UC04](#table) - Visualizar Saldo do Restaurante Universitário <a name="UC04"></a>
 
-FP04 - Visualizar Saldo do Restaurante Universitário
-
 ### 1. Descrição
 
   * Responsável pelo acesso do aluno ao saldo disponível para refeições no R.U.
@@ -209,9 +207,11 @@ FP04 - Visualizar Saldo do Restaurante Universitário
 
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide visualizar o seu saldo do R.U e realiza login na plataforma.
+  4.1 FP04 - Visualizar Saldo do Restaurante Universitário
+
+  * O caso de uso começa quando o aluno decide visualizar o seu saldo do R.U e realiza login na plataforma.
 
   1. Aluno loga no sistema;
   2. Aluno vê o saldo no campo superior esquerdo, ao lado da foto;
@@ -236,24 +236,24 @@ FP04 - Visualizar Saldo do Restaurante Universitário
 
 ## [UC05](#table) - Visualizar Oferta de Disciplinas <a name="UC05"></a>
 
-  FP05 - Visualizar Oferta de Disciplinas
-
-  ### 1. Descrição
+### 1. Descrição
 
   * Fornece a informações sobre as disciplinas que estão sendo ofertadas pela universidade.
 
-  ### 2. Atores
+### 2. Atores
 
   * Aluno
 
-  ### 3. Pré Condições
+### 3. Pré Condições
 
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
   * Aluno deve estar logado;
 
-  ### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
+  4.1 FP05 - Visualizar Oferta de Disciplinas
+
+  * O caso de uso começa quando o aluno decide visualizar as disciplinas que estão sendo ofertadas na universidade.
 
   1. Aluno vai até a aba oferta
   2. Aluno seleciona um campus
@@ -261,7 +261,7 @@ FP04 - Visualizar Saldo do Restaurante Universitário
   4. Aluno visualiza disciplinas ofertadas.
   5. Caso de Uso se encerra.
 
-  ### 5. Fluxos Alternativos
+### 5. Fluxos Alternativos
 
   5.1 FA05 - Pesquisar campus
 
@@ -271,7 +271,7 @@ FP04 - Visualizar Saldo do Restaurante Universitário
   2. Aluno pesquisa por um campus
   3. Aluno seleciona um campus
   4. Aluno seleciona departamento
-  5. Aluno visualiza disciplinas ofertadas.  
+  5. Aluno visualiza disciplinas ofertadas.
   6. Caso de Uso se encerra.
 
   5.2 FA06 - Pesquisar departamento
@@ -282,20 +282,18 @@ FP04 - Visualizar Saldo do Restaurante Universitário
   2. Aluno seleciona um campus
   3. Aluno pesquisa por um departamento
   4. Aluno seleciona departamento
-  5. Aluno visualiza disciplinas ofertadas.  
+  5. Aluno visualiza disciplinas ofertadas.
   6. Caso de Uso se encerra.
 
-  ### 6. Fluxo de Excessão
+### 6. Fluxo de Excessão
 
   * Não se aplica.
 
-  ### 7. Pós Condições
+### 7. Pós Condições
 
   * O sistema apresentar a listagem das disciplinas ofertadas.
 
 ## [UC06](#table) - Confirmar Lista de Espera <a name="UC06"></a>
-
-FP06 - Confirmar lista de espera
 
 ### 1. Descrição
 
@@ -311,9 +309,11 @@ FP06 - Confirmar lista de espera
   * Aluno deve estar logado;
   * Aluno precisa ter requisitado matricula na disciplina que não tem vaga;
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
+  4.1 FP06 - Confirmar lista de espera
+
+  * O caso de uso começa quando o aluno decide confirmar sua presença na lista de espera para determinada disciplina que está sem vagas.
 
   1. O aluno faz o login no sistema
   2. O aluno clica em confirmar lista
@@ -340,8 +340,6 @@ FP06 - Confirmar lista de espera
 
 ## [UC07](#table) - Visualizar dados <a name="UC07"></a>
 
-FP07 - Visualizar dados
-
 ### 1. Descrição
 
   * Aluno deseja conferir seus dados pessoais, tais como: email, telefone, nome, endereço, etc.
@@ -355,9 +353,11 @@ FP07 - Visualizar dados
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
   * Aluno deve estar logado;
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide visualizar seus dados:
+  4.1 FP07 - Visualizar dados
+
+  * O caso de uso começa quando o aluno decide visualizar seus dados.
 
   1. O aluno faz o login no sistema
   2. O aluno clica em DADOS
@@ -378,8 +378,6 @@ FP07 - Visualizar dados
 
 ## [UC08](#table) - Trancar disciplina <a name="UC08"></a>
 
-FP08 - Visualizar dados
-
 ### 1. Descrição
 
   * Aluno deseja se desvincular de uma disciplina pois não quer mais cursá-la.
@@ -394,9 +392,11 @@ FP08 - Visualizar dados
   * Aluno deve estar logado;
   * Aluno deve estar matriculado na disciplina que quer trancar;
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno decide se desmatricular de uma disciplina:
+  4.1 FP08 - Visualizar dados
+
+  * O caso de uso começa quando o aluno decide se desmatricular de uma disciplina.
 
   1. O aluno faz o login no sistema
   2. O aluno clica em trancar disciplina
@@ -424,8 +424,6 @@ FP08 - Visualizar dados
 
 ## [UC09](#table) - Fazer logout do sistema <a name="UC09"></a>
 
-FP09 - Fazer logout do sistema
-
 ### 1. Descrição
 
   * Tem como objetivo realizar a saída da conta do usuário, isso só pode ser feito quando o usuário já estiver logado no sistema.
@@ -438,7 +436,11 @@ FP09 - Fazer logout do sistema
 
   * Ter acesso ao sistema e ser um aluno regular da UnB
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
+
+  4.1 FP09 - Fazer logout do sistema
+
+  * O caso de uso começa quando o aluno decide sair do sistema.
 
   1. O aluno faz o login no sistema
   2. O aluno clica em sair
@@ -458,8 +460,6 @@ FP09 - Fazer logout do sistema
 
 ## [UC10](#table) - Visualizar histórico escolar <a name="UC10"></a>
 
-FP10 - Visualizar histórico escolar
-
 ### 1. Descrição
 
   * Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser encontradas informações sobre o seu desempenho no curso.
@@ -472,7 +472,11 @@ FP10 - Visualizar histórico escolar
 
   * Ter acesso ao sistema e ser um aluno regular da UnB
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
+
+  4.1 FP10 - Visualizar histórico escolar
+
+  * O caso de uso começa quando o aluno deseja visualizar seu histórico escolar.
 
   1. O aluno faz o login no sistema
   2. Clica em "DADOS"
@@ -506,8 +510,6 @@ FP10 - Visualizar histórico escolar
 
 ## [UC11](#table) - Visualizar IRA <a name="UC11"></a>
 
-FP11 - Visualizar IRA
-
 ### 1. Descrição
 
   * Esta funcionalidade é usada para visualizar Índice de Rendimento Acadêmico (IRA) do estudante.
@@ -520,7 +522,11 @@ FP11 - Visualizar IRA
 
   * O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
+
+  4.1 FP11 - Visualizar IRA
+
+  * O caso de uso começa quando o aluno deseja visualizar seu IRA.
 
   1. O aluno faz o login no sistema
   2. Clica em "DADOS"
@@ -541,8 +547,6 @@ FP11 - Visualizar IRA
 
 ## [UC12](#table) - Retirar disciplina <a name="UC12"></a>
 
-FP12 - Retirar disciplina
-
 ### 1. Descrição
 
   * Esta funcionalidade permite que o aluno retire uma disciplina em que ele se matriculou.
@@ -555,7 +559,11 @@ FP12 - Retirar disciplina
 
   * O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
+
+  4.1 FP12 - Retirar disciplina
+
+  * O caso de uso começa quando o aluno deseja retirar uma disciplina.
 
   1. O aluno faz o login no sistema
   2. Clica em "MATRÍCULA"
@@ -591,8 +599,6 @@ FP12 - Retirar disciplina
 
 ## [UC13](#table) - Visualizar Resultado da matrícula <a name="UC13"></a>
 
-FP13 - Visualizar Resultado da matrícula
-
 ### 1. Descrição
 
   * Esta funcionalidade permite que o aluno visualize o resultado das matrículas que ele efetuou.
@@ -605,7 +611,11 @@ FP13 - Visualizar Resultado da matrícula
 
   * O aluno deve ter acesso ao sistema e ser uma aluno regular da UNB.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
+
+  4.1 FP13 - Visualizar Resultado da matrícula
+
+  * O caso de uso começa quando o aluno deseja visualizar o resultado de suas matrículas.
 
   1. O aluno faz o login no sistema
   2. Clica em "MATRÍCULA"
@@ -631,8 +641,6 @@ FP13 - Visualizar Resultado da matrícula
 
 ## [UC14](#table) - Visualizar Histórico Escolar <a name="UC14"></a>
 
-FP14 - Visualizar Histórico Escolar
-
 ### 1. Descrição
 
   * Visualizar informações pessoais no histórico escolar.
@@ -641,17 +649,20 @@ FP14 - Visualizar Histórico Escolar
 
   * Aluno
 
-3. Pré-Condições
+### 3. Pré-Condições
 
   * Aluno deve ser cadastrado no sistema.
 
-4. Fluxo Principal de Eventos
+### 4. Fluxo Principal
 
-  1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
-  2. Aluno clica em "dados".
-  3. Aluno clica em "Histórico Escolar".
-  4. Página recarregada com informações pessoais do aluno.
-  5. Fim do caso de uso.
+  4.1 FP14 - Visualizar Histórico Escolar
+
+  * O caso de uso começa quando a página é recarregada para área restrita a alunos.
+
+  1. Aluno clica em "dados".
+  2. Aluno clica em "Histórico Escolar".
+  3. Página recarregada com informações pessoais do aluno.
+  4. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
@@ -661,13 +672,11 @@ FP14 - Visualizar Histórico Escolar
 
   * Não se aplica.
 
-7. Pós-Condições
+### 7. Pós-Condições
 
   * Não se aplica.
 
 ## [UC15](#table) - Visualizar Quadro Resumo <a name="UC15"></a>
-
-FP15 - Visualizar Quadro Resumo
 
 ### 1. Descrição
 
@@ -677,17 +686,20 @@ FP15 - Visualizar Quadro Resumo
 
   * Aluno
 
-3. Pré-Condições
+### 3. Pré-Condições
 
   * Aluno deve ser cadastrado no sistema.
 
-4. Fluxo Principal de Eventos
+### 4. Fluxo Principal
 
-  1. O caso de uso começa quando a página é recarregada para área restrita a alunos.
-  2. Aluno clica em "dados".
-  3. Aluno clica em "Quadro Resumo".
-  4. Página recarregada com informações pessoais do aluno.
-  5. Fim do caso de uso.
+  4.1 FP15 - Visualizar Quadro Resumo
+
+  * O caso de uso começa quando a página é recarregada para área restrita a alunos.
+
+  1. Aluno clica em "dados".
+  2. Aluno clica em "Quadro Resumo".
+  3. Página recarregada com informações pessoais do aluno.
+  4. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
@@ -697,13 +709,11 @@ FP15 - Visualizar Quadro Resumo
 
   * Não se aplica.
 
-7. Pós-Condições
+### 7. Pós-Condições
 
   * Não se aplica.
 
 ## [UC16](#table) - Selecionar Nível Superior <a name="UC16"></a>
-
-FP16 - Selecionar Nível Superior
 
 ### 1. Descrição
 
@@ -713,39 +723,40 @@ FP16 - Selecionar Nível Superior
 
   * Usuário
 
-3. Pré-Condições
+### 3. Pré-Condições
 
   * Não se aplica.
 
-4. Fluxo Principal de Eventos
+### 4. Fluxo Principal
 
-  1. O caso de uso começa quando o Matrícula Web é acessado.
-  2. O sistema informa níveis superiores ao visitante.
-  3. Usuário seleciona o nível superior desejado.
-  4. O nível superior selecionado foi graduação.
-  5. Página recarregada com os cursos e as matérias do nível selecionado.
-  6. Fim do caso de uso.
+  4.1 FP16 - Selecionar Nível Superior
+
+  * O caso de uso começa quando o Matrícula Web é acessado.
+
+  1. O sistema informa níveis superiores ao visitante.
+  2. Usuário seleciona o nível superior desejado.
+  3. O nível superior selecionado foi graduação.
+  4. Página recarregada com os cursos e as matérias do nível selecionado.
+  5. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
   5.1. FA11 - Selecionar Pós-Graduação
 
-  * Se no passo 2 do fluxo principal o visitante selecionar pós-graduação, então
+  * Se no passo 1 do fluxo principal o visitante selecionar pós-graduação, então
 
   1. O nível superior selecionado foi pós-graduação.
-  2. O caso de uso retorna para o passo 4.
+  2. O caso de uso retorna para o passo 3.
 
 ### 6. Fluxo de Excessão
 
   * Não se aplica.
 
-7. Pós-Condições
+### 7. Pós-Condições
 
   * Não se aplica.
 
 ## [UC17](#table) - Visualizar Curso <a name="UC17"></a>
-
-FP17 - Visualizar Curso
 
 ### 1. Descrição
 
@@ -755,19 +766,22 @@ FP17 - Visualizar Curso
 
   * Usuário
 
-3. Pré-Condições
+### 3. Pré-Condições
 
   * Não se aplica.
 
-4. Fluxo Principal de Eventos
+### 4. Fluxo Principal
 
-  1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
-  2. O sistema informa campi cadastrados ao visitante.
-  3. Usuário seleciona o campus do curso desejado.
-  4. O sistema informa curso cadastrados ao visitante.
-  5. Usuário seleciona o curso desejado.
-  6. Página recarregada com informações básicas de grau, créditos e permanência do curso.
-  7. Fim do caso de uso.
+  4.1 FP17 - Visualizar Curso
+
+  * O caso de uso começa quando o visitante seleciona o nível superior desejado.
+
+  1. O sistema informa campi cadastrados ao visitante.
+  2. Usuário seleciona o campus do curso desejado.
+  3. O sistema informa curso cadastrados ao visitante.
+  4. Usuário seleciona o curso desejado.
+  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+  6. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
@@ -777,13 +791,11 @@ FP17 - Visualizar Curso
 
   * Não se aplica.
 
-7. Pós-Condições
+### 7. Pós-Condições
 
   * Não se aplica.
 
 ## [UC18](#table) - Realizar Login <a name="UC18"></a>
-
-FP18 - Realizar Login
 
 ### 1. Descrição
 
@@ -793,25 +805,28 @@ FP18 - Realizar Login
 
   * Aluno
 
-3. Pré-Condições
+### 3. Pré-Condições
 
   * Aluno deve ser cadastrado no sistema.
 
-4. Fluxo Principal de Eventos
+### 4. Fluxo Principal
 
-  1. O caso de uso começa quando o aluno seleciona o nível superior desejado.
-  2. Aluno seleciona o botão entrar.
-  3. Aluno informa suas credenciais.
-  4. Aluno resolver o _reCAPTCHA_.
-  5. O sistema confere credenciais.
-  6. Página recarregada para área restrita a alunos.
-  7. Fim do caso de uso.
+  4.1 FP18 - Realizar Login
+
+  * O caso de uso começa quando o aluno seleciona o nível superior desejado.
+
+  1. Aluno seleciona o botão entrar.
+  2. Aluno informa suas credenciais.
+  3. Aluno resolver o _reCAPTCHA_.
+  4. O sistema confere credenciais.
+  5. Página recarregada para área restrita a alunos.
+  6. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
   5.1. FA12 - Recuperar Senha
 
-  * Se no passo 3 do fluxo principal o aluno esquecer a senha, então
+  * Se no passo 2 do fluxo principal o aluno esquecer a senha, então
 
   1. Aluno informa seus dados.
   2. Sistema informa senha cadastrada ao aluno.
@@ -821,18 +836,16 @@ FP18 - Realizar Login
 
   6.1. FE07 - _reCAPTCHA_ Inválido
 
-  * Se no passo 4 do fluxo principal o aluno não resolver o _reCAPTCHA_, então
+  * Se no passo 3 do fluxo principal o aluno não resolver o _reCAPTCHA_, então
 
   1. Sistema informa que o _reCAPTCHA_ está inválido.
-  2. O caso de uso retorna para o passo 3.
+  2. O caso de uso retorna para o passo 2.
 
-7. Pós-Condições
+### 7. Pós-Condições
 
   * Não se aplica.
 
 ## [UC19](#table) - Confirmar cadastro no Matricula Web <a name="UC19"></a>
-
-FP19 - Confirmar cadastro no Matricula Web
 
 ### 1. Descrição
 
@@ -849,9 +862,11 @@ FP19 - Confirmar cadastro no Matricula Web
   * Aluno deve levar toda documentação solicitada na matrícula presencial;
   * Secretaria deve cadastrar o aluno e gerar sua matrícula e senha.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno tenta logar no sistema pela primeira vez.
+  4.1 FP19 - Confirmar cadastro no Matricula Web
+
+  * O caso de uso começa quando o aluno tenta logar no sistema pela primeira vez.
 
   1. Aluno aperta em Entrar(menu superior direito).
   2. Aluno insere a matrícula e senha informados pela secretaria.
@@ -867,10 +882,10 @@ FP19 - Confirmar cadastro no Matricula Web
 
   * Se no passo 4 do fluxo básico o aluno decide não redefinir sua senha neste momento, então
 
-  1. Sistema segue apresentando mensagem de redefinição de senha.  
+  1. Sistema segue apresentando mensagem de redefinição de senha.
   2. O caso de uso se encerra.
 
-6. Fluxo de Exceção
+### 6. Fluxo de Exceção
 
   6.1 FE08 - Erro ao realizar login
 
@@ -892,8 +907,6 @@ FP19 - Confirmar cadastro no Matricula Web
 
 ## [UC20](#table) - Recuperar Senha <a name="UC20"></a>
 
-FP20 - Recuperar senha no matrícula web
-
 ### 1. Descrição
 
   * Tem como objetivo recuperar ou definir uma nova senha no matrícula web.
@@ -907,9 +920,11 @@ FP20 - Recuperar senha no matrícula web
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição.
   * Aluno deve possuir cadastro no sistema.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno entra na janela de login do sistema.
+  4.1 FP20 - Recuperar senha no matrícula web
+
+  * O caso de uso começa quando o aluno entra na janela de login do sistema.
 
   1. Aluno aperta em Esqueci minha senha.
   2. Sistema redireciona aluno para https://aluno.unb.br/solicitar-senha.
@@ -938,7 +953,7 @@ FP20 - Recuperar senha no matrícula web
   1. Sistema retorna aluno para https://aluno.unb.br/solicitar-senha.
   2. Caso de uso se encerra.
 
-6. Fluxo de Exceção
+### 6. Fluxo de Exceção
 
   6.1 FE10 - Erro ao informar dados
 
@@ -958,8 +973,6 @@ FP20 - Recuperar senha no matrícula web
 
 ## [UC21](#table) - Editar Dados Pessoais <a name="UC21"></a>
 
-FP21 - Editar dados pessoais no matrícula web
-
 ### 1. Descrição
 
   * Tem como objetivo modificar dados pessoais no matricula web.
@@ -973,9 +986,11 @@ FP21 - Editar dados pessoais no matrícula web
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição.
   * Aluno deve estar logado no sistema.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno realiza login no sistema.
+  4.1 FP21 - Editar dados pessoais no matrícula web
+
+  * O caso de uso começa quando o aluno realiza login no sistema.
 
   1. Aluno aperta em Dados.
   2. Sistema seleciona no menu _dropdown_ a opção de Dados Pessoais
@@ -988,7 +1003,7 @@ FP21 - Editar dados pessoais no matrícula web
 
   * Não se aplica.
 
-6. Fluxo de Exceção
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -997,8 +1012,6 @@ FP21 - Editar dados pessoais no matrícula web
   * O sistema deve guardar as novas informações enviadas pelo aluno.
 
 ## [UC22](#table) - Imprimir Quadro Resumo <a name="UC22"></a>
-
-FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
 ### 1. Descrição
 
@@ -1013,9 +1026,11 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição.
   * Aluno deve estar logado no sistema.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o aluno entra na janela de login do sistema.
+  4.1 FP22 - Imprimir quadro resumo do aluno no Matricula Web
+
+  * O caso de uso começa quando o aluno entra na janela de login do sistema.
 
   1. Aluno aperta em Dados.
   2. Sistema seleciona no menu _dropdown_ a opção de Quadro Resumo
@@ -1026,7 +1041,7 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
 
   * Não se aplica.
 
-6. Fluxo de Exceção
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -1035,8 +1050,6 @@ FP22 - Imprimir quadro resumo do aluno no Matricula Web
   * O sistema deve abrir a página de impressão do sistema operacional.
 
 ## [UC23](#table) - Resolver _reCAPTCHA_ <a name="UC23"></a>
-
-FP23 - Resolver _reCAPTCHA_
 
 ### 1. Descrição
 
@@ -1050,9 +1063,11 @@ FP23 - Resolver _reCAPTCHA_
 
   * Não se aplica.
 
-### 4. Fluxo Básico de Eventos
+### 4. Fluxo Principal
 
-  * O caso de Uso começa quando o visitante entra na janela de login do sistema.
+  4.1 FP23 - Resolver _reCAPTCHA_
+
+  * O caso de uso começa quando o visitante entra na janela de login do sistema.
 
   1. Visitante marca a opção "Não sou um robô".
   2. Sistema processa e exibe confirmação
@@ -1069,7 +1084,7 @@ FP23 - Resolver _reCAPTCHA_
   3. Sistema exibe confirmação.
   4. Caso de uso se encerra.
 
-6. Fluxo de Exceção
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -1079,8 +1094,6 @@ FP23 - Resolver _reCAPTCHA_
 
 ## [UC24](#table) - Visualizar Disciplina <a name="UC24"></a>
 
-FP24 - Visualizar Disciplina
-
 ### 1. Descrição
 
   * Visualizar informações de uma disciplina específica.
@@ -1089,33 +1102,36 @@ FP24 - Visualizar Disciplina
 
   * Usuário
 
-3. Pré-Condições
+### 3. Pré-Condições
 
   * Não se aplica.
 
-4. Fluxo Principal de Eventos
+### 4. Fluxo Principal
 
-  1. O caso de uso começa quando o visitante seleciona o nível superior desejado.
-  2. Usuário aperta em "Oferta".
-  3. Usuário seleciona o campus da disciplina desejada.
-  4. Usuário seleciona o departamento da disciplina desejada.
-  5. Usuário seleciona disciplina desejada.
-  6. Página recarregada com informações da disciplina desejada.
-  7. Fim do caso de uso.
+  4.1 FP24 - Visualizar Disciplina
+
+  * O caso de uso começa quando o visitante seleciona o nível superior desejado.
+
+  1. Usuário aperta em "Oferta".
+  2. Usuário seleciona o campus da disciplina desejada.
+  3. Usuário seleciona o departamento da disciplina desejada.
+  4. Usuário seleciona disciplina desejada.
+  5. Página recarregada com informações da disciplina desejada.
+  6. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
   5.1. FA17 - Visualizar Disciplina por meio da Busca
 
-  * Se no passo 2 do fluxo principal o visitante aperta na "Lupa", então
+  * Se no passo 1 do fluxo principal o visitante aperta na "Lupa", então
 
   1. Usuário informa disciplina desejada a ser buscada.
   2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
-  3. O caso de uso retorna para o passo 3.
+  3. O caso de uso retorna para o passo 2.
 
   5.2. FA18 - Visualizar Disciplina por meio do Fluxo
 
-  * Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
+  * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
 
   1. O sistema informa campi cadastrados ao visitante.
   2. Usuário seleciona o campus do curso desejado.
@@ -1123,11 +1139,11 @@ FP24 - Visualizar Disciplina
   4. Usuário seleciona o curso da disciplina desejada.
   5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
   6. Usuário aperta em "Fluxo".
-  7. O caso de uso retorna para o passo 5.
+  7. O caso de uso retorna para o passo 4.
 
   5.3. FA19 - Visualizar Disciplina por meio do Currículo
 
-  * Se no passo 2 do fluxo principal o visitante aperta em "Curso", então
+  * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
 
   1. O sistema informa campi cadastrados ao visitante.
   2. Usuário seleciona o campus do curso desejado.
@@ -1135,12 +1151,12 @@ FP24 - Visualizar Disciplina
   4. Usuário seleciona o curso da disciplina desejada.
   5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
   6. Usuário aperta em "Currículo".
-  7. O caso de uso retorna para o passo 5.
+  7. O caso de uso retorna para o passo 4.
 
 ### 6. Fluxo de Excessão
 
   * Não se aplica.
 
-7. Pós-Condições
+### 7. Pós-Condições
 
   * Não se aplica.
