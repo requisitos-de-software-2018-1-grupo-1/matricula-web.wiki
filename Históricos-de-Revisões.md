@@ -11,9 +11,11 @@ Data | Versão | Descrição | Autor
 16/03/2018 | 0.6 | Adição do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 18/03/2018 | 0.7 | Adição e explicação do Rich Picture Coordenador | Adrianne Alves
 18/03/2018 | 0.8 | Adição e explicação do Rich Picture Aluno de Graduação | Adrianne Alves
-20/05/2018 | 0.9 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
-07/06/2018 | 1.0 | Adição de Rich Picture Geral do sistema | Matheus Roberto
-10/06/2018 | 1.1 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+20/05/2018 | 0.9 | Adição de Rich Picture Ilustrativo de Geral do sistema | Adrianne Alves
+20/05/2018 | 1.0 | Adição de Rich Picture Ilustrativo de Aluno de Graduação | Adrianne Alves
+07/06/2018 | 1.1 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+10/06/2018 | 1.2 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 1.3 | Adição da metodologia de desenvolvimento utilizada | Adrianne Alves
 
 # Argumentação <a name="argumentacao"></a>
 
