@@ -168,6 +168,53 @@ Número | Requisito
 5 | O usuário deve ser capaz de visualizar saldo do RU
 6 | O usuário deve ser capaz de deslogar do sistema
 
+### Resolver reCAPTCHA
+
+Abaixo, segue a aplicação da técnica por **Mateus Oliveira e Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
+
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+* Passo 3: "Entrei na página de autenticação e tentei logar sem resolver o reCAPTCHA, e o sistema apresentou a seguinte mensagem"
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicitação%20de%20Requisitos/Análise%20de%20Protocolo/reCAPTCHA/2%20reCAPTCHA.png)
+
+* Passo 4: "Como o sinal da internet está fraco apareceu uma mensagem de erro para mim"
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/reCAPTCHA/3%20reCAPTCHA.png)
+
+* Passo 5: “Clico no botão não sou um robô e aguardo o carregamento do reCAPTCHA”
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/reCAPTCHA/1%20reCAPTCHA.png)
+
+* Passo 6: “Abriu uma modal para eu selecionar as imagens que tenham uma fachada de loja"
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/reCAPTCHA/5%20reCAPTCHA.png)
+
+* Passo 7: "Não selecionei as imagens correta e o sistema apresentou uma mensagem de erro"
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/reCAPTCHA/4%20reCAPTCHA.png)
+
+* Passo 8: "Selecionei as imagens corretas e o reCAPTCHA foi validado"
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/reCAPTCHA/6%20reCAPTCHA.png)
+
+#### Resultado Obtido
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O sistema deve apresentar o reCAPTCHA
+
+
+
 
 ***
 
