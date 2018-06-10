@@ -55,7 +55,13 @@ A validação de software diz respeito à adequação ou não do produto ao dese
           - 2.3.3.2.3 Colapso dos pontos de vistas
       - 2.3.4 [Intencional](#intencional)
         - 2.3.4.1 [NFR Framework](#nfr)
+          - 2.3.4.1.1 Ponto de Vista 1 
+          - 2.3.4.1.2 Ponto de Vista 2
+          - 2.3.4.1.3 Colapso dos pontos de vistas
         - 2.3.4.2 [iStar](#istar)
+          - 2.3.4.2.1 Ponto de Vista 1 
+          - 2.3.4.2.2 Ponto de Vista 2
+          - 2.3.4.2.3 Colapso dos pontos de vistas
   - 3 [Referências](#validaReferencias)  
 
 ## 1 Metodologia <a name="validaMetodologia"></a>
@@ -309,9 +315,13 @@ Contém grande quantidade dos requisitos reais do sistema e possui correspondên
 
 ##### 2.3.3.2.1 Ponto de Vista 1 
 
+Elaborado pela observadora Adrianne.
+
 Encontra-se no formato desejado, possui justificativas para as escolhas feitas e respaldo no desempenho da equipe em módulos anteriores, além de mostrar o status da história selecionada (Se dívida técnica ou não),  logo agrega valor ao trabalho.
 
 ##### 2.3.3.2 .2 Ponto de Vista 2
+
+Elaborado pelo observador Pedro. 
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
 
@@ -325,9 +335,21 @@ O backlog da sprint foi bem planejado e bem estruturado pois possui justificativ
 
 #### 2.3.4.1 NFR <a name="nfr"></a>
 
-* **Ponto de Vista 1**
+##### 2.3.4.1.1 Ponto de Vista 1 
 
-No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de constribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
+Elaborado pelo observador Matheus Roberto.
+
+No geral, o documento está bom. Apresenta a modelagem dos requisitos não funcionais mais importantes e em um bom grau de detalhamento. Possui labels, impactos e relacionamentos de contribuições entre softgoals e operacionalizações. Os defeitos são pontuais, e de fácil resolução.
+
+##### 2.3.4.1.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne Alves.
+
+Engloba os requisitos não funcionais mais importantes para o sistema, mas é pobre em detalhamento e não possui interação entre os softgoals e operacionalizações de maneira total. Demandaria um esforço para complementá-lo, pois também faltam aspectos do sistema mais específicos relacionados às atividades. Dessa forma, agrega pouco valor para o cliente.
+
+##### 2.3.4.1.3 Colapso dos pontos de vistas
+
+Apesar de conter os requisitos não funcionais mais importantes para a aplicação MW com labels, impactos e relacionamentos de contribuições entre os softgoals especificados, é pobre em detalhamento e poderia ter representado um maior número de operacionalizações. Além disso, faltam aspectos mais específicos relacionados às atividades do sistema. Tendo isso em vista, agrega pouco ou baixo valor ao cliente.
 
 #### 2.3.4.2 iStar <a name="istar"></a>
 
