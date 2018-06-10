@@ -24,9 +24,18 @@ A validação de software diz respeito à adequação ou não do produto ao dese
     - 2.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
       - 2.3.1 [Inicial](#incial)
         - 2.3.1.1 [Cenário](#cenarios)
+          - 2.1.2.1 Ponto de Vista 1 
+          - 2.1.2.2 Ponto de Vista 2
+          - 2.1.2.3 Colapso dos pontos de vistas
         - 2.3.1.2 [Léxicos](#lexicos)
+          - 2.1.2.1 Ponto de Vista 1 
+          - 2.1.2.2 Ponto de Vista 2
+          - 2.1.2.3 Colapso dos pontos de vistas
       - 2.3.2 [Tradicional](#tradicional)
         - 2.3.2.1 [Diagrama de Casos de Uso](#diagrama)
+          - 2.1.2.1 Ponto de Vista 1 
+          - 2.1.2.2 Ponto de Vista 2
+          - 2.1.2.3 Colapso dos pontos de vistas
         - 2.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
         - 2.3.2.3 [Documentação Suplementar](#suplementar)
       - 2.3.3 [Ágil](#agil)
@@ -124,9 +133,13 @@ O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno c
 
 ##### 2.1.2.1 Ponto de Vista 1
 
+Elaborado pela observadora Adrianne.
+
 A argumentação apresentada, apesar de estar dentro dos padrões, não agrega valor nenhum para o cliente pois expressa uma discussão interna e não possui qualquer vínculo real com o sistema ou as regras de negócio envolvidas por ele.
 
 ##### 2.1.2.2 Ponto de Vista 2
+
+Elaborado pelo observador Pedro.
 
 Este documento está bem estruturado, e é possível ver que o grupo procurou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não possuem uma resolução tão boa. 
 
@@ -136,13 +149,21 @@ Apesar do documento possuir uma boa estrutura, apresentando explicações a resp
 
 ### 2.2 Priorização <a name="priorizacao"></a>
 #### 2.2.1 Moscow <a name="moscow"></a>
-* **Ponto de Vista 1**
+##### 2.2.1.1 Ponto de Vista 1
 
-O moscow está bem dividido em módulos e contempla de maneira satisfatórias as histórias, entretanto, não possui ligação com o backlog do produto, que é base para essa priorização. Essa falha afeta muito a rastreabilidade, o que o torna inútil para o uso direto.
+Elaborado pela observadora Adrianne.
 
-* **Ponto de Vista 2**
+O moscow está bem dividido em módulos e contempla de maneira satisfatórias as histórias, entretanto, não possui ligação com o backlog do produto, que é base para essa priorização. Essa falha afeta muito a rastreabilidade, o que o torna inútil para uso direto.
 
-Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou-se questionários com usuários reais para a validação dos dados que se encontram na  tabela.
+##### 2.2.1.2 Ponto de Vista 2
+
+Elaborado pelo observador Pedro.
+
+Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou questionários com usuários reais para a validação dos dados que se encontram na tabela. Assim, possui valor junto à visão do cliente.
+
+##### 2.1.2.3 Colapso dos pontos de vistas
+
+O moscow contempla as histórias de maneira satisfatória, obedecendo as notações do modelo, entretanto não possui ligação com o backlog do produto, que seria a base dessa priorização. Esse tipo de falha torna a rastreabilidade muito ruim, danificando a sua utilização. Todavia, foi realizada uma validação das decisões tomadas com os usuários do sistema, o que tornam os dados explicitados mais seguros de serem utilizados.
 
 [<--](#indiceValida)
 
@@ -152,9 +173,10 @@ Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi r
 
 #### 2.3.1.1 Cenários <a name="daa"></a>
 
-* **Ponto de Vista 1**
+##### 2.3.1.1.1 Ponto de Vista 1
 
 O documento de cenários está quase completo. Existem algumas correções a serem realizadas, principalmente na parte de Restrições e Pré-condições, onde existe uma leve confusão em alguns momentos. Além disso, é preciso referenciar mais léxicos no corpo do documento, com os devidos links, e ainda implementar as ocorrência de sub-cenários que estão faltando. Mas de forma geral, o documento está bom, pois expõe os cenários mais importante da aplicação.
+
 
 #### 2.3.1.2 Léxicos <a name="referencias"></a>
 
