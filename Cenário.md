@@ -57,6 +57,7 @@ ID<a name="table"></a> | Título
 [C31](#cenario31) | Visualizar Disciplinas Obrigatórias
 [C32](#cenario32) | Visualizar Fluxo
 [C33](#cenario33) | Solicitar revisão de menção
+[C34](#cenario34) | Filtrar Disciplinas por horário
 
 | | [Cenário 01](#table) <a name="cenario01"></a> |
 | -- | -- |
@@ -595,6 +596,22 @@ ID<a name="table"></a> | Título
 | | [Aluno](#aluno) clica no botão 'Enviar'
 | | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
 | | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao [coordenador](Léxico#coordenador) e aos membros do colegiado
+
+| | [Cenário 034](#table) <a name="cenario34"></a>|
+| -- | -- |
+| **Título** | Filtrar disciplinas por horário
+| **Objetivo** | Filtrar disciplinas por horário desejado
+| **Contexto** | O aluno deseja encontrar um disciplina que se encaixe no seu horário e para isso usa a funcionalidade de filtrar disciplinas
+| **Atores** | Visitante ou aluno
+| **Recursos** | Celular ou computador e acesso a internet
+| **Restrição** | Sem restrições
+| **Exceção** | Matrícula Web ficar fora do ar, ficar sem internet, ficar sem energia
+| **Episódios** | O aluno clica em oferta
+| | Aluno seleciona o [campus](Léxico#campus)
+| | Aluno seleciona o [curso](Léxico#curso)
+| | Aluno seleciona os horários que ele deseja filtrar
+| | Aluno tem acesso a todas as disciplinas que existem naquele horário dentro do curso que ele escolheu
+
 
 #### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
