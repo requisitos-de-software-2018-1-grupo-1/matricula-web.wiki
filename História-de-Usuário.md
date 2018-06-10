@@ -26,7 +26,8 @@
 | [US17](Backlog-do-Produto#us17)<a name="us17"></a> | Eu, como Usuário, gostaria de visualizar o número de vagas nas disciplinas para saber se consigo me matricular em uma disciplina | Adicionar campos com informações sobre a disciplina, tais como: total de vagas ocupadas e restantes, turno, horário e professor. | 3 |
 | [US18](Backlog-do-Produto#us18)<a name="us18"></a> | Eu, como Usuário, gostaria de pesquisar por uma disciplina ofertada, para agilizar o processo de encontrar por essa informação | Adicionar ícone para buscar | 3 |
 | | | Adicionar campo para pesquisar o nome de uma disciplina específica | |
-| [US19](Backlog-do-Produto#us19)<a name="us19"></a> | Eu, como Usuário, gostaria de visualizar as disciplinas de um departamento, para compreender a área de atuação. | | 2 |
+| [US19](Backlog-do-Produto#us19)<a name="us19"></a> | Eu, como Usuário, gostaria de visualizar as disciplinas de um departamento, para compreender a área de atuação. | Adicionar link para disciplinas | 2 |
+| | | Criar página com tabela com informações da disciplina | |
 | [US20](Backlog-do-Produto#us20)<a name="us20"></a> | Eu, como usuário, gostaria de visualizar os alunos que não foram atendidos por uma disciplina para verificar a minha posição na lista | Adicionar link para tela com lista de alunos | 2 |
 | [US21](Backlog-do-Produto#us21)<a name="us21"></a> | Eu, como Estudante, gostaria de fazer login para logar no sistema | Adicionar campos para inserir matrícula e senha | 3 |
 | | | Adicionar botão para entrar no sistema | |
@@ -61,12 +62,10 @@
 | [US37](Backlog-do-Produto#us37)<a name="us37"></a> | Eu, como Usuário, gostaria de visualizar o currículo de um curso para diferenciar as áreas contempladas pelas disciplinas a serem cursadas | Adicionar botão Currículo na página de um curso | 5 |
 | | | Adicionar quadro com lista de disciplinas obrigatórias e optativas de um curso | |
 | | | Adicionar links para as informações de cada disciplina listada | |
-| | | | |
-| | Identificador | Histórias Soltas | |
-| | [US38](Backlog-do-Produto#us38)<a name="us38"></a> | Eu, como usuário, gostaria de visualizar a relação de campus da Universidade, afim de visualizar as informações deste | |
-| | [US39](Backlog-do-Produto#us39)<a name="us39"></a> | Eu, como usuário, gostaria de visualizar período atual para verificar a qual semestre as informações estão relacionadas | |
-| | [US40](Backlog-do-Produto#us40)<a name="us40"></a> | Eu, como usuário, gostaria de pesquisar pelo departamento de um campus, para visualizar informações exclusivas deste. | |
-| | | | |
-| | Tasks Soltas | | |
-| | | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | |
-| | | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | |
+| [US38](Backlog-do-Produto#us38)<a name="us38"></a> | Eu, como usuário, gostaria de visualizar a relação de campi da Universidade, afim de visualizar as informações deste | Criar página com tabela com Nomes dos campi | 3 |
+| [US39](Backlog-do-Produto#us39)<a name="us39"></a> | Eu, como usuário, gostaria de visualizar período atual para verificar a qual semestre as informações estão relacionadas | Mostrar na navbar período atual | 2 |
+| [US40](Backlog-do-Produto#us40)<a name="us40"></a> | Eu, como usuário, gostaria de pesquisar pelo departamento de um campus, para visualizar informações exclusivas deste. | Adicionar links para cada campus | 3 |
+| | | Criar página com tabela com Código, Sigla e Nome dos campi | |
+| [US41](Backlog-do-Produto#us41)<a name="us41"></a> | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | Adicionar na navbar link para site da UnB | 2 |
+| [US42](Backlog-do-Produto#us42)<a name="us42"></a> | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | Adicionar link para fazer solicitação | 3 |
+| | | Criar verificação do status do aluno | |
