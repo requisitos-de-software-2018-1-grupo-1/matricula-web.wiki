@@ -9,7 +9,6 @@
 **Pontos Planejados:** 15
 
 ## Introdução
-<p align = "justify"> </p>
 O objetivo desta sprint desenvolver funcionalidades priorizadas segundo a escala estabelecida no [backlog do produto](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto). Devido a realização de todas as histórias anteriores, foram planejados um maior número de pontos para essa sprint, contabilizando 15 pontos. 
 
 ## Papéis Scrum
