@@ -2,8 +2,6 @@
 
   * 1 [Plano de Elicitação de Requisitos](#planoElicitacaoRequisitos)
     * 1.1 [Técnicas Utilizadas](#tecnicasUtilizadas)
-    * 1.2 [Ilustração do Plano de Elicitação](#ilustracaoPlano)
-    * 1.3 [Personas](#personas)
 
 ## 1 Plano de Elicitação de Requisitos <a name="planoElicitacaoRequisitos"></a>
 
