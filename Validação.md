@@ -18,24 +18,24 @@ A validação de software diz respeito à adequação ou não do produto ao dese
         - 2.1.2.3 Colapso dos pontos de vistas
     - 2.2 [Priorização](#priorizacao)
       - 2.2.1 [Moscow](#moscow)
-        - 2.1.2.1 Ponto de Vista 1 
-        - 2.1.2.2 Ponto de Vista 2
-        - 2.1.2.3 Colapso dos pontos de vistas
+        - 2.2.1.1 Ponto de Vista 1 
+        - 2.2.1.2 Ponto de Vista 2
+        - 2.2.1.3 Colapso dos pontos de vistas
     - 2.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
       - 2.3.1 [Inicial](#incial)
         - 2.3.1.1 [Cenário](#cenarios)
-          - 2.1.2.1 Ponto de Vista 1 
-          - 2.1.2.2 Ponto de Vista 2
-          - 2.1.2.3 Colapso dos pontos de vistas
+          - 2.3.1.1.1 Ponto de Vista 1 
+          - 2.3.1.1.2 Ponto de Vista 2
+          - 2.3.1.1.3 Colapso dos pontos de vistas
         - 2.3.1.2 [Léxicos](#lexicos)
-          - 2.1.2.1 Ponto de Vista 1 
-          - 2.1.2.2 Ponto de Vista 2
-          - 2.1.2.3 Colapso dos pontos de vistas
+          - 2.3.1.2.1 Ponto de Vista 1 
+          - 2.3.1.2.2 Ponto de Vista 2
+          - 2.3.1.2.3 Colapso dos pontos de vistas
       - 2.3.2 [Tradicional](#tradicional)
         - 2.3.2.1 [Diagrama de Casos de Uso](#diagrama)
-          - 2.1.2.1 Ponto de Vista 1 
-          - 2.1.2.2 Ponto de Vista 2
-          - 2.1.2.3 Colapso dos pontos de vistas
+          - 2.3.2.1.1 Ponto de Vista 1 
+          - 2.3.2.1.2 Ponto de Vista 2
+          - 2.3.2.1.3 Colapso dos pontos de vistas
         - 2.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
         - 2.3.2.3 [Documentação Suplementar](#suplementar)
       - 2.3.3 [Ágil](#agil)
@@ -161,7 +161,7 @@ Elaborado pelo observador Pedro.
 
 Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi representado corretamente através das notações do próprio modelo, mas também por que utilizou questionários com usuários reais para a validação dos dados que se encontram na tabela. Assim, possui valor junto à visão do cliente.
 
-##### 2.1.2.3 Colapso dos pontos de vistas
+##### 2.2.1.3 Colapso dos pontos de vistas
 
 O moscow contempla as histórias de maneira satisfatória, obedecendo as notações do modelo, entretanto não possui ligação com o backlog do produto, que seria a base dessa priorização. Esse tipo de falha torna a rastreabilidade muito ruim, danificando a sua utilização. Todavia, foi realizada uma validação das decisões tomadas com os usuários do sistema, o que tornam os dados explicitados mais seguros de serem utilizados.
 
@@ -175,14 +175,37 @@ O moscow contempla as histórias de maneira satisfatória, obedecendo as notaç�
 
 ##### 2.3.1.1.1 Ponto de Vista 1
 
+Elaborado pelo observador Matheus Roberto.
+
 O documento de cenários está quase completo. Existem algumas correções a serem realizadas, principalmente na parte de Restrições e Pré-condições, onde existe uma leve confusão em alguns momentos. Além disso, é preciso referenciar mais léxicos no corpo do documento, com os devidos links, e ainda implementar as ocorrência de sub-cenários que estão faltando. Mas de forma geral, o documento está bom, pois expõe os cenários mais importante da aplicação.
 
+##### 2.3.1.1.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne Alves.
+
+A maioria dos cenários estão presentes, possuem objetivos claros e contextos e atores bem estabelecidos, entretanto possui exceções confusas em alguns casos. Uma coisa a ser observada é a boa estruturação dos episódios que englobam grande parte dos que deveriam ser expressos. Nesses termos, o artefato tem grande relevância para o cliente, pois deixa claro o funcionamento do sistema em termos de envolvidos e dá até mesmo uma noção de fluxo de execução e etapas.
+
+##### 2.3.1.1.2 Colapso dos pontos de vistas
+
+Há certa aproximação da completude no artefato, de modo que os cenários mais importantes às regras de negócio estão expressos. Há problemas nas restrições e pré-condições de alguns deles, mas os objetivos, contextos e atores foram bem estabelecidos. Apesar dos episódios englobarem grande parte dos que deveriam ser expressos em cada cenário, há sub-cenários faltantes, assim como as referências entre eles. Dessa forma, o artefato atende sim às necessidades do cliente, mas necessita de algumas correções.
 
 #### 2.3.1.2 Léxicos <a name="referencias"></a>
 
-* **Ponto de Vista 1**
+##### 2.3.1.2.1 Ponto de Vista 1 
 
-O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom.
+Elaborado pelo observador Matheus Roberto. 
+
+O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom para as necessidades do cliente.
+
+##### 2.3.1.2.2 Ponto de Vista 2
+
+Elaborado pela observadora Adrianne. 
+
+Foram identificados e construídos um grande número de léxicos, abordando os principais dentro do universo de informações da aplicação. Nesse sentido, possui noções e impactos bem estruturados e possui grande relevância para o correto entendimento das demais documentações elaboradas. Dessa maneira, atende às necessidades do cliente e as regras de negócio envolvidas.
+
+##### 2.3.1.2.3 Colapso dos pontos de vistas
+
+O documento por si só possui uma boa estruturação, abrangendo um grande número de léxicos importantes e principais no universo de informações referente. A maioria dos léxicos possui diferentes impactos e noções bem explicativas o que é de enorme relevância para o correto entendimento das demais documentações. Conclui-se assim, que ela agrega valor ao cliente. 
 
 [<--](#indiceValida)
 
