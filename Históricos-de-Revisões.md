@@ -27,6 +27,13 @@ Data | Versão | Descrição | Autor
 25/03/2018 | 0.5 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
 12/04/2018 | 0.6 | Adição de Argumentações individual | Vinícius Cantuária
 
+# plano de Elicitação de Requisitos <a name="planoElicitacao"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+10/06/2018 | 0.0 | Criação do Documento | Adrianne Alves
+10/06/2018 | 0.1 | Adição do plano de Elicitação de Requisitos | Adrianne Alves
+
 # Observação Participativa <a name="observacaoParticipativa"></a>
 
 Data | Versão | Descrição | Autor
