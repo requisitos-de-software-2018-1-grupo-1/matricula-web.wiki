@@ -56,6 +56,8 @@ Data | Versão | Descrição | Autor
 09/06/2018 | 0.5 | Análise de protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
 09/06/2018 | 0.6 | Adição de resultado da Análise de Protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
 10/06/2018 | 0.7 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.8 | Análise de protocolo Editar dados pessoais | Matheus Roberto
+10/06/2018 | 0.9 | Adição de resultado da Análise de Protocolo Editar dados pessoais | Matheus Roberto
 
 # Storytelling <a name="storytelling"></a>
 
