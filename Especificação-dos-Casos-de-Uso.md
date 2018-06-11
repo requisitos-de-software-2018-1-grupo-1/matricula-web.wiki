@@ -11,7 +11,7 @@ ID <a name="table"></a>| Título
 [UC07](#UC07) | Visualizar Dados
 [UC08](#UC08) | Trancar Disciplina
 [UC09](#UC09) | Realizar Logout do Sistema
-[UC10](#UC10) | Visualizar Histórico Escolar
+[UC10](#UC10) | Visualizar Disciplina
 [UC11](#UC11) | Visualizar IRA
 [UC12](#UC12) | Retirar Disciplina
 [UC13](#UC13) | Visualizar Resultado da Matrícula
@@ -25,7 +25,6 @@ ID <a name="table"></a>| Título
 [UC21](#UC21) | Editar Dados Pessoais
 [UC22](#UC22) | Imprimir Quadro Resumo
 [UC23](#UC23) | Resolver _reCAPTCHA_
-[UC24](#UC24) | Visualizar Disciplina
 
 ## [UC01](#table) - Matricular em Disciplina <a name="UC01"></a>
 
@@ -458,53 +457,74 @@ ID <a name="table"></a>| Título
 * O aluno está deslogado do sistema.
 
 
-## [UC10](#table) - Visualizar histórico escolar <a name="UC10"></a>
+## [UC10](#table) - Visualizar Disciplina <a name="UC10"></a>
 
 ### 1. Descrição
 
-  * Esta funcionalidade é usada para visualizar o histórico escolar, onde pode ser encontradas informações sobre o seu desempenho no curso.
+  * Visualizar informações de uma disciplina específica.
 
 ### 2. Atores
 
-  * Aluno
+  * Usuário
 
-### 3. Pré Condições
+### 3. Pré-Condições
 
-  * Ter acesso ao sistema e ser um aluno regular da UnB
+  * Não se aplica.
 
 ### 4. Fluxo Principal
 
-  4.1 FP10 - Visualizar histórico escolar
+  4.1 FP24 - Visualizar Disciplina
 
-  * O caso de uso começa quando o aluno deseja visualizar seu histórico escolar.
+  * O caso de uso começa quando o visitante seleciona o nível superior desejado.
 
-  1. O aluno faz o login no sistema
-  2. Clica em "DADOS"
-  3. Seleciona a opção histórico escolar
-  4. O sistema irá apresentar o histórico escolar [\[FA08\]](#FA08) [\[FA09\]](#FA09)
+  1. Usuário aperta em "Oferta". [\[FA17\]](#FA17) [\[FA18\]](#FA18) [\[FA19\]](#FA19)
+  2. Usuário seleciona o campus da disciplina desejada.
+  3. Usuário seleciona o departamento da disciplina desejada.
+  4. Usuário seleciona disciplina desejada.
+  5. Página recarregada com informações da disciplina desejada.
+  6. Fim do caso de uso.
 
 ### 5. Fluxos Alternativos
 
-  5.1 FA08 <a name = "FA08"> - Impressão do histórico escolar
+  5.1. FA17 <a name = "FA17"> - Visualizar Disciplina por meio da Busca
 
-  * Se no passo 4 do fluxo principal o aluno decidir imprimir histórico escolar, então
+  * Se no passo 1 do fluxo principal o visitante aperta na "Lupa", então
 
-  1. Clica em "IMPRIMIR" que se encontra ao final da página
+  1. Usuário informa disciplina desejada a ser buscada.
+  2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
+  3. O caso de uso retorna para o passo 2.
 
-  5.2 FA09 <a name = "FA09"> - Ver informações sobre disciplinas já cursadas
+  5.2. FA18 <a name = "FA18"> - Visualizar Disciplina por meio do Fluxo
 
-  * Se no passo 4 do fluxo principal o aluno decidir ver informações sobre disciplinas já cursadas, então
+  * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
 
-  1. Clica na matéria que deseja ver as informações
-  2. O sistema irá apresentar informações sobre a disciplina
+  1. O sistema informa campi cadastrados ao visitante.
+  2. Usuário seleciona o campus do curso desejado.
+  3. O sistema informa curso cadastrados ao visitante.
+  4. Usuário seleciona o curso da disciplina desejada.
+  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+  6. Usuário aperta em "Fluxo".
+  7. O caso de uso retorna para o passo 4.
+
+  5.3. FA19 <a name = "FA19"> - Visualizar Disciplina por meio do Currículo
+
+  * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
+
+  1. O sistema informa campi cadastrados ao visitante.
+  2. Usuário seleciona o campus do curso desejado.
+  3. O sistema informa curso cadastrados ao visitante.
+  4. Usuário seleciona o curso da disciplina desejada.
+  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
+  6. Usuário aperta em "Currículo".
+  7. O caso de uso retorna para o passo 4.
 
 ### 6. Fluxo de Excessão
 
   * Não se aplica.
 
-### 7. Pós Condições
+### 7. Pós-Condições
 
-  * O Visualização do histórico escolar.
+  * Não se aplica.
 
 ## [UC11](#table) - Visualizar IRA <a name="UC11"></a>
 
@@ -1088,72 +1108,3 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O sistema deve permitir que o usuário faça o login.
-
-## [UC24](#table) - Visualizar Disciplina <a name="UC24"></a>
-
-### 1. Descrição
-
-  * Visualizar informações de uma disciplina específica.
-
-### 2. Atores
-
-  * Usuário
-
-### 3. Pré-Condições
-
-  * Não se aplica.
-
-### 4. Fluxo Principal
-
-  4.1 FP24 - Visualizar Disciplina
-
-  * O caso de uso começa quando o visitante seleciona o nível superior desejado.
-
-  1. Usuário aperta em "Oferta". [\[FA17\]](#FA17) [\[FA18\]](#FA18) [\[FA19\]](#FA19)
-  2. Usuário seleciona o campus da disciplina desejada.
-  3. Usuário seleciona o departamento da disciplina desejada.
-  4. Usuário seleciona disciplina desejada.
-  5. Página recarregada com informações da disciplina desejada.
-  6. Fim do caso de uso.
-
-### 5. Fluxos Alternativos
-
-  5.1. FA17 <a name = "FA17"> - Visualizar Disciplina por meio da Busca
-
-  * Se no passo 1 do fluxo principal o visitante aperta na "Lupa", então
-
-  1. Usuário informa disciplina desejada a ser buscada.
-  2. O sistema informa disciplinas cadastradas com o nome informado ao visitante.
-  3. O caso de uso retorna para o passo 2.
-
-  5.2. FA18 <a name = "FA18"> - Visualizar Disciplina por meio do Fluxo
-
-  * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
-
-  1. O sistema informa campi cadastrados ao visitante.
-  2. Usuário seleciona o campus do curso desejado.
-  3. O sistema informa curso cadastrados ao visitante.
-  4. Usuário seleciona o curso da disciplina desejada.
-  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
-  6. Usuário aperta em "Fluxo".
-  7. O caso de uso retorna para o passo 4.
-
-  5.3. FA19 <a name = "FA19"> - Visualizar Disciplina por meio do Currículo
-
-  * Se no passo 1 do fluxo principal o visitante aperta em "Curso", então
-
-  1. O sistema informa campi cadastrados ao visitante.
-  2. Usuário seleciona o campus do curso desejado.
-  3. O sistema informa curso cadastrados ao visitante.
-  4. Usuário seleciona o curso da disciplina desejada.
-  5. Página recarregada com informações básicas de grau, créditos e permanência do curso.
-  6. Usuário aperta em "Currículo".
-  7. O caso de uso retorna para o passo 4.
-
-### 6. Fluxo de Excessão
-
-  * Não se aplica.
-
-### 7. Pós-Condições
-
-  * Não se aplica.
