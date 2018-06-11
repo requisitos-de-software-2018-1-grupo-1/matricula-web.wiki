@@ -18,6 +18,7 @@ ID<a name="aces"></a> | Título
 [ACE6](#ace6) | Implantação da nova funcionalidade Recarga RU Digital
 [ACE7](#ace7) | Agendamento da Reunião 1
 [ACE8](#ace8) | Agendamento da Reunião 3 
+[ACE9](#ace9) | Primeira Reunião
 
 ## ACE'S
 
@@ -108,6 +109,16 @@ O ACE apresentado abaixo foi produzido por Vinícius Cantuária e refere-se à d
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Argumentação/Vin%C3%ADcius%202.png)
+
+[<--](#aces)
+
+### Primeira Reunião <a name="ace9"></a>
+
+O ACE apresentado abaixo foi produzido por Matheus Roberto e refere-se à discussão a respeito do richpicture da primeira reunião.
+
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pr%C3%A9-Rastreabilidade/Argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3oMatheus.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pr%C3%A9-Rastreabilidade/Argumenta%C3%A7%C3%A3o/Argumenta%C3%A7%C3%A3oMatheus.png)
 
 [<--](#aces)
 
