@@ -1022,6 +1022,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Esta [menção](#mencao) impossibilita o aluno cursar disciplinas que têm como pré-requisito a que ele recebe esta menção.
 | Receber esta menção diminui o [IRA](#IRA) do aluno.
 
+[<--](#indicelexicos)
 | SS <a name="ss"></a>|
 | -- |
 | **Classificação**
@@ -1033,6 +1034,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | [Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
 [<--](#indicelexicos)
+
 ### [T](#letras)
 
 | TJ <a name="tj"></a>|
