@@ -186,6 +186,7 @@ Data | Versão | Descrição | Autor |
 11/06/2018 | 0.2 | Adição do Diagrama de Casos de Uso do Visitante | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.3 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.4 | Adição do Diagrama de Casos de Uso do Visualizar Disciplina | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.5 | Adição da metodologia e índice analítico | Adrianne Alves
 
 # Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
 
