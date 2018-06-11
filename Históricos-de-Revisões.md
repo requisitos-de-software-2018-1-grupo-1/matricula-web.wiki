@@ -386,7 +386,9 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.2 | Adição de Forward From de 8 até 14| Matheus Roberto
 06/06/2018 | 0.3 | Adição de Forward From de 15 até 21 | Pedro Kelvin
 06/06/2018 | 0.4 | Adição de Forward From de 22 até 28 | Vinícius Cantuária
-06/06/2018 | 0.5 | Adição de Fprward From de 29 até 35 | Mateus de Oliveira
+06/06/2018 | 0.5 | Adição de Forward From de 29 até 35 | Mateus de Oliveira
 06/06/2018 | 0.6 | Adição da versão 2 do Forward From| Pedro Kelvin
 10/06/2018 | 0.7 | Versão 2 mais estável | Pedro Kelvin
 10/06/2018 | 0.8 | Criação da Versão 3 | Pedro Kelvin
+10/06/2018 | 0.9 | Adição do Forward From de 36 até 42 | Pedro Kelvin
+11/06/2018 | 0.10 | Adicionando Sprints | Pedro Kelvin
