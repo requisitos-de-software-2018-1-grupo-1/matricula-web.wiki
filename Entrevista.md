@@ -225,6 +225,10 @@ A estudante de Engenharia Eletrônica Elisa Lima respondeu a entrevista através
 "Bom, as funcionalidades essenciais são sem duvida aquelas relacionados a matricula, como ver a oferta individual, confirmar, retirar e adicionar novas disciplinas. Porque mesmo as vezes o Matricula Web tendo alguns bugs e demorando carregar, ainda é muito mais comodo do que ter que vir pro Gama, pegar uma fila imensa para resolver essas coisas com o coordenados, ainda mais para quem mora longe."
 "Eu ainda não cheguei na parte de Solicitar Diploma, mas acredito que nos próximos semestres já deve ser uma funcionalidade que vou precisar utilizar e então sua importancia para mim com certeza irá aumentar, outras funcionalidades são as de trancamente de disciplina e trancamento geral de matrícula, alguns amigos meus que estão de condição ficam mais atentos do que eu em relação a essas duas funcionalidades e achariam um pouco vergonhoso caso dependessem da coordenação ou da secretária para isso"
 
+[Audio da Resposta 1](https://vocaroo.com/i/s0bsXQU6stjC)
+
+[Audio da Resposta 2](https://vocaroo.com/i/s1D0Ex0SlTO5)
+
 Através destas respostas foi possível identificar a necessidade de uma entrevista com um estudante recem formado e um estudante em condição para avaliar se realmente estes consideram outras funcionalidades como de extrema importancia.
 
 O próximo entrevistado foi o estudante de Engenharia de Software Matheus Nunes, que já passou pelo processo de condição uma vez, as perguntas utilizadas foram as mesmas.
@@ -232,6 +236,9 @@ O próximo entrevistado foi o estudante de Engenharia de Software Matheus Nunes,
 "Tipo, acho que todas as funcionalidades de matricula são muito importantes, mas também tem algumas como ver o fluxo do curso, as informações da disciplina que nem horários, professores, etc também não tem como montar a grade sem isso entaõ acho que são bem importantes, acho que trancar e retirar matérias direto no matricula web é bem util, assim da pra agilizar e montar a grade da melhor maneira sem precisar muito do coordenador"
 "Acho que pesquisar disciplinas pelo horário, como a maioria das matérias que eu to fazendo são as obrigatórias do meu fluxo não preciso tanto disso ainda, mas acho que nos ultimos semestres quando a gente ta procurando matéria pra encaixar na grade e completar os créditos isso deve ajudar bastante"
 
+[Audio da Resposta 1](https://vocaroo.com/i/s1pc6Ix30UoV)
+
+[Audio da Resposta 2](https://vocaroo.com/i/s0hGdRmuSIBp)
 
 Assim como na entrevista da Elisa o estudante Matheus Nunes também apresentou uma necessidade de uma entrevista com algum estudante mais próximo de se formar para observar as necessidades individuais destes.
 
@@ -242,6 +249,9 @@ A próxima entrevistada foi a estudante recem formada de arquitetura Jéssica de
 
 Nesta entrevista encontramos um novo perfil a ser entrevistado que era de um aluno de pós graduação, infelizmente não conseguimos realizar a entrevista com algum ainda.
 
+[Audio da Resposta 1](https://vocaroo.com/i/s1hszjnh6JDs)
+
+[Audio da Resposta 2](https://vocaroo.com/i/s1Pa1YJbwM4C)
 
 ## 2 [Resultados](#table) <a name="resultadoEntrevistas"></a>
 
