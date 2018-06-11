@@ -68,13 +68,13 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.7 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 10/06/2018 | 0.8 | Análise de protocolo Editar dados pessoais | Matheus Roberto
 10/06/2018 | 0.9 | Adição de resultado da Análise de Protocolo Editar dados pessoais | Matheus Roberto
-10/06/2018 | 0.10 | Análise de protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e Matheus Roberto
-10/06/2018 | 0.11 | Adição de resultado da Análise de Protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e  Matheus Roberto
-10/06/2018 | 0.12 | Correção do índice e melhora na navegabilidade | Adrianne Alves
-10/06/2018 | 0.13 | Adição da metodologia | Adrianne Alves
-10/06/2018 | 0.14 | Adição da Análise de protocolo visualizar Fluxo de um curso e do resultado desta | Adrianne Alves
-10/06/2018 | 0.15 | Adição da lista final de requisitos obtidos com a aplicação da técnica | Adrianne Alves
-12/06/2018 | 0.16 | Correção de Editar Dados Pessoais | Mateus de Oliveira, Matheus Roberto Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 1.0 | Análise de protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e Matheus Roberto
+10/06/2018 | 1.1 | Adição de resultado da Análise de Protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e  Matheus Roberto
+10/06/2018 | 1.2 | Correção do índice e melhora na navegabilidade | Adrianne Alves
+10/06/2018 | 1.3 | Adição da metodologia | Adrianne Alves
+10/06/2018 | 1.4 | Adição da Análise de protocolo visualizar Fluxo de um curso e do resultado desta | Adrianne Alves
+10/06/2018 | 1.5 | Adição da lista final de requisitos obtidos com a aplicação da técnica | Adrianne Alves
+12/06/2018 | 1.6 | Correção de Editar Dados Pessoais | Mateus de Oliveira, Matheus Roberto Pedro Kelvin e Vinícius Cantuária
 
 # Storytelling <a name="storytelling"></a>
 
@@ -290,10 +290,11 @@ Data | Versão | Descrição | Autor
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 24/04/2018 | 0.1 | Adição da estrutura de Planejamento da Sprint 1 | Adrianne Alves
 24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/04/2018 | 0.3 | Planejamento da Sprint 2, 3 e 4 | Adrianne Alves
-10/06/2018 | 0.4 | Planejamento da Sprint 5, 6 e 7 | Adrianne Alves
-10/06/2018 | 0.5 | Planejamento da Sprint 8 | Adrianne Alves
-10/06/2018 | 0.6 | Adição do Roadmap | Mateus de Oliveira e Vinícius Cantuária
+24/04/2018 | 0.3 | Planejamento da Sprint 2, 3 | Adrianne Alves
+10/06/2018 | 0.4 | Planejamento da Sprint 4, 5 e 6 | Adrianne Alves
+10/06/2018 | 0.5 | Planejamento da Sprint 7 e 8 | Adrianne Alves
+10/06/2018 | 0.6 | Planejamento da Sprint 9 | Adrianne Alves
+10/06/2018 | 0.7 | Adição do Roadmap | Mateus de Oliveira e Vinícius Cantuária
 
 # NFR Framework <a name = "nfrFramework">
 
