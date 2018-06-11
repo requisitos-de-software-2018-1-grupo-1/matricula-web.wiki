@@ -1105,6 +1105,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Reduz o valor do [IRA](#IRA) (Cerca de 0,2 pontos).
 | Produz horário vago na grade horária.
 
+[<--](#indicelexicos)
 | Turma <a name="turma"> |
 | -- |
 | **Classificação**
@@ -1122,6 +1123,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de [alunos](#aluno) será reduzido.
 
 [<--](#indicelexicos)
+
 | Turno <a name="turno"> |
 | -- |
 | **Classificação**
