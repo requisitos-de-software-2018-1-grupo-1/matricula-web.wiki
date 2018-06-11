@@ -292,4 +292,5 @@ Número | Requisito
 17 | O usuário deve ser capaz de visualizar a menção
 
 #### 4 Referências <a name="storyReferencias"></a>
+
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
