@@ -251,7 +251,7 @@ Ela tenta pegar todas as disciplinas e ver as diferentes turmas e montar alguns 
 horários pra ver se faz realmente sentido o namorado dela chegar tarde em casa. Por fim ela percebe
 que o coitado está realmente falando a verdade pois ele sai todos os dias as 18hrs da Universidade. 
 
-## 1.7.1 Resultado <a name="resultado6Story"></a>
+#### 1.7.1 Resultado <a name="resultado6Story"></a>
 
 Número | Requisito
 -- | --
