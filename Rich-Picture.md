@@ -120,6 +120,10 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Aluno.jpeg)
 
+<p align = "justify"> O Rich Picture abaixo foi desenvolvido por Pedro Kelvin.</p>
+
+![Imgur](https://i.imgur.com/vCzV8Qx.png?1)
+
 [<--](#Richs)
 
 #### Referências <a name="inspecReferencias"></a>
