@@ -1,5 +1,5 @@
 ID/Imagem | Requisito | Diagrama Caso de Uso | Especificação de Casos de Uso | Documentação Suplementar | Épico
--- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- 
 US01 | Visualizar matérias ofertadas | - | -  | [Interfaces do Usuário](Documentação-Suplementar#iu) | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
 US02 | Visualizar orientações sobre o período de matrícula atual | - | -  | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
 US03] | Adicionar disciplina à matrícula | [Diagrama - Penúltima elipse](Diagrama-de-Casos-de-Uso) | [UC01](Especificação-dos-Casos-de-Uso#UC01) | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
