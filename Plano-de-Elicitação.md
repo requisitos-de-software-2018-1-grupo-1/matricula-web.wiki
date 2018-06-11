@@ -3,7 +3,6 @@
   * 1 [Plano de Elicitação de Requisitos](#planoElicitacaoRequisitos)
     * 1.1 [Técnicas Utilizadas](#tecnicasUtilizadas)
     * 1.2 [Representação Esquemática](#esquema)
-    * 
 
 ## 1 Plano de Elicitação de Requisitos <a name="planoElicitacaoRequisitos"></a>
 
