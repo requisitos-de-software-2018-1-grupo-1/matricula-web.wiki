@@ -1121,6 +1121,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se não há salas disponíveis na universidade, a [coordenação](#coordenacao) não pode abrir uma [turma](#turma).
 | Se a [turma](#turma) ofertada possui horário que choca com outras disciplinas, o número de [alunos](#aluno) será reduzido.
 
+[<--](#indicelexicos)
 | Turno <a name="turno"> |
 | -- |
 | **Classificação**
@@ -1129,6 +1130,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Diz respeito a parte do dia.
 | **Impacto**
 | O [aluno](#aluno) só pode fazer uma refeição por turno.
+
+[<--](#indicelexicos)
 
 ### [U](#letras)
 
@@ -1144,6 +1147,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Limita a quantidade de [alunos](#aluno) que poderão cursar determinada disciplina.
 | Impede que [alunos](#aluno) de outros cursos os quais a vaga não é reservada curse a disciplina.
 
+[<--](#indicelexicos)
+
 | Vigência do Currículo <a name="vigenciadocurriculo"></a> |
 | -- |
 | **Classificação**
@@ -1157,6 +1162,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Quando o currículo de um [curso](#curso) está vigente uma nova lista de disciplinas obrigatórias e optativas fica disponível
 | O currículo vigente gera uma nova [oferta de disciplinas](#oferta de disciplina) e professores alocados
+
+[<--](#indicelexicos)
 
 ### [W](#letras)
 
