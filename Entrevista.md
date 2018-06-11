@@ -2,13 +2,33 @@
 
 #### [Entrevistas no Repositório da Equipe](https://github.com/Requisitos-Grupo1/MatriculaWeb/tree/master/Elicitação%20de%20Requisitos/Entrevista/Perguntas)
 
-## Entrevista
+## Índice Analítico <a name = "indiceEntrevista"></a>
+  - 1 [Entrevista](#entrevista)
+    - 1.1 [Metodologia](#metodologiaEntrevista)
+    - 1.2 [Entrevista aos usuários do R.U](#entrevista01)
+      - 1.2.1 [Resultado Obtido](#resultado1entrevista)
+    - 1.3 [Entrevista aos desenvolvedores do matrícula web](#entrevista02)
+      - 1.3.1 [Resultado Obtido](#resultado2entrevista)
+    - 1.4 [Entrevista com Coordenador](#entrevista03)
+      - 1.4.1 [Resultado Obtido](#resultado3entrevista)
+    - 1.5 [Entrevista com Funcionário SAA](#entrevista04)
+      - 1.5.1 [Resultado Obtido](#resultado4entrevista)
+    - 1.6 [Solicitar diploma](#entrevista05)
+      - 1.6.1 [Resultado Obtido](#resultado5entrevista)
+  - 2 [Resultado](#resultadoEntrevistas)
+  - 3 [Referências](#entrevistasReferencias)
+
+## 1 Entrevista <a name="entrevista"></a>
 
 Consiste em uma técnica de elicitação de requisitos para encontrar os requisitos ideais para o sistema, funciona basicamente com a produção de perguntas que quando respondidas auxiliam a encontrar novos requisitos. Entretanto, devido à possível subjetividade das respostas, é preciso que estas sejam filtradas para que se tornem úteis. Essa técnica pode ser realizada de duas diferentes formas : Entrevistas fechadas e abertas.
 
 As entrevistas fechadas se baseiam basicamente em perguntas definidas a priori, de modo que os entrevistados seguem as perguntas da maneira como elas foram especificadas. Por sua vez, as entrevistas abertas há apenas um roteiro pré definido de questões que podem ser modificadas ao longo da entrevista, a fim de obter uma maior compreensão das necessidades dos interessados. Dessa forma, a técnica se torna mais flexível de modo que as informações sejam mais subjetivas.
 
-É necessário salientar, entretanto que existe dificuldade para lidar com esse tipo de elicitação devido ao grande número de dados obtidos. Nessa atividade, foi construído um modelo de entrevista fechada.
+[<--](#indiceEntrevista)
+
+## Metodologia <a name="metodologiaEntrevista"></a>
+
+Foram alocadas duplas para planejarem e executarem essa atividade, os responsáveis são descritos nos tópicos referentes. Cada dupla elaborou um modelo de entrevista fechada, de modo a não fornecer tanta liberdade para o entrevistado, uma vez que existe dificuldade para lidar com esse tipo de elicitação devido ao grande número de dados obtidos. Abaixo encontram-se relacionadas as entrevistas realizadas pela equipe.
 
 ID<a name="table"></a> | Título
 -- | --
