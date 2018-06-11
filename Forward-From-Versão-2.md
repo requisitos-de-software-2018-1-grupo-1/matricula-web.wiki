@@ -2,7 +2,7 @@ ID/Imagem | Requisito | Diagrama Caso de Uso | Especificação de Casos de Uso |
 -- | -- | -- | -- | -- | -- 
 US01 | Visualizar matérias ofertadas | - | -  | [Interfaces do Usuário](Documentação-Suplementar#iu) | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
 US02 | Visualizar orientações sobre o período de matrícula atual | - | -  | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
-US03] | Adicionar disciplina à matrícula | [Diagrama - Penúltima elipse](Diagrama-de-Casos-de-Uso) | [UC01](Especificação-dos-Casos-de-Uso#UC01) | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
+US03 | Adicionar disciplina à matrícula | [Diagrama - Penúltima elipse](Diagrama-de-Casos-de-Uso) | [UC01](Especificação-dos-Casos-de-Uso#UC01) | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
 US04 | Remover disciplina | - | [UC12](Especificação-dos-Casos-de-Uso#UC12) | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
 US05 | Recusar disciplina | - | [FA01](Especificação-dos-Casos-de-Uso#FA01) | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
 US06 | Aceitar disciplina | -  | -  | - | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01)
