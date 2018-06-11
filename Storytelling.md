@@ -248,7 +248,7 @@ Número | Requisito
 14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 14 | O usuário deve ser capaz de visualizar os horários das disciplinas
 
-## 2 Resultado <a name="resultado5Story"></a>
+## 2 Resultado <a name="resultadoStory"></a>
 
 Número | Requisito
 -- | --
