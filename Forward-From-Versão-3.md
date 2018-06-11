@@ -1,6 +1,6 @@
 
 
-ID/Imagem | Requisito | Diagrama Caso de Uso | Especificação de Casos de Uso | Épico | Sprint
+ID/Interface Sistema | Requisito | Diagrama Caso de Uso | Especificação de Casos de Uso | Épico | Sprint
 -- | -- | -- | -- | -- | --
 RQ01 | Visualizar matérias ofertadas | - | -  | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01) |  [Sprint 2](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Sprint-2)
 RQ02 | Visualizar orientações sobre o período de matrícula atual | - | -  | [EP01](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto#ep01) | [Sprint 7](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Sprint-7)
