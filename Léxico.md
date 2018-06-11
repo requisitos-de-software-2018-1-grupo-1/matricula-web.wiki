@@ -1032,6 +1032,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 | [Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
+[<--](#indicelexicos)
 ### [T](#letras)
 
 | TJ <a name="tj"></a>|
@@ -1045,6 +1046,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | É permitido ao [aluno](#aluno) realizar N TJ.
 | Coordenador aprova ou não o pedido de TJ.
 
+[<--](#indicelexicos)
+
 | Total de TGJ <a name="totalTGJ"></a>|
 | -- |
 | **Classificação**
@@ -1054,6 +1057,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Informar o [aluno](#aluno) a quantidade de Trancamentos gerais justificados.
 
+[<--](#indicelexicos)
+
 | Total de TGM <a name="totalTGM"></a>|
 | -- |
 | **Classificação**
@@ -1062,6 +1067,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Indica a quantidade de vezes que um [aluno](#aluno) realizou a função de trancamento geral de [matrícula](#matricula).
 | **Impacto**
 | Informar o [aluno](#aluno) a quantidade de Trancamentos gerais de [matrícula](#matricula).
+
+[<--](#indicelexicos)
 
 | TR <a name="tr"></a>|
 | -- |
@@ -1073,6 +1080,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | [Aluno](#aluno) possui X TR.
 | [Aluno](#aluno) pode realizar até 2 TR gerais durante o período do [curso](#curso).
+
+[<--](#indicelexicos)
 
 | Trancamento Geral <a name="trancamentogeral"></a> |
 | -- |
@@ -1087,6 +1096,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Provoca a quebra de vínculo do [aluno](#aluno) com a universidade.
 | Influência no calculo do [IRA](#IRA).
 | É contabilizado no [quadro resumo](#quadroresumo).
+
+[<--](#indicelexicos)
 
 | Trancar Disciplina <a name="trancardisciplina"></a>|
 | -- |
@@ -1106,6 +1117,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Produz horário vago na grade horária.
 
 [<--](#indicelexicos)
+
 | Turma <a name="turma"> |
 | -- |
 | **Classificação**
