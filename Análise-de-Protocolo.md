@@ -151,19 +151,19 @@ preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
 
 * Passo 4: “Após clicar em ‘Entrar’ é aberta a página inicial do Matricula Web, e eu clico no botão de recarregar na aba de visualizar saldo”
 
-![img]()
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/005cfb682931056190e0db51304d555f2b378b8e/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/SaldoRu01.JPG)
 
 * Passo 5 : “Ao apertar no recarregar o sistema apresentou a quantidade de créditos no RU e o saldo em dinheiro”
 
-![img]()
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/005cfb682931056190e0db51304d555f2b378b8e/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/saldoRu2.JPG)
 
 * Passo 6 : “Após visualizar o Saldo RU eu aperto no botão de "Sair" que é apresentado ao lado do período atual”
 
-![img]()
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/005cfb682931056190e0db51304d555f2b378b8e/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/SairSistema1.png)
 
 * Passo 7 : “O sistema me leva de volta para a tela de Login”
 
-![img]()
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/005cfb682931056190e0db51304d555f2b378b8e/Elicita%C3%A7%C3%A3o%20de%20Requisitos/An%C3%A1lise%20de%20Protocolo/Editar%20dados%20pessoais/SairSistema2.JPG)
 
 #### Resultado Obtido
 
