@@ -203,7 +203,7 @@ O membro da equipe responsável não conseguiu contactar a secretária por falta
 
 ## 1.6 [Entrevista com Alunos de Graduação](#table) <a name="entrevista05"></a>
 
-Entrevista aberta elaborada por **Mateus de Oliveira**, na qual foram aplicadas as técnicas de snowballing para o próximo entrevistado ser uma refêrencia com o entrevistado atual, e também a técnica de de theoretical sampling, na qual o conhecimento do entrevistador vai crescendo conforme as entrevistas e assim consegue  
+Entrevista aberta elaborada por **Mateus de Oliveira e Vinicius Cantuária**, na qual foram aplicadas as técnicas de snowballing para o próximo entrevistado ser uma refêrencia com o entrevistado atual, e também a técnica de de theoretical sampling, na qual o conhecimento do entrevistador vai crescendo conforme as entrevistas e assim consegue  
 
 ### 1.6.1 Questões <a name="questoesEntrevista5"></a>
 
