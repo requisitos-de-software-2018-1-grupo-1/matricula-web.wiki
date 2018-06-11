@@ -11,7 +11,7 @@
       - 1.4.1 [Resultado Obtido](#resultado3analise)
     - 1.5 [Resolver reCAPTCHA](#analiseprotocolo04)
       - 1.5.1 [Resultado Obtido](#resultado4analise)
-    - 1.6 [Editar dados pessoais](#analiseprotocolo05)
+    - 1.6 [Visualizar e Editar Dados Pessoais](#analiseprotocolo05)
       - 1.6.1 [Resultado Obtido](#resultado5analise)
     - 1.7 [Visualizar Fluxo do Curso](#analiseprotocolo06)
       - 1.7.1 [Resultado Obtido](#resultado6analise)
@@ -269,7 +269,7 @@ Número | Requisito
 
 [Retornar ao Índice](#indiceObservacao)
 
-### 1.6 [Editar dados pessoais](#table) <a name="analiseprotocolo05">
+### 1.6 [Visualizar e Editar Dados Pessoais](#table) <a name="analiseprotocolo05">
 
 Abaixo, segue a aplicação da técnica por **Matheus Roberto** através da fala em alto tom enquanto utilizava o sistema e transcrição direta disso.
 
