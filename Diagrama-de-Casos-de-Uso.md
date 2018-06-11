@@ -1,8 +1,19 @@
 [Histórico de Versões](Históricos-de-Revisões#diagramaCasosUso)
 
-
 O diagrama de Casos de Uso do MW desenvolvido por toda equipe encontra-se [aqui](https://www.draw.io/?state=%7B%22ids%22:%5B%221zxlnXxmom6qjj6SWnfsj1U452juuW9F-%22%5D,%22action%22:%22open%22,%22userId%22:%22101251970978025847394%22%7D#G1zxlnXxmom6qjj6SWnfsj1U452juuW9F-)
 
+## Índice Analítico <a name = "indicediagrama"></a>
+  - 1 [Diagrama de Casos de Uso](#diagrama)
+    - 1.1 [Metodologia](#metodologiadiagrama)
+    - 1.2 [Diagramas](#diagramas)
+      - 1.2.1 [Visão Geral Matrícula Web](#diagrama01)
+      - 1.2.2 [Visitante Matrícula Web](#diagrama02)
+      - 1.2.3 [Visualizar Disciplina](#diagrama03)
+  - 2 [Referências](#diagramasReferencias)
+
+## 1 Diagrama de Casos de Uso <a name="diagrama"></a>
+
+### 1.1 Metodologia <a name="metodologiadiagrama"></a>
 
 ID<a name="tableDiagrama"></a> | Título
 -- | --
@@ -10,15 +21,28 @@ ID<a name="tableDiagrama"></a> | Título
 [DCU02](#diagrama02) | Visitante matrícula web
 [DCU03](#diagrama03) | Visualizar disciplina
 
-## [Visão geral Matrícula Web](#tableDiagrama) <a name="diagrama01"></a>
+### 1.2 Diagramas <a name="diagramas"></a>
+#### 1.2.1 [Visão geral Matrícula Web](#tableDiagrama)<a name="diagrama01"></a>
 
 ![](http://i66.tinypic.com/282ds2e.png)
 
-## [Visitante matrícula web](#tableDiagrama) <a name="diagrama02"></a>
+#### 1.2.2 [Visitante matrícula web](#tableDiagrama)<a name="diagrama02"></a>
 
 [](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Tradicional/diagramaVisitante.png)
+
 ![Imagem ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Tradicional/diagramaVisitante.png)
 
-## [Visualizar disciplina](#tableDiagrama) <a name="diagrama03"></a>
+#### 1.2.3  [Visualizar disciplina](#tableDiagrama) <a name="diagrama03"></a>
+
 [](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
+
 ![Imagem ampliada](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
+
+## 2 [Referências](#diagramasReferencias)
+
+* [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 13. 2018. 40 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
+
+
+
+
