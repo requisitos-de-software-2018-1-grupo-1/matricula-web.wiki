@@ -87,6 +87,8 @@ Data | Versão | Descrição | Autor
 07/06/2018 | 0.7 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
 08/06/2018 | 0.8 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
 10/06/2018 | 0.9 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 1.0 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
+10/06/2018 | 1.1 | Adição da metodologia | Adrianne Alves
 
 # Entrevista <a name="entrevista"></a>
 
