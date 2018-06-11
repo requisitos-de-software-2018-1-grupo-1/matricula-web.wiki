@@ -87,8 +87,8 @@ Data | Versão | Descrição | Autor
 07/06/2018 | 0.7 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
 08/06/2018 | 0.8 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
 10/06/2018 | 0.9 | Adição do índice e melhora na navegabilidade | Matheus Roberto
-10/06/2018 | 1.0 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
-10/06/2018 | 1.1 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
+10/06/2018 | 0.10 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
+10/06/2018 | 0.11 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
 
 # Entrevista <a name="entrevista"></a>
 
@@ -365,8 +365,9 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.4 | Adição de Backward From de 22 até 28 | Vinícius Cantuária
 06/06/2018 | 0.5 | Adição de Backward From de 15 até 21 | Pedro Kelvin
 06/06/2018 | 0.6 | Adição de Backward From de 29 até 35 | Mateus de Oliveira
-06/06/2018 | 0.7 | Adição da versão 2 do Backward From| Pedro Kelvin
-07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27| Pedro Kelvin
+06/06/2018 | 0.7 | Adição da versão 2 do Backward From | Pedro Kelvin
+07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27 | Pedro Kelvin
+11/06/2018 | 0.9 | Adição da versão 3 do Backward From|  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Forward From <a name = "ff">
 
