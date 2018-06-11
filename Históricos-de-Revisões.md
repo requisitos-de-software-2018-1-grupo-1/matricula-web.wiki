@@ -375,6 +375,7 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.7 | Adição da versão 2 do Backward From | Pedro Kelvin
 07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27 | Pedro Kelvin
 11/06/2018 | 0.9 | Adição da versão 3 do Backward From|  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.10 | Correção da versão 3 do Backward From|  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Forward From <a name = "ff">
 
