@@ -8,12 +8,17 @@ ID<a name="tableDiagrama"></a> | Título
 -- | --
 [DCU01](#diagrama01) | Visão geral Matrícula Web
 [DCU02](#diagrama02) | Visitante matrícula web
+[DCU03](#diagrama03) | Visualizar disciplina
 
 ## [Visão geral Matrícula Web](#tableDiagrama) <a name="diagrama01"></a>
 
 ![](http://i66.tinypic.com/282ds2e.png)
 
-## Visitante matrícula web <a name="diagrama02"></a>
+## [Visitante matrícula web](#tableDiagrama) <a name="diagrama02"></a>
 
 [](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Tradicional/diagramaVisitante.png)
 ![Imagem ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Tradicional/diagramaVisitante.png)
+
+## [Visualizar disciplina](#tableDiagrama) <a name="diagrama03"></a>
+[](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
+![Imagem ampliada](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
