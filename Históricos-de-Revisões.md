@@ -154,6 +154,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.12 | Correção dos Cenários 25, 26 e 30 | Victor Leite
 23/05/2018 | 0.13 | Adição dos Cenários de 30 até 32 | Matheus Roberto e Victor Leite
 10/06/2018 | 0.14 | Adição do Cenário 34 | Matheus Roberto
+17/04/2018 | 0.11 | Melhora da navegabilidade e adição do índice analítico básico| Adrianne Alves da Silva
 
 # Léxico <a name="lexico"></a>
 
@@ -184,7 +185,6 @@ Data | Versão | Descrição | Autor |
 11/06/2018 | 0.2 | Adição do Diagrama de Casos de Uso do Visitante | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.3 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.4 | Adição do Diagrama de Casos de Uso do Visualizar Disciplina | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
-
 
 # Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
 
