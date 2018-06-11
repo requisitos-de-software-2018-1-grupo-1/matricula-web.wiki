@@ -465,7 +465,7 @@ ID <a name="table"></a>| Título
 
 ### 2. Atores
 
-  * Usuário
+  * Visitante
 
 ### 3. Pré-Condições
 
@@ -738,7 +738,7 @@ ID <a name="table"></a>| Título
 
 ### 2. Atores
 
-  * Usuário
+  * Visitante
 
 ### 3. Pré-Condições
 
@@ -781,7 +781,7 @@ ID <a name="table"></a>| Título
 
 ### 2. Atores
 
-  * Usuário
+  * Visitante
 
 ### 3. Pré-Condições
 
