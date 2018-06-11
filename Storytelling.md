@@ -24,6 +24,8 @@ Os participantes são estimulados a narrar histórias relacionadas aos fatos, cu
 
 Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramentas computacionais, permitindo maios acesso aos participantes. Isso contribui para aplicação dessa técnica mesmo quando os integrantes não estão no mesmo lugar e/ou ao mesmo tempo. A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
 
+[<--](#indiceStorytelling)
+
 ### 1.1 Metodologia <a name="metodologiaStory"></a>
 
 A aplicação desta técnica consistiu na utilização de videoconferências para quebrar a barreira devido à distância dos integrantes da equipe. Uma dupla foi alocada para desenvolver essa atividade, Vinícius e Victor,  enquanto os demais produziam outro artefato. Entretanto, consistiu em uma etapa aberta que contou com a contribuição de outros integrantes, utilizando a mesma metodologia.
@@ -38,6 +40,7 @@ ID<a name="table"></a> | Título
 [ST4](#storytelling04) | Ver grade horária
 [ST5](#storytelling05) | Solicitar diploma
 
+[<--](#indiceStorytelling)
 
 ## Matrícula Web
 
@@ -59,6 +62,8 @@ Ao clicar no botão 'Fluxo', foi redirecionado para uma nova página que exibia 
 
 Voltando à pagina anterior e clicando em 'Currículo, visualizou a mesma tabela com informações básicas do curso, mas com algumas informações extras como: habilitação, currículo vigente, reconhecimento pelo MEC, duração e créditos por semestre. Logo abaixo, observou que mostravam uma lista de todas as disciplinas obrigatórias e optativas do curso.
 
+[<--](#indiceStorytelling)
+
 #### 1.2.1 Resultado Obtido <a name="resultado1story"></a>
 
 Número | Requisito
@@ -69,7 +74,9 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 
-### [Ver cursos de graduação de um campus](#table) <a name="storytelling02"></a>
+[<--](#indiceStorytelling)
+
+### 1.3 [Ver cursos de graduação de um campus](#table) <a name="storytelling02"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona é a Marina.
 
@@ -83,8 +90,9 @@ Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não pre
 
 Percebeu que havia um total de 6 cursos existentes no campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com informações sobre a ‘modalidade’ e o ‘turno’.
 
+[<--](#indiceStorytelling)
 
-#### Resultado Obtido <a name="resultado2story"></a>
+#### 1.3.1 Resultado Obtido <a name="resultado2story"></a>
 
 Número | Requisito
 -- | --
@@ -94,7 +102,9 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
 5 | O usuário deve ser capaz de visualizar as informações de um curso
 
-### [Ver limite de permanência de um curso](#table) <a name="storytelling03"></a>
+[<--](#indiceStorytelling)
+
+### 1.4 [Ver limite de permanência de um curso](#table) <a name="storytelling03"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona desta história também é a Marina.
 
@@ -109,7 +119,9 @@ Procurando na tabela de informações observou que havia ‘Limite de permanênc
 
 Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela concluiu o que significa 5 anos.
 
-#### Resultado Obtido <a name="resultado3story"></a>
+[<--](#indiceStorytelling)
+
+#### 1.4.1 Resultado Obtido <a name="resultado3story"></a>
 
 Número | Requisito
 -- | --
@@ -118,9 +130,11 @@ Número | Requisito
 3 | O usuário deve ser capaz de visualizar as informações de um curso
 4 | O usuário deve ser capaz de visualizar o fluxo de um curso
 
+[<--](#indiceStorytelling)
+
 ***
 
-### [Ver grade horária](#table) <a name="gradehoraria"><a><a name="storytelling04"></a>
+### 1.5 [Ver grade horária](#table) <a name="gradehoraria"><a><a name="storytelling04"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Matheus Roberto** . A persona desta história é o Ronaldo.
 
@@ -135,7 +149,11 @@ Ao entrar no matrícula web, ele clica em dados e em seguida clica em grade hor�
 Ronaldo clica no nome de uma disciplina chamada “Requisitos de Software” para verificar se na ementa existe o conteúdo “Medições de requisitos” que é do seu interesse. Ao clicar, ele entra em uma nova página e verifica que este conteúdo está presente no programa da disciplina.
 
 Após fazer o que gostaria Ronaldo clica em sair para fazer o logout do sistema.
-<a name="resultado1story"></a>
+
+[<--](#indiceStorytelling)
+
+#### 1.5.1 Resultado <a name="resultado4story"></a>
+
 Número | Requisito 
 -- | --
 1 | O sistema deve ser capaz de autenticar o usuário
@@ -144,8 +162,9 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 5 | O usuário deve ser capaz de fazer o logout
 
+[<--](#indiceStorytelling)
 
-### [Solicitar diploma](#table) <a name="solicitardiploma"><a> <a name="storytelling05"></a>
+### 1.6 [Solicitar diploma](#table) <a name="solicitardiploma"><a> <a name="storytelling05"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Mateus de Oliveira** . Através de uma conversa com a recém formada Jéssica.
 
@@ -156,6 +175,9 @@ Por ser formanda a opção de Solicitar Diploma foi liberada para Jéssica, ao e
 Jéssica então levou toda a documentação necessária ao SAA, e confirmou com os funcionários se era necessário mais alguma coisa, os funcionários disseram que não, pois ao solicitar o diploma o sistema automaticamente faz a requisição, e com a documentação em dia não é necessário refazer o pedido.
 
 Após ter defendido seu TCC e recebido sua nota Jéssica se lembra que ainda precisa checar se suas menções de Libras e Programação constam no sistema, porém ao tentar realizar seu login no Matrícula Web, o sistema apresenta uma mensagem de erro “Acesso negado.” Jéssica fica sem entender pois sua matrícula e senha já estavam salvos na plataforma, e o captcha estava marcado, e resolve entrar em contato com o coordenador de seu curso. O coordenador a informa que ao estar formado o sistema desativa a matrícula dela automaticamente, e com isso ela não conseguiria ter mais acesso aos seus dados que se encontravam no matrícula web.
+
+
+#### 1.6.1 Resultado <a name="resultado5story"></a>
 
 Número | Requisito
 -- | --
