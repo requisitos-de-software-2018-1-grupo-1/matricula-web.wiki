@@ -65,6 +65,9 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.7 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 10/06/2018 | 0.8 | Análise de protocolo Editar dados pessoais | Matheus Roberto
 10/06/2018 | 0.9 | Adição de resultado da Análise de Protocolo Editar dados pessoais | Matheus Roberto
+10/06/2018 | 0.10 | Análise de protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e Matheus Roberto
+10/06/2018 | 0.11 | Adição de resultado da Análise de Protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e  Matheus Roberto
+
 
 # Storytelling <a name="storytelling"></a>
 
