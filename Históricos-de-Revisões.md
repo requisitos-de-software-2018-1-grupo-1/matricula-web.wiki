@@ -208,6 +208,8 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.13 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.14 | Atualização de palavras estrangeiras | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.15 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
+11/05/2018 | 0.2 | Adição de Índice Analítico e melhora na navegabilidade | Adrianne Alves
+11/05/2018 | 0.3 | Adição de Metodologia | Adrianne Alves
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
