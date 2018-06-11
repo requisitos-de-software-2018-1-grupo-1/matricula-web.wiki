@@ -277,7 +277,7 @@ Data | Versão | Descrição | Autor
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
-08/06/2018 | 0.1 | Adição da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+08/06/2018 | 0.1 | Adição da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin , Vinícius Cantuária e Adrianne Alves
 
 # História de Usuário <a name = "historicoUsuario">
 
