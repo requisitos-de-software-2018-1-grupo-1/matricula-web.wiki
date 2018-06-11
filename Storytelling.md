@@ -11,8 +11,8 @@
       - 1.4.1 [Resultado Obtido](#resultado3story)
     - 1.5 [Ver grade horária](#storytelling04)
       - 1.5.1 [Resultado Obtido](#resultado4story)
-    - 1.6 [Solicitar diploma](#story05)
-      - 1.6.1 [Resultado Obtido](#storytelling05)
+    - 1.6 [Solicitar diploma](#storytelling05)
+      - 1.6.1 [Resultado Obtido](#resultado5story)
   - 2 [Resultado](#resultadoStory)
   - 3 [Referências](#storyReferencias)
 
@@ -176,6 +176,7 @@ Jéssica então levou toda a documentação necessária ao SAA, e confirmou com 
 
 Após ter defendido seu TCC e recebido sua nota Jéssica se lembra que ainda precisa checar se suas menções de Libras e Programação constam no sistema, porém ao tentar realizar seu login no Matrícula Web, o sistema apresenta uma mensagem de erro “Acesso negado.” Jéssica fica sem entender pois sua matrícula e senha já estavam salvos na plataforma, e o captcha estava marcado, e resolve entrar em contato com o coordenador de seu curso. O coordenador a informa que ao estar formado o sistema desativa a matrícula dela automaticamente, e com isso ela não conseguiria ter mais acesso aos seus dados que se encontravam no matrícula web.
 
+[<--](#indiceStorytelling)
 
 #### 1.6.1 Resultado <a name="resultado5story"></a>
 
@@ -183,6 +184,8 @@ Número | Requisito
 -- | --
 1 | O usuário deve ser capaz de solicitar um diploma
 2 | O usuário deve ser capaz de visualizar a menção
+
+[<--](#indiceStorytelling)
 
 #### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
