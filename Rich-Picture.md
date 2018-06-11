@@ -26,7 +26,7 @@ Na modelagem de um programa existem muitos aspectos envolvidos e, sendo essa ati
 
 Observou-se que o sistema estudado possui quatro principais atores, sendo eles : Coordenador, secretaria, aluno e o professor. A abordagem do grupo consistiu na produção de um rich picture geral considerando um período pré- matriculaWeb, ou seja, com foco nas questões que levaram à criação do matrícula web existente hoje, como por exemplo, os principais problemas enfrentados na realização de matrícula por alunos. Após esse período o grupo se empenhou em produzir outro rich picture geral contando com as funcionalidades presentes no sistema e considerando especificação de alguns atores como pós graduação, aluno especial, graduação, coordenador e sistemas externos.
 
-Estudando os rich pictures elaborados, percebeu-se que a atividade de realização de matrícula consistia na principal funcionalidade do sistema, de modo que tornou-se necessário elaborar um rich picture especial para esse caso. Assim, o aluno se tornou ator principal e foi representado o fluxograma que descreve a sucessão de passos para se obter êxito nessa tarefa. 
+Estudando os rich pictures elaborados, percebeu-se que a atividade de realização de matrícula consistia na principal funcionalidade do sistema, de modo que tornou-se necessário elaborar um rich picture especial para esse caso. Assim, o aluno se tornou ator principal e foi representado o fluxograma que descreve a sucessão de passos para se obter êxito nessa tarefa.
 
 [<--](#indicerich)
 
@@ -34,7 +34,7 @@ Estudando os rich pictures elaborados, percebeu-se que a atividade de realizaç�
 
 Os RichPictures foram desenvolvidos em grupo, com todos da equipe em **brainstorms** de ideias, a partir dos quais iniciavam-se com o relato de todas as ideias possíveis, partindo de um ator ou de uma regra de negócio, até se obter algo próximo da totalidade. Após esse processo, na mesma reunião a equipe montava em conjunto o RichPicture, relacionando os elementos de maneira lógica e que fizesse sentido para todos. Levando em consideração as regras de negócio, o richPicture mais importante para o correto entendimento de acordo às regras de negócio é o de matrícula do aluno.
 
-Abaixo segue a relação dos RichPictures produzidos.</p> 
+Abaixo segue a relação dos RichPictures produzidos.</p>
 
 ID<a name="Richs"></a> | Título
 -- | --
@@ -159,9 +159,6 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 
 [Ampliar imagem](https://i.imgur.com/vCzV8Qx.png?1)
-
-
-
 
 [<--](#Richs)
 
