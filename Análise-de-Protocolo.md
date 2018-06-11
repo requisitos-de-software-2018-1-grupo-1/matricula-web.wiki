@@ -20,23 +20,17 @@
 
 ## 1 Análise de Protocolo <a name="analiseProtocolo"></a>
 
-Análise de protocolo solicita ao sujeito que engaje em alguma tarefa e concorrentemente, em voz alta, explique o processo que realiza.
+Análise de protocolo solicita ao sujeito que engaje em alguma tarefa e concorrentemente, em voz alta, explique o processo que realiza. Seria uma espécie de verbalização direta de um processo cognitivo específico. Assim, permite analisar algo sob um dado ponto de vista.
 
-Seria uma espécie de verbalizado direta de um processo cognitivo específico.
-
-Permite analisar algo sob um dado ponto de vista.
-
-Pode ser bastante útil, se bem aplicada, mas pode também causar timidez no orador.
-
-A extração de registro de tarefas pode ainda ser via vídeo ou notas escritas, além do uso do áudio[[1](#referencias)].
+Pode ser bastante útil, se bem aplicada, mas pode também causar timidez no orador, por esse motivo, a extração de registro de tarefas pode ser via vídeo, notas escritas ou áudio[[1](#referencias)].
 
 [Retornar ao Índice](#indiceObservacao)
 
 ### 1.1 Metodologia <a name="metodologiaAnaliseProtocolo"></a>
 
-A metodologia adotada na produção desse artefato consistiu na divisão da equipe em duplas. A dupla destinada para a produção das análises de protocolo foi **Vinícius e Victor**. Entretanto, após a entrega permaneceu livre para ser atualizado e incrementado pelos demais membros. A escolha da funcionalidade a ser analisada foi das duplas, não havendo um critério bem estabelecido, entretanto, contava com a restrição de ser algo que somente aluno ou visitante pudesse realizar.
+A metodologia adotada na produção desse artefato consistiu na divisão da equipe em duplas. A dupla destinada para a produção das análises de protocolo foi **Vinícius e Victor**. Entretanto, após a entrega permaneceu livre para ser atualizado e incrementado pelos demais membros. A escolha da funcionalidade a ser analisada foi das duplas, não havendo um critério bem estabelecido, entretanto, contava com a restrição de ser algo que somente aluno ou visitante pudesse realizar, devido ao modo de acesso dos membros no sistema.
 
-Devido à distância entre os membros da equipe essa atividade se deu por meio de vídeo conferência, por meio da qual um dos membros narrava a utilização da funcionalidade em análise e o outro realizava a transcrição. Pelo mesmo motivo, algumas análises foram feitas por um só membro de modo que ele anotava a respeito da atividade ao passo que a praticava. Os artefatos produzidos encontram-se na tabela abaixo relacionada.
+Devido à distância entre os integrantes das duplas essa atividade se deu por meio de vídeo conferência, por meio da qual um dos membros narrava a utilização da funcionalidade em análise e o outro realizava a transcrição. Pelo mesmo motivo, algumas análises foram feitas por um só membro de modo que ele anotava a respeito da atividade ao passo que a praticava. Os artefatos produzidos encontram-se na tabela abaixo relacionada.
 
 ID<a name="table"></a> | Título
 -- | --
