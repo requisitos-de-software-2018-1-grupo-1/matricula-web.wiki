@@ -1,4 +1,4 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#moscow)
+[Histórico de Versões](Históricos-de-Revisões#moscow)
 
 ## Sobre a Técnica
 
@@ -16,8 +16,7 @@ Would | Menos crítico, com menos retorno sobre o investimento ou não adequados
 
 #### Aplicações Individuais
 * [Adrianne](#adrianne)
-* Mateus de Oliveira
-<!-- * [Mateus de Oliveira](#mateus) -->
+* [Mateus de Oliveira](#mateus)
 * [Matheus Roberto](#matheus)
 * Pedro
 <!-- * [Pedro](#pedro) -->
@@ -31,24 +30,24 @@ A primeira versão do MoSCoW apresentado pela equipe contou com uma validação 
 
 Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | --
-Login no sistema | X |  |  |  
-Confirmação de login por reCaptcha |  |  |  | X
-Mensagens e/ou informações em geral na página inicial |  | X |  |  
-Aba de opções de dados |  |  |  | X
-Visualizar grade horária |  | X |  |  
-Imprimir grade horária |  |  |  | X
-Barra de pesquisa na navbar |  |  | X |  
-Menu lateral fixo com as opções Curso e Oferta |  | X |  |  
-Tabela com informações básicas/gerais do curso |  |  | X |  
-Visualizar fluxo | X |  |  |  
-Visualizar currículo | X |  |  |  
-Matricular em disciplina | X |  |  |  
-Visualizar disciplinas ofertadas | X |  |  |  
-Visualizar menções |  | X |  |  
-Gerenciar dados pessoais |  |  |  | X
-Visualizar Saldo do RU |  |  |  | X
-Visualizar histórico escolar |  | X |  |
-Trancar disciplina |  |  | X |
+[Login no sistema](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us21) | X |  |  |  
+[Confirmação de login por reCaptcha](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  |  |  | X
+[Mensagens e/ou informações em geral na página inicial](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  | X |  |  
+[Aba de opções de dados](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us26) |  |  |  | X
+[Visualizar grade horária](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us27) |  | X |  |  
+[Imprimir grade horária](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us33) |  |  |  | X
+[Barra de pesquisa na navbar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us18) |  |  | X |  
+[Menu lateral fixo com as opções Curso e Oferta](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  | X |  |  
+[Tabela com informações básicas/gerais do curso](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  |  | X |  
+[Visualizar fluxo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us36) | X |  |  |  
+[Visualizar currículo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us37) | X |  |  |  
+[Matricular em disciplina](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us03) | X |  |  |  
+[Visualizar disciplinas ofertadas](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us01) | X |  |  |  
+[Visualizar menções](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us28) |  | X |  |  
+[Gerenciar dados pessoais](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  |  |  | X
+[Visualizar Saldo do RU](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us30) |  |  |  | X
+[Visualizar histórico escolar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us31) |  | X |  |
+[Trancar disciplina](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us14) |  |  | X |
 
 ***
 
@@ -221,6 +220,23 @@ ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado | | X | |
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado | | X | |
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula | | X | |
+
+### MoSCoW produzido por Mateus <a name="mateus"></a>
+
+O integrante Mateus utilizou da técnica de voto sigiloso através do site: ​https://www.adoodle.org/index.php​ no qual permite definir as opções, participantes e também gera um ticket de voto e um identificador no qual o participante só pode visualizar os resultados da votação caso insira seu identificador, assim como delimitar uma data limite para envio. Esta plataforma foi utilizada para que as priorizações fossem feitas de maneira democrática, sem que houvesse interferências verbais de outros participantes como forma de convencer uma pessoa a mudar seu voto. Os participantes da votação foram estudantes da UnB de cursos distintos.
+
+**Tela de criação do voto**
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/Voto.JPG)
+
+
+**Tela de alternativas para votação**
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/escolhas.JPG)
+
+
+#### Resultado Obtido
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/Tabela.JPG)
+
 
 ***
 

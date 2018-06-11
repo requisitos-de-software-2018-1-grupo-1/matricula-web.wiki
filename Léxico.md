@@ -1,4 +1,4 @@
-## [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#lexico)
+[Histórico de Versões](Históricos-de-Revisões#lexico)
 
 ## Sobre a Técnica
 
@@ -16,12 +16,17 @@ Cada símbolo é descrito com noção e impacto.
 
 A equipe se dividiu de modo que contemplasse o maior número de léxicos possíveis, assim, segue abaixo os léxicos.
 
+### Letras <a name="letras">
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
-### A
+### [A](#letras)
 
 | Aluno <a name="aluno"></a>|
 | -- |
+| **Classificação**
+| Sujeito
+| **Sinônimos**
+| Alunos, estudante, estudantes
 | **Noção**
 | Indivíduo que possui uma [matrícula](#matricula) na UnB.
 | Indivíduo membro da comunidade acadêmica da UnB, mais especificamente do corpo discente.
@@ -37,11 +42,11 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Aluno pode cursar um [curso](#curso) de cada vez, ou cursar [curso](#curso) com dupla-habilitação.
 | Aluno pode [matricular-se](#matricular) em no mínimo 16 [créditos](#creditos) e no máximo em 32 [créditos](#creditos) por [semestre](#semestre).
 | Aluno pode realizar até 2 [trancamentos gerais](#trancamento-geral) no período de seu [curso](#curso).
-| **Sinônimos**
-| Estudante
 
 | Aluno não atendido <a name="alunonaoatendido"></a>|
 | -- |
+| **Classificação**
+| Sujeito
 | **Noção**
 |[Alunos](#aluno) que não conseguiram fazer sua [matrícula](#matricula) por falta de vaga
 | **Impacto**
@@ -49,6 +54,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Atividade Complementar <a name="atividadecomplementar"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Modalidade de créditos recebidos por participação em cursos, atividades extra curriculares, etc.
 | **Impacto**
@@ -58,6 +65,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Atividade de Extensão <a name="atividadedeextensao"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Modalidade de créditos recebidos por participicação ou realização de projetos de extensão.
 | **Impacto**
@@ -67,6 +76,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Autenticação <a name="autenticacao"></a>|
 | -- |
+| **Classificação**
+| Verbo
+| **Sinônimos**
+| Verificação
 | **Noção**
 | Responsável por verificar se a [matrícula](#matricula) do usuário existe |
 | Verificar se a [senha](#senha) corresponde a [matrícula](#matricula) do usuário
@@ -77,6 +90,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Áreas de Concentração <a name="areasdeconcentracao"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Tipo de [disciplinas](#disciplina) com conhecimento específico na sua área de graduação, tanto [obrigatória](#disciplinaobrigatorias) quanto [optativa](#disciplinasoptativas).
 | **Impacto**
@@ -84,12 +99,14 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Determinar o [fluxo de matérias](#fluxo).
 | Limitar o escopo do [curso](#curso).
 
-### B
+### [B](#letras)
 
-### C
+### [C](#letras)
 
 | Cadeias para a integralização curricular <a name="integralizacaocurricular"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de matérias do tronco comum que ainda faltam serem cursadas.
 | **Impacto**
@@ -97,6 +114,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Campus <a name="campus"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Conjunto de instituições de ensino
 | Área que compreende os edifícios e terrenos de uma universidade
@@ -106,14 +125,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | CC (Crédito Concedido) <a name="creditoconcedido"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Ocorre quando créditos são concedidos por participação em projeto de extensão, empresa júnior, etc.
 | **Impacto**
 | Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, créditos são concedidos.
 | Quando o [aluno](#aluno) comprova que participou de projeto de extensão, créditos são concedidos.
 
-| Coordenador / Coordenadores <a name="coordenador"> |
+| Coordenador <a name="coordenador"> |
 | -- |
+| **Classificação**
+| Sujeito
+| **Sinônimos**
+| Coordenadores
 | **Noção**
 | Pessoa que representa um [curso](#curso) em uma instituição
 | Responsável por gerenciar processos que envolvem [alunos](#aluno) de um determinado [curso](#curso).
@@ -129,6 +154,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Coordenação <a name="coordenacao"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Departamento que abrange os [coordenadores](#coordenador) dos [cursos](#curso) de um [campus](#campus).
 | Responsável pela análise e despacho de processos de [alunos](#aluno).
@@ -142,6 +169,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Co-Requisitos da disciplina <a name="corequisitos"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Indica que duas disciplinas devem ser cursadas no mesmo período.
 | **Impacto**
@@ -149,6 +178,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Créditos a obter <a name="creditosaobter"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) que faltam para se [formar](#formado).
 | **Impacto**
@@ -156,6 +187,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Créditos da Disciplina <a name="creditosdadisciplina"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de horas na semana para a realização das aulas de uma [disciplina](#disciplina).
 | **Impacto**
@@ -166,6 +199,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Créditos do RU <a name="creditosdoru"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de dinheiro que o [aluno](#aluno) tem no Restaurante Universitário;
 | Quantidade de refeições que podem ser realizadas pelo [aluno](#aluno).
@@ -174,6 +209,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Créditos exigidos <a name="creditosexigidos"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de [créditos](#creditosdadisciplina) exigidos para terminar o [curso](#curso).
 | **Impacto**
@@ -181,6 +218,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Créditos obtidos <a name="creditosobtidos"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Número total de [créditos](#creditosdadisciplina) cursados até determinado momento.
 | **Impacto**
@@ -188,6 +227,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Currículo <a name="curriculo"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Exibe ao usuário o conjunto de disciplinas que compõe a formação do [aluno](#aluno) de um determinado [curso](#curso)
 | Mostra a quantidade de créditos exigidos do [curso](#curso), número de créditos por período e entre outras informações
@@ -197,6 +238,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Curso <a name="curso"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Uma divisão de disciplinas para diferentes áreas
 | É composto por um conjunto de disciplinas obrigatórias e optativas
@@ -204,10 +247,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | É necessário escolher um curso para ingressar na UNB
 | O curso definirá qual será a sua formação
 
-### D
+### [D](#letras)
 
 | Dados Pessoais <a name="dadospessoais"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Conjunto de informações pessoais do [aluno](#aluno).
 | **Impacto**
@@ -216,6 +261,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Departamento <a name="departamento"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | O departamento é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
 | **Impacto**
@@ -223,6 +270,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Disciplina <a name="disciplina"></a>|
 | -- |
+| **Classificação**
+| Objeto
+| **Sinônimos**
+| Disciplinas
 | **Noção**
 | Matéria em que se estuda um assunto mais específico de um [curso](#curso).
 | Estudo de um assunto do [curso](#curso) pelo período de um [semestre](#semestre).
@@ -237,6 +288,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Disciplinas Obrigatórias <a name="disciplinaobrigatorias"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Conjunto de [disciplinas](#disciplina) que o [aluno](#aluno) é obrigado a cursar para se [formar](#formado).
 | **Impacto**
@@ -249,6 +302,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Disciplinas Optativas <a name="disciplinasoptativas"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Conjunto de [disciplinas](#disciplina) de escolha do [aluno](#aluno) que se relacionam com a área de estudo.
 | Conjunto de [disciplinas](#disciplina) não obrigatórias que o [aluno](#aluno) pode cursar durante a [graduação](#graduacao).
@@ -259,10 +314,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | As [disciplinas](#disciplina) optativas cursadas são contabilizadas no [histórico escolar].
 | As [disciplinas](#disciplina) optativas cursadas são contabilizadas no [quadro resumo](#quadroresumo).
 
-### E
+### [E](#letras)
 
 | Ementa <a name="ementa"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Documento que define o que é ministrado em uma disciplina.
 | Responsável por orientar a listagem de referências bibliográficas de um [curso](#curso) por um professor.
@@ -274,6 +331,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | EQ <a name="eq"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Sigla que representa a expressão "[equivalência](#equivalenciadedisciplinas)".
 | Utilizada no contexto de [disciplinas](#disciplina), quando um [aluno](#aluno) recebe créditos por cursar uma [disciplina](#disciplina) semelhante.
@@ -284,6 +343,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Equivalência de Disciplinas <a name="equivalenciadedisciplinas"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Aproveitamento de créditos pelo [aluno](#aluno) por ter cursado uma matéria similar de seu [currículo](#curriculo).
 | **Impacto**
@@ -291,10 +352,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | A obtenção de equivalência das [matérias](#disciplina) cursadas são contabilizadas no [histórico escolar](#historicoescolar).
 | A obtenção de equivalência das [matérias](#disciplina) cursadas são contabilizadas no [quadro resumo](#quadroresumo).
 
-### F
+### [F](#letras)
 
 | Falta de Vagas <a name="faltadevagas"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Falta de vaga em determinada [disciplina](#disciplinaobrigatorias).
 | Ocorre quando todas as vagas de uma determinada [disciplina](#disciplinaobrigatorias) estão ocupadas.
@@ -303,6 +366,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Fluxo <a name="fluxo"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Apresenta as disciplinas que o [aluno](#aluno) deve pegar em cada [semestre](#semestre)
 | Indica as disciplinas que são optativas e obrigatórias
@@ -311,6 +376,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Formado <a name="formado"> |
 | -- |
+| **Classificação**
+| Sujeito
 | **Noção**
 | Ocorre após o [formando](#formando) cumprir todos os requisitos de sua graduação.
 | **Impacto**
@@ -318,6 +385,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Formando <a name="formando"> |
 | -- |
+| **Classificação**
+| Sujeito
 | **Noção**
 | Estudante encontra-se em seu ultimo [semestre](#semestre).
 | Ocorre quando o estudante cumprirá todos os requisitos de créditos, [permanência mínima](#permanenciaMinima) e [permanência máxima](#permanenciamaxima). Assim como finalizar todas as [disciplinas obrigatórias](disciplinaobrigatorias) neste [semestre](#semestre).
@@ -325,10 +394,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
 
-### G
+### [G](#letras)
 
 | Grade Horária <a name="gradehoraria"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Documento que comporta a relação de [matérias](#disciplina), horários, salas e [professores](#professor) de uma [aluno](#aluno) em um determinado [período](#periodo).
 | **Impacto**
@@ -338,6 +409,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Graduação <a name="graduacao"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Formação profissional de nível superior
 | Indica o nível do [curso](#curso)
@@ -347,6 +420,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Grau da formação <a name="graudeformacao"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Nível de estudo em uma instituição.
 | Responsável por diferir [Graduação](#graduação), Mestrado e Doutorado entre as instituições de ensino.
@@ -357,10 +432,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Diferencia número de créditos obrigatórios para uma formação.
 | O grau da formação define áreas de concentração de estudo.
 
-### H
+### [H](#letras)
 
 | Habilitação <a name="habilitacao"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Área na qual a [aluno](#aluno) pode atuar após a [obtenção do diploma](#solicitardiploma).
 | **Impacto**
@@ -369,6 +446,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Histórico Escolar <a name="historicoescolar"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Documento que relaciona o [conjunto de matérias](#curriculo) cursadas pelo [aluno](#aluno) ao longo dos [períodos](#periodo) discriminadas por [Disciplina](#disciplina), [Menção](#mencao) obtida e [Créditos da disciplina](#creditosdadisciplina).
 | Responsável por fornecer o total de [créditos exigidos](#creditosexigidos), [obtidos](#creditosobtidos) e a obter para a [formação](#formado) do [aluno](#aluno) em determinado [curso](#curso).
@@ -377,10 +456,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O histórico escolar produz uma linha do tempo que relaciona o desempenho do [aluno](#aluno) ao longo dos semestres cursados.
 | Comprovação do conhecimento obtido em determinadas [matérias](#disciplina).
 
-### I
+### [I](#letras)
 
 | II <a name="ii"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Nota inferior (0,1 a 2,9) em determinada [disciplina](#disciplinaobrigatorias).
 | **Impacto**
@@ -391,6 +472,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Ingresso na Opção <a name="ingressonaopcao"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi inserido (escolheu) sua opção de curso.
 | Contém também a informação da modalidade em que o [aluno](#aluno) foi ingresso.
@@ -401,6 +484,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Ingresso na UnB <a name="ingressonaunb"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Informação dada no MW sobre o ano/[período](#periodo) em que o [aluno](#aluno) foi matriculado (ingressou) na UnB.
 | **Impacto**
@@ -410,6 +495,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | IRA <a name="IRA"> |
 | -- |
+| **Classificação**
+| Objeto
+| **Sinônimos**
+| Índice de redimento acadêmico
 | **Noção**
 | Índice de Rendimento Acadêmico
 | Número calculado por meio de uma fórmula que relaciona aspectos da [graduação](#graduação) de um aluno
@@ -424,6 +513,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Índice de Rendimento Acadêmico <a name="indicerendimentoacademico"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Conhecido também como [IRA](#IRA).
 | Conjunto de cálculos que resultam em um número entre 0 e 5.
@@ -432,14 +523,16 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Interfere na tentativa de conseguir bolsas de projetos, entre outros fatores.
 | É afetado pelas [menções](#menções) que o estudante obtém.
 
-### J
+### [J](#letras)
 
-### K
+### [K](#letras)
 
-### L
+### [L](#letras)
 
 | Lista de Espera <a name="listadeespera"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Lista com todos os [alunos](#aluno) que estão aguardando por uma vaga em uma [disciplina](#disciplinaobrigatorias) com limite excedido
 | **Impacto**
@@ -447,6 +540,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Login <a name="login"></a>|
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Faz a requisição da [matrícula](#matricula), [senha](#senha) e da validação do [recaptcha](#recaptcha)
 | Responsável por permitir o acesso do usuário ao sistema
@@ -457,16 +552,22 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Logout <a name="logout"></a>|
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Funcionalidade responsável por permitir o usuário sair da sua conta
 | **Impacto**
 | O usuário não poderá ver os seus dados sem antes logar no sistema novamente
 | O usuário volta a ter as opções de um visitante no sistema
 
-### M
+### [M](#letras)
 
 | Matrícula <a name="matricula"></a>|
 | -- |
+| **Classificação**
+| Objeto
+| **Sinônimos**
+| Registro
 | **Noção**
 | Responsável por identificar um [aluno](#aluno) na universidade |
 | A matrícula é composta por números, no qual, os 4 primeiros dígitos representam o ano e [semestre](#semestre) de entrada
@@ -476,6 +577,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Matricular em uma Disciplina <a name="matriculanasdisciplinas"></a> |
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Ato de adicionar [disciplinas](#disciplina) a sua [grade horária].
 | **Impacto**
@@ -485,6 +588,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Máx. Créd. Período <a name="maxcredperiodo"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Identifica a quantidade máxima de créditos que um [aluno](#aluno) pode pegar por [semestre](#semestre).
 | **Impacto**
@@ -492,6 +597,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Menção de aprovação <a name="mencao"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Apresenta ao usuário seu rendimento em uma disciplina
 | Pode receber o valor de [SR](#SR), [II](#II), [MI](#MI), [MM](#MM), [MS](#MS) ou [SS](#SS)
@@ -501,6 +608,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Min. Créd. Período <a name="maxcredperiodo"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Identifica a quantidade mínima de créditos que um [aluno](#aluno) pode pegar por [semestre](#semestre).
 | **Impacto**
@@ -508,6 +617,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | MM <a name="mm"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Nota média(5,0 a 6,9) em determinada [disciplina](#disciplinaobrigatorias).
 | **Impacto**
@@ -516,6 +627,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Modulo Livre <a name="modulolivre"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | [Créditos](#creditosdadisciplina) em disciplinas que não compõe nem as [disciplinas obrigatórias](#disciplinaobrigatorias) nem as [optativas](#disciplinasoptativas) de um determinado curso
 | **Impacto**
@@ -524,16 +637,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | MS <a name="ms"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Nota média superior(7,0 a 8,9) em determinada [disciplina](#disciplinaobrigatorias).
 | **Impacto**
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
-### N
+### [N](#letras)
 
 | Nr.Per.Opção <a name="nrperopcao"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Representa o [semestre](#semestre). de ingresso do [aluno](#aluno) na faculdade
 | **Impacto**
@@ -541,15 +658,19 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Número de Vagas <a name="numerodevagas"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de vagas disponíveis em determinada [disciplina](#disciplinaobrigatorias)
 | **Impacto**
 | Restringe a quantidade de [alunos](#aluno) que podem cursar uma determinada disciplina, não podendo exceder aquele limite
 
-### O
+### [O](#letras)
 
 | OBR <a name="obr"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Sigla utiliza para representar a palavra "obrigatoria".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
@@ -559,6 +680,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Oferta de disciplina <a name="ofertadedisciplina"></a>|
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Mostra qual o professor que irá ministrar a disciplina |
 | Apresenta o número de vagas ocupadas e disponíveis para uma disciplina
@@ -570,6 +693,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | OPT <a name="opt"></a>|
 | -- |
+| **Classificação**
+| Objeto
+| **Sinônimos**
+| Optativa, optativas
 | **Noção**
 | Sigla utiliza para representar a palavra "optativa".
 | Utilizada geralmente para no contexto de [disciplinas](#disciplina).
@@ -578,6 +705,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | OPT - Área Concentração <a name="optareaconcentracao"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Informação de [disciplinas](#disciplina) [optativas](#optativa) do [curso](#curso) específico que o [aluno](#aluno) optou.
 | **Impacto**
@@ -586,6 +715,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Órgão <a name="orgao"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Corresponde a um departamento ou unidade de divisão por conhecimento de uma universidade
 | É responsável por uma área de conhecimento.
@@ -594,10 +725,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O [órgão](#orgao) determina uma área de conhecimento.
 | O [órgão](#orgao) permite a classificação de áreas de concentração das disciplinas.
 
-### P
+### [P](#letras)
 
 | Período <a name="periodo"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de tempo que compreendem a realização de uma atividade ou [disciplina](#disciplina) na universidade.
 | **Impacto**
@@ -607,6 +740,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Período de Matrícula <a name="periododematricula"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | [Período](#periodo) para a realização de matrícula nas [disciplinas](#disciplina) pretendidas pelo aluno.
 | **Impacto**
@@ -616,6 +751,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Permanência <a name="permanencia"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Quantidade de semestres que o [aluno](#aluno) pode ficar [matriculado](#matricula) em um [curso](#curso).
 | **Impacto**
@@ -626,6 +763,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Permanência mínima <a name="permanenciaminima"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Índica o mínimo de [semestre](#semestre) que um [aluno](#aluno) deve fazer para se formar.
 | **Impacto**
@@ -633,6 +772,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Permanência máxima <a name="permanenciamaxima"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Índica o máximo de [semestre](#semestre) que um [aluno](#aluno) pode permanecer em seu [curso](#curso).
 | **Impacto**
@@ -640,6 +781,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Posição de fluxo <a name="posicaodefluxo"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Lugar em que o[aluno](#aluno) se encontra na ordem cronológica do [curso](#curso).
 | Responsável por controlar o progresso de um [aluno](#aluno) em um [curso](#curso).
@@ -651,6 +794,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Prioridade da disciplina <a name="prioridadedadisciplina"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Caso duas [disciplinas](#disciplina) sejam ofertadas no mesmo horário o [aluno](#aluno) pode definir uma lista de preferências no período de ajuste de qual deseja ser matriculado.
 | **Impacto**
@@ -658,6 +803,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Professor <a name="professor"> |
 | -- |
+| **Classificação**
+| Sujeito
+| **Sinônimos**
+| Professores
 | **Noção**
 | Indivíduo responsável por ministrar [aulas](#aulas) aos [alunos](#aluno).
 | **Impacto**
@@ -667,6 +816,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Pós-Graduação <a name="posgraduacao"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | O ensino de pós-graduação é destinado para indivíduos que já possuem diploma de [graduação](#graduação) |
 | Nível que vem após a [graduação](#graduação)
@@ -674,10 +825,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Ao escolher a opção pós-graduação o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-graduação
 | Não é possível fazer uma pós-graduação sem antes fazer a [graduação](#graduação)
 
-### Q
+### [Q](#letras)
 
 | Quadro de Resumo <a name="quadroresumo"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Conjunto de [matérias cursadas](#curriculo), cursando ou a cursar pelo [aluno](#aluno);
 | Discriminação dos [créditos obtidos](#creditosobtidos) pelo [aluno](#aluno);
@@ -694,10 +847,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O quadro resumo possibilita o [aluno](#aluno) saber a [permanência mínima](#permanenciaminima) e [máxima](#permanenciamaxima) que ele pode ficar no [curso](Léxico#curso).
 | O quadro resumo possibilita o [aluno](#aluno) saber a quantidade mínima e máxima de créditos a ser cursado por [semestre](#semestre).
 
-### R
+### [R](#letras)
 
 | ReCAPTCHA <a name="recaptcha"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | É composto por uma imagem com um texto e uma caixa de texto para o usuário escrever o que está na imagem |
 | Aumenta a segurança do sistema
@@ -708,6 +863,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Retirar disciplina <a name="retirardisciplina"> |
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Ato de remover uma disciplina da [matrícula](#matricula) .
 | Ocorre durante o período de [matrícula](#matricula) quando o [aluno](#aluno) resolve remover disciplina da lista de disciplinas matriculadas.
@@ -719,10 +876,12 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Se [aluno](#aluno) retira a disciplina ofertada na [matrícula](#matricula) vínculada, pode escolher outra [turma](#turma).
 | Se [aluno](#aluno) retira a disciplina, o número de créditos no [semestre](#semestre) é reduzido.
 
-### S
+### [S](#letras)
 
 | Sala de Aula <a name="sala"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Espaço físico onde os professores ministram aulas aos [alunos](#aluno).
 | Pode ser usado pelos [alunos](#aluno) para estudos, atividades, etc.
@@ -732,6 +891,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Secretaria <a name="secretaria"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Local  em que se concentram os processos administrativos da universidade.
 | Responsável por gerenciar e conectar os diversos serviços da universidade
@@ -754,6 +915,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Semestre <a name="semestre"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Identifica a quantidade de tempo que o [aluno](#aluno) possui dentro da universidade |
 | Cada semestre dura cerca de x meses
@@ -762,6 +925,10 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Senha <a name="senha"></a>|
 | -- |
+| **Classificação**
+| Objeto
+| **Sinônimos**
+| Palavra-chave
 | **Noção**
 | Chave que, juntamente com a [matrícula](#matricula), permite o acesso de um usuário ao sistema |
 | Responsável por garantir segurança ao sistema
@@ -771,6 +938,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Solicitar Diploma <a name="solicitardiploma"></a>|
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Tarefa realizada pelo sistema do Matrícula Web.
 | Acontece quando [aluno](#aluno) entra no sistema e faz o pedido ao sistema.
@@ -784,6 +953,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | SR <a name="sr"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Sem rendimento (nota 0,0) em determinada [disciplina](#disciplinaobrigatorias).
 | Excedido o limite de faltas em determinada disciplina.
@@ -795,16 +966,20 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | SS <a name="ss"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Nota superior(8,9 a 10,0) em determinada [disciplina](#disciplinaobrigatorias).
 | **Impacto**
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 | [Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
-### T
+### [T](#letras)
 
 | TJ <a name="tj"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Sigla que representa a expressão "trancamento justificado".
 | Utilizada no contexto de [disciplinas](#disciplina), quando um [aluno](#aluno) realizada o trancamento e o justifica.
@@ -814,6 +989,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Total de TGJ <a name="totalTGJ"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Apresenta a quantidade de vezes que o estudante trancou justificadamente seu [semestre](#semestre).
 | **Impacto**
@@ -821,6 +998,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Total de TGM <a name="totalTGM"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Indica a quantidade de vezes que um [aluno](#aluno) realizou a função de trancamento geral de [matrícula](#matricula).
 | **Impacto**
@@ -828,6 +1007,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | TR <a name="tr"></a>|
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Sigla que representa a palavra "trancamento".
 | Utilizada no contexto de [disciplinas](#disciplina).
@@ -837,6 +1018,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Trancamento Geral <a name="trancamentogeral"></a> |
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Ato realizado pelo [aluno](#aluno) para se afastar das atividades da universidade.
 | Solicitação feita pelo [aluno](#aluno) no Matrícula Web para não cursar por um [período](#periodo).
@@ -849,6 +1032,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Trancar Disciplina <a name="trancardisciplina"></a>|
 | -- |
+| **Classificação**
+| Verbo
 | **Noção**
 | Tarefa realizada pelo sistema matrícula web
 | Ocorre quando o[aluno](#aluno)resolve interromper [curso](#curso) de disciplina, entra no matrícula web e solicita a tarefa ao sistema
@@ -864,6 +1049,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Turma <a name="turma"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Unidade formada pelo grupo de [alunos](#aluno) e professor de uma disciplina
 | Disciplina encontra-se no [currículo](#curriculo) de um [curso](#curso)
@@ -878,17 +1065,21 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Turno <a name="turno"> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Diz respeito a parte do dia.
 | **Impacto**
 | O [aluno](#aluno) só pode fazer uma refeição por turno.
 
-### U
+### [U](#letras)
 
-### V
+### [V](#letras)
 
 | Vagas Reservadas <a name="vagasreservadas"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Vagas em [disciplinas](#disciplinaobrigatorias) reservadas para [alunos](#aluno) de [curso](#curso) específico.
 | **Impacto**
@@ -897,6 +1088,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 
 | Vigência do Currículo <a name="vigenciadocurriculo"></a> |
 | -- |
+| **Classificação**
+| Objeto
 | **Noção**
 | Período durante o qual as definições do [curso](#curso)curso/[currículo](#curriculo) são aceitas ou utilizadas
 | Conjunto de professores identificam necessidade de atualizar disciplinas de um [curso](#curso)
@@ -907,13 +1100,13 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Quando o currículo de um [curso](#curso) está vigente uma nova lista de disciplinas obrigatórias e optativas fica disponível
 | O currículo vigente gera uma nova [oferta de disciplinas](#oferta de disciplina) e professores alocados
 
-### W
+### [W](#letras)
 
-### X
+### [X](#letras)
 
-### Y
+### [Y](#letras)
 
-### Z
+### [Z](#letras)
 
 ***
 

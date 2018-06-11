@@ -1,8 +1,8 @@
-# Matrícula Web
+# [Matrícula Web](https://wwwsec.serverweb.unb.br)
 
 ![Matrícula Web](https://upload.wikimedia.org/wikipedia/commons/c/c3/Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg)
 
-* [Versionamento das documentações](Históricos-de-Revisões)
+* [Versionamento dos Artefatos](Históricos-de-Revisões)
 
 #### Home
 
@@ -13,9 +13,13 @@
 * [Rich Picture](Rich-Picture)
 * [Argumentação](Argumentação)
 
+#### Plano de Elicitação de Requisitos
+
+* [Plano de Elicitação](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
+
 #### Elicitação de Requisitos
 
-* **Técnicas**
+* **Técnicas Aplicadas**
   * [Observação Participativa](Observação-Participativa)
   * [Análise de Protocolo](Análise-de-Protocolo)
   * [Storytelling](Storytelling)

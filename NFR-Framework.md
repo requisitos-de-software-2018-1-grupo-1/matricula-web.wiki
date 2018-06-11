@@ -1,4 +1,4 @@
-## [Histórico de Versões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#nfrFramework)
+[Histórico de Versões](Históricos-de-Revisões#nfrFramework)
 
 ## Sobre o Framework
 
@@ -18,10 +18,46 @@ As principais abstrações do SIG são:
 
 [[1](#referencias)]
 
-## Aplicação da Estratégia
+ID<a name="tableNFR"></a> | Título
+-- | --
+[NFR01](#NFR01) | Geral
+[NFR02](#NFR02) | Confiabilidade
+[NFR03](#NFR03) | Desempenho
+[NFR04](#NFR04) | Manutenibilidade
+[NFR05](#NFR05) | Suportabilidade
+[NFR06](#NFR06) | Usabilidade
+[NFR07](#NFR07) | Interface
 
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Completo%20v0.1.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Completo%20v0.1.png)
+
+## [Geral](#tableNFR) <a name="NFR01"></a>
+
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/NFR%20v0.5.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/NFR%20v0.5.png)
+
+## [Confiabilidade](#tableNFR) <a name="NFR02"></a>
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Confiabilidade.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Confiabilidade.png)
+
+## [Desempenho](#tableNFR) <a name="NFR03"></a>
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Desempenho.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Desempenho.png)
+
+## [Manutenibilidade](#tableNFR) <a name="NFR04"></a>
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Manutenibilidade.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Manutenibilidade.png)
+
+## [Suportabilidade](#tableNFR) <a name="NFR05"></a>
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Suportabilidade.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Suportabilidade.png)
+
+## [Usabilidade](#tableNFR) <a name="NFR06"></a>
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Usabilidade.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/Usabilidade.png)
+
+## [Interface](#tableNFR) <a name="NFR07"></a>
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/interface.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Intencional/NFR%20Framework/interface.png)
+
 
 ### Contribuições
   * NFR de Confiabilidade: Matheus Roberto

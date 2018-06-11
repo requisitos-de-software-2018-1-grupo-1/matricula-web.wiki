@@ -1,24 +1,52 @@
-#### [Histórico de Revisões](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Hist%C3%B3ricos-de-Revis%C3%B5es/#storytelling)
+[Histórico de Versões](Históricos-de-Revisões#storytelling)
 
-#### [Pasta do drive com os Storytelling](https://drive.google.com/open?id=1nr3g36micAZ8QeVRnTeoBk_7py8a-B78)
+## Índice Analítico <a name = "indiceStorytelling"></a>
+  - 1 [Storytelling](#storyTelling)
+    - 1.1 [Metodologia](#metodologiaStory)
+    - 1.2 [Pesquisar Informações do Curso](#storytelling01)
+      - 1.2.1 [Resultado Obtido](#resultado1story)
+    - 1.3 [Ver cursos de graduação de um campus](#storytelling02)
+      - 1.3.1 [Resultado Obtido](#resultado2story)
+    - 1.4 [Ver limite de permanência de um curso](#storytelling03)
+      - 1.4.1 [Resultado Obtido](#resultado3story)
+    - 1.5 [Ver grade horária](#storytelling04)
+      - 1.5.1 [Resultado Obtido](#resultado4story)
+    - 1.6 [Solicitar diploma](#storytelling05)
+      - 1.6.1 [Resultado Obtido](#resultado5story)
+  - 2 [Resultado](#resultadoStory)
+  - 3 [Referências](#storyReferencias)
 
-## Storytelling
+## 1 Storytelling <a name = "storyTelling"></a>
 
-Storytelling é uma técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.
-
-Emprega-se o uso de técnicas de contagem de histórias que inspiram e motivam os participantes através de linguagens mais cotidianas, criando entretenimento durante o processo de construção do conhecimento.
+Storytelling é uma técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento. Emprega-se o uso de técnicas de contagem de histórias que inspiram e motivam os participantes através de linguagens mais cotidianas, criando entretenimento durante o processo de construção do conhecimento.
 
 Os participantes são estimulados a narrar histórias relacionadas aos fatos, cujo conhecimento se quer elicitar. As histórias obtidas são compartilhadas com o grupo de pessoas envolvidas, o que resulta em compartilhamento de conhecimentos, agregação de novos conhecimentos e, por fim, em aprendizado.
 
-Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramentas computacionais, permitindo maios acesso aos participantes. Isso contribui para aplicação dessa técnica mesmo quando os integrantes não estão no mesmo lugar e/ou ao mesmo tempo.
+Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramentas computacionais, permitindo maios acesso aos participantes. Isso contribui para aplicação dessa técnica mesmo quando os integrantes não estão no mesmo lugar e/ou ao mesmo tempo. A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
 
-A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
+[<--](#indiceStorytelling)
+
+### 1.1 Metodologia <a name="metodologiaStory"></a>
+
+A aplicação desta técnica consistiu na utilização de videoconferências para quebrar a barreira devido à distância dos integrantes da equipe. Uma dupla foi alocada para desenvolver essa atividade, Vinícius e Victor,  enquanto os demais produziam outro artefato. Entretanto, consistiu em uma etapa aberta que contou com a contribuição de outros integrantes, utilizando a mesma metodologia.
+
+ O foco principal é vender uma história, dessa maneira foram construídos alguns personagens : João, Marina, Ronaldo e Jéssica. Abaixo segue a relação dos artefatos produzidos.
+
+ID<a name="table"></a> | Título
+-- | --
+[ST1](#storytelling01) | Pesquisar Informações do Curso
+[ST2](#storytelling02) | Ver cursos de graduação de um campus
+[ST3](#storytelling03) | Ver limite de permanência de um curso
+[ST4](#storytelling04) | Ver grade horária
+[ST5](#storytelling05) | Solicitar diploma
+
+[<--](#indiceStorytelling)
 
 ## Matrícula Web
 
 A produção de storytelling para o matrícula web tem como origem as funcionalidades absorvidas nas técnicas anteriores.
 
-### Pesquisar Informações do Curso
+### 1.2 [Pesquisar Informações do Curso](#table) <a name="storytelling01"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Victor Leite e Vinícius Cantuária** através de uma vídeo conferência.
 
@@ -34,7 +62,9 @@ Ao clicar no botão 'Fluxo', foi redirecionado para uma nova página que exibia 
 
 Voltando à pagina anterior e clicando em 'Currículo, visualizou a mesma tabela com informações básicas do curso, mas com algumas informações extras como: habilitação, currículo vigente, reconhecimento pelo MEC, duração e créditos por semestre. Logo abaixo, observou que mostravam uma lista de todas as disciplinas obrigatórias e optativas do curso.
 
-#### Resultado Obtido
+[<--](#indiceStorytelling)
+
+#### 1.2.1 Resultado Obtido <a name="resultado1story"></a>
 
 Número | Requisito
 -- | --
@@ -44,58 +74,67 @@ Número | Requisito
 4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
 5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 
-### Ver cursos de graduação de um campus
+[<--](#indiceStorytelling)
+
+### 1.3 [Ver cursos de graduação de um campus](#table) <a name="storytelling02"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona é a Marina.
 
 Marina é uma moça que está no segundo ano do ensino médio numa escola pública do Distrito Federal e ainda não sabe para qual o curso deseja utilizar a sua nota do enem no próximo ano. Sua mãe disse que não deixará que ela ela saia do Gama para fazer um curso superior, então Marina tem uma decisão a tomar : Deve estudar no Gama em uma universidade pública. Ela pesquisou e viu que a melhor universidade da região é a Universidade de Brasília, entretanto, está numa situação complicada pois nem mesmo sabe quais são os cursos oferecidos pela Faculdade do Gama.
 
-Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só demonstram as disciplinas ofertadas. 
+Durante uma série de pesquisas pela internet ela descobriu uma plataforma cujo nome é Matrícula Web. Ao entrar na plataforma ela identificou uma lupa de pesquisa por meio da qual pesquisou por cursos, entretanto, percebeu que na verdade essa opção só demonstram as disciplinas ofertadas.
 
 Olhando mais um pouco, para sua sorte ela encontrou de cara uma aba chamada ‘curso’ e percebeu que ao clicar no símbolo ‘+’ ao lado aparecia exatamente o que ela procurava, o campus do Gama.
 
-Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do campus ‘Gama’, como ela queria. 
+Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não precisar realizar nenhum tipo de login. Automaticamente abriu uma aba com a relação de cursos do campus ‘Gama’, como ela queria.
 
 Percebeu que havia um total de 6 cursos existentes no campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com informações sobre a ‘modalidade’ e o ‘turno’.
 
+[<--](#indiceStorytelling)
 
-#### Resultado Obtido
+#### 1.3.1 Resultado Obtido <a name="resultado2story"></a>
 
 Número | Requisito
 -- | --
-1 | O usuário deve ser capaz de pesquisar por um curso 
+1 | O usuário deve ser capaz de pesquisar por um curso
 2 | O usuário deve ser capaz de selecionar um campus a qualquer momento
-3 | O usuário deve ser capaz de visualizar os cursos de um campus 
+3 | O usuário deve ser capaz de visualizar os cursos de um campus
 4 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
 5 | O usuário deve ser capaz de visualizar as informações de um curso
 
-### Ver limite de permanência de um curso
+[<--](#indiceStorytelling)
+
+### 1.4 [Ver limite de permanência de um curso](#table) <a name="storytelling03"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Adrianne Alves** . A persona desta história também é a Marina.
 
 Marina conseguiu visualizar os cursos de graduação do campus do Gama, mas saiu da plataforma sem saber qual o tempo de duração de nenhum deles. Ela tinha ouvido dizer que engenharia durava 6 anos, mas não estava certa disso. Ela visitou novamente o matrícula web, foi em ‘Curso’ e selecionou o ‘Gama’.
 
-Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa, mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’. Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda assim não sabia ao certo que curso fazer. 
+Marina queria estudar à noite e planejava trabalhar de dia para conseguir ajudar em casa, mas percebeu que todos os cursos dali possuíam diurno no campo destinado ao ‘turno’. Decidiu que teria que se adaptar e trabalharia à noite se fosse necessário, mas ainda assim não sabia ao certo que curso fazer.
 
 Ela clicou sobre o nome do curso de engenharia de energia, viu que na nova página havia um botão de ‘fluxo’ e outro de ‘currículo’, além de uma tabela com informações sobre créditos a serem cursados e quantidade de horas
 de extensão.
 
-Procurando na tabela de informações observou que havia ‘Limite de permanência mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade se encontrava essa informação. 
+Procurando na tabela de informações observou que havia ‘Limite de permanência mínimo” de 10 e ‘Limite de permanência máximo’ de 16. Não entendeu em que unidade se encontrava essa informação.
 
 Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela concluiu o que significa 5 anos.
 
-#### Resultado Obtido
+[<--](#indiceStorytelling)
+
+#### 1.4.1 Resultado Obtido <a name="resultado3story"></a>
 
 Número | Requisito
 -- | --
-1 | O usuário deve ser capaz de pesquisar por um curso 
-2 | O usuário deve ser capaz de selecionar o curso de um campus 
+1 | O usuário deve ser capaz de pesquisar por um curso
+2 | O usuário deve ser capaz de selecionar o curso de um campus
 3 | O usuário deve ser capaz de visualizar as informações de um curso
-4 | O usuário deve ser capaz de visualizar o fluxo de um curso 
+4 | O usuário deve ser capaz de visualizar o fluxo de um curso
+
+[<--](#indiceStorytelling)
 
 ***
 
-### Ver grade horária <a name="gradehoraria"><a>
+### 1.5 [Ver grade horária](#table) <a name="gradehoraria"><a><a name="storytelling04"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Matheus Roberto** . A persona desta história é o Ronaldo.
 
@@ -111,31 +150,64 @@ Ronaldo clica no nome de uma disciplina chamada “Requisitos de Software” par
 
 Após fazer o que gostaria Ronaldo clica em sair para fazer o logout do sistema.
 
-Número | Requisito
+[<--](#indiceStorytelling)
+
+#### 1.5.1 Resultado <a name="resultado4story"></a>
+
+Número | Requisito 
 -- | --
-1 | O sistema deve ser capaz de autenticar o usuário 
-2 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação 
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
 3 | O usuário deve ser capaz de visualizar a sua grade horária
 4 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 5 | O usuário deve ser capaz de fazer o logout
 
+[<--](#indiceStorytelling)
 
-### Solicitar diploma <a name="solicitardiploma"><a>
+### 1.6 [Solicitar diploma](#table) <a name="solicitardiploma"><a> <a name="storytelling05"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Mateus de Oliveira** . Através de uma conversa com a recém formada Jéssica.
 
-Jéssica é uma estudante de graduação do 10º de Arquitetura que irá se formar neste semestre. Mesmo estando em seu último semestre Jessica ainda pegou outras matérias para completar seus créditos de módulo livre e agregar valor ao seu currículo como Libras e Programação. 
- 
-Por ser formanda a opção de Solicitar Diploma foi liberada para Jéssica, ao entrar no sistema na aba "SERVIÇOS" da sidebar a única opção era esta. Jéssica resolveu clicar nesta opção e descobriu que parte da sua documentação ainda estava pendente para levar ao SAA, o documento em questão era o comprovante de votação. 
- 
-Jéssica então levou toda a documentação necessária ao SAA, e confirmou com os funcionários se era necessário mais alguma coisa, os funcionários disseram que não, pois ao solicitar o diploma o sistema automaticamente faz a requisição, e com a documentação em dia não é necessário refazer o pedido. 
- 
+Jéssica é uma estudante de graduação do 10º de Arquitetura que irá se formar neste semestre. Mesmo estando em seu último semestre Jessica ainda pegou outras matérias para completar seus créditos de módulo livre e agregar valor ao seu currículo como Libras e Programação.
+
+Por ser formanda a opção de Solicitar Diploma foi liberada para Jéssica, ao entrar no sistema na aba "SERVIÇOS" da sidebar a única opção era esta. Jéssica resolveu clicar nesta opção e descobriu que parte da sua documentação ainda estava pendente para levar ao SAA, o documento em questão era o comprovante de votação.
+
+Jéssica então levou toda a documentação necessária ao SAA, e confirmou com os funcionários se era necessário mais alguma coisa, os funcionários disseram que não, pois ao solicitar o diploma o sistema automaticamente faz a requisição, e com a documentação em dia não é necessário refazer o pedido.
+
 Após ter defendido seu TCC e recebido sua nota Jéssica se lembra que ainda precisa checar se suas menções de Libras e Programação constam no sistema, porém ao tentar realizar seu login no Matrícula Web, o sistema apresenta uma mensagem de erro “Acesso negado.” Jéssica fica sem entender pois sua matrícula e senha já estavam salvos na plataforma, e o captcha estava marcado, e resolve entrar em contato com o coordenador de seu curso. O coordenador a informa que ao estar formado o sistema desativa a matrícula dela automaticamente, e com isso ela não conseguiria ter mais acesso aos seus dados que se encontravam no matrícula web.
+
+[<--](#indiceStorytelling)
+
+#### 1.6.1 Resultado <a name="resultado5story"></a>
 
 Número | Requisito
 -- | --
 1 | O usuário deve ser capaz de solicitar um diploma
-2 | O usuário deve ser capaz de visualizar a menção 
+2 | O usuário deve ser capaz de visualizar a menção
 
-#### Referências <a name="referencias"></a>
+[<--](#indiceStorytelling)
+
+## 2 Resultado <a name="resultadoStory"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar matérias dos cursos
+2 | O usuário deve ser capaz de selecionar um curso ou uma oferta à qualquer momento
+3 | O sistema deve exibir a tabela com informações básicas/gerais do curso selecionado
+4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
+5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
+6 | O usuário deve ser capaz de pesquisar por um curso
+7 | O usuário deve ser capaz de selecionar um campus a qualquer momento
+8 | O usuário deve ser capaz de visualizar os cursos de um campus
+9 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
+10 | O usuário deve ser capaz de visualizar as informações de um curso
+11 | O sistema deve ser capaz de autenticar o usuário
+12 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
+13 | O usuário deve ser capaz de visualizar a sua grade horária
+14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
+15 | O usuário deve ser capaz de fazer o logout
+16 | O usuário deve ser capaz de solicitar um diploma
+17 | O usuário deve ser capaz de visualizar a menção
+
+#### 3 Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.

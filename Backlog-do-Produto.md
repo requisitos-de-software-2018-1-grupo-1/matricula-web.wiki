@@ -1,4 +1,4 @@
-##### [Histórico de Versões](Históricos-de-Revisões#backlogProduto)
+[Histórico de Versões](Históricos-de-Revisões#backlogProduto)
 
 ### Índice
   * Versão
@@ -6,58 +6,57 @@
     * [1.0](#b1)
     * [0.1](#b01)
 
-## Backlog 2.0 <a name="b2"></a>
+## Versão 2.0 <a name="b2"></a>
+
+  * A [priorização](Priorização) foi feita com base no [MoSCoW](MoSCow#sobre-a-técnica).
 
 | Tema | Épico | Identificador | Nome | Prioridade |
 |--|--|--|--|--|
-| Matrícula | [EP01](Épico) | [US01](História-de-Usuário#us01)<a name="us01"></a> | Visualizar as matérias ofertadas | Alta |
-| | | [US02](História-de-Usuário#us02)<a name="us02"></a> | Visualizar orientações sobre o período de matrícula atual | Baixa |
-| | | [US03](História-de-Usuário#us03)<a name="us03"></a> | Adicionar disciplina | Alta |
-| | | [US04](História-de-Usuário#us04)<a name="us04"></a> | Remover disciplina | Média |
-| | | [US05](História-de-Usuário#us05)<a name="us05"></a> | Recusar disciplina | Alta |
-| | | [US06](História-de-Usuário#us06)<a name="us06"></a> | Aceitar disciplina | Alta |
-| | | [US07](História-de-Usuário#us07)<a name="us07"></a> | Visualizar resultado | Alta |
-| | [EP02](Épico) | [US08](História-de-Usuário#us08)<a name="us08"></a> | Visualizar lista de espera | Baixa |
-| | | [US09](História-de-Usuário#us09)<a name="us09"></a> | Pesquisar por aluno não atendido por falta de vaga | Baixa |
-| | | [US10](História-de-Usuário#us10)<a name="us10"></a> | Entrar na lista de espera | Média |
-| | | [US11](História-de-Usuário#us11)<a name="us11"></a> | Adicionar disciplina | Média |
-| | | [US12](História-de-Usuário#us12)<a name="us12"></a> | Retirar disciplina | Média |
-| | | [US13](História-de-Usuário#us13)<a name="us13"></a> | Trancar disciplina | Média |
-| | | [US14](História-de-Usuário#us14)<a name="us14"></a> | Trancar matrícula | Média |
-| Oferta | [EP03](Épico) | [US15](História-de-Usuário#us15)<a name="us15"></a> | Visualizar ementa e demais informações de uma disciplina | Baixa |
-| | | [US16](História-de-Usuário#us16)<a name="us16"></a> | Filtrar disciplinas por horário | Baixa |
-| | | [US17](História-de-Usuário#us17)<a name="us17"></a> | Visualizar o número de vagas nas disciplinas | Alta |
-| | | [US18](História-de-Usuário#us18)<a name="us18"></a> | Pesquisar por uma disciplina ofertada | Baixa |
-| | | [US19](História-de-Usuário#us19)<a name="us19"></a> | Visualizar as disciplinas de um departamento | Alta |
-| | | [US20](História-de-Usuário#us20)<a name="us20"></a> | Visualizar lista de espera de uma disciplina | Média |
-| Autenticação | [EP04](Épico) | [US21](História-de-Usuário#us21)<a name="us21"></a> | Fazer login | Alta |
-| | | [US22](História-de-Usuário#us22)<a name="us22"></a> | Recuperar senha | Alta |
-| | | [US23](História-de-Usuário#us23)<a name="us23"></a> | Mudar senha | Alta |
-| | | [US24](História-de-Usuário#us24)<a name="us24"></a> | Validar que não sou um robô | Média |
-| | | [US25](História-de-Usuário#us25)<a name="us25"></a> | Sair do sistema | Alta |
-| Relatório | [EP05](Épico) | [US26](História-de-Usuário#us26)<a name="us26"></a> | Acessar dados pessoais | Média |
-| | | [US27](História-de-Usuário#us27)<a name="us27"></a> | Visualizar grade horária | Alta |
-| | | [US28](História-de-Usuário#us28)<a name="us28"></a> | Visualizar menções | Baixa |
-| | | [US29](História-de-Usuário#us29)<a name="us29"></a> | Editar pessoais pessoais | Baixa |
-| | | [US30](História-de-Usuário#us30)<a name="us30"></a> | Visualizar saldo no RU | Média |
-| | | [US31](História-de-Usuário#us31)<a name="us31"></a> | Visualizar histórico escolar | Alta |
-| | | [US32](História-de-Usuário#us32)<a name="us32"></a> | Visualizar quadro de resumo | Alta |
-| | | [US33](História-de-Usuário#us33)<a name="us33"></a> | Imprimir grade horária | Baixa |
-| Curso | [EP06](Épico) | [US34](História-de-Usuário#us34)<a name="us34"></a> | Visualizar cursos da universidade | Alta |
-| | | [US35](História-de-Usuário#us35)<a name="us35"></a> | Pesquisar por curso em um campus | Média |
-| | | [US36](História-de-Usuário#us36)<a name="us36"></a> | Visualizar o fluxo de um curso | Alta |
-| | | [US37](História-de-Usuário#us37)<a name="us37"></a> | Visualizar o currículo de um curso | Média |
-| | | | | |
-| | | | Histórias Soltas | |
-| | | [US38](História-de-Usuário#us38)<a name="us38"></a> | Visualizar a relação de campus da Universidade | |
-| | | [US39](História-de-Usuário#us39)<a name="us39"></a> | Visualizar período atual para verificar a qual semestre as informações estão relacionadas | |
-| | | [US40](História-de-Usuário#us40)<a name="us40"></a> | Pesquisar pelo departamento de um campus, para visualizar informações exclusivas deste. | |
-| | | | | |
-| Tasks Soltas | | | | |
-| | | | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | |
-| | | | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | | |
+| Matrícula | [EP01](Épico)<a name="ep01"></a> | [US01](História-de-Usuário#us01)<a name="us01"></a> | Visualizar as matérias ofertadas | Must Have |
+| | | [US02](História-de-Usuário#us02)<a name="us02"></a> | Visualizar orientações sobre o período de matrícula atual | Could Have |
+| | | [US03](História-de-Usuário#us03)<a name="us03"></a> | Adicionar disciplina | Must Have |
+| | | [US04](História-de-Usuário#us04)<a name="us04"></a> | Remover disciplina | Should Have |
+| | | [US05](História-de-Usuário#us05)<a name="us05"></a> | Recusar disciplina | Must Have |
+| | | [US06](História-de-Usuário#us06)<a name="us06"></a> | Aceitar disciplina | Must Have |
+| | | [US07](História-de-Usuário#us07)<a name="us07"></a> | Visualizar resultado | Must Have |
+| | [EP02](Épico)<a name="ep02"></a> | [US08](História-de-Usuário#us08)<a name="us08"></a> | Visualizar lista de espera | Could Have |
+| | | [US09](História-de-Usuário#us09)<a name="us09"></a> | Pesquisar por aluno não atendido por falta de vaga | Could Have |
+| | | [US10](História-de-Usuário#us10)<a name="us10"></a> | Entrar na lista de espera | Should Have |
+| | | [US11](História-de-Usuário#us11)<a name="us11"></a> | Adicionar disciplina | Should Have |
+| | | [US12](História-de-Usuário#us12)<a name="us12"></a> | Retirar disciplina | Should Have |
+| | | [US13](História-de-Usuário#us13)<a name="us13"></a> | Trancar disciplina | Should Have |
+| | | [US14](História-de-Usuário#us14)<a name="us14"></a> | Trancar matrícula | Should Have |
+| Oferta | [EP03](Épico)<a name="ep03"></a> | [US15](História-de-Usuário#us15)<a name="us15"></a> | Visualizar ementa e demais informações de uma disciplina | Could Have |
+| | | [US16](História-de-Usuário#us16)<a name="us16"></a> | Filtrar disciplinas por horário | Could Have |
+| | | [US17](História-de-Usuário#us17)<a name="us17"></a> | Visualizar o número de vagas nas disciplinas | Must Have |
+| | | [US18](História-de-Usuário#us18)<a name="us18"></a> | Pesquisar por uma disciplina ofertada | Could Have |
+| | | [US19](História-de-Usuário#us19)<a name="us19"></a> | Visualizar as disciplinas de um departamento | Must Have |
+| | | [US20](História-de-Usuário#us20)<a name="us20"></a> | Visualizar lista de espera de uma disciplina | Should Have |
+| Autenticação | [EP04](Épico)<a name="ep04"></a> | [US21](História-de-Usuário#us21)<a name="us21"></a> | Fazer login | Must Have |
+| | | [US22](História-de-Usuário#us22)<a name="us22"></a> | Recuperar senha | Must Have |
+| | | [US23](História-de-Usuário#us23)<a name="us23"></a> | Mudar senha | Must Have |
+| | | [US24](História-de-Usuário#us24)<a name="us24"></a> | Validar que não sou um robô | Should Have |
+| | | [US25](História-de-Usuário#us25)<a name="us25"></a> | Sair do sistema | Must Have |
+| Relatório | [EP05](Épico)<a name="ep05"></a> | [US26](História-de-Usuário#us26)<a name="us26"></a> | Acessar dados pessoais | Should Have |
+| | | [US27](História-de-Usuário#us27)<a name="us27"></a> | Visualizar grade horária | Must Have |
+| | | [US28](História-de-Usuário#us28)<a name="us28"></a> | Visualizar menções | Could Have |
+| | | [US29](História-de-Usuário#us29)<a name="us29"></a> | Editar pessoais pessoais | Could Have |
+| | | [US30](História-de-Usuário#us30)<a name="us30"></a> | Visualizar saldo no RU | Should Have |
+| | | [US31](História-de-Usuário#us31)<a name="us31"></a> | Visualizar histórico escolar | Must Have |
+| | | [US32](História-de-Usuário#us32)<a name="us32"></a> | Visualizar quadro de resumo | Must Have |
+| | | [US33](História-de-Usuário#us33)<a name="us33"></a> | Imprimir grade horária | Could Have |
+| Curso | [EP06](Épico)<a name="ep06"></a> | [US34](História-de-Usuário#us34)<a name="us34"></a> | Visualizar cursos da universidade | Must Have |
+| | | [US35](História-de-Usuário#us35)<a name="us35"></a> | Pesquisar por curso em um campus | Should Have |
+| | | [US36](História-de-Usuário#us36)<a name="us36"></a> | Visualizar o fluxo de um curso | Must Have |
+| | | [US37](História-de-Usuário#us37)<a name="us37"></a> | Visualizar o currículo de um curso | Should Have |
+| | | | **Histórias Soltas** | |
+| | | [US38](História-de-Usuário#us38)<a name="us38"></a> | Visualizar a relação de campus da Universidade | Could Have |
+| | | [US39](História-de-Usuário#us39)<a name="us39"></a> | Visualizar período atual para verificar a qual semestre as informações estão relacionadas | Could Have |
+| | | [US40](História-de-Usuário#us40)<a name="us40"></a> | Pesquisar pelo departamento de um campus, para visualizar informações exclusivas deste. | Could Have |
+| | | [US41](História-de-Usuário#us40)<a name="us41"></a> | Visualizar o site geral da UnB | Could Have |
+| | | [US42](História-de-Usuário#us40)<a name="us42"></a> | Solicitar o diploma | Could Have |
 
-## Backlog 1.0 <a name="b1"></a>
+## Versão 1.0 <a name="b1"></a>
 
 | Identificador | Tema | Épico | Histórias | Tarefas | Prioridade | Pontuação |
 |--|--|--|--|--|--|--|
@@ -128,7 +127,7 @@
 | | | Eu, como usuário, gostaria de visualizar o site geral da UnB, para obter outros tipos de informações. | | | | |
 | | | Eu, como usuário, gostaria de solicitar o diploma, para finalizar a graduação. | | | | |
 
-## Backlog 0.1 <a name="b01"></a>
+## Versão 0.1 <a name="b01"></a>
 
 | Prioridade | ID | Descrição | Comentários | Valor do Negócio | Size | Sprint | Status |
 |--|--|--|--|--|--|--|--|

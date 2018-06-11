@@ -1,4 +1,4 @@
-# Rich Picture <a name="historicoRichPicture"></a>
+# Rich Picture <a name="richPicture"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -9,11 +9,15 @@ Data | Versão | Descrição | Autor
 16/03/2018 | 0.4 | Atualização do Rich Picture Modelo Geral | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 16/03/2018 | 0.5 | Explicação do Rich Picture Geral versão 1 e comparação com o atualizado | Adrianne Alves
 16/03/2018 | 0.6 | Adição do Rich Picture Matrícula de aluno | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-18/03/2018 | 0.7 | Adição do Rich Picture e explicação de Aluno de Graduação e Coordenador | Adrianne Alves
-20/05/2018 | 0.8 | Adição de Rich Picture Ilustrativo de Geral do sistema e Aluno de Graduação | Adrianne Alves
-07/06/2018 | 0.9 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+18/03/2018 | 0.7 | Adição e explicação do Rich Picture Coordenador | Adrianne Alves
+18/03/2018 | 0.8 | Adição e explicação do Rich Picture Aluno de Graduação | Adrianne Alves
+20/05/2018 | 0.9 | Adição de Rich Picture Ilustrativo de Geral do sistema | Adrianne Alves
+20/05/2018 | 0.10 | Adição de Rich Picture Ilustrativo de Aluno de Graduação | Adrianne Alves
+07/06/2018 | 0.11 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+10/06/2018 | 0.12 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.13 | Adição da metodologia de desenvolvimento utilizada | Adrianne Alves
 
-# Argumentação <a name="historicoArgumentacao"></a>
+# Argumentação <a name="argumentacao"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -21,10 +25,22 @@ Data | Versão | Descrição | Autor
 14/03/2018 | 0.1 | Adição do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 14/03/2018 | 0.2 | Adição de versão digital da primeira e segunda versão do ACE Reunião 1 | Adrianne Alves
 19/03/2018 | 0.3 | Alteração do ACE Reunião 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-25/03/2018 | 0.4 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
-12/04/2018 | 0.5 | Adição de Argumentações individual | Vinícius Cantuária
+20/03/2018 | 0.4 | Criação de versão Digital da segunda versão do ACE Reunião 1 | Adrianne Alves
+25/03/2018 | 0.5 | ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
+12/04/2018 | 0.6 | Adição de Argumentações individual | Vinícius Cantuária
+10/06/2018 | 0.7 | Adição de versão digitalizada do ACE para discussão sobre nova funcionalidade (Recarga RU) | Adrianne Alves da Silva
+10/06/2018 | 0.8 | Adição de Índice | Adrianne Alves da Silva
+10/06/2018 | 0.9 | Adição de Argumentação individual | Matheus Roberto
 
-# Observação Participativa <a name="historicoObservacaoParticipativa"></a>
+# Plano de Elicitação de Requisitos <a name="planoElicitacao"></a>
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+10/06/2018 | 0.0 | Criação do Documento | Adrianne Alves
+10/06/2018 | 0.1 | Adição do plano de Elicitação de Requisitos | Adrianne Alves
+10/06/2018 | 0.2 | Adição da representação esquemática do plano de Elicitação | Adrianne Alves
+
+# Observação Participativa <a name="observacaoParticipativa"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -33,6 +49,8 @@ Data | Versão | Descrição | Autor
 05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
 05/04/2018 | 0.3 | Observação participativa comentada | Adrianne Alves da Silva
 20/05/2018 | 0.4 | Corrigindo algumas informações da Observação participativa comentada | Adrianne Alves
+10/06/2018 | 0.5 | Adição metodologia utilizada  | Adrianne Alves
+10/06/2018 | 0.6 | Adição do índice analítico e lista final de requisitos obtida com a técnica | Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
@@ -43,6 +61,17 @@ Data | Versão | Descrição | Autor
 04/04/2018 | 0.2 | Adição do resultado obtido na Análise de Protocolo de Visualização da Grade Horária | Vinícius Cantuária
 05/04/2018 | 0.3 | Análise de protocolo Visualizar Histórico Escolar | Adrianne Alves
 20/05/2018 | 0.4 | Adição de resultado da Análise de Protocolo Visualizar Histórico Escolar | Adrianne Alves
+09/06/2018 | 0.5 | Análise de protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
+09/06/2018 | 0.6 | Adição de resultado da Análise de Protocolo Resolver reCAPTCHA | Mateus Oliveira e Matheus Roberto
+10/06/2018 | 0.7 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.8 | Análise de protocolo Editar dados pessoais | Matheus Roberto
+10/06/2018 | 0.9 | Adição de resultado da Análise de Protocolo Editar dados pessoais | Matheus Roberto
+10/06/2018 | 0.10 | Análise de protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e Matheus Roberto
+10/06/2018 | 0.11 | Adição de resultado da Análise de Protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e  Matheus Roberto
+10/06/2018 | 0.12 | Correção do índice e melhora na navegabilidade | Adrianne Alves
+10/06/2018 | 0.13 | Adição da metodologia | Adrianne Alves
+10/06/2018 | 0.14 | Adição da Análise de protocolo visualizar Fluxo de um curso e do resultado desta | Adrianne Alves
+10/06/2018 | 0.15 | Adição da lista final de requisitos obtidos com a aplicação da técnica | Adrianne Alves
 
 # Storytelling <a name="storytelling"></a>
 
@@ -51,10 +80,15 @@ Data | Versão | Descrição | Autor
 13/03/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 28/03/2018 | 0.1 | Adição do Storytelling de Pesquisar informações do curso | Victor Leite e Vinícius Cantuária
 04/04/2018 | 0.2 | Adição do resultado obtido no Storytelling de Pesquisar Informações do Curso | Vinícius Cantuária
-06/04/2018 | 0.3 | Adição do Storytelling com Pré-Rastreabilidade de Ver cursos de graduação de um campus e Ver limite de permanência de um curso | Adrianne Alves
-20/05/2018 | 0.4 | Adição do resultado do Storytelling Ver cursos de graduação e Ver limite de permanência de um curso  | Adrianne Alves
-07/06/2018 | 0.5 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
-08/06/2018 | 0.6 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
+06/04/2018 | 0.3 | Adição do Storytelling Ver cursos de graduação de um campus | Adrianne Alves
+07/04/2018 | 0.4 | Adição do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+20/05/2018 | 0.5 | Adição do resultado do Storytelling Ver cursos de graduação | Adrianne Alves
+21/05/2018 | 0.6 | Adição do resultado do Storytelling Ver limite de permanência de um curso | Adrianne Alves
+07/06/2018 | 0.7 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
+08/06/2018 | 0.8 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
+10/06/2018 | 0.9 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 1.0 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
+10/06/2018 | 1.1 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
 
 # Entrevista <a name="entrevista"></a>
 
@@ -66,6 +100,9 @@ Data | Versão | Descrição | Autor
 01/04/2018 | 0.3 | Entrevista Coordenador | Victor Leite
 01/04/2018 | 0.4 | Entrevista ao Funcionário da Secretária (SAA) | Victor Leite
 20/05/2018 | 0.5 | Adição de resultado da entrevista ao coordenador | Adrianne Alves
+10/06/2018 | 0.6 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.7 | Adição do resultado da entrevista geral, ao cpd e à secretaria | Adrianne Alves
+10/06/2018 | 0.8 | Adição dos requisitos finais obtidos com as entrevistas | Adrianne Alves
 
 # Questionário <a name="questionario"></a>
 
@@ -77,6 +114,10 @@ Data | Versão | Descrição | Autor
 04/04/2018 | 0.3 | Resultados - Validação de novas funcionalidades| Matheus Roberto e Pedro Kelvin
 07/04/2018 | 0.4 | Questionário sobre Prioridades do Matricula Web| Matheus Roberto e Pedro Kelvin
 07/06/2018 | 0.5 | Questionário sobre identificação de problemas com a matrícula do Matrícula Web | Matheus Roberto
+10/06/2018 | 0.6 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.7 | Adição do resultado do questionário de recargado R.U | Adrianne Alves e Mateus de Oliveira
+10/06/2018 | 0.8 | Adição da metodologia adotada pela equipe e referências | Adrianne Alves 
+10/06/2018 | 0.9 | Correção do índice  | Adrianne Alves
 
 # MoSCoW <a name="moscow"></a>
 
@@ -89,25 +130,28 @@ Data | Versão | Descrição | Autor
 06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
 12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
 12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
+10/06/2018 | 0.7 | Adição do Moscow individual | Mateus de Oliveira
+11/06/2018 | 0.8 | Adição de referência para histórias de usuário | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Cenário <a name="cenario"></a>
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 05/04/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
-07/04/2018 | 0.1 | Adição de 5 diferentes Cenários | Adrianne Alves
+07/04/2018 | 0.1 | Adição dos Cenários de 01 até 05 | Adrianne Alves
 08/04/2018 | 0.2 | Correção dos 5 cenários adicionados | Adrianne Alves
-08/04/2018 | 0.3 | Adição de 5 diferentes Cenários | Matheus Roberto
-08/04/2018 | 0.4 | Adição de 5 diferentes Cenários | Mateus de Oliveira
-09/04/2018 | 0.5 | Adição de 9 diferentes Cenários | Vinícius Cantuária
-09/04/2018 | 0.6 | Adição de 2 cenários | Victor Leite
-09/04/2018 | 0.7 | Adição de 3 cenários | Pedro Kelvin
-11/04/2018 | 0.8 | Adição do cenário 'Solicitar Revisão de Menção' | Victor Leite
+08/04/2018 | 0.3 | Adição dos Cenários de 06 até 10 | Matheus Roberto
+08/04/2018 | 0.4 | Adição dos 11 até 15 | Mateus de Oliveira
+09/04/2018 | 0.5 | Adição dos Cenários de 16 até 24 | Vinícius Cantuária
+09/04/2018 | 0.6 | Adição dos Cenários 25 e 26 | Victor Leite
+09/04/2018 | 0.7 | Adição dos Cenários de 27 até 29 | Pedro Kelvin
+11/04/2018 | 0.8 | Adição do Cenário 33 | Victor Leite
 11/04/2018 | 0.9 | Correção de alguns Cenários | Vinícius Cantuária
 12/04/2018 | 0.10 | Adição de pré-condição em alguns Cenários | Vinícius Cantuária
 17/04/2018 | 0.11 | Reorganização da apresentação dos cenários | Adrianne Alves da Silva
 18/04/2018 | 0.12 | Correção dos Cenários 25, 26 e 30 | Victor Leite
-23/05/2018 | 0.13 | Adição do cenário Visualizar Fluxo , disciplinas optativas e obrigatórias | Matheus Roberto e Victor Leite
+23/05/2018 | 0.13 | Adição dos Cenários de 30 até 32 | Matheus Roberto e Victor Leite
+10/06/2018 | 0.14 | Adição do Cenário 34 | Matheus Roberto
 
 # Léxico <a name="lexico"></a>
 
@@ -126,6 +170,8 @@ Data | Versão | Descrição | Autor |
 11/04/2018 | 0.10 | Correção e melhoria do léxico Aluno e Disciplina | Victor Leite
 11/04/2018 | 0.11 | Correção do Léxico 'Quadro Resumo' | Vinícius Cantuária
 12/04/2018 | 0.12 | Correção da ordem e de Léxicos | Vinícius Cantuária
+10/06/2018 | 0.13 | Adição de classificações | Vinícius Cantuária
+10/06/2018 | 0.14 | Adição de sinônimos em alguns léxicos | Matheus Roberto
 
 # Diagrama de Casos de Uso <a name = "diagramaCasosUso">
 
@@ -133,6 +179,10 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves da Silva
 18/04/2018 | 0.1 | Adição do Diagrama de Casos de Uso do Matrícula Web | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.2 | Adição do Diagrama de Casos de Uso do Visitante | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.3 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.4 | Adição do Diagrama de Casos de Uso do Visualizar Disciplina | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
+
 
 # Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
 
@@ -153,20 +203,22 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.13 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.14 | Atualização de palavras estrangeiras | Mateus de Oliveira e Vinícius Cantuária
 27/05/2018 | 0.15 | Correção da padronização do estilo | Mateus de Oliveira e Vinícius Cantuária
-05/06/2018 | 0.16 | Adição de tag para FA01 | Mateus de Oliveira e Vinícius Cantuária
 
 # Documentação Suplementar <a name = "documentacaoSuplementar">
 
 Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 17/04/2018 | 0.0 | Criação do documento | Adrianne Alves
-04/05/2018 | 0.1 | Adição de Introdução, Referências, Funcionalidade e Usabilidade | Adrianne Alves
-04/05/2018 | 0.2 | Correção do índice, Confiabilidade e Copyrights | Vinícius Cantuária
-04/05/2018 | 0.3 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
-05/05/2018 | 0.4 | Adição de Interfaces | Matheus Roberto
-05/05/2018 | 0.5 | Adição de Desempenho, Restrições de Design, Requisitos de Sistema de Ajuda, Componentes Adquiridos e Licenciamento | Adrianne Alves
-06/05/2018 | 0.6 | Adição de Suportabilidade | Mateus de Oliveira
-06/05/2018 | 0.7 | Correção de Suportabilidade | Vinícius Cantuária
+04/05/2018 | 0.1 | Adição de Introdução, Referências, Funcionalidade | Adrianne Alves
+04/05/2018 | 0.2 | Adição de Usabilidade | Adrianne Alves
+04/05/2018 | 0.3 | Correção do índice, Confiabilidade e Copyrights | Vinícius Cantuária
+04/05/2018 | 0.4 | Adição de Definições, Acrônimos e Abreviações | Vinícius Cantuária
+05/05/2018 | 0.5 | Adição de Interfaces | Matheus Roberto
+05/05/2018 | 0.6 | Adição de Desempenho, Restrições de Design, Requisitos de Sistema de Ajuda | Adrianne Alves
+05/05/2018 | 0.7 | Adição de Componentes Adquiridos e Licenciamento | Adrianne Alves
+06/05/2018 | 0.8 | Adição de Suportabilidade | Mateus de Oliveira
+06/05/2018 | 0.9 | Correção de Suportabilidade | Vinícius Cantuária
+10/06/2018 | 0.10 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 
 # Card <a name = "card">
 
@@ -177,6 +229,8 @@ Data | Versão | Descrição | Autor
 24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
 25/04/2018 | 0.3 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
 25/04/2018 | 0.4 | Adição do tema Autenticação | Pedro Kelvin
+10/06/2018 | 0.5 | Adição do tema Matrícula, épico 2 | Mateus de Oliveira
+10/06/2018 | 0.6 | Adição do tema Relatórios | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin
 
 # Backlog do Produto <a name = "backlogProduto">
 
@@ -187,14 +241,35 @@ Data | Versão | Descrição | Autor
 07/05/2018 | 0.2 | Adição de identificador as histórias e aos épicos | Matheus Roberto
 08/05/2018 | 0.3 | Adição do índice e backlog 0.1 | Vinícius Cantuária
 06/06/2018 | 0.4 | Correção do US27 | Vinícius Cantuária
+08/06/2018 | 0.5 | Adição da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.6 | Correção da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+
+# Épico <a name = "epico">
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
+08/06/2018 | 0.1 | Adição da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+
+# História de Usuário <a name = "historicoUsuario">
+
+Data | Versão | Descrição | Autor
+-- | -- | -- | --
+08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
+08/06/2018 | 0.1 | Adição da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.2 | Correção da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Backlog da Sprint <a name = "backlogSprint">
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
-24/04/2018 | 0.1 | Adição da Planejamento da Sprint 1 | Adrianne Alves
+24/04/2018 | 0.1 | Adição da estrutura de Planejamento da Sprint 1 | Adrianne Alves
 24/04/2018 | 0.2 | Planejamento da Sprint 1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/04/2018 | 0.3 | Planejamento da Sprint 2, 3 e 4 | Adrianne Alves
+10/06/2018 | 0.4 | Planejamento da Sprint 5, 6 e 7 | Adrianne Alves
+10/06/2018 | 0.5 | Planejamento da Sprint 8 | Adrianne Alves
+10/06/2018 | 0.6 | Adição do Roadmap | Mateus de Oliveira
 
 # NFR Framework <a name = "nfrFramework">
 
@@ -203,6 +278,10 @@ Data | Versão | Descrição | Autor |
 06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
+10/06/2018 | 0.3 | Adição da especificação de interface ao NFR e edição da especificação Confiabilidade | Matheus Roberto
+11/06/2018 | 0.4 | Adição dos NRF's separados | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.5 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+
 
 # iStar <a name = "iStar">
 
@@ -213,14 +292,21 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.2 | Adição do iStar Completo V0.3 | Victor Leite
 
 # Strategic Dependency Model <a name = "sd">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 20/05/2018 | 0.2 | Adição do SD de Portal Aluno para Aluno | Victor Leite
 
 # Strategic Rationale Model <a name = "sr">
+
+Data | Versão | Descrição | Autor |
+-- | -- | -- | --
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 | Adrianne Alves da Silva
+15/05/2018 | 0.2 | Produção do SR de Coordenador 0.1 | Adrianne Alves da Silva
 16/05/2018 | 0.3 | Adição do SR do SAA 0.1, Matrícula Web 0.1, Aluno 0.2, Completo 0.2, SD 0.2, Aluno Externo 0.1 e SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Inspeção <a name = "inspecao">
@@ -233,9 +319,15 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.3 | Adição checklist de Rich Picture, Argumentação, Backlog do Produto, Backlog da Sprint e Moscow | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.4 | Adição do planejamento e preparação | Adrianne Alves e Pedro Kelvin
 24/05/2018 | 0.5 | Atualização da tabela com divisão dos artefatos, Índice Analítico e ordenação de Modelagem de Requisitos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.6 | Correção da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.7 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.8 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
+24/05/2018 | 0.6 | Correção do planejamento com linkagens, numeração de Modelagem de Requisitos e numeração de Intencional | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.7 | Marcação do checkbox de nomes diferentes, Fluxos Alternativos com a numerações erradas e correção do estilo em Especificações dos Casos de Uso | Mateus de Oliveira e Vinícius Cantuária
+25/05/2018 | 0.8 | Correção Verificação e Inspeção | Adrianne Alves
+09/06/2018 | 0.9 | Adição da metodologia e referências | Adrianne Alves
+09/06/2018 | 0.10 | Correção do índice analítico, planejamento e preparação | Adrianne Alves
+09/06/2018 | 0.11 | Adição da visão geral e tópico de aplicação da inspeção | Adrianne Alves
+09/06/2018 | 0.12 | Conclusão da aplicação dos checklists (relação de correções a serem feitas) e correção ortográfica | Adrianne Alves
+10/06/2018 | 0.13 | Correção Verificação e Inspeção do Cenário | Matheus Roberto
+11/06/2018 | 0.14 | Correção Verificação e Inspeção do MoSCoW | Mateus Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 
@@ -246,6 +338,19 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista do documento Léxicos, Cenários, NFR Framework e iStar | Victor Leite e Mateus Roberto
 24/05/2018 | 0.3 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
 24/05/2018 | 0.4 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+09/06/2018 | 0.5 | Adição da metodologia e referências | Adrianne Alves
+09/06/2018 | 0.6 | Correção do índice analítico e melhora da navegabilidade | Adrianne Alves
+09/06/2018 | 0.7 | Correção do ponto de vista de Rich Picture, argumentação e moscow | Adrianne Alves
+09/06/2018 | 0.8 | Adição do colapso de pontos de vistas RichPicture, argumentação e moscow | Adrianne Alves
+10/06/2018 | 0.9 | Correção do ponto de vista de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 0.10 | Adição de novos pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 0.11 | Adição do colapso de pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 0.12 | Correção do ponto de vista de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
+10/06/2018 | 0.13 | Adição de novos pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
+10/06/2018 | 0.14 | Adição do colapso de pontos de vistas de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
+10/06/2018 | 0.15 | Adição de ponto de vista do iStar e NFR | Adrianne Alves
+10/06/2018 | 0.16 | Adição do colapso de pontos de vistas do backlog da sprint, iStar e NFR| Adrianne Alves
+10/06/2018 | 0.17 | Correção da metodologia | Adrianne Alves
 
 # Backward From <a name = "bf">
 
