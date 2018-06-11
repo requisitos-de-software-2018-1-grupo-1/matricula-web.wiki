@@ -15,7 +15,7 @@
       - 1.6.1 [Resultado Obtido](#resultado5analise)
     - 1.7 [Visualizar Fluxo do Curso](#analiseprotocolo06)
       - 1.7.1 [Resultado Obtido](#resultado6analise)
-  - 7 [Referências](#inspecReferencias)
+  - 3 [Referências](#inspecReferencias)
 
 ## 1 Análise de Protocolo <a name="analiseProtocolo"></a>
 
