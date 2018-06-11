@@ -95,6 +95,7 @@ Data | Versão | Descrição | Autor
 11/06/2018 | 0.13 | Adição do índice de Storyboard | Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.14 | Adição do Storyboard de Visualizar Saldo RU  | Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.15 | Adição do Storyboard de Visualizar IRA  | Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.16 | Adição do Storyboard de Trancamento de Disciplina  | Mateus de Oliveira e Vinicius Cantuária
 
 # Entrevista <a name="entrevista"></a>
 
