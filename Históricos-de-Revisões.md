@@ -380,3 +380,4 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.5 | Adição de Fprward From de 29 até 35 | Mateus de Oliveira
 06/06/2018 | 0.6 | Adição da versão 2 do Forward From| Pedro Kelvin
 10/06/2018 | 0.7 | Versão 2 mais estável | Pedro Kelvin
+10/06/2018 | 0.8 | Criação da Versão 3 | Pedro Kelvin
