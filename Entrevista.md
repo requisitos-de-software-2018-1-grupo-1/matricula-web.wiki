@@ -276,10 +276,6 @@ Número | Requisito
 18 | O usuário deve ser capaz de visualizar histórico escolar
 19 | O usuário deve ser capaz de visualizar histórico escolar
 
-
-
-
-
 [Retornar ao Índice](#indiceEntrevista)
 
 #### 3 Referências <a name="entrevistasReferencias"></a>
