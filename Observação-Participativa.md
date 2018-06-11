@@ -184,7 +184,63 @@ ID | Descrição | Identificador | Comentário
 
 ## 1.4 Resultado <a name="resultadoObservacao"></a>
 
+Identificador | Descrição | Comentário
+-- | -- | -- 
+1 | O usuário deve ser capaz de escolher o ensino superior |
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria |
+3 | O usuário deve ser capaz de pesquisar matérias dos cursos | 
+4 | O usuário deve ser capaz de visualizar os cursos de um campus específico à qualquer momento | Ver quantidade, turno e modalidade
+5 | O usuário deve ser capaz de selecionar um curso de um campus específico |
+6 | O usuário deve ser capaz de visualizar informações básicas do curso selecionado |
+7 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado |
+8 | O usuário deve ser capaz de visualizar informações da disciplina selecionada |
+9 | O usuário deve ser capaz de visualizar as ofertas da disciplina selecionada | Ver departamento a que pertence, código, créditos, nome, turmas disponíveis. Número de vagas, turno, horário/local,professor, reserva para um curso
+10 | O usuário deve ser capaz de visualizar o currículo do curso selecionado | código do curso, habilitação, Nível, currículo vigente, reconhecimento pelo MEC, duração , créditos por período, permanência semestral, créditos totais, módulo livre.
+11 | O usuário deve ser capaz de visualizar informações gerais do curso selecionado | ver código, número de habilitações , informações sobre permanência, créditos e portaria de reconhecimento
+12 | O usuário deve ser capaz de visualizar as disciplinas obrigatórias, optativas e enfáticas do curso selecionado |
+13 | O usuário deve ser capaz de selecionar uma disciplina do curso selecionado |
+14 | O usuário deve ser capaz de visualizar os departamentos de um campus específico à qualquer momento | Ver número de departamentos existentes, código, sigla e denominação dos departamentos
+15 | O usuário deve ser capaz de selecionar um departamento de um campus específico |
+16 | O usuário deve ser capaz de visualizar as disciplinas do departamento selecionado |
+17 | O usuário deve ser capaz de fazer _login_ no sistema |
+18 | O usuário deve ser capaz de fazer _logout_ no sistema | Deslogar, voltar ao estado de visitante do sistema
+19 | O usuário deve fazer confirmação de usuário por reCAPTCHA para fazer _login_ |
+20 | O usuário deve ser capaz de fazer solicitação de nova senha |
+21 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial |
+22 | O usuário deve ser capaz de visualizar saldo no RU | 
+23 | O usuário deve ser capaz de visualizar seus dados pessoais | nome, mãe, pai, data de nascimento, Nacionalidade, semestre de ingresso, forma de ingresso, matrícula, curso, habilitação, grau, portaria de reconhecimento
+24 | O usuário deve ser capaz de editar seu endereço, telefone e raça/cor |
+25 | O usuário deve ser capaz de visualizar sua grade horária |
+26 | O usuário deve ser capaz de imprimir sua grade horária |
+27 | O usuário deve ser capaz de visualizar seu histórico escolar | Disciplina (código, descrição,departamento), menção, crédito [ área concentrada (OBR, OPT), domínio conexo( OBR, OPT), módulo livre das disciplinas por período.
+28 | O usuário deve ser capaz de imprimir seu histórico escolar |
+29 | O usuário deve ser capaz de visualizar seu quadro resumo | disciplinas por periodo, créditos cursados e recomendados
+30 | O usuário deve ser capaz de imprimir seu quadro resumo |
+31 | O sistema deve ofertar disciplinas ao usuário | Nome, código e turma das disciplinas ofertadas de acordo ao perfil do aluno
+32 | O usuário deve ser capaz de se matricular em disciplinas |  Adicionar disciplinas por código, definir prioridade e turma
+33 | O usuário deve ser capaz de visualizar o resultado de matrículas nas matérias <a name = "resultado"> | Nome, código das disciplinas,turma, etapa e situação (matriculado, processando, não matriculado)
+34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado | Retirar matrícula de disciplinas durante perído de reajuste
+35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado | Trancar ou desistir da matrícula em uma disciplina após período de ajuste
+36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula | Tranca assim que clicar na opção
+37 | O usuário deve ser capaz de Solicitar Diploma |  Precisa ser possível formando (semestre que está cursando)	
+38 | O usuário deve ser capaz de Imprimir o resultado da sua matrícula | 
+39 | O usuário deve ser capaz de confirmar participação na lista de espera | 
+40 | O usuário deve ser capaz de confirmar matrícula em uma disciplina |
+41 | O usuário deve ser capaz de retirar matrícula em uma disciplina |
+42 | O usuário deve ser capaz de pesquisar aluno não atendido por falta de vaga | Busca por nome
+43 | O usuário deve ser capaz de Ver os alunos não atendidos por falta de vagas em uma disciplina | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR, se já se matriculou em outra turma e desistente 
+44 | O usuário deve ser capaz de pesquisar por departamento de um campus | Pesquisar por código e denominação
+45 | O usuário deve ser capaz de ver o fluxo de uma habilitação | Ver fluxo de um curso : matérias por período, quantidade de créditos deste. Ver prioridade, tipo, departamento, código, nome, créditos de uma matéria
+46 | O usuário deve ser capaz de pesquisar por um curso em um campus | Buscar curso por código ou denominação, dentro de um campus
+47 | O usuário deve ser capaz de ver as menções das disciplinas já cursadas | SR, II , MI, MM , MS, SS
+48 | O usuário deve ser capaz de visualizar alunos não atendidos por falta de vaga em uma disciplina | número de alunos, departamento, denominação, código, créditos da disciplina, turmas e vagas solicitadas, número do aluno, nome, curso, turmas solicitadas, modalidade, créditos a obter, se teve SR, se já se matriculou em outra turma e desistente
+49 | O usuário deve ser capaz de pesquisar por alunos não atendido por falta de vaga em uma disciplina | Busca por nome
+50 | O usuário deve ser capaz de visualizar disciplinas em que está matriculado | código,disciplina, turma, professor
+51 | O sistema deve fornecer a grade horária do aluno de acordo às disciplinas em curso | nome do aluno, numeromatrícula, grade (horario X dias )
+52 | O sistema deve fornecer o semestre atual ao aluno | 
+53 | O usuário deve ser capaz de visualizar os campus da universidade | 
 
+[<-](#indiceObservacao)
 
 ***
 
