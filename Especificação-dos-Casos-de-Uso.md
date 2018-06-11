@@ -1,5 +1,24 @@
 [Histórico de Versões](Históricos-de-Revisões#especificacaoCasosUso)
 
+## Índice Analítico <a name = "indiceespecificacao"></a>
+  - 1 [Especificação dos Casos de Uso](#especificacao)
+    - 1.1 [Metodologia](#metodologiaespecificacao)
+    - 1.2 [Relação de Casos de Uso abordados](#table)
+    - 1.3 [Especificação](#especificacao)
+  - 2 [Referências](#especificacaoReferencias)
+
+## 1 Especificação dos Casos de Uso <a name="especificacao"></a>
+
+Consiste em um documento em que é feito o detalhamento dos casos de uso do sistema, de modo a contemplar os fluxos naturais e os fluxos alternativos decorrentes destes. Envolve descrição, atores, pré-condições e os fluxos, consistindo em uma maneira mais completa, no modelo tradicionais de relatar o funcionamento do sistema.
+
+### 1.1 Metodologia <a name="metodologiaespecificacao"></a>
+
+Para a elaboração desse documento a equipe utilizou os requisitos levantados e a relação dos casos de uso expressos no diagrama. Foram divididos entre todos os membros da equipe de maneira que cada pessoa colaborasse com uma parte do documento. Após a conclusão, um componente da equipe poderia revisar a parte realizada pelo outro e em casos de dúvidas reportar para o restante da equipe. Os casos de uso contemplados nesse documento estão relacionados na tabela abaixo.
+
+[<--](#indiceespecificacao)
+
+### 1.2 Relação de Casos de Uso abordados
+
 ID <a name="table"></a>| Título
 -- | --
 [UC01](#UC01) | Matricular em Disciplina
@@ -26,6 +45,10 @@ ID <a name="table"></a>| Título
 [UC22](#UC22) | Imprimir Quadro Resumo
 [UC23](#UC23) | Resolver _reCAPTCHA_
 
+[<--](#indiceespecificacao)
+
+# 1.3 Especificação <a name="especificacao"></a>
+
 ## [UC01](#table) - Matricular em Disciplina <a name="UC01"></a>
 
 ### 1. Descrição
@@ -42,6 +65,8 @@ ID <a name="table"></a>| Título
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
   * Deve haver vaga nas turmas da disciplina de interesse;
   * Aluno deve estar logado no sistema.
+
+[<--](#indiceespecificacao)
 
 ### 4. Fluxo Principal
 
@@ -65,6 +90,8 @@ ID <a name="table"></a>| Título
   2. Aluno clica em enviar solicitação.
   3. Sistema apresenta mensagem de solicitação realizada com sucesso.
   4. O caso de uso se encerra.
+
+[<--](#indiceespecificacao)
 
   5.2 FA02 <a name = "FA02"> - Adicionar Disciplina
 
@@ -94,6 +121,8 @@ ID <a name="table"></a>| Título
   4. Coordenador matricula o aluno através do SIGRA
   5. Aluno consulta Resultado e observa que foi matriculado.
 
+[<--](#indiceespecificacao)
+
 ### 6. Fluxo de Excessão
 
   6.1 FE01 <a name = "FE01"> - Erro ao solicitar Disciplina
@@ -107,6 +136,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O sistema apresentar mensagem informando sucesso na matrícula do aluno.
+
+[<--](#indiceespecificacao)
 
 ## [UC02](#table) - Solicitar Diploma <a name="UC02"></a>
 
@@ -136,6 +167,8 @@ ID <a name="table"></a>| Título
   4. Sistema apresenta mensagem de solicitação realizada com sucesso.
   5. O caso de uso se encerra.
 
+[<--](#indiceespecificacao)
+
 ### 5. Fluxos Alternativos
 
   * Não se aplica.
@@ -159,6 +192,8 @@ ID <a name="table"></a>| Título
 
   * Objetiva desfazer vínculo do aluno com a universidade durante o semestre letivo.
 
+[<--](#indiceespecificacao)
+
 ### 2. Atores
 
   * Aluno
@@ -179,6 +214,8 @@ ID <a name="table"></a>| Título
   3. Aluno clica em Tracamento Geral;
   4. Sistema apresenta mensagem de Trancamento Realizado com sucesso.
   5. Caso de Uso se encerra.
+
+[<--](#indiceespecificacao)
 
 ### 5. Fluxos Alternativos
 
@@ -201,6 +238,8 @@ ID <a name="table"></a>| Título
 ### 2. Atores
 
   * Aluno
+
+[<--](#indiceespecificacao)
 
 ### 3. Pré Condições
 
@@ -228,6 +267,8 @@ ID <a name="table"></a>| Título
   2. Aluno não vê o saldo no campo superior esquerdo, ao lado da foto;
   2. Sistema substitui por mensagem "Visualizar Saldo"
   3. Caso de Uso se Encerra.
+
+[<--](#indiceespecificacao)
 
 ### 7. Pós Condições
 
@@ -260,6 +301,8 @@ ID <a name="table"></a>| Título
   4. Aluno visualiza disciplinas ofertadas.
   5. Caso de Uso se encerra.
 
+[<--](#indiceespecificacao)
+
 ### 5. Fluxos Alternativos
 
   5.1 FA05 <a name = "FA05"> - Pesquisar campus
@@ -288,6 +331,8 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
+[<--](#indiceespecificacao)
+
 ### 7. Pós Condições
 
   * O sistema apresentar a listagem das disciplinas ofertadas.
@@ -307,6 +352,8 @@ ID <a name="table"></a>| Título
   * Aluno deve possuir vínculo de graduação ou pós graduação com a instituição;
   * Aluno deve estar logado;
   * Aluno precisa ter requisitado matricula na disciplina que não tem vaga;
+
+[<--](#indiceespecificacao)
 
 ### 4. Fluxo Principal
 
@@ -329,6 +376,8 @@ ID <a name="table"></a>| Título
   1. O aluno clica em recusar lista
   2. Caso de Uso se encerra.
 
+[<--](#indiceespecificacao)
+
 ### 6. Fluxo de Excessão
 
   * Não se aplica.
@@ -346,6 +395,8 @@ ID <a name="table"></a>| Título
 ### 2. Atores
 
   * Aluno
+
+[<--](#indiceespecificacao)
 
 ### 3. Pré Condições
 
@@ -374,6 +425,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O aluno ter visualizado seus dados com sucesso.
+
+[<--](#indiceespecificacao)
 
 ## [UC08](#table) - Trancar disciplina <a name="UC08"></a>
 
@@ -407,6 +460,8 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
+[<--](#indiceespecificacao)
+
 ### 6. Fluxo de Excessão
 
   6.1 FE04 - Erro ao tentar trancar disciplina
@@ -420,6 +475,7 @@ ID <a name="table"></a>| Título
 
   * O aluno estará desmatriculado de uma disciplina
 
+[<--](#indiceespecificacao)
 
 ## [UC09](#table) - Realizar Logout do Sistema <a name="UC09"></a>
 
@@ -456,6 +512,7 @@ ID <a name="table"></a>| Título
 
 * O aluno está deslogado do sistema.
 
+[<--](#indiceespecificacao)
 
 ## [UC10](#table) - Visualizar Disciplina <a name="UC10"></a>
 
@@ -526,6 +583,8 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
+[<--](#indiceespecificacao)
+
 ## [UC11](#table) - Visualizar IRA <a name="UC11"></a>
 
 ### 1. Descrição
@@ -562,6 +621,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O Visualização do Índice de Rendimento Acadêmico do aluno.
+
+[<--](#indiceespecificacao)
 
 ## [UC12](#table) - Retirar disciplina <a name="UC12"></a>
 
@@ -615,6 +676,8 @@ ID <a name="table"></a>| Título
 
   * O aluno irá conseguir retirar a matrícula indesejada.
 
+[<--](#indiceespecificacao)
+
 ## [UC13](#table) - Visualizar Resultado da matrícula <a name="UC13"></a>
 
 ### 1. Descrição
@@ -656,6 +719,8 @@ ID <a name="table"></a>| Título
 
   * O aluno irá conseguir visualizar o resultado das suas tentativas de matrícula.
 
+[<--](#indiceespecificacao)
+
 ## [UC14](#table) - Visualizar Histórico Escolar <a name="UC14"></a>
 
 ### 1. Descrição
@@ -693,6 +758,8 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
+[<--](#indiceespecificacao)
+
 ## [UC15](#table) - Visualizar Quadro Resumo <a name="UC15"></a>
 
 ### 1. Descrição
@@ -729,6 +796,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós-Condições
 
   * Não se aplica.
+
+[<--](#indiceespecificacao)
 
 ## [UC16](#table) - Selecionar Nível Superior <a name="UC16"></a>
 
@@ -773,6 +842,8 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
+[<--](#indiceespecificacao)
+
 ## [UC17](#table) - Visualizar Curso <a name="UC17"></a>
 
 ### 1. Descrição
@@ -811,6 +882,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós-Condições
 
   * Não se aplica.
+
+[<--](#indiceespecificacao)
 
 ## [UC18](#table) - Realizar Login do Sistema <a name="UC18"></a>
 
@@ -861,6 +934,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós-Condições
 
   * Não se aplica.
+
+[<--](#indiceespecificacao)
 
 ## [UC19](#table) - Confirmar cadastro no Matricula Web <a name="UC19"></a>
 
@@ -921,6 +996,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O sistema salvar as alterações feitas pelo aluno.
+
+[<--](#indiceespecificacao)
 
 ## [UC20](#table) - Recuperar Senha <a name="UC20"></a>
 
@@ -988,6 +1065,8 @@ ID <a name="table"></a>| Título
 
   * O sistema deve enviar email com a senha atual do aluno, ou redefenir uma nova.
 
+[<--](#indiceespecificacao)
+
 ## [UC21](#table) - Editar Dados Pessoais <a name="UC21"></a>
 
 ### 1. Descrição
@@ -1028,6 +1107,8 @@ ID <a name="table"></a>| Título
 
   * O sistema deve guardar as novas informações enviadas pelo aluno.
 
+[<--](#indiceespecificacao)
+
 ## [UC22](#table) - Imprimir Quadro Resumo <a name="UC22"></a>
 
 ### 1. Descrição
@@ -1065,6 +1146,8 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O sistema deve abrir a página de impressão do sistema operacional.
+
+[<--](#indiceespecificacao)
 
 ## [UC23](#table) - Resolver _reCAPTCHA_ <a name="UC23"></a>
 
@@ -1108,3 +1191,9 @@ ID <a name="table"></a>| Título
 ### 7. Pós Condições
 
   * O sistema deve permitir que o usuário faça o login.
+
+[<--](#indiceespecificacao)
+
+## 2 Referências <a name="especificacaoReferencias"></a>
+
+* [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 13. 2018. 40 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
