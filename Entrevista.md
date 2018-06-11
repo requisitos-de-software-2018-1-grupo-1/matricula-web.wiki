@@ -17,12 +17,9 @@
     - 1.5 [Entrevista com Funcionário SAA](#entrevista04)
       - 1.5.1 [Questões](#questoesEntrevista4)
       - 1.5.2 [Resultado Obtido](#resultado4entrevista)
-    - 1.6 [Entrevista com Aluno de Graduação](#entrevista05)
+    - 1.6 [Entrevista com Alunos da UnB](#entrevista05)
     - 1.6.1 [Questões](#questoesEntrevista5)
     - 1.6.2 [Resultado Obtido](#resultado5entrevista)
-    - 1.7 [Entrevista com Aluno de Recem Formado](#entrevista06)
-    - 1.7.1 [Questões](#questoesEntrevista6)
-    - 1.7.2 [Resultado Obtido](#resultado6entrevista)
   - 2 [Resultado](#resultadoEntrevistas)
   - 3 [Referências](#entrevistasReferencias)
 
