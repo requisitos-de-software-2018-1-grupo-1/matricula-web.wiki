@@ -13,6 +13,13 @@ O diagrama de Casos de Uso do MW desenvolvido por toda equipe encontra-se [aqui]
 
 ## 1 Diagrama de Casos de Uso <a name="diagrama"></a>
 
+Casos de uso, também conhecidos como diagramas comportamentais na notação UML, são usados para descrever ações que espera-se que um sistema desenvolva. Cada caso de uso, nesses termos, possui algum valor para o sistema ou o ator que o execute. Existem alguns aspectos a respeito de Diagramas de Casos de Uso que devem ser considerados:
+
+* Elipses representam ações
+* Atores são bonecos ou sistemas
+* As relações entre as elipses se dão por setas de extend ou include
+* Pode ser representada cardinalidade nas relações
+
 ### 1.1 Metodologia <a name="metodologiadiagrama"></a>
 
 ID<a name="tableDiagrama"></a> | Título
@@ -38,7 +45,7 @@ ID<a name="tableDiagrama"></a> | Título
 
 ![Imagem ampliada](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
 
-## 2 [Referências](#diagramasReferencias)
+## 2 Referências <a name="diagramasReferencias"></a>
 
 * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 13. 2018. 40 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
