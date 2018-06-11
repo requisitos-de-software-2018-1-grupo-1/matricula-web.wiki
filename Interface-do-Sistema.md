@@ -9,7 +9,9 @@ Este documento reflete as funcionalidades do sistema após todas as elicitaçõe
 #### US05
 #### US06
 #### US07
-![]([Imgur](https://i.imgur.com/beddbu4.png))
+
+![Imgur](https://i.imgur.com/beddbu4.png)
+
 #### US08
 #### US09
 #### US10
