@@ -44,8 +44,6 @@ RQ41 | Visualizar o site geral da UnB | [US41](História-de-Usuário#us40) | Alu
 RQ42 | Solicitar o diploma| [US42](História-de-Usuário#us40) e [UC02](Especificação-dos-Casos-de-Uso#US02) | Aluno | [Rich Picture](Rich-Picture#aluno-de-graduação--) e [Observação Participativa](Observação-Participativa)
 RQ43 | Matricular em Disciplina | [UC01](Especificação-dos-Casos-de-Uso#US01) | Aluno | [Rich Picture](Rich-Picture#aluno-de-graduação--) e [Observação Participativa](Observação-Participativa)
 RQ44 | Visualizar IRA | [UC11](Especificação-dos-Casos-de-Uso#US11) | Aluno | [Rich Picture](Rich-Picture#rich-picture-geral-) e [Observação Participativa](Observação-Participativa)
-RQ45 | Visualizar Quadro Resumo | [UC15](Especificação-dos-Casos-de-Uso#US15) | Aluno | [Rich Picture](Rich-Picture#aluno-de-graduação--)  e [Observação Participativa](Observação-Participativa)
-RQ46, Visitante | Selecionar Nível Superior | [UC16](Especificação-dos-Casos-de-Uso#US16) | Aluno | [Observação Participativa](Observação-Participativa)
-RQ47 | Confirmar Cadastro no Matrícula Web | [UC19](Especificação-dos-Casos-de-Uso#US19) | Aluno | [Observação Participativa](Observação-Participativa)
-RQ48 | Imprimir Quadro Resumo | [UC22](Especificação-dos-Casos-de-Uso#US22) | Aluno | [Rich Picture](Rich-Picture#aluno-de-graduação--) e [Observação Participativa](Observação-Participativa)
-### 
+RQ45 | Selecionar Nível Superior | [UC16](Especificação-dos-Casos-de-Uso#US16) | Aluno | [Observação Participativa](Observação-Participativa)
+RQ46 | Confirmar Cadastro no Matrícula Web | [UC19](Especificação-dos-Casos-de-Uso#US19) | Aluno | [Observação Participativa](Observação-Participativa)
+RQ47 | Imprimir Quadro Resumo | [UC22](Especificação-dos-Casos-de-Uso#US22) | Aluno | [Rich Picture](Rich-Picture#aluno-de-graduação--) e [Observação Participativa](Observação-Participativa)
