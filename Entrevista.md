@@ -39,7 +39,7 @@ ID<a name="table"></a> | Título
 [E3](#entrevista03) | Entrevista com Coordenador
 [E4](#entrevista04) | Entrevista com Funcionário SAA
 [E5](#entrevista05) | Solicitar diploma
-[Resultados](#resultado) | Resultados das entrevistas
+[Resultados](#resultadoEntrevistas) | Resultados das entrevistas
 
 Deve-se salientar que não foi possível executar todas elas devido à dependência de terceiros.
 
