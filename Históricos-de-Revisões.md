@@ -116,6 +116,8 @@ Data | Versão | Descrição | Autor
 07/06/2018 | 0.5 | Questionário sobre identificação de problemas com a matrícula do Matrícula Web | Matheus Roberto
 10/06/2018 | 0.6 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 10/06/2018 | 0.7 | Adição do resultado do questionário de recargado R.U | Adrianne Alves e Mateus de Oliveira
+10/06/2018 | 0.8 | Adição da metodologia adotada pela equipe e referências | Adrianne Alves 
+10/06/2018 | 0.9 | Correção do índice  | Adrianne Alves
 
 # MoSCoW <a name="moscow"></a>
 
