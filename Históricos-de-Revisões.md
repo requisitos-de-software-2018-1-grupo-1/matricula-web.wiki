@@ -326,7 +326,8 @@ Data | Versão | Descrição | Autor |
 09/06/2018 | 0.10 | Correção do índice analítico, planejamento e preparação | Adrianne Alves
 09/06/2018 | 0.11 | Adição da visão geral e tópico de aplicação da inspeção | Adrianne Alves
 09/06/2018 | 0.12 | Conclusão da aplicação dos checklists (relação de correções a serem feitas) e correção ortográfica | Adrianne Alves
-10/06/2018 | 0.13 | Correção Verificação e Inspeção | Matheus Roberto
+10/06/2018 | 0.13 | Correção Verificação e Inspeção do Cenário | Matheus Roberto
+11/06/2018 | 0.14 | Correção Verificação e Inspeção do MoSCoW | Mateus Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 
