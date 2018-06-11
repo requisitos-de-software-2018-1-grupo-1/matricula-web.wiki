@@ -178,6 +178,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.1 | Adição do Diagrama de Casos de Uso do Matrícula Web | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 11/06/2018 | 0.2 | Adição do Diagrama de Casos de Uso do Visitante | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.3 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.4 | Adição do Diagrama de Casos de Uso do Visualizar Disciplina | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 
 
 # Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
