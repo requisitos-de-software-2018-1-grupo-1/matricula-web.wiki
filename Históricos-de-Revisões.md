@@ -226,6 +226,8 @@ Data | Versão | Descrição | Autor
 24/04/2018 | 0.2 | Adição do tema Oferta | Matheus Roberto
 25/04/2018 | 0.3 | Adição do tema Matrícula, épico 1 | Vinícius Cantuária
 25/04/2018 | 0.4 | Adição do tema Autenticação | Pedro Kelvin
+10/06/2018 | 0.5 | Adição do tema Matrícula, épico 2 | Mateus de Oliveira
+10/06/2018 | 0.6 | Adição do tema Relatórios | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin
 
 # Backlog do Produto <a name = "backlogProduto">
 
