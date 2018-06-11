@@ -10,6 +10,10 @@ Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferên
 
 Para realizar a observação participativa com relação ao matrícula web, é necessário acessar o site [matriculaweb.unb.br](https://matriculaweb.unb.br/) e possuir acesso ao perfil de aluno disponibilizado pela plataforma. Entretanto, no perfil de visitante não é preciso nenhum dado de login. Abaixo segue a avaliação sob a perspectiva dos diferentes membros da equipe.
 
+## Metodologia 
+
+A execução da observação observativa foi condicionada à todos os membros, a fim de adquirir uma primeira relação dos requisitos elicitados. Dessa maneira, não houve divisão de tarefas, os membros que se sentiram confortáveis para desempenhar essa atividade a fizeram e por fim, foi feita a condensação de ambos os resultados. Esse colapso deu origem à primeira lista de Requisitos.
+
 ## Versão catalogada 1
 
 Esta versão é composta pela aplicação da observação participativa no Matrícula Web, pelo aluno **Vinícius Cantuária**, afim de obter os requisitos funcionais relacionados à plataforma.
