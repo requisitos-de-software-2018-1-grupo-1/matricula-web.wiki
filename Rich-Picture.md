@@ -157,6 +157,12 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 ![Imgur](https://i.imgur.com/vCzV8Qx.png?1)
 
+
+[Ampliar imagem](https://i.imgur.com/vCzV8Qx.png?1)
+
+
+
+
 [<--](#Richs)
 
 #### 2 Referências <a name="diagramasReferencias"></a>
