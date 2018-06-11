@@ -68,7 +68,8 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.9 | Adição de resultado da Análise de Protocolo Editar dados pessoais | Matheus Roberto
 10/06/2018 | 0.10 | Análise de protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e Matheus Roberto
 10/06/2018 | 0.11 | Adição de resultado da Análise de Protocolo Visualizar Saldo RU e Sair do Sistema | Mateus de Oliveira e  Matheus Roberto
-
+10/06/2018 | 0.2 | Correção do índice e melhora na navegabilidade | Adrianne Alves
+10/06/2018 | 0.3 | Adição da metodologia | Adrianne Alves
 
 # Storytelling <a name="storytelling"></a>
 
