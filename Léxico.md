@@ -1,10 +1,15 @@
 [Histórico de Versões](Históricos-de-Revisões#lexico)
 
-## Sobre a Técnica
+## Índice Analítico <a name = "indicelexicos"></a>
+  - 1 [Léxico](#lexico)
+    - 1.1 [Metodologia](#metodologialexico)
+      - 1.1.1 [Índice alfabético de Léxicos](#letras)
+    - 1.2 [Cenários](#cenarios)
+  - 2 [Referências](#cenariosReferencias)
 
-Trata-se de uma técnica que procura descrever os símbolos de uma linguagem.
+## 1 Léxicos <a name="lexico"></a>
 
-O principal objetivo a ser perseguido pelos Engenheiros de Requisitos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.
+O uso de léxicos trata de uma técnica que procura descrever os símbolos de uma linguagem. O principal objetivo a ser perseguido pelos Engenheiros de Requisitos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.
 
 Cada símbolo é descrito com noção e impacto.
 
@@ -12,12 +17,16 @@ Cada símbolo é descrito com noção e impacto.
 * Impacto descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
 [[1](#referencias)]
 
-## Aplicação da Técnica
+[<--](#indicelexicos)
 
-A equipe se dividiu de modo que contemplasse o maior número de léxicos possíveis, assim, segue abaixo os léxicos.
+## 1.1 Metodologia <a name="metodologialexico"></a>
 
-### Letras <a name="letras">
+A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao processo de produção dos cenários, de modo que a equipe se reuniu presencialmente e realizou a listagem do maior número de léxicos que pudessem recordar. Estabeleceu-se então que cada membro ficaria com cerca de 10 termos. Essa metodologia resultou em uma variedade de léxicos conforme pode ser observado nos tópicos a sequir.
+
+### 1.1.1 Letras <a name="letras">
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
+
+[<--](#indicelexicos)
 
 ### [A](#letras)
 
@@ -43,6 +52,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Aluno pode [matricular-se](#matricular) em no mínimo 16 [créditos](#creditos) e no máximo em 32 [créditos](#creditos) por [semestre](#semestre).
 | Aluno pode realizar até 2 [trancamentos gerais](#trancamento-geral) no período de seu [curso](#curso).
 
+[<--](#indicelexicos)
+
 | Aluno não atendido <a name="alunonaoatendido"></a>|
 | -- |
 | **Classificação**
@@ -51,6 +62,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 |[Alunos](#aluno) que não conseguiram fazer sua [matrícula](#matricula) por falta de vaga
 | **Impacto**
 |[Alunos](#aluno) são colocados imediatamente na [lista de espera](#listadeespera) quando não são atendidos.
+
+[<--](#indicelexicos)
 
 | Atividade Complementar <a name="atividadecomplementar"></a>|
 | -- |
@@ -63,6 +76,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
 | Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade complementar no sistema.
 
+[<--](#indicelexicos)
+
 | Atividade de Extensão <a name="atividadedeextensao"></a>|
 | -- |
 | **Classificação**
@@ -73,6 +88,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Aluno](#aluno) participa de projeto de extensão e solicita concessão de créditos.
 | [Coordenador](#coordenador) avalia a atividade que o [aluno](#aluno) realizou e aprova ou não a concessão de créditos.
 | Funcionário da [secretaria](#secretaria) insere os créditos concedidos como atividade de extensão no sistema.
+
+[<--](#indicelexicos)
 
 | Autenticação <a name="autenticacao"></a>|
 | -- |
@@ -88,6 +105,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O usuário não poderá ter acesso ao sistema se a autenticação falhar
 | A autenticação exibe mensagens sobre possíveis erros
 
+[<--](#indicelexicos)
+
 | Áreas de Concentração <a name="areasdeconcentracao"></a>|
 | -- |
 | **Classificação**
@@ -98,6 +117,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Determinar o [currículo](#curriculo).
 | Determinar o [fluxo de matérias](#fluxo).
 | Limitar o escopo do [curso](#curso).
+
+[<--](#indicelexicos)
 
 ### [B](#letras)
 
@@ -112,6 +133,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | O estudante só pode [solicitar diploma](#solicitardiploma) se já tiver cursado todas as matérias do tronco comum.
 
+[<--](#indicelexicos)
+
 | Campus <a name="campus"></a>|
 | -- |
 | **Classificação**
@@ -123,6 +146,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Cada campus possuí uma localidade diferente
 
+[<--](#indicelexicos)
+
 | CC (Crédito Concedido) <a name="creditoconcedido"> |
 | -- |
 | **Classificação**
@@ -132,6 +157,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Quando o [estudante](#estudante) apresenta TOEFL com [nota](#nota) elevada, créditos são concedidos.
 | Quando o [aluno](#aluno) comprova que participou de projeto de extensão, créditos são concedidos.
+
+[<--](#indicelexicos)
 
 | Coordenador <a name="coordenador"> |
 | -- |
@@ -152,6 +179,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 |[Aluno](#aluno) tem processos de transferência e trancamento de [matrícula](#matricula) justificado analizados pelo Coordenador.
 | O coordenador realiza o controle de professores para um [curso](#curso).
 
+[<--](#indicelexicos)
+
 | Coordenação <a name="coordenacao"> |
 | -- |
 | **Classificação**
@@ -167,6 +196,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | A [coordenação](#coordenacao) resolve problemas físicos enfrentados por professores e [alunos](#aluno) na alocação de salas.
 | Os [coordenadores](#coordenador) conseguem comunicar entre si para gerenciar o espaço físico da universidade.
 
+[<--](#indicelexicos)
+
 | Co-Requisitos da disciplina <a name="corequisitos"> |
 | -- |
 | **Classificação**
@@ -176,6 +207,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Impede a realização da função: [Matrícula em disciplina](#matricula).
 
+[<--](#indicelexicos)
+
 | Créditos a obter <a name="creditosaobter"></a>|
 | -- |
 | **Classificação**
@@ -184,6 +217,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Quantidade de [créditos](#creditosdadisciplina) que faltam para se [formar](#formado).
 | **Impacto**
 | Contabilizar a quantidade de créditos que faltam para se formar.
+
+[<--](#indicelexicos)
 
 | Créditos da Disciplina <a name="creditosdadisciplina"></a> |
 | -- |
@@ -197,6 +232,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Caso o [aluno](#aluno) não atinja o [mínimo de créditos](#creditosdadisciplina) por [período](#periodo), ela pode entrar em risco de desligamento.
 | Caso o [aluno](#aluno) não atinja o [mínimo de créditos](#creditosdadisciplina) de [matérias obrigatórias](#disciplinaobrigatorias), [optativas](#disciplinasoptativas) e de extensão, ela não poderá se [formar](#formado).
 
+[<--](#indicelexicos)
+
 | Créditos do RU <a name="creditosdoru"></a>|
 | -- |
 | **Classificação**
@@ -207,6 +244,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Pode ser trocado por uma refeição por [turno](#turno).
 
+[<--](#indicelexicos)
+
 | Créditos exigidos <a name="creditosexigidos"></a>|
 | -- |
 | **Classificação**
@@ -216,6 +255,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | Delimita um número mínimo de créditos que um [aluno](#aluno) precisa ter para se [formar](#formado)
 
+[<--](#indicelexicos)
+
 | Créditos obtidos <a name="creditosobtidos"></a>|
 | -- |
 | **Classificação**
@@ -224,6 +265,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Número total de [créditos](#creditosdadisciplina) cursados até determinado momento.
 | **Impacto**
 | Todo os créditos nas [disciplinas](#disciplinaobrigatorias) que o [aluno](#aluno) cursou até o final do semestre que se passou são contabilizados.
+
+[<--](#indicelexicos)
 
 | Currículo <a name="curriculo"></a>|
 | -- |
@@ -236,6 +279,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O usuário pode verificar todas as matérias do [curso](#curso) que ele deseja
 | Permite que o usuário planeje toda sua vida acadêmica
 
+[<--](#indicelexicos)
+
 | Curso <a name="curso"></a>|
 | -- |
 | **Classificação**
@@ -246,6 +291,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | **Impacto**
 | É necessário escolher um curso para ingressar na UNB
 | O curso definirá qual será a sua formação
+
+[<--](#indicelexicos)
 
 ### [D](#letras)
 
@@ -259,6 +306,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O endereço, telefone e raça/cor podem ser alterados.
 | Os dados pessoais precisam estar atualizados para fazer a [solicitação do diploma](#solicitardiploma).
 
+[<--](#indicelexicos)
+
 | Departamento <a name="departamento"></a>|
 | -- |
 | **Classificação**
@@ -267,6 +316,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | O departamento é uma divisão da instituição para efeitos de organização didática, científica, administrativa e de distribuição de pessoal |
 | **Impacto**
 | Cada departamento possui [cursos](#curso) de uma área específica
+
+[<--](#indicelexicos)
 
 | Disciplina <a name="disciplina"></a>|
 | -- |
@@ -286,6 +337,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | [Aluno](#aluno) pode ser aprovado ou reprovado em disciplina.
 | A reprovação de um [aluno](#aluno) por 3 vezes em uma disciplina o desliga automaticamente da UnB.
 
+[<--](#indicelexicos)
+
 | Disciplinas Obrigatórias <a name="disciplinaobrigatorias"></a> |
 | -- |
 | **Classificação**
@@ -300,6 +353,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Influencia na [prioridade](#prioridadedadisciplina) de [matrícula](#matricula).
 | Influencia na [prioridade](#prioridadedadisciplina) da [lista de espera](#listadeespera).
 
+[<--](#indicelexicos)
+
 | Disciplinas Optativas <a name="disciplinasoptativas"></a> |
 | -- |
 | **Classificação**
@@ -313,6 +368,8 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | As [disciplinas](#disciplina) optativas contribuem para a contagem de [créditos] necessários para a [obtenção de diploma].
 | As [disciplinas](#disciplina) optativas cursadas são contabilizadas no [histórico escolar].
 | As [disciplinas](#disciplina) optativas cursadas são contabilizadas no [quadro resumo](#quadroresumo).
+
+[<--](#indicelexicos)
 
 ### [E](#letras)
 
@@ -329,6 +386,7 @@ A equipe se dividiu de modo que contemplasse o maior número de léxicos possív
 | Define o escopo de uma disciplina.
 | Auxilia na decisão do [aluno](#aluno) na escolha de uma disciplina optativa.
 
+[<--](#indicelexicos)
 | EQ <a name="eq"></a> |
 | -- |
 | **Classificação**
