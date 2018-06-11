@@ -74,7 +74,8 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 1.3 | Adição da metodologia | Adrianne Alves
 10/06/2018 | 1.4 | Adição da Análise de protocolo visualizar Fluxo de um curso e do resultado desta | Adrianne Alves
 10/06/2018 | 1.5 | Adição da lista final de requisitos obtidos com a aplicação da técnica | Adrianne Alves
-12/06/2018 | 1.6 | Correção de Editar Dados Pessoais | Mateus de Oliveira, Matheus Roberto Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 1.6 | Correção de Editar Dados Pessoais | Mateus de Oliveira, Matheus Roberto Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 1.7 | Correções ortográfica | Adrianne Alves
 
 # Storytelling <a name="storytelling"></a>
 
