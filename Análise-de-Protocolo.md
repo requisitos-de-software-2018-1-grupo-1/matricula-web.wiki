@@ -44,7 +44,8 @@ ID<a name="table"></a> | Título
 [AP2](#analiseprotocolo02) | Visualização do Histórico Escolar
 [AP3](#analiseprotocolo03) | Visualização do Saldo do RU e Sair do Sistema
 [AP4](#analiseprotocolo04) | Resolver reCAPTCHA
-[AP5](#analiseprotocolo05) | Editar dados pessoais
+[AP5](#analiseprotocolo05) | Visualizar e Editar Dados Pessoais
+[AP6](#analiseprotocolo06) | Visualizar Fluxo do Curso
 
 [Retornar ao Índice](#indiceObservacao)
 
