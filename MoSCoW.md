@@ -30,24 +30,24 @@ A primeira versão do MoSCoW apresentado pela equipe contou com uma validação 
 
 Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | --
-Login no sistema | X |  |  |  
-Confirmação de login por reCaptcha |  |  |  | X
-Mensagens e/ou informações em geral na página inicial |  | X |  |  
-Aba de opções de dados |  |  |  | X
-Visualizar grade horária |  | X |  |  
-Imprimir grade horária |  |  |  | X
-Barra de pesquisa na navbar |  |  | X |  
-Menu lateral fixo com as opções Curso e Oferta |  | X |  |  
-Tabela com informações básicas/gerais do curso |  |  | X |  
-Visualizar fluxo | X |  |  |  
-Visualizar currículo | X |  |  |  
-Matricular em disciplina | X |  |  |  
-Visualizar disciplinas ofertadas | X |  |  |  
-Visualizar menções |  | X |  |  
-Gerenciar dados pessoais |  |  |  | X
-Visualizar Saldo do RU |  |  |  | X
-Visualizar histórico escolar |  | X |  |
-Trancar disciplina |  |  | X |
+[Login no sistema](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us21) | X |  |  |  
+[Confirmação de login por reCaptcha](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  |  |  | X
+[Mensagens e/ou informações em geral na página inicial](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  | X |  |  
+[Aba de opções de dados](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us26) |  |  |  | X
+[Visualizar grade horária](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us27) |  | X |  |  
+[Imprimir grade horária](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us33) |  |  |  | X
+[Barra de pesquisa na navbar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us18) |  |  | X |  
+[Menu lateral fixo com as opções Curso e Oferta](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  | X |  |  
+[Tabela com informações básicas/gerais do curso](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  |  | X |  
+[Visualizar fluxo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us36) | X |  |  |  
+[Visualizar currículo](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us37) | X |  |  |  
+[Matricular em disciplina](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us03) | X |  |  |  
+[Visualizar disciplinas ofertadas](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us01) | X |  |  |  
+[Visualizar menções](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us28) |  | X |  |  
+[Gerenciar dados pessoais](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto) |  |  |  | X
+[Visualizar Saldo do RU](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us30) |  |  |  | X
+[Visualizar histórico escolar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us31) |  | X |  |
+[Trancar disciplina](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us14) |  |  | X |
 
 ***
 
