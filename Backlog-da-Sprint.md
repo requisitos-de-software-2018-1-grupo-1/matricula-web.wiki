@@ -10,6 +10,9 @@
 * [Sprint 8](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Sprint-8)
 * [Sprint 9](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Sprint-9)
 
+* Sprint1 foi planejada por toda equipe e de 2 a 9 por **Adrianne**.
 
 ## Roamap
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/%C3%81gil/roadmap.JPG)
+
+* Roadmap desenvolvido por **Mateus Oliveira e Vinícius Cantuária**.
