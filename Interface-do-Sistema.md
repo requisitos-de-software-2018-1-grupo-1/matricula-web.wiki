@@ -62,3 +62,8 @@ Este documento reflete as funcionalidades do sistema após todas as elicitaçõe
 ![Imgur](https://i.imgur.com/zFK5GDI.png)
 #### [RQ42](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us35) <a name="RQ42"></a>
 ![Imgur](https://i.imgur.com/oeCFPwc.png)
+#### RQ45
+![Imgur](https://i.imgur.com/bJeGNsG.png)
+
+#### RQ47
+![Imgur](https://i.imgur.com/cbIHrFS.png)
