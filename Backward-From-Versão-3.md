@@ -1,5 +1,5 @@
 ID | Requisito | Documento Fonte | Stakeholders | Técnica de Elicitação
--- | -- | -- | --
+-- | -- | -- | -- | --
 RQ01 | Visualizar matérias ofertadas | [US01](História-de-Usuário#us01) | Aluno | [Rich Picture](Rich-Picture#richAlunoGraduacao), [Observação Participativa](Observação-Participativa#ObservacaoofertaIndividual) e [Entrevista](Entrevista#entrevistasDesenvolvedores)
 RQ02 | Visualizar orientações sobre o período de matrícula atual | [US02](História-de-Usuário#us02) | Aluno | [Observação Participativa](Observação-Participativa#periodoAtual)
 RQ03 | Adicionar disciplina à matrícula | [US03](História-de-Usuário#us03) | Aluno | [Rich Picture](Rich-Picture#richmatriculaAluno) e [Observação Participativa](Observação-Participativa#adicionarDisciplina)
