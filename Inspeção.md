@@ -168,12 +168,12 @@ Como dito anteriormente, a inspeção foi realizada por meio da aplicação de c
 - [ ] Todos os cenários foram adicionados.
   - [ ] Mudar a senha.
   - [ ] Reajuste com o Coordenador.
-  - [x] Filtrar Disciplina por horário disponível.
+  - [x] Filtrar Disciplina por horário disponível. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/5db19c70f044ddefb30d9df3dd5e730cb0ff836d)
   - [ ] Solicitação de mudança de curso.
   - [ ] Visualizar menções.
-  - [x] Visualizar todas as disciplinas optativas do curso.
-  - [x] Visualizar todas as disciplinas obrigatórias do curso.
-  - [x] Visualizar Fluxo.
+  - [x] Visualizar todas as disciplinas optativas do curso. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/1823415d2c97a378559496335c41f54be0867ea5)
+  - [x] Visualizar todas as disciplinas obrigatórias do curso. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/1823415d2c97a378559496335c41f54be0867ea5)
+  - [x] Visualizar Fluxo. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/1823415d2c97a378559496335c41f54be0867ea5)
   - [ ] Verificar Alunos não atendidos por falta de vagas.
   - [ ] Visualizar posição no fluxo.
   - [ ] Visualizar turno da disciplina.
@@ -184,17 +184,17 @@ Como dito anteriormente, a inspeção foi realizada por meio da aplicação de c
   - [ ] Cenário 027 -> Visualizar Dados (Sugestão: Alterar para visualizar dados pessoais).
 
 - [ ] Todas as tags para os léxicos estão presentes no cenário.
-  - [x] graduação.
-  - [x] coordenador.
-  - [x] coordenação.
-  - [x] créditos exigidos.
-  - [x] currículo.
-  - [x] disciplinas obrigatórias.
-  - [x] falta de vaga.
-  - [x] fluxo.
-  - [x] histórico escolar.
-  - [x] IRA/Índice de rendimento acadêmico.
-  - [x] lista de espera.
+  - [x] graduação. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] coordenador. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] coordenação. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] créditos exigidos. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] currículo. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] disciplinas obrigatórias. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] falta de vaga. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] fluxo. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] histórico escolar. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] IRA/Índice de rendimento acadêmico. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
+  - [x] lista de espera. [Correção](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Cen%C3%A1rio/_compare/a870100cf606ba8185affc79b05c1887e4c3805a)
   - [ ] logout.
   - [ ] oferta de disciplinas.
   - [ ] quadro de resumo.
