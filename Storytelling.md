@@ -13,6 +13,8 @@
       - 1.5.1 [Resultado Obtido](#resultado4story)
     - 1.6 [Solicitar diploma](#storytelling05)
       - 1.6.1 [Resultado Obtido](#resultado5story)
+    - 1.7 [Visuaizar horário de uma disciplina](#storytelling06)
+      - 1.7.1 [Resultado Obtido](#resultado6Story)
   - 2 [Resultado](#resultadoStory)
   - 3 [Referências](#storyReferencias)
 
@@ -187,7 +189,7 @@ Número | Requisito
 
 [<--](#indiceStorytelling)
 
-## 2 Resultado <a name="resultadoStory"></a>
+## 2 Resultado <a name="resultado5Story"></a>
 
 Número | Requisito
 -- | --
@@ -208,6 +210,65 @@ Número | Requisito
 15 | O usuário deve ser capaz de fazer o logout
 16 | O usuário deve ser capaz de solicitar um diploma
 17 | O usuário deve ser capaz de visualizar a menção
+
+### 1.7 [Ver horário da disciplina](#table) <a name="horariodisciplina"><a> <a name="storytelling06"></a>
+
+Abaixo, segue o resultado da aplicação da técnica por **Pedro Kelvin**. A persona dessa história é Joana.
+
+Joana Dark é namorada de Luiz Antônio, calouro do curso de Engenharia de Software da
+Universidade de Brasília. Ela está com uma pulga atrás da orelha por que o namorado chega tarde
+demais em casa, dizendo que fica na faculdade o dia inteiro tendo aula e que por isso chega esse
+horário. Desconfiada e querendo saber se o namorado não está mentindo, ela descobre um tal de
+Matricula Web onde ela pode ver os horários das disciplinas que ele está cursando.
+
+Ao acessar a url www.matriculaweb.unb.br ela é redirecionada para clicar em duas opções:
+“Graduação” ou “Pós-Graduação”. Sabendo que seu namorado acabou de entrar na Universidade
+ela clica em “Graduação”. Após isso aparece uma opção chamada “Curso” no canto esquerdo da
+tela e ela clica lá. Após isso ela seleciona a opção “Gama” que é onde seu namorado estudo, e logo
+em seguida aparecem todos os cursos presentes nesse campus. Sabendo o curso ela clica em
+“Engenharia de Software” e exibe uma tela com algumas informações sobre o curso que ela não
+entende muito bem. Dentre essas opções estão limite de permanência máxima e mínima,
+quantidade mínima de créditos no módulo livre, etc. Ela percebe que ainda tem que acessar mais
+opções para encontrar as disciplinas.
+
+Nesta tela ela vê duas opções além das informações citadas anteriormente: “Fluxo” e
+“Currículo”. Ela pensa qual faz mais sentido e percebe que em “Currículo” mais possivelmente é
+onde as matérias vão se encontrar. Após selecionar essa opção ela se depara com mais algumas
+informações parecidas com as citadas anteriormente e quando vai descendo o cursor da página se
+desespera com a infinidade de matérias que encontra. Ela não faz ideia de quais são, afinal, ela
+entrou no sistema justamente para saber quais as disciplinas que são cursadas no primeiro semestre.
+
+Já triste ela pensa em voltar à pagina anterior e tentar a opção fluxo para ver se tem mais
+sorte e encontrar algo lá. Dito e feito! Quando ela seleciona esta opção ela é direcionada para uma
+página onde estão todas as disciplinas cursadas em cada semestre. Logo ela abre a disciplina
+“Cálculo 1” e encontra várias informações interessantes sobre a disciplina. Fica ali um pouquinho
+lendo e depois entra em “Ver oferta”, a única opção disponível na página. Ali ela encontra muitas e
+muitas turmas da disciplina e de novo fica desesperada porque não sabe qual é. Mas logo ela
+percebe que na parte de cima de algumas disciplinas está escrito o campus ao qual ela pertence. Ela
+procura o Campus Gama e logo percebe que tem 4 turmas.
+
+Ela tenta pegar todas as disciplinas e ver as diferentes turmas e montar alguns possíveis
+horários pra ver se faz realmente sentido o namorado dela chegar tarde em casa. Por fim ela percebe
+que o coitado está realmente falando a verdade pois ele sai todos os dias as 18hrs da Universidade. 
+
+## 1.7.1 Resultado <a name="resultado6Story"></a>
+
+Número | Requisito
+-- | --
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O usuário deve ser capaz de entrar como visitante apenas
+3 | O usuário deve ser capaz de pesquisar matérias dos cursos
+4 | O usuário deve ser capaz de selecionar um curso à qualquer momento
+5 | O sistema deve exibir a tabela com informações básicas/gerais do curso selecionado
+6 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
+7 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
+8 | O usuário deve ser capaz de pesquisar por um curso
+7 | O usuário deve ser capaz de selecionar um campus a qualquer momento
+8 | O usuário deve ser capaz de visualizar os cursos de um campus
+9 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
+10 | O usuário deve ser capaz de visualizar as informações de um curso
+14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
+14 | O usuário deve ser capaz de visualizar os horários das disciplinas
 
 #### 3 Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
