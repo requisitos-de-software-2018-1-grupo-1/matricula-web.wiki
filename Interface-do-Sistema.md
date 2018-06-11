@@ -50,3 +50,13 @@ Este documento reflete as funcionalidades do sistema após todas as elicitaçõe
 ![Imgur](https://i.imgur.com/7ROkgKj.png)
 #### [US35](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us35) <a name="us35"></a>
 ![Imgur](https://i.imgur.com/rAJ3kad.png)
+#### [US36](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us36) <a name="us36"></a>
+![Imgur](https://i.imgur.com/wjwZlAT.png)
+#### [US37](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us37) <a name="us37"></a>
+![Imgur](https://i.imgur.com/xq1js4B.png)
+#### [US38](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us38) <a name="us38"></a>
+![Imgur](https://i.imgur.com/8A9uiFS.png)
+#### [US40](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us40) <a name="us40"></a>
+![Imgur](https://i.imgur.com/zFK5GDI.png)
+#### [US42](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us35) <a name="us42"></a>
+![Imgur](https://i.imgur.com/oeCFPwc.png)

@@ -87,8 +87,8 @@ Data | Versão | Descrição | Autor
 07/06/2018 | 0.7 | Adição do Storytelling e Pré-Rastreabilidade de Ver grade horária  | Matheus Roberto
 08/06/2018 | 0.8 | Adição do Storytelling de Solicitar Diploma  | Mateus de Oliveira
 10/06/2018 | 0.9 | Adição do índice e melhora na navegabilidade | Matheus Roberto
-10/06/2018 | 1.0 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
-10/06/2018 | 1.1 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
+10/06/2018 | 0.10 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
+10/06/2018 | 0.11 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
 
 # Entrevista <a name="entrevista"></a>
 
@@ -154,6 +154,7 @@ Data | Versão | Descrição | Autor |
 18/04/2018 | 0.12 | Correção dos Cenários 25, 26 e 30 | Victor Leite
 23/05/2018 | 0.13 | Adição dos Cenários de 30 até 32 | Matheus Roberto e Victor Leite
 10/06/2018 | 0.14 | Adição do Cenário 34 | Matheus Roberto
+17/04/2018 | 0.11 | Melhora da navegabilidade e adição do índice analítico básico| Adrianne Alves da Silva
 
 # Léxico <a name="lexico"></a>
 
@@ -174,6 +175,7 @@ Data | Versão | Descrição | Autor |
 12/04/2018 | 0.12 | Correção da ordem e de Léxicos | Vinícius Cantuária
 10/06/2018 | 0.13 | Adição de classificações | Vinícius Cantuária
 10/06/2018 | 0.14 | Adição de sinônimos em alguns léxicos | Matheus Roberto
+10/06/2018 | 0.2 | Adição de índice analítico, correção de metodologia, melhora da navegabilidade e organização | Adrianne Alves
 
 # Diagrama de Casos de Uso <a name = "diagramaCasosUso">
 
@@ -184,7 +186,6 @@ Data | Versão | Descrição | Autor |
 11/06/2018 | 0.2 | Adição do Diagrama de Casos de Uso do Visitante | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.3 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.4 | Adição do Diagrama de Casos de Uso do Visualizar Disciplina | Mateus de Oliveira, Matheus Roberto e Pedro Kelvin
-
 
 # Especificação dos Casos de Uso <a name = "especificacaoCasosUso">
 
@@ -365,8 +366,9 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.4 | Adição de Backward From de 22 até 28 | Vinícius Cantuária
 06/06/2018 | 0.5 | Adição de Backward From de 15 até 21 | Pedro Kelvin
 06/06/2018 | 0.6 | Adição de Backward From de 29 até 35 | Mateus de Oliveira
-06/06/2018 | 0.7 | Adição da versão 2 do Backward From| Pedro Kelvin
-07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27| Pedro Kelvin
+06/06/2018 | 0.7 | Adição da versão 2 do Backward From | Pedro Kelvin
+07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27 | Pedro Kelvin
+11/06/2018 | 0.9 | Adição da versão 3 do Backward From|  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Forward From <a name = "ff">
 
