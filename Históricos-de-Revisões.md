@@ -175,6 +175,7 @@ Data | Versão | Descrição | Autor |
 12/04/2018 | 0.12 | Correção da ordem e de Léxicos | Vinícius Cantuária
 10/06/2018 | 0.13 | Adição de classificações | Vinícius Cantuária
 10/06/2018 | 0.14 | Adição de sinônimos em alguns léxicos | Matheus Roberto
+10/06/2018 | 0.2 | Adição de índice analítico, correção de metodologia, melhora da navegabilidade e organização | Adrianne Alves
 
 # Diagrama de Casos de Uso <a name = "diagramaCasosUso">
 
