@@ -17,6 +17,12 @@
     - 1.5 [Entrevista com Funcionário SAA](#entrevista04)
       - 1.5.1 [Questões](#questoesEntrevista4)
       - 1.5.2 [Resultado Obtido](#resultado4entrevista)
+    - 1.6 [Entrevista com Aluno de Graduação](#entrevista05)
+    - 1.6.1 [Questões](#questoesEntrevista5)
+    - 1.6.2 [Resultado Obtido](#resultado5entrevista)
+    - 1.7 [Entrevista com Aluno de Recem Formado](#entrevista06)
+    - 1.7.1 [Questões](#questoesEntrevista6)
+    - 1.7.2 [Resultado Obtido](#resultado6entrevista)
   - 2 [Resultado](#resultadoEntrevistas)
   - 3 [Referências](#entrevistasReferencias)
 
@@ -38,7 +44,7 @@ ID<a name="table"></a> | Título
 [E2](#entrevista02) | Entrevista aos desenvolvedores do matrícula web
 [E3](#entrevista03) | Entrevista com Coordenador
 [E4](#entrevista04) | Entrevista com Funcionário SAA
-[E5](#entrevista05) | Solicitar diploma
+[E5](#entrevista05) | Entrevista com Alunos de Graduação
 [Resultados](#resultadoEntrevistas) | Resultados das entrevistas
 
 Deve-se salientar que não foi possível executar todas elas devido à dependência de terceiros.
@@ -196,16 +202,76 @@ Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especi
 
 O membro da equipe responsável não conseguiu contactar a secretária por falta de tempo e os demais, desconhecendo o problema não conseguiram agilizar a tarefa. Por esse motivo, também não foram registrados resultados de elicitação para essa entrevista elaborada.
 
+[<--](#indiceEntrevista)
+
+## 1.6 [Entrevista com Alunos de Graduação](#table) <a name="entrevista05"></a>
+
+Entrevista aberta elaborada por **Mateus de Oliveira**, na qual foram aplicadas as técnicas de snowballing para o próximo entrevistado ser uma refêrencia com o entrevistado atual, e também a técnica de de theoretical sampling, na qual o conhecimento do entrevistador vai crescendo conforme as entrevistas e assim consegue  
+
+### 1.6.1 Questões <a name="questoesEntrevista5"></a>
+
+Propósito: Entender as necessidades básicas do estudante de graduação quanto ao sistema Matricula Web.
+
+1. Quais funcionalidades do Matricula Web você considera como essenciais ?
+2. Você consegue notar no sistema funcionalidades que em outra situação podem ser tão importantes quanto estas que já citou ?
+
+
+[<--](#indiceEntrevista)
+
+### 1.6.2 Resultado Obtido <a name="resultado5entrevista"></a>
+
+A estudante de Engenharia Eletrônica Elisa Lima respondeu a entrevista através de audios do WhatsApp, e a transcrição desta se encontra abaixo:
+
+"Bom, as funcionalidades essenciais são sem duvida aquelas relacionados a matricula, como ver a oferta individual, confirmar, retirar e adicionar novas disciplinas. Porque mesmo as vezes o Matricula Web tendo alguns bugs e demorando carregar, ainda é muito mais comodo do que ter que vir pro Gama, pegar uma fila imensa para resolver essas coisas com o coordenados, ainda mais para quem mora longe."
+"Eu ainda não cheguei na parte de Solicitar Diploma, mas acredito que nos próximos semestres já deve ser uma funcionalidade que vou precisar utilizar e então sua importancia para mim com certeza irá aumentar, outras funcionalidades são as de trancamente de disciplina e trancamento geral de matrícula, alguns amigos meus que estão de condição ficam mais atentos do que eu em relação a essas duas funcionalidades e achariam um pouco vergonhoso caso dependessem da coordenação ou da secretária para isso"
+
+Através destas respostas foi possível identificar a necessidade de uma entrevista com um estudante recem formado e um estudante em condição para avaliar se realmente estes consideram outras funcionalidades como de extrema importancia.
+
+O próximo entrevistado foi o estudante de Engenharia de Software Matheus Nunes, que já passou pelo processo de condição uma vez, as perguntas utilizadas foram as mesmas.
+
+"Tipo, acho que todas as funcionalidades de matricula são muito importantes, mas também tem algumas como ver o fluxo do curso, as informações da disciplina que nem horários, professores, etc também não tem como montar a grade sem isso entaõ acho que são bem importantes, acho que trancar e retirar matérias direto no matricula web é bem util, assim da pra agilizar e montar a grade da melhor maneira sem precisar muito do coordenador"
+"Acho que pesquisar disciplinas pelo horário, como a maioria das matérias que eu to fazendo são as obrigatórias do meu fluxo não preciso tanto disso ainda, mas acho que nos ultimos semestres quando a gente ta procurando matéria pra encaixar na grade e completar os créditos isso deve ajudar bastante"
+
+
+Assim como na entrevista da Elisa o estudante Matheus Nunes também apresentou uma necessidade de uma entrevista com algum estudante mais próximo de se formar para observar as necessidades individuais destes.
+
+A próxima entrevistada foi a estudante recem formada de arquitetura Jéssica de Oliveira
+
+"Como eu terminei o curso por agora as funcionalidades que eu mais utilizei foram a do diploma, que descobri como funcionava e também que precisava checar meus dados pessoais pois alguns dados estavam desatualizados que antes não faziam diferença, também utilizei muito o quadro resumo e o histórico de disciplinas já que alguns estágios ou projetos na UnB pediam estas informações"
+"Agora já estou pensando em uma pós ou mestrado, então acho que esses perfis podem ter necessidades diferentes e funcionalidades diferentes que ainda não conheço"
+
+Nesta entrevista encontramos um novo perfil a ser entrevistado que era de um aluno de pós graduação, infelizmente não conseguimos realizar a entrevista com algum ainda.
+
+
 ## 2 [Resultados](#table) <a name="resultadoEntrevistas"></a>
 
-Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato com os atores listados e não obteve respostas, em alguns casos o destinatário do pedido estava muito ocupado e apresentava resistência para participar. Foi enviado um email para a coordenação e para o atual coordenador de engenharia de software, além disso, procurou-se por meio de outras mídias, como whatsapp,  ex-coordenadores de curso, a fim de obter a visão destes. No entanto, apenas a entrevista com o coordenador foi concretizada, levantando os seguintes requisitos:
+Apesar de possuir o roteiro das entrevistas pronto, o grupo entrou em contato com os atores listados e não obteve respostas, em alguns casos o destinatário do pedido estava muito ocupado e apresentava resistência para participar. Foi enviado um email para a coordenação e para o atual coordenador de engenharia de software, além disso, procurou-se por meio de outras mídias, como whatsapp,  ex-coordenadores de curso, a fim de obter a visão destes. No entanto, apenas a entrevista com o coordenador, e alunos foram concretizadas, levantando os seguintes requisitos:
 
 Número | Requisito
 -- | --
 1 | O sistema deve ser capaz de se comunicar com o SIGRA
-2 | O sistema deve fornecer um perfil de visitante 
+2 | O sistema deve fornecer um perfil de visitante
 3 | O perfil de usuário visitante deve fornecer pesquisas à ementa das disciplinas
 4 | O perfil de usuário visitante deve fornecer pesquisas à oferta de disciplinas
+5 | O usuário deve ser capaz de se matricular em uma disciplina
+6 | O usuário deve ser capaz de confirmar uma disciplina
+7 | O usuário deve ser capaz de adicionar uma disciplina
+8 | O usuário deve ser capaz de recusar uma disciplina
+9 | O usuário deve ser capaz de retirar uma disciplina
+10 | O usuário deve ser capaz de trancar uma disciplina
+11 | O usuário deve ser capaz de solicitar diploma
+12 | O usuário deve ser capaz de visualizar informações da disciplina
+13 | O usuário deve ser capaz de visualizar informações do curso
+14 | O usuário deve ser capaz de trancar matrícula
+15 | O usuário deve ser capaz de pesquisar disciplina por horário
+16 | O usuário deve ser capaz de editar dados pessoais
+17 | O usuário deve ser capaz de visualizar quadro resumo
+18 | O usuário deve ser capaz de visualizar histórico escolar
+19 | O usuário deve ser capaz de visualizar histórico escolar
+
+
+
+
 
 [Retornar ao Índice](#indiceEntrevista)
 
