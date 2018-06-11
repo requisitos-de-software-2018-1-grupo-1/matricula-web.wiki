@@ -32,3 +32,7 @@ Consiste em seis alunos da disciplina de Requisitos de Software, com diferentes 
 |Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | [pedrokelvin](https://github.com/pedrokelvin) |
 |Victor da Silva Fonseca Leite | victorsfleite@gmail.com | [victorsfleite](https://github.com/victorsfleite) |
 |Vinícius de Castro Cantuária | cantuariavc@gmail.com | [cantuariavc](https://github.com/cantuariavc) |
+
+## Referências <a name="diagramasReferencias"></a>
+
+* [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 03. 2018. 56 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
