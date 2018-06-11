@@ -437,9 +437,7 @@ Os resultados destes questionários provocaram impactos em artefatos desenvolvid
 
 [<--](#indicequestionario)
 
-## 3 [Referências](#questionarioReferencias)
-
-#### 3 Referências <a name="entrevistasReferencias"></a>
+## 3 Referências <a name="entrevistasReferencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
 ____________________________________________________________________________________
