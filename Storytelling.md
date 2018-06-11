@@ -18,6 +18,7 @@
   - 2 [StoryBoard](#storyBoard)
     - 2.1 [Visualizar Saldo RU](#saldoru)
     - 2.2 [Visualizar IRA](#visualizarIra)
+    - 2.3 [Trancamento de Disciplina](#trancamentoDisciplina)
   - 3 [Resultado](#resultadoStory)
   - 4 [Referências](#storyReferencias)
 
@@ -261,6 +262,12 @@ Número | Requisito
 
 ![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/IRA.png)
 [Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/IRA.png)
+
+## 2.3 Trancamento de Disciplina <a name="trancamentoDisciplina"></a>
+
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/trancamento.jpg)
+[Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/trancamento.jpg)
+
 
 ## 3 Resultado <a name="resultadoStory"></a>
 
