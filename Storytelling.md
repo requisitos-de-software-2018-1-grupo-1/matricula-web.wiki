@@ -1,16 +1,34 @@
 [Histórico de Versões](Históricos-de-Revisões#storytelling)
 
-## Storytelling
+## Índice Analítico <a name = "indiceStorytelling"></a>
+  - 1 [Storytelling](#storyTelling)
+    - 1.1 [Metodologia](#metodologiaStory)
+    - 1.2 [Pesquisar Informações do Curso](#storytelling01)
+      - 1.2.1 [Resultado Obtido](#resultado1story)
+    - 1.3 [Ver cursos de graduação de um campus](#storytelling02)
+      - 1.3.1 [Resultado Obtido](#resultado2story)
+    - 1.4 [Ver limite de permanência de um curso](#storytelling03)
+      - 1.4.1 [Resultado Obtido](#resultado3story)
+    - 1.5 [Ver grade horária](#storytelling04)
+      - 1.5.1 [Resultado Obtido](#resultado4story)
+    - 1.6 [Solicitar diploma](#story05)
+      - 1.6.1 [Resultado Obtido](#storytelling05)
+  - 2 [Resultado](#resultadoStory)
+  - 3 [Referências](#storyReferencias)
 
-Storytelling é uma técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento.
+## 1 Storytelling <a name = "storyTelling"></a>
 
-Emprega-se o uso de técnicas de contagem de histórias que inspiram e motivam os participantes através de linguagens mais cotidianas, criando entretenimento durante o processo de construção do conhecimento.
+Storytelling é uma técnica que se baseia na utilização de histórias em grupos de pessoas, incluindo organizações, como um método de comunicação para que os envolvidos possam compartilhar conhecimento. Emprega-se o uso de técnicas de contagem de histórias que inspiram e motivam os participantes através de linguagens mais cotidianas, criando entretenimento durante o processo de construção do conhecimento.
 
 Os participantes são estimulados a narrar histórias relacionadas aos fatos, cujo conhecimento se quer elicitar. As histórias obtidas são compartilhadas com o grupo de pessoas envolvidas, o que resulta em compartilhamento de conhecimentos, agregação de novos conhecimentos e, por fim, em aprendizado.
 
-Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramentas computacionais, permitindo maios acesso aos participantes. Isso contribui para aplicação dessa técnica mesmo quando os integrantes não estão no mesmo lugar e/ou ao mesmo tempo.
+Com formato assíncrono e distribuído, essa técnica pode fazer uso de ferramentas computacionais, permitindo maios acesso aos participantes. Isso contribui para aplicação dessa técnica mesmo quando os integrantes não estão no mesmo lugar e/ou ao mesmo tempo. A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
 
-A validação da história por outros integrantes agrega valor na coleta de informações; as quais costumam ser mais autênticas, confiáveis, pois são formadas por diferentes pontos de vista[[1](#referencias)].
+### 1.1 Metodologia <a name="metodologiaStory"></a>
+
+A aplicação desta técnica consistiu na utilização de videoconferências para quebrar a barreira devido à distância dos integrantes da equipe. Uma dupla foi alocada para desenvolver essa atividade, Vinícius e Victor,  enquanto os demais produziam outro artefato. Entretanto, consistiu em uma etapa aberta que contou com a contribuição de outros integrantes, utilizando a mesma metodologia.
+
+ O foco principal é vender uma história, dessa maneira foram construídos alguns personagens : João, Marina, Ronaldo e Jéssica. Abaixo segue a relação dos artefatos produzidos.
 
 ID<a name="table"></a> | Título
 -- | --
@@ -25,7 +43,7 @@ ID<a name="table"></a> | Título
 
 A produção de storytelling para o matrícula web tem como origem as funcionalidades absorvidas nas técnicas anteriores.
 
-### [Pesquisar Informações do Curso](#table) <a name="storytelling01"></a>
+### 1.2 [Pesquisar Informações do Curso](#table) <a name="storytelling01"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Victor Leite e Vinícius Cantuária** através de uma vídeo conferência.
 
@@ -41,7 +59,7 @@ Ao clicar no botão 'Fluxo', foi redirecionado para uma nova página que exibia 
 
 Voltando à pagina anterior e clicando em 'Currículo, visualizou a mesma tabela com informações básicas do curso, mas com algumas informações extras como: habilitação, currículo vigente, reconhecimento pelo MEC, duração e créditos por semestre. Logo abaixo, observou que mostravam uma lista de todas as disciplinas obrigatórias e optativas do curso.
 
-#### Resultado Obtido
+#### 1.2.1 Resultado Obtido <a name="resultado1story"></a>
 
 Número | Requisito
 -- | --
@@ -66,7 +84,7 @@ Ao optar por isso, clicou sobre a label ‘Gama‘ e ficou surpresa por não pre
 Percebeu que havia um total de 6 cursos existentes no campus e que apesar de existir um campo de ‘busca’ não seria útil para ela pois ela não sabia qual o curso exato que queria encontrar. Assim, ela viu a lista cursos abaixo com informações sobre a ‘modalidade’ e o ‘turno’.
 
 
-#### Resultado Obtido
+#### Resultado Obtido <a name="resultado2story"></a>
 
 Número | Requisito
 -- | --
@@ -91,7 +109,7 @@ Procurando na tabela de informações observou que havia ‘Limite de permanênc
 
 Ela não desistiu e clicou no botão ‘Fluxo’ que possuía lista de disciplinas por semestre. Ela contou quantos semestres se encontravam lá e conectou as informações, então o limite mínimo de permanência é de 10 semestres, ela concluiu o que significa 5 anos.
 
-#### Resultado Obtido
+#### Resultado Obtido <a name="resultado3story"></a>
 
 Número | Requisito
 -- | --
@@ -117,8 +135,8 @@ Ao entrar no matrícula web, ele clica em dados e em seguida clica em grade hor�
 Ronaldo clica no nome de uma disciplina chamada “Requisitos de Software” para verificar se na ementa existe o conteúdo “Medições de requisitos” que é do seu interesse. Ao clicar, ele entra em uma nova página e verifica que este conteúdo está presente no programa da disciplina.
 
 Após fazer o que gostaria Ronaldo clica em sair para fazer o logout do sistema.
-
-Número | Requisito
+<a name="resultado1story"></a>
+Número | Requisito 
 -- | --
 1 | O sistema deve ser capaz de autenticar o usuário
 2 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
