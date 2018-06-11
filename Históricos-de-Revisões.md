@@ -1,4 +1,4 @@
-# Rich Picture <a name="richPicture"></a>
+  # Rich Picture <a name="richPicture"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -292,7 +292,7 @@ Data | Versão | Descrição | Autor
 24/04/2018 | 0.3 | Planejamento da Sprint 2, 3 e 4 | Adrianne Alves
 10/06/2018 | 0.4 | Planejamento da Sprint 5, 6 e 7 | Adrianne Alves
 10/06/2018 | 0.5 | Planejamento da Sprint 8 | Adrianne Alves
-10/06/2018 | 0.6 | Adição do Roadmap | Mateus de Oliveira
+10/06/2018 | 0.6 | Adição do Roadmap | Mateus de Oliveira e Vinícius Cantuária
 
 # NFR Framework <a name = "nfrFramework">
 
@@ -301,9 +301,9 @@ Data | Versão | Descrição | Autor |
 06/05/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 07/05/2018 | 0.1 | Adição do NFR Framework | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 07/05/2018 | 0.2 | Adição de operalizações ao NFR e edição | Matheus Roberto
-10/06/2018 | 0.3 | Adição da especificação de interface ao NFR e edição da especificação Confiabilidade | Matheus Roberto
+10/06/2018 | 0.3 | Adição da especificação de interface ao NFR e edição da especificação Confiabilidade | Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.4 | Adição dos NRF's separados | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-11/06/2018 | 0.5 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.5 | Adição do índice e melhora na navegabilidade | Mateus de Oliveira e Vinícius Cantuária
 
 
 # iStar <a name = "iStar">
@@ -328,9 +328,13 @@ Data | Versão | Descrição | Autor |
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 | Adrianne Alves da Silva
-15/05/2018 | 0.2 | Produção do SR de Coordenador 0.1 | Adrianne Alves da Silva
-16/05/2018 | 0.3 | Adição do SR do SAA 0.1, Matrícula Web 0.1, Aluno 0.2, Completo 0.2, SD 0.2, Aluno Externo 0.1 e SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
+16/05/2018 | 0.3 | Adição do SR do SAA 0.1 e Matrícula Web 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.4 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.5 | Adição do SR Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.6 | Adição do SD Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.7 | Adição do SD Aluno Externo 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.8 | Adição do SD SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Inspeção <a name = "inspecao">
 
@@ -349,8 +353,8 @@ Data | Versão | Descrição | Autor |
 09/06/2018 | 0.10 | Correção do índice analítico, planejamento e preparação | Adrianne Alves
 09/06/2018 | 0.11 | Adição da visão geral e tópico de aplicação da inspeção | Adrianne Alves
 09/06/2018 | 0.12 | Conclusão da aplicação dos checklists (relação de correções a serem feitas) e correção ortográfica | Adrianne Alves
-10/06/2018 | 0.13 | Correção Verificação e Inspeção do Cenário | Matheus Roberto
-11/06/2018 | 0.14 | Correção Verificação e Inspeção do MoSCoW | Mateus Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.13 | Correção Verificação e Inspeção do Cenário | Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.14 | Correção Verificação e Inspeção do MoSCoW | Mateus Oliveira e Vinícius Cantuária
 
 # Validação <a name = "validacao">
 
@@ -359,8 +363,8 @@ Data | Versão | Descrição | Autor |
 23/05/2018 | 0.0 | Criação do Documento | Adrianne Alves
 23/05/2018 | 0.1 | Adição de validação parcial por ponto de vista RichPicture, Argumentação, Backlog do Produto, Backlog da Sprint e Backlog de MoSCoW | Adrianne Alves e Pedro Kelvin
 23/05/2018 | 0.2 | Adição de validação parcial por ponto de vista do documento Léxicos, Cenários, NFR Framework e iStar | Victor Leite e Mateus Roberto
-24/05/2018 | 0.3 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
-24/05/2018 | 0.4 | Correção do índice analítico | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite e Vinícius Cantuária
+24/05/2018 | 0.3 | Atualização da tabela com divisão dos artefatos | Mateus de Oliveira e Vinícius Cantuária
+24/05/2018 | 0.4 | Correção do índice analítico | Pedro Kelvin e Victor Leite
 09/06/2018 | 0.5 | Adição da metodologia e referências | Adrianne Alves
 09/06/2018 | 0.6 | Correção do índice analítico e melhora da navegabilidade | Adrianne Alves
 09/06/2018 | 0.7 | Correção do ponto de vista de Rich Picture, argumentação e moscow | Adrianne Alves
@@ -388,8 +392,9 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.6 | Adição de Backward From de 29 até 35 | Mateus de Oliveira
 06/06/2018 | 0.7 | Adição da versão 2 do Backward From | Pedro Kelvin
 07/06/2018 | 0.8 | Atualização do storytelling de US24, US25 e US27 | Pedro Kelvin
-11/06/2018 | 0.9 | Adição da versão 3 do Backward From|  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-11/06/2018 | 0.10 | Correção da versão 3 do Backward From|  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.9 | Adição da versão 3 do Backward From |  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.10 | Correção da versão 3 do Backward From |  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.11 | Atualização da versão 3 do Backward From |  Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Forward From <a name = "ff">
 
@@ -401,8 +406,8 @@ Data | Versão | Descrição | Autor |
 06/06/2018 | 0.3 | Adição de Forward From de 15 até 21 | Pedro Kelvin
 06/06/2018 | 0.4 | Adição de Forward From de 22 até 28 | Vinícius Cantuária
 06/06/2018 | 0.5 | Adição de Forward From de 29 até 35 | Mateus de Oliveira
-06/06/2018 | 0.6 | Adição da versão 2 do Forward From| Pedro Kelvin
-10/06/2018 | 0.7 | Versão 2 mais estável | Pedro Kelvin
-10/06/2018 | 0.8 | Criação da Versão 3 | Pedro Kelvin
+06/06/2018 | 0.6 | Adição da versão 2 do Forward From| Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.7 | Versão 2 mais estável | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.8 | Criação da Versão 3 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 10/06/2018 | 0.9 | Adição do Forward From de 36 até 42 | Pedro Kelvin
-11/06/2018 | 0.10 | Adicionando Sprints | Pedro Kelvin
+11/06/2018 | 0.10 | Adicionando Sprints | Pedro Kelvin e Matheus Roberto
