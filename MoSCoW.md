@@ -24,13 +24,13 @@ Could |  Desejável, mas não são necessários (do ponto de vista estratégico)
 Would | Menos crítico, com menos retorno sobre o investimento ou não adequados para serem realizados.
 [[1](#referencias)]
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ### Metodologia <a name="metodologiamoscow"></a>
 
 A metodologia adotada consistiu em 3 diferentes fases. A primeira delas diz respeito à aplicação da técnica com todo o grupo presente, de modo a contemplar as divergências de opinião. A segunda fase, por sua vez abrange o processo de análise e produção individual, contemplando a visão de cada membro da equipe. A fim de dar maior confiabilidade à priorização feita, os resultados advindos dos questionários são aplicados, produzindo a versão final do artefato.
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ### 1.2 Aplicação do Grupo <a name="moscow01"></a>
 
@@ -57,7 +57,7 @@ Visualizar Saldo do RU |  |  |  | X
 Visualizar histórico escolar |  | X |  |
 Trancar disciplina |  |  | X |
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ***
 
@@ -83,7 +83,7 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 4 | Validar Login (captcha) |  | | X |  | Garante maior segurança ao cliente, mas a regra de negócio não depende disso			
 5 | Ver Semestre Atual |  | | X |  | Não é tão importante pois o próprio aluno ou visitante é capaz de detectar sem esforço, entretanto, agregaria satisfação pois existem universidades que estão atrasadas, permitindo a dúvida ao usuário		
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 **Módulo Visitante**
 
@@ -109,7 +109,7 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 21 | Pesquisar aluno não atendido por falta de vaga* |  |  |  | X | Não é tão importante para acessar o dado procurado			
 22 | Ver orientações sobre o período de matrícula atual |  | X |  |  | É importante para a regra de negócio no que diz respeito à matrícula de alunos, mas a matrícula poderia ser realizada ainda que não fosse divulgada essa informação			
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 **SubModulo - Pós Graduação(Mestrado/Doutorado)**
 
@@ -121,7 +121,7 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 26 | Ver dados de um curso de pós graduação |  | X |  |  | É uma informação procurada por quem deseja realizar um curso de pós graduação, mas que não impede essa ação.			
 27 | Ver currículo de uma habilitação |  | X |  |  | Não é uma informação extremamente necessária, mas melhora a experiência do cliente			
 
-[<--](#indicemoscow) 
+[Retornar ao Índice](#indicemoscow)
 
 **Módulo Logado	**
 
@@ -151,9 +151,9 @@ ID | Descrição | Must Have | Should have | Could Have |	Would Have | Justifica
 47 | Retirar Disciplina | X |  |  |  | Nível de matrícula, é importante para as regras de negócio			
 48 | Trancar Disciplina | X |  |  |  | Nível de matrícula, é importante para as regras de negócio			
 49 | Trancar matrícula do semestre | X |  |  |  | Define basicamente a existência do usuário nas demais funcionalidades, é muito importante 			
-50 | Solicitar Diploma |  |  |  | X | A atividade poderia ser realizada direto na secretaria, uma vez que não é recorrente, mas agrega valor ao cliente	
-		
-[<--](#indicemoscow)
+50 | Solicitar Diploma |  |  |  | X | A atividade poderia ser realizada direto na secretaria, uma vez que não é recorrente, mas agrega valor ao cliente
+
+[Retornar ao Índice](#indicemoscow)
 
 #### 1.3.2 Produzido por Matheus Roberto <a name="matheus"></a>
 
@@ -189,18 +189,18 @@ Produzido pelo integrante Matheus Roberto como entrega individual da disciplina.
 | Could | 24 | Como usuário, gostaria de selecionar o nível que eu me encontro para não precisar ver informações desnecessárias | Graduação e pós-Graduação |
 | Would | 25 | Como usuário, gostaria de visualizar o período atual para deixar claro de qual semestre o sistema está tratando |   | |
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 Uma animação foi produzida com o intuito de facilitar e deixar mais interessante a visualização da tabela do MoSCoW
 
 ![](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
 [Animação](https://image.ibb.co/h79GXS/Music_Timeline_2018_04_12_17_05_47_online_video_cutter_com.gif)
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 #### 1.3.3 Produzido por Vinícius <a name="vinicius"></a>
 
-O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais, utilizando da introspecção para a escolha das prioridades. 
+O integrante Vinícius utilizou a aplicação Matrícula Web afim de obter os requisitos funcionais, utilizando da introspecção para a escolha das prioridades.
 
 ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | -- | --
@@ -241,7 +241,7 @@ ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado | | X | |
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula | | X | |
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ### 1.3.4 MoSCoW produzido por Mateus <a name="mateus"></a>
 
@@ -250,24 +250,24 @@ O integrante Mateus utilizou da técnica de voto sigiloso através do site: ​h
 **Tela de criação do voto**
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/Voto.JPG)
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 **Tela de alternativas para votação**
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/escolhas.JPG)
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ##### Resultado Obtido
 
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/Tabela.JPG)
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ### 1.4 [Moscow final colapsado após validação de priorização](#moscow03)
 
 A primeira versão do MoSCoW apresentado pela equipe contou com uma validação posterior por meio de um questionário aplicado nos grupos da UnB, rede social do facebook. Com os resultados apresentados na página de [questionários](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Question%C3%A1rio), atualizou-se o MoSCoW. Uma curiosidade da observação do ponto de vista dos usuários do sistema é que eles consideram que todas as funcionalidades apresentadas são essenciais para a existência e correto funcionamento do sistema.  
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | --
@@ -290,7 +290,7 @@ Requisito | Must Have | Should Have | Could Have | Would Have |
 [Visualizar histórico escolar](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us31) |  | X |  |
 [Trancar disciplina](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/Backlog-do-Produto/#us14) |  |  | X |
 
-[<--](#indicemoscow)
+[Retornar ao Índice](#indicemoscow)
 
 ***
 

@@ -24,7 +24,7 @@ Faz uso de algumas abstrações específicas. São elas:
 * Episódios
 [[1](#referencias)]
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 ### 1.1 Metodologia <a name="metodologiacenario"></a>
 
@@ -34,7 +34,7 @@ Na tabela abaixo há um compilado dos cenários produzidos :
 
 #### 1.1.1 Relação de Cenários 
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 ID<a name="table"></a> | Título
 -- | --
@@ -73,7 +73,7 @@ ID<a name="table"></a> | Título
 [C33](#cenario33) | Solicitar revisão de menção
 [C34](#cenario34) | Filtrar Disciplinas por horário
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 ## Cenários <a name="cenarios"></a>
 
@@ -97,7 +97,7 @@ ID<a name="table"></a> | Título
 | | Se [aluno](Léxico#aluno) não foi chamado, [aluno](Léxico#aluno) vai até o [coordenador](Léxico#coordenador)
 | | Se ainda há vaga em alguma [turma](Léxico#turma) da [disciplina](Léxico#disciplina), COORDENADOR MATRICULA ALUNO
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 02](#table) <a name="cenario02"></a> |
 | -- | -- |
@@ -118,7 +118,7 @@ ID<a name="table"></a> | Título
 | | Se faltar carga horária, aluno prolonga um [semestre](Léxico#semestre) para cumprir com o requisito
 | | Se carga horária estiver completa, aluno abre um processo na [secretaria](Léxico#secretaria)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 03](#table) <a name="cenario03"></a> |
 | -- | -- |
@@ -144,7 +144,7 @@ ID<a name="table"></a> | Título
 | | Se Funcionário conseguir [matricular](Léxico#matriculanasdisciplinas) o [aluno](Léxico#aluno), [aluno](Léxico#aluno) possui estado anterior do [período](Léxico#periodo) em curso
 | | Se Funcionário não conseguir [matricular](Léxico#matriculanasdisciplinas) [aluno](Léxico#aluno), [aluno](Léxico#aluno) possui novo [grade horário](Léxico#gradehoraria) para o [período](Léxico#periodo) em curso.
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 04](#table) <a name="cenario04"></a> |
 | -- | -- |
@@ -161,7 +161,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) visualiza "Saldo do RU"
 | | Se possui saldo acima de 2,50 o [aluno](Léxico#aluno) poderá consumir uma refeição, senão é preciso que se dirija ao caixa para recarregar
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 05](#table) <a name="cenario05"></a> |
 | -- | -- |
@@ -183,7 +183,7 @@ ID<a name="table"></a> | Título
 | | Se [disciplina](#disciplina) desejada se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) SOLICITA MATRÍCULA na [disciplina](#disciplina).
 | | Se [disciplina](#disciplina) não se encaixa em seu [grade horário](Léxico#gradehoraria), [Aluno](Léxico#aluno) PROCURA POR DISCIPLINA que não esteja entre as listadas
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 06](#table) <a name="cenario06"></a> |
 | -- | -- |
@@ -199,7 +199,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) coloca matrícula e [senha](Léxico#senha) válidas no login do Matrícula Web e valida o [reCAPTCHA](#recaptcha)
 | | [Aluno](Léxico#aluno) clica no botão sair e faz o [logout](Léxico#logout) do sistema
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 07](#table) <a name="cenario07"></a> |
 | -- | -- |
@@ -214,7 +214,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) clica em [histórico escolar](Léxico#historicoescolar)
 | | O [aluno](Léxico#aluno) vai até o final da página e clica em imprimir
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 08](#table) <a name="cenario08"></a> |
 | -- | -- |
@@ -230,7 +230,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) clica em quadro de resumo
 | | O [aluno](Léxico#aluno) verifica o Índ. Rend. Acad.([IRA](Léxico#IRA))
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 09](#table) <a name="cenario09"></a> |
 | -- | -- |
@@ -246,7 +246,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) clica em retirar matrícula
 | | O [aluno](Léxico#aluno) seleciona a matéria que deseja retirar e clica em confirmar
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 10](#table) <a name="cenario10"></a> |
 | -- | -- |
@@ -262,7 +262,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) clica em resultado
 | | O [aluno](Léxico#aluno) pode visualizar as matérias em que ele foi matriculado ou em que ele não conseguiu se [matrícula](Léxico#matriculanasdisciplinas) ou uma matéria que foi retirada
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 11](#table) <a name="cenario11"></a> |
 | -- | -- |
@@ -281,7 +281,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) entra no sistema e recebe a opção de redefinir sua [senha](Léxico#senha)
 | | [Aluno](Léxico#aluno) pensa na [senha](Léxico#senha) que deseja e informa ao sistema
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 12](#table) <a name="cenario12"></a> |
 | -- | -- |
@@ -299,7 +299,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) informa seus [dados pessoais](Léxico#dadospessoais) corretamente
 | | [Aluno](Léxico#aluno) pode visualizar sua [senha](Léxico#senha)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 13](#table) <a name="cenario13"></a> |
 | -- | -- |
@@ -318,7 +318,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) ENVIA seu requerimento
 | | Sistema atualiza os dados do [aluno](Léxico#aluno)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 14](#table) <a name="cenario14"></a> |
 | -- | -- |
@@ -337,7 +337,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) seleciona a opção "Imprimir"
 | | Janela de impressão é aberta
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 15](#table) <a name="cenario15"></a> |
 | -- | -- |
@@ -356,7 +356,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) clica em "Verificar"
 | | Sistema processa as informações e caso correto permite o login
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 16](#table) <a name="cenario16"></a> |
 | -- | -- |
@@ -371,7 +371,7 @@ ID<a name="table"></a> | Título
 | | Visitante seleciona o nível superior
 | | Uma nova página é carregada com [cursos](Léxico#curso) e [matérias](Léxico#disciplina) do nível superior selecionado
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 17](#table) <a name="cenario17"></a> |
 | -- | -- |
@@ -387,7 +387,7 @@ ID<a name="table"></a> | Título
 | | Visitante seleciona o [curso](Léxico#curso) procurado
 | | Uma nova página é carregada com informações básicas de [grau](Léxico#graudeformacao), [créditos](Léxico#creditosaobter) e [permanência](Léxico#permanencia) do [curso](Léxico#curso)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 18](#table) <a name="cenario18"></a> |
 | -- | -- |
@@ -406,7 +406,7 @@ ID<a name="table"></a> | Título
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 19](#table) <a name="cenario19"></a> |
 | -- | -- |
@@ -426,7 +426,7 @@ ID<a name="table"></a> | Título
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 20](#table) <a name="cenario20"></a> |
 | -- | -- |
@@ -446,7 +446,7 @@ ID<a name="table"></a> | Título
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 21](#table) <a name="cenario21"></a> |
 | -- | -- |
@@ -465,7 +465,7 @@ ID<a name="table"></a> | Título
 | | Visitante seleciona o nome da [disciplina](Léxico#disciplina)
 | | Uma nova página é carregada com informações da [disciplina](Léxico#disciplina)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 22](#table) <a name="cenario22"></a> |
 | -- | -- |
@@ -483,7 +483,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) [RESOLVE reCAPTCHA](#resolverrecaptcha)
 | | [Aluno](Léxico#aluno) entra na área restrita a cadastrados
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 23](#table) <a name="cenario23"></a> |
 | -- | -- |
@@ -501,7 +501,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) seleciona "[Histórico Escolar](Léxico#historicoescolar)"
 | | Uma nova página é carregada com seu [histórico escolar](Léxico#historicoescolar)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 24](#table) <a name="cenario24"></a> |
 | -- | -- |
@@ -519,7 +519,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) seleciona "[Quadro Resumo](Léxico#quadroresumo)"
 | | Uma nova página é carregada com seu [quadro resumo](Léxico#quadroresumo)
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 25](#table) <a name="cenario25"></a> |
 | -- | -- |
@@ -536,7 +536,7 @@ ID<a name="table"></a> | Título
 | | Uma nova página é carregada com uma lista de [disciplinas](#disciplina) que contém a palavra informada.
 | | [Aluno](Léxico#aluno) seleciona a [disciplina](#disciplina) desejada
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 26](#table) <a name="cenario26"></a> |
 | -- | -- |
@@ -554,7 +554,7 @@ ID<a name="table"></a> | Título
 | | [Aluno](Léxico#aluno) clica na [disciplina](#disciplina) de que deseja visualizar informações de [oferta](#oferta).
 | | Um nova página é carregada com informações de [oferta](#oferta) da [disciplina](#disciplina), como [turma](Léxico#turma)(s), [professor](Léxico#professor)(es), [sala de aula](#sala), horários, etc.
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 27](#table) <a name="cenario27"></a> |
 | -- | -- |
@@ -569,7 +569,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) clica em DADOS
 | | O [aluno](Léxico#aluno) clica DADOS PESSOAIS
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 28](#table) <a name="cenario28"></a> |
 | -- | -- |
@@ -585,7 +585,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) seleciona a [disciplina](#disciplina) que deseja
 | | O [aluno](Léxico#aluno) clica em CONFIRMAR
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 29](#table) <a name="cenario29"></a> |
 | -- | -- |
@@ -601,7 +601,7 @@ ID<a name="table"></a> | Título
 | | O [aluno](Léxico#aluno) seleciona a [disciplina](#disciplina)
 | | O [aluno](Léxico#aluno) clica em PERMANECER NA LISTA
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 30](#table) <a name="cenario30"></a> |
 | -- | -- |
@@ -620,7 +620,7 @@ ID<a name="table"></a> | Título
 | | Aluno seleciona [currículo](Léxico#curriculo)
 | | Aluno tem acesso as disciplinas optativas do curso escolhido
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 31](#table) <a name="cenario31"></a> |
 | -- | -- |
@@ -639,7 +639,7 @@ ID<a name="table"></a> | Título
 | | Aluno seleciona [currículo](Léxico#curriculo)
 | | Aluno tem acesso as disciplinas obrigatórias do seu curso
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 32](#table) <a name="cenario32"></a> |
 | -- | -- |
@@ -658,7 +658,7 @@ ID<a name="table"></a> | Título
 | | O visitante seleciona a opção FLUXO
 | | O visitante tem acesso ao fluxo do curso escolhido
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 33](#table) <a name="cenario33"></a> |
 | -- | -- |
@@ -679,7 +679,7 @@ ID<a name="table"></a> | Título
 | | Um e-mail com o resumo das informações é enviado ao [aluno](#aluno)
 | | Um e-mail com a solicitação de revisão de [menção](#mencao) é enviado ao [coordenador](Léxico#coordenador) e aos membros do colegiado
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 | | [Cenário 034](#table) <a name="cenario34"></a>|
 | -- | -- |
@@ -696,7 +696,7 @@ ID<a name="table"></a> | Título
 | | Aluno seleciona os horários que ele deseja filtrar
 | | Aluno tem acesso a todas as disciplinas que existem naquele horário dentro do curso que ele escolheu
 
-[<--](#indicecenarios)
+[Retornar ao Índice](#indicecenarios)
 
 #### Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.

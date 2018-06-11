@@ -26,7 +26,7 @@ Na elaboração de um questionário é preciso considerar metodologias de formul
 
 É possível ainda utilizar perguntas discursivas em um questionário, quando é preciso analisar aspectos mais subjetivos, no entanto, essa é uma tarefa perigosa quando se tem um grande número de interessados. Isso por que a análise não será automatizada exigindo técnicas de análise de linguagens naturais que são complexas em sua essência.
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ### 1.1 Metodologia <a name="metodologiaquestionario"></a>
 
@@ -41,7 +41,7 @@ ID<a name="table"></a> | Título | Resultado
 [Q3](#questionario03) | Questionário voltado à validação de novas funcionalidades | [R3](#resultado03)
 [Q4](#questionario04) | Questionário sobre identificação de problemas com matrícula | Não obtido
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ## Matrícula Web
 
@@ -53,7 +53,7 @@ Os questionários elaborados pela equipe tiveram como objetivo básico validaç�
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%201.jpg)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 Este questionário utiliza as primeiras questões para traçar um perfil do usuário e então procura aprofundar na validação da funcionalidade. Entretanto, como observado ao fim da primeira página, falta nesse questionário mais perguntas sobre a própria funcionalidade e também alguma pergunta aberta que possa levantar maiores informações sobre a necessidade ou desejo do usuário. Esse acréscimo foi realizado na segunda página a seguir:
 
@@ -61,7 +61,7 @@ Este questionário utiliza as primeiras questões para traçar um perfil do usu�
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Questionário/RU%20formulário%202.jpg)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 #### 1.2.1 Questões <a name="questoes1questionario"></a>
 
@@ -71,7 +71,7 @@ Título : Validação da recarga do R.U através do matrícula Web
 
 Texto explicativo : Este questionário está sendo realizado como proposta da disciplina de Requisitos de Software na Universidade de Brasília, com o intuito de realizar uma sondagem a respeito de uma possível nova funcionalidade do sistema Matrícula Web. As suas respostas serão anônimas, não será armazenado qualquer tipo de dado pessoal. O questionário possui o total de 9 questões objetivas, você levará apenas 2 minutos para responder.
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 Questões:
 
@@ -114,7 +114,7 @@ Questões:
 5. Mais que 15
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 5. Quantas vezes você utiliza o Matrícula Web para verificar seu saldo?
 ---
@@ -162,31 +162,31 @@ Questões:
 11. O que você gostaria de fazer/ver nessa funcionalidade?
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 #### 1.2.2 Resultado Obtido <a name="resultado01"></a> <a name="resultado1questionario"></a>
 
 Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e foram obtidas 140 respostas apresentadas abaixo. E com este resultado podemos notar que grande parte dos alunos que responderam o questionário utilizam o RU quase todos os dias da semana, mas ainda não tem o costume de verificar seu saldo através do Matricula Web, porém acham que recarregar o saldo do RU online facilitaria o seu dia a dia.
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ##### [Validação da recarga do R.U através do matrícula Web](#table)
 
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/RU.JPG)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/Vale.JPG)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/Cart%C3%A3o.JPG)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/Compras.JPG)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 ---  
           
 ### 1.3 [Validação de novas funcionalidades](#table) <a name="questionario02"></a>
@@ -199,7 +199,7 @@ Título : Novas funcionalidades para o matrícula Web
 
 Texto explicativo : Olá, cursamos a matéria Requisitos de Software e precisamos da sua ajuda para o nosso trabalho. Dê a sua visão sobre algumas novas ideias de funcionalidades para o matrícula web.
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 Questões:
 
@@ -244,7 +244,7 @@ Questões:
 2. Não
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 6. Acha que seria interessante poder solicitar a mudança diretamente pelo matrícula web?
 ---
@@ -255,31 +255,31 @@ Questões:
 
 7. Existe alguma funcionalidade, não mencionada, que você gostaria de adicionar?
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 #### 1.3.2 Resultados das pesquisas <a name="resultado02"></a> <a name="resultado2questionario"></a>
 
 Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e com isso, foi possível coletar opiniões de um número razoável de pessoas. Com estas opiniões é possível notar que a grande maioria dos estudantes(92,4%) acha incomodo depender do coordenador para entrar e sair da fila de espera, e 94,2% gostaria que fosse possível candidatar a monitoria através do matricula web.
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ##### [Validação de novas funcionalidades](#table)
 
 ![img](https://image.ibb.co/hr9qUx/git1.png)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ![img](https://image.ibb.co/chj2bc/git2.png)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ![img](https://image.ibb.co/cKmFwc/git3.png)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ![img](https://image.ibb.co/bA6thH/git4.png)
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ### 1.4 [Questionário voltado à validação de novas funcionalidades](#table) <a name="questionario03"></a>
 
@@ -321,7 +321,7 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 6. Visualizar fila de espera em determinada disciplina.
 ---
@@ -353,7 +353,7 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 11. Visualizar meu histórico escolar.
 ---
@@ -367,7 +367,7 @@ Questões:
       Sem necessidade nenhuma    o  o  o  o  o      Muito necessário
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 #### 1.4.2 [Resultados Obtidos](#table) <a name="resultado03"></a> <a name="resultado3questionario"></a>
 
@@ -377,7 +377,7 @@ O questionário em questão teve a participação de cerca de 88 pessoas, alunos
 
 Destinado a identificar as falhas que ocorrem durante o processo de matrícula no sistema. 
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 #### 1.5.1 Questões <a name="questoes4questionario"><
 
@@ -416,7 +416,7 @@ Título : Identificação de problemas com matrícula - Matricula Web
 - [ ] Outro:__________________
 ---
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 6. Os problemas que teve no matrícula web se localizaram:
 ---
@@ -435,7 +435,7 @@ Esse questionário foi desenvolvido posteriormente e não foi aplicado, portanto
 
 Os resultados destes questionários provocaram impactos em artefatos desenvolvidos e a serem desenvolvidos, de modo a influenciar diretamente em decisões da equipe. Além disso, foi uma forma de observar a maneira como os stakeholders percebem o sistema que está sendo avaliado. Assim, o reflexo dos resultados expressados em cada um encontram-se nos demais documentos desenvolvidos após sua aplicação, como por exemplo, o Moscow.
 
-[<--](#indicequestionario)
+[Retornar ao Índice](#indicequestionario)
 
 ## 3 Referências <a name="entrevistasReferencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.

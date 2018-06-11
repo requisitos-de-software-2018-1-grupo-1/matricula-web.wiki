@@ -26,7 +26,7 @@ Consiste em uma técnica de elicitação de requisitos para encontrar os requisi
 
 As entrevistas fechadas se baseiam basicamente em perguntas definidas a priori, de modo que os entrevistados seguem as perguntas da maneira como elas foram especificadas. Por sua vez, as entrevistas abertas há apenas um roteiro pré definido de questões que podem ser modificadas ao longo da entrevista, a fim de obter uma maior compreensão das necessidades dos interessados. Dessa forma, a técnica se torna mais flexível de modo que as informações sejam mais subjetivas.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ## 1.1 Metodologia <a name="metodologiaEntrevista"></a>
 
@@ -43,7 +43,7 @@ ID<a name="table"></a> | Título
 
 Deve-se salientar que não foi possível executar todas elas devido à dependência de terceiros.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ## Matrícula Web
 
@@ -57,7 +57,7 @@ A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mat
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Entrevista/Imagens/Geral%201.jpg)
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 #### 1.2.1 Questões <a name="questoesEntrevista1"></a>
 
@@ -73,13 +73,13 @@ As questões dessa versão da entrevista, são:
 
 Essa foi a primeira entrevista gerada, que reflete os erros da dupla, pois, como avaliado na figura acima, tornou-se um questionário. É importante lembrar que a entrevista trata de detalhes, então deve ser o mais direto possível e não tão abrangente quanto essa primeira versão. Entretanto, essa elaboração nos permitiu levantar questionamentos importantes relacionados ao matrícula web,, como por exemplo o motivo de ter o valor máximo de 32 créditos por semestre, esses questionamentos geraram as questões das entrevistas a seguir.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 #### 1.2.1 Resultado Obtido <a name="resultado1entrevista"></a>
 
 Tendo em vista a natureza da pesquisa percebeu-se que esta era muita abrangente, tornando-se algo como um questionário. Assim, no momento de revisão dele a equipe acordou a necessidade de melhorá-lo, o que deu origem à entrevistas mais consistentes e a partir das quais seria possível extrair informações ainda mais específicas sobre o sistema e sobre o universo de informações. Dessa forma, essa entrevista não foi aplicada.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ## 1.3 [Entrevista aos desenvolvedores do matrícula web](table) <a name="entrevista02"></a> <a name = "entrevistasDesenvolvedores">
 
@@ -89,7 +89,7 @@ A entrevista esboçada abaixo foi desenvolvida pela dupla **Adrianne Alves e Mat
 
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicitação%20de%20Requisitos/Entrevista/Imagens/Cpd%202.jpg)
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ### 1.3.1 Questões <a name="questoesEntrevista2"></a>
 
@@ -107,13 +107,13 @@ As questões dessa entrevista são:
 
 As perguntas dessa entrevista se tornaram mais específicas e destinadas à levantar informações obscuras a cerca das funcionalidades do sistema. Posterior à montagem pela dupla, **todos os componentes do grupo revisaram** e apontaram sugestões de escrita, que culminou em uma solicitação ao cpd no horário de atendimento para a realização da entrevista que acontecerá em tempo posterior à essa postagem.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ### 1.3.2 Resultado Obtido <a name="resultado2entrevista"></a>
 
 A equipe entrou em contato com o CPD a fim de conseguir um horário de atendimento para realizar a entrevista, entretanto, não obteve resposta. O contato por meio do telefone conseguido por um dos membros não obteve respostas e nenhum dos componentes do grupo conseguiu realizar a entrevista. Dessa forma, não foi possível obter requisitos por meio de entrevista com os responsáveis pelo matrícula web.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ## 1.4 [Entrevista com Coordenador](#table) <a name="entrevista03"></a>
 
@@ -129,7 +129,7 @@ Propósito: Entender a participação do(a) coordenador(a) no MW, especialmente 
 4. Quais são os critérios/informações importantes para que uma disciplina seja ofertada? E como você recebe as informações de quantidade de professores, salas disponíveis, etc?
 5. É você mesmo quem faz o “lançamento” da oferta de disciplinas? Se sim, você utiliza o MW pra isso, e como? Se não, qual sistema e como ele se integra ao MW (seu escopo)?
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ### 1.4.2 Resultado Obtido <a name ="resultado3entrevista"></a>
 
@@ -150,7 +150,7 @@ Adrianne Alves
 Estudante de Engenharia de Software - UnB
 """
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 **A resposta do coordenador foi a seguinte:**
 
@@ -166,7 +166,7 @@ Cordialmente,
 André Barros de Sales.
 """
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 Dessa forma, na quarta feira, o aluno **Mateus Oliveira** foi à sala dele e realizou a entrevista.
 
@@ -174,7 +174,7 @@ Os resultados obtidos, de maneira sintetizada, foram os seguintes:
 
 O coordenador não tem acesso nenhum ao matrícula web, não possui login ou senha no sistema. Para atividades de reajuste de matrícula ele utiliza um sistema específico chamado SIGRA, que não se comunica diretamente com o matrícula web. Além disso, quando precisa de informações específicas de uma disciplina ou oferta ele precisa acessar o matrícula web no perfil de aluno. A partir de então ficou mais claro como ocorre a participação do coordenador no ambiente do sistema estudado.
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ## 1.5 [Entrevista com Funcionário SAA](#table) <a name="entrevista04"></a>
 
@@ -190,7 +190,7 @@ Propósito: Entender a participação do(a) funcionário(a) do SAA no MW, especi
 5. Que funcionalidade você mais utiliza? E como?
 6. Que processos hoje realizados “manualmente” por você, você gostaria que fosse realizado de forma automática e/ou pelos próprios alunos pelo MW?
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 ### 1.5.2 Resultado Obtido <a name="resultado4entrevista"></a>
 
@@ -207,7 +207,7 @@ Número | Requisito
 3 | O perfil de usuário visitante deve fornecer pesquisas à ementa das disciplinas
 4 | O perfil de usuário visitante deve fornecer pesquisas à oferta de disciplinas
 
-[<--](#indiceEntrevista)
+[Retornar ao Índice](#indiceEntrevista)
 
 #### 3 Referências <a name="entrevistasReferencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.

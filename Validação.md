@@ -9,7 +9,7 @@ A validação de software diz respeito à adequação ou não do produto ao dese
   - 2 [Validações Parciais](#parcial)
     - 2.1 [Pré-Rastreabilidade](#pre-rastreabilidade)
       - 2.1.1 [Rich Picture](#richpicture)
-        - 2.1.1.1 [Ponto de Vista 1](#pv1rich) 
+        - 2.1.1.1 [Ponto de Vista 1](#pv1rich)
         - 2.1.1.2 [Ponto de Vista 2](#pv2rich)
         - 2.1.1.3 [Colapso dos pontos de vistas](#colapsosrich)
       - 2.1.2 [Argumentação](#argumentacao)
@@ -18,18 +18,18 @@ A validação de software diz respeito à adequação ou não do produto ao dese
         - 2.1.2.3 [Colapso dos pontos de vistas](#colapsoArgumentacao)
     - 2.2 [Priorização](#priorizacao)
       - 2.2.1 [Moscow](#moscow)
-        - 2.2.1.1 [Ponto de Vista 1](#pv1Moscow) 
-        - 2.2.1.2 [Ponto de Vista 2](#pv2Moscow) 
-        - 2.2.1.3 [Colapso dos pontos de vistas](#colapsoMoscow) 
+        - 2.2.1.1 [Ponto de Vista 1](#pv1Moscow)
+        - 2.2.1.2 [Ponto de Vista 2](#pv2Moscow)
+        - 2.2.1.3 [Colapso dos pontos de vistas](#colapsoMoscow)
     - 2.3 [Modelagem de Requisitos](#modelagem-de-requisitos)
       - 2.3.1 [Inicial](#incial)
         - 2.3.1.1 [Cenário](#cenarios)
-          - 2.3.1.1.1 [Ponto de Vista 1](#pv1Cenario) 
-          - 2.3.1.1.2 [Ponto de Vista 2](#pv2Cenario) 
-          - 2.3.1.1.3 [Colapso dos pontos de vistas](#colapsoCenario) 
+          - 2.3.1.1.1 [Ponto de Vista 1](#pv1Cenario)
+          - 2.3.1.1.2 [Ponto de Vista 2](#pv2Cenario)
+          - 2.3.1.1.3 [Colapso dos pontos de vistas](#colapsoCenario)
         - 2.3.1.2 [Léxicos](#lexicos)
           - 2.3.1.2.1 [Ponto de Vista 1](#pv1Lexicos)  
-          - 2.3.1.2.2 [Ponto de Vista 2](#pv2Lexicos) 
+          - 2.3.1.2.2 [Ponto de Vista 2](#pv2Lexicos)
           - 2.3.1.2.3 [Colapso dos pontos de vistas](colapsoLexicos)
       - 2.3.2 [Tradicional](#tradicional)
         - 2.3.2.1 [Diagrama de Casos de Uso](#diagrama)
@@ -37,13 +37,13 @@ A validação de software diz respeito à adequação ou não do produto ao dese
           - 2.3.2.1.2 [Ponto de Vista 2](#pv2Diagrama)  
           - 2.3.2.1.3 [Colapso dos pontos de vistas](#colapsoDiagrama)
         - 2.3.2.2 [Especificações dos Casos de Uso](#especificacoes)
-          - 2.3.2.2.1 [Ponto de Vista 1](#pv1Especificacao) 
+          - 2.3.2.2.1 [Ponto de Vista 1](#pv1Especificacao)
           - 2.3.2.2.2 [Ponto de Vista 2](#pv2Especificacao)
           - 2.3.2.2.3 [Colapso dos pontos de vistas](#colapsoEspecificacao)
         - 2.3.2.3 [Documentação Suplementar](#suplementar)
-          - 2.3.2.3.1 [Ponto de Vista 1](#pv1DocumentacaoSuplementar) 
-          - 2.3.2.3.2 [Ponto de Vista 2](#pv2DocumentacaoSuplementar) 
-          - 2.3.2.3.3 [Colapso dos pontos de vistas](#colapsoDocumentacaoSuplementar) 
+          - 2.3.2.3.1 [Ponto de Vista 1](#pv1DocumentacaoSuplementar)
+          - 2.3.2.3.2 [Ponto de Vista 2](#pv2DocumentacaoSuplementar)
+          - 2.3.2.3.3 [Colapso dos pontos de vistas](#colapsoDocumentacaoSuplementar)
       - 2.3.3 [Ágil](#agil)
         - 2.3.3.1 [Backlog do Produto](#backlog-produto)
           - 2.3.3.1.1 [Ponto de Vista 1](#pv1BacklogProduto)  
@@ -66,7 +66,7 @@ A validação de software diz respeito à adequação ou não do produto ao dese
 
 ## 1 Metodologia <a name="validaMetodologia"></a>
 
-Dado que o processo de validação é complexo e deve ser realizado pelos próprios usuários ao longo de um tempo considerável, a equipe irá desenvolver uma validação parcial, fundamentada por pontos de vistas diferentes. Para isso, a equipe será dividida em duplas e, assim como realizado no processo de verificação, cada componente deverá expor o seu ponto de vista a respeito de cada artefato pelo qual ficou responsável, abrangendo algumas das versões produzidas, a critério de cada dupla. O resultado deste processo é a consolidação destes pontos de vistas, gerando uma validação parcial final, por assim dizer. 
+Dado que o processo de validação é complexo e deve ser realizado pelos próprios usuários ao longo de um tempo considerável, a equipe irá desenvolver uma validação parcial, fundamentada por pontos de vistas diferentes. Para isso, a equipe será dividida em duplas e, assim como realizado no processo de verificação, cada componente deverá expor o seu ponto de vista a respeito de cada artefato pelo qual ficou responsável, abrangendo algumas das versões produzidas, a critério de cada dupla. O resultado deste processo é a consolidação destes pontos de vistas, gerando uma validação parcial final, por assim dizer.
 
 Dentro dos 20 artefatos disponíveis, foram escolhidos 12 principais para validar, conforme expresso na alocação contida na tabela abaixo.
 
@@ -87,13 +87,13 @@ Dentro dos 20 artefatos disponíveis, foram escolhidos 12 principais para valida
 
 Em casos em que os observadores não estavam presentes os pontos de vistas foram feitos por um integrante com dois diferentes viés : Positivamente e negativamente. Além disso, os pontos principais a serem avaliados foram : Totalidade do artefato em termos de abrangência, relação com as regras de negócio, clareza e relevância para o cliente e para o sistema.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ## 2 Validações Parciais <a name = "parcial"></a>
 
-Como explicitado anteriormente a validação obtida por essa atividade é apenas parcial, pois uma validação total demanda tempo superior ao disposto nessa disciplina. Assim, segue abaixo a expressão dos pontos de vistas e compilação resultante. 
+Como explicitado anteriormente a validação obtida por essa atividade é apenas parcial, pois uma validação total demanda tempo superior ao disposto nessa disciplina. Assim, segue abaixo a expressão dos pontos de vistas e compilação resultante.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ### 2.1 Pré-Rastreabilidade <a name="pre-rastreabilidade"></a>
 
@@ -101,7 +101,7 @@ Como explicitado anteriormente a validação obtida por essa atividade é apenas
 
 ##### 2.1.1.1 Ponto de Vista 1 <a name="pv1rich"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 **RichPicture Inicial**
 
@@ -115,7 +115,7 @@ O RichPicture geral possui uma melhor abordagem de todo o sistema pois represent
 
 O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras iterações diferentes da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ##### 2.1.1.2 Ponto de Vista 2 <a name="pv2rich"></a>
 
@@ -127,13 +127,13 @@ Elaborado pelo observador Pedro.
 
 **RichPicture Geral**
 
-A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado, um problema que persistiu a partir do primeiro richpicture, entretanto, já é possível observar um compromisso maior da equipe com a especificação e diferenciação dos usuários, como por exemplo, o aluno de graduação e de pós graduação. 
+A única omissão foi a parte do usuário comum, aquele que não tem vínculo nenhum com a Universidade e está apenas acessando o sistema por curiosidade. Este usuário não foi representado, um problema que persistiu a partir do primeiro richpicture, entretanto, já é possível observar um compromisso maior da equipe com a especificação e diferenciação dos usuários, como por exemplo, o aluno de graduação e de pós graduação.
 
 **RichPicture  Aluno**
 
 O interessante desse modelo é que ele representa um fluxo bastante observável e importante para as regras de negócio, deixando bem explícito o papel do aluno no processo, entretanto, talvez pudesse ser melhor elaborado. Dessa forma, é possível concluir que o modelo atende as necessidades dos clientes.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ##### 2.1.1.3 Colapso dos pontos de vistas <a name="colapsosrich"></a>
 
@@ -147,7 +147,7 @@ O RichPicture geral possui uma melhor abordagem de todo o sistema pois represent
 
 **RichPicture  Aluno**
 
-O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras interações além da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator. O interessante de ser observado é a definição clara do papel do aluno no processo, que atende à necessidade do cliente. 
+O RichPicture possui até uma boa ideia de fluxograma, mas não possui o aluno como centro, impossibilitando que sejam explicitadas outras interações além da matrícula pelo aluno. Entretanto, agrega valor ao cliente por demonstrar os principais processos relacionados à essa atividade, mas não é exatamente o que ele quer pois omite outras atividades importantes desse ator. O interessante de ser observado é a definição clara do papel do aluno no processo, que atende à necessidade do cliente.
 
 #### 2.1.2 Argumentação <a name="argumentacao"></a>
 
@@ -161,11 +161,11 @@ A argumentação apresentada, apesar de estar dentro dos padrões, não agrega v
 
 Elaborado pelo observador Pedro.
 
-Este documento está bem estruturado, e é possível ver que o grupo procurou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não possuem uma resolução tão boa. 
+Este documento está bem estruturado, e é possível ver que o grupo procurou expressar todas as discussões importantes que ocorreram e de forma detalhada. Um único ponto que atrapalha é o tamanho das imagens quando são fotos do caderno, pois não possuem uma resolução tão boa.
 
 ##### 2.1.2.3 Colapso dos pontos de vistas <a name="colapsoArgumentacao"></a>
 
-Apesar do documento possuir uma boa estrutura, apresentando explicações a respeito de cada um dos richpictures adicionados, não agrega valor pro cliente por não possui vínculo direto do sistema. Além disso, não expressa as regras de negócio importantes para descrevê-lo. Entretanto, as discussões apresentadas estão bem detalhadas. 
+Apesar do documento possuir uma boa estrutura, apresentando explicações a respeito de cada um dos richpictures adicionados, não agrega valor pro cliente por não possui vínculo direto do sistema. Além disso, não expressa as regras de negócio importantes para descrevê-lo. Entretanto, as discussões apresentadas estão bem detalhadas.
 
 ### 2.2 Priorização <a name="priorizacao"></a>
 #### 2.2.1 Moscow <a name="moscow"></a>
@@ -185,7 +185,7 @@ Esse modelo agregou muito valor ao trabalho do grupo, uma vez que não só foi r
 
 O moscow contempla as histórias de maneira satisfatória, obedecendo as notações do modelo, entretanto não possui ligação com o backlog do produto, que seria a base dessa priorização. Esse tipo de falha torna a rastreabilidade muito ruim, danificando a sua utilização. Todavia, foi realizada uma validação das decisões tomadas com os usuários do sistema, o que tornam os dados explicitados mais seguros de serem utilizados.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ### 2.3 Modelagem de Requisitos <a name="modelagem-de-requisitos"></a>
 
@@ -213,21 +213,21 @@ Há certa aproximação da completude no artefato, de modo que os cenários mais
 
 ##### 2.3.1.2.1 Ponto de Vista 1 <a name="pv1Lexicos"></a>
 
-Elaborado pelo observador Matheus Roberto. 
+Elaborado pelo observador Matheus Roberto.
 
 O documento de Léxicos possui uma vasta abrangência de conceitos. No geral, o documento está bem feito, com um grande número de links e referências. A maioria dos léxicos possui mais de um impacto, e uma noção bem explicativa. Existem correções pontuais a serem realizadas nesses aspectos, mas, de forma geral, o documento está bom para as necessidades do cliente.
 
 ##### 2.3.1.2.2 Ponto de Vista 2 <a name="pv2Lexicos"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 Foram identificados e construídos um grande número de léxicos, abordando os principais dentro do universo de informações da aplicação. Nesse sentido, possui noções e impactos bem estruturados e possui grande relevância para o correto entendimento das demais documentações elaboradas. Dessa maneira, atende às necessidades do cliente e as regras de negócio envolvidas.
 
 ##### 2.3.1.2.3 Colapso dos pontos de vistas <a name="colapsoLexicos"></a>
 
-O documento por si só possui uma boa estruturação, abrangendo um grande número de léxicos importantes e principais no universo de informações referente. A maioria dos léxicos possui diferentes impactos e noções bem explicativas o que é de enorme relevância para o correto entendimento das demais documentações. Conclui-se assim, que ela agrega valor ao cliente. 
+O documento por si só possui uma boa estruturação, abrangendo um grande número de léxicos importantes e principais no universo de informações referente. A maioria dos léxicos possui diferentes impactos e noções bem explicativas o que é de enorme relevância para o correto entendimento das demais documentações. Conclui-se assim, que ela agrega valor ao cliente.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ### 2.3.2 Tradicional <a name="tradicional"></a>
 
@@ -235,13 +235,13 @@ O documento por si só possui uma boa estruturação, abrangendo um grande núme
 
 ##### 2.3.2.1.1 Ponto de Vista 1  <a name="pv1Diagrama"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
-O diagrama encontra-se incompleto e não abrange todas as funcionalidades do sistema, além disso, não representa todos os atores e está bastante simplificado. Tendo em vista esses pontos observados, têm-se que o diagrama desenvolvido não condiz com a realidade e, por tanto, não agrega valor algum para o cliente. 
+O diagrama encontra-se incompleto e não abrange todas as funcionalidades do sistema, além disso, não representa todos os atores e está bastante simplificado. Tendo em vista esses pontos observados, têm-se que o diagrama desenvolvido não condiz com a realidade e, por tanto, não agrega valor algum para o cliente.
 
 ##### 2.3.2.1.2 Ponto de Vista 2 <a name="pv2Diagrama"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 Apesar de bastante incompleto, o diagrama envolve as principais funcionalidades do matrícula web e representa também os atores que possuem maior envolvimento com o seu funcionamento. Por tanto, se considerado como um artefato inicial, tende a agregar valor ao cliente.
 
@@ -249,47 +249,47 @@ Apesar de bastante incompleto, o diagrama envolve as principais funcionalidades 
 
 O artefato desenvolvido precisa ser completado com as demais funcionalidades do sistema, da mesma forma, devem ser representados os demais atores envolvidos. Entretanto, do modo como se encontra o mesmo não condiz com a realidade, a menos que considerado como um artefato de início de projeto, assim, não agrega valor algum para o cliente.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 #### 2.3.2.2 Especificação dos casos de uso <a name="especificacao"></a>
 
 ##### 2.3.2.2.1 Ponto de Vista 1 <a name="pv1Especificacao"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 Abrange os principais casos de uso do sistema, possui fluxos principais e alternativos bem especificados, assim como os atores, definições e pré condições relacionadas. Agrega muito valor ao cliente pois abrange bem o funcionamento da plataforma.
 
 ##### 2.3.2.1.2 Ponto de Vista 2 <a name="pv2Especificacao"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 Há alguns nomes confusos para os casos de uso e também, o documento ou artefato não abrange todos os casos de usos do sistema, o que o torna incompleto. Entretanto, ainda assim, agrega valor ao cliente.
 
 ##### 2.3.2.1.3 Colapso dos pontos de vistas <a name="colapsoEspecificacao"></a>
- 
+
 O documento abrange os principais casos de uso do sistema estando este bem especificado através das definições, pré condições, atores e fluxos. Entretanto, há alguns nomes confusos e casos de uso faltantes. Assim, agrega valor ao cliente mas necessita de uma nova versão mais completa.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 #### 2.3.2.3 Documentação Suplementar <a name="suplementar"></a>
 
 ##### 2.3.2.3.1 Ponto de Vista 1 <a name="pv1DocumentacaoSuplementar"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 Abrange os principais aspectos críticos do sistema, que são : Usabilidade, confiabilidade, desempenho, suportabilidade, design, sistema de Ajuda e interfaces. Apresenta definições relativamente claras e bem organizadas. Por esse motivo, agrega muito valor para o cliente.
 
 ##### 2.3.2.3.2 Ponto de Vista 2 <a name="pv2DocumentacaoSuplementar"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
-Existem alguns requisitos não funcionais faltantes, como por exemplo a disponibilidade. Além disso, faltam requisitos não funcionais focados na utilidade das funcionalidades, como por exemplo: Mostrar dados corretos sobre o fluxo do curso, visto os diferentes fluxos existentes de cada curso. Nesse exemplo, um aluno pode estar em um fluxo cuja vigência para novos alunos sejam até 2016 e outro em um fluxo formado a partir daí. 
+Existem alguns requisitos não funcionais faltantes, como por exemplo a disponibilidade. Além disso, faltam requisitos não funcionais focados na utilidade das funcionalidades, como por exemplo: Mostrar dados corretos sobre o fluxo do curso, visto os diferentes fluxos existentes de cada curso. Nesse exemplo, um aluno pode estar em um fluxo cuja vigência para novos alunos sejam até 2016 e outro em um fluxo formado a partir daí.
 
 ##### 2.3.2.3.3 Colapso dos pontos de vistas <a name="colapsoDocumentacaoSuplementar"></a>
 
 De maneira geral, a especificação dos casos de uso está bem elaborada. Entretanto, faltam requisitos funcionais específicos como disponibilidade e específicos das regras de negócio. Contudo, devido à sua abrangência agrega muito valor ao cliente.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ### 2.3.3 Ágil <a name="agil"></a>
 
@@ -297,13 +297,13 @@ De maneira geral, a especificação dos casos de uso está bem elaborada. Entret
 
 ##### 2.3.3.1.1 Ponto de Vista 1 <a name="pv1BacklogProduto"></a>
 
-Elaborado pela observadora Adrianne. 
+Elaborado pela observadora Adrianne.
 
 Está próximo ao desejado, uma vez que expressa quase que em totalidade os requisitos do sistema. Dessa forma, é um artefato que agrega muito valor ao cliente e é essencial para as etapas subsequentes. Além disso, deve-se salientar que possui códigos identificadores que possibilitam uma maior rastreabilidade das histórias.
 
 ##### 2.3.3.1.2 Ponto de Vista 2 <a name="pv2BacklogProduto"></a>
 
-Elaborado pelo observador Pedro. 
+Elaborado pelo observador Pedro.
 
 Esse artefato deixou um pouco a desejar. Várias histórias de usuário ficaram soltas dentro do documento e o grupo não as alocou corretamente na estrutura hierárquica montada. Também há disparidade entre à tabela e as imagens dos quadros, faltando algumas coisas nos quadros que estão na tabela.
 
@@ -311,7 +311,7 @@ Esse artefato deixou um pouco a desejar. Várias histórias de usuário ficaram 
 
 Contém grande quantidade dos requisitos reais do sistema e possui correspondência com os requisitos elicitados nas etapas anteriores. Entretanto, deixa um pouco a desejar devido a existência de requisitos soltos, demonstrando falta de maturidade da equipe para alocá-las adequadamente. Além disso, há diferenças entre as tabelas e quadros o que revela certa instabilidade. Entretanto, agrega muito valor ao cliente pois necessita de apenas algumas correções e demonstra-se completo no que tem.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 #### 2.3.3.2 Backlog da Sprint <a name="backlog-sprint"></a>
 
@@ -323,7 +323,7 @@ Encontra-se no formato desejado, possui justificativas para as escolhas feitas e
 
 ##### 2.3.3.2 .2 Ponto de Vista 2 <a name="pv2BacklogSprint"></a>
 
-Elaborado pelo observador Pedro. 
+Elaborado pelo observador Pedro.
 
 Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O grupo já ter trabalhado junto anteriormente facilitou a alocação de cada um em determinada atividade.
 
@@ -331,7 +331,7 @@ Ficou muito boa a divisão de papéis, pontuações e divisão das histórias. O
 
 O backlog da sprint foi bem planejado e bem estruturado pois possui justificativas para as escolhas feitas e se respalda no desempenho anterior da equipe. Além disso, mostra o status da história selecionada pela sprint, informando se está é dívida técnica ou não. Tem ainda uma boa divisão de papéis e pontuações, de maneira que agrega bastante valor ao cliente em termos de acompanhamento do processo de desenvolvimento.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 ### 2.3.4 Intencional <a name="intencional"></a>
 
@@ -365,13 +365,13 @@ Está bom, mas precisa de algumas correções importantes. No entanto, o documen
 
 Elaborado pela observadora Adrianne Alves.
 
-Possui SD's bem completos demonstrando todos os atores que interagem com o sistema, levando em consideração a análise das regras de negócio do sistema. Entretanto, nem todas as dependências estão demonstradas entre eles, de modo que seria necessário esforço para completá-lo. Os SR's possuem alguns erros graves, em que alguns deles apresentam semelhanças com o NFR framework, ao invés da notação SR. Entretanto, de maneira geral é um documento bastante completo, por esse motivo, agrega bastante valor para o cliente. 
+Possui SD's bem completos demonstrando todos os atores que interagem com o sistema, levando em consideração a análise das regras de negócio do sistema. Entretanto, nem todas as dependências estão demonstradas entre eles, de modo que seria necessário esforço para completá-lo. Os SR's possuem alguns erros graves, em que alguns deles apresentam semelhanças com o NFR framework, ao invés da notação SR. Entretanto, de maneira geral é um documento bastante completo, por esse motivo, agrega bastante valor para o cliente.
 
 ##### 2.3.4.2.3 Colapso dos pontos de vistas <a name="colapsoIstar"></a>
 
 O artefato abrange várias regras de negócio do sistema, de modo que os SD's apresentados estão bastante completos demonstrando os atores que interagem de fato com o sistema. No entanto, é necessário que algumas dependências faltantes sejam adicionadas, além disso, os SR's possuem erros graves de notação, se assemelhando ao NFR framework. Entretanto, o documento está bem completo e agrega muito valor ao cliente.
 
-[<--](#indiceValida)
+[Retornar ao Índice](#indiceValida)
 
 #### 3 Referências <a name="validaReferencias"></a>
 

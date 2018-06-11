@@ -26,7 +26,7 @@ ID<a name="Richs"></a> | Título
 
 Os RichPictures foram desenvolvidos em grupo, com todos da equipe em **brainstorms** de ideias, a partir dos quais iniciavam-se com o relato de todas as ideias possíveis, partindo de um ator ou de uma regra de negócio, até se obter algo próximo da totalidade. Após esse processo, na mesma reunião a equipe montava em conjunto o RichPicture, relacionando os elementos de maneira lógica e que fizesse sentido para todos. Levando em consideração as regras de negócio, o richPicture mais importante para o correto entendimento de acordo às regras de negócio é o de matrícula do aluno.
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 ## [Modelo Inicial](#Richs) <a name="richpicture01"></a>
 
@@ -41,7 +41,7 @@ Além disso, o aluno constantemente levado a se deslocar para realizar atividade
 
 Um ponto forte a ser considerado de responsabilidade excessiva da secretaria é a constante necessidade de divulgação de informações, como grade horária, fluxograma do curso, oferta de disciplinas, os quais antes de serem feitos pelo matrícula web se davam manualmente. O fluxo dessa atividade partia da solicitação à consequente impressão do documento.</p>
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 ## [Modelo geral primeira versão](#Richs) <a name="richpicture02"></a>
 
@@ -50,7 +50,7 @@ Produzido por toda equipe, consiste em um modelo geral inicial do sistema.
 ![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Pré-Rastreabilidade/Rich%20Picture/Geral%20Versão%201.jpg)
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Geral%20Versão%201.jpg)
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 ## [Modelo geral segunda versão](#Richs) <a name="richpicture03"></a>
 
@@ -65,7 +65,7 @@ Os pontos centrais das atividades englobam os departamentos, os cursos, discipli
 
 A graduação pode visualizar seus dados por meio de relatórios como histórico, grade horária, quadro resumo, dados pessoais ou saldo do R.U, sendo essa última uma funcionalidade não tão antiga. De maneira ampla, esse modelo expressa os desejos dos alunos, como preferência por professor, dúvidas sobre final da formação, trancamentos, vagas nas turmas ou matérias conseguidas por meio da realização da matrícula.</p>
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 ## [Matrícula de Aluno](#Richs) <a name = "richmatriculaAluno"> <a name="richpicture04"></a>
 
@@ -76,7 +76,7 @@ A graduação pode visualizar seus dados por meio de relatórios como histórico
 
 O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitação de matrícula, representando como resultado o sucesso na matrícula ou insucesso que encaminha o processo à fila de espera. Além disso, mesmo após a obtenção do resultado é possível retirar ou adicionar disciplinas no ajuste de matrícula. Uma ação imediata disponível após o login é o trancamento geral ou exclusivo de uma disciplina.</p>
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 ## Produções Independentes
 
@@ -89,7 +89,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 [Imagem Ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Pré-Rastreabilidade/Rich%20Picture/Adrianne%20Geral.jpeg)
 
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 <p align = "justify"> O Rich Picture abaixo foi desenvolvido por Matheus Roberto.</p>
 
@@ -104,7 +104,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 <p align = "justify"> É possível perceber que com relação às regras de negócio da aplicação, o coordenador desempenha papel importante para a realização da matrícula do aluno, definindo em último estágio a sua matrícula nas disciplinas desejadas. Além disso, percebe-se uma forte relação com o professor, um ator que não utiliza de maneira direta o matrícula web, mas participa das regras de negócio existentes.</p>
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 ### [Aluno de Graduação](#Richs) <a name = "richAlunoGraduacao"> <a name="richpicture07"></a>
 
@@ -124,7 +124,7 @@ O aluno tem acesso à oferta individual na pré-matrícula ou simples solicitaç
 
 ![Imgur](https://i.imgur.com/vCzV8Qx.png?1)
 
-[<--](#Richs)
+[Retornar ao Índice](#Richs)
 
 #### Referências <a name="inspecReferencias"></a>
 

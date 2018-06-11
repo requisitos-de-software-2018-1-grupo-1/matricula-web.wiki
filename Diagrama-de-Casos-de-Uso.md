@@ -20,7 +20,7 @@ Casos de uso, também conhecidos como diagramas comportamentais na notação UML
 * As relações entre as elipses se dão por setas de extend ou include
 * Pode ser representada cardinalidade nas relações
 
-[<--](#indicediagrama)
+[Retornar ao Índice](#indicediagrama)
 
 ### 1.1 Metodologia <a name="metodologiadiagrama"></a>
 
@@ -34,7 +34,7 @@ ID<a name="tableDiagrama"></a> | Título
 [DCU02](#diagrama02) | Visitante matrícula web
 [DCU03](#diagrama03) | Visualizar disciplina
 
-[<--](#indicediagrama)
+[Retornar ao Índice](#indicediagrama)
 
 ### 1.2 Diagramas <a name="diagramas"></a>
 #### 1.2.1 [Visão geral Matrícula Web](#tableDiagrama)<a name="diagrama01"></a>
@@ -43,7 +43,7 @@ Consiste em um diagrama representando os casos de uso de  forma geral, considera
 
 ![](http://i66.tinypic.com/282ds2e.png)
 
-[<--](#indicediagrama)
+[Retornar ao Índice](#indicediagrama)
 
 #### 1.2.2 [Visitante matrícula web](#tableDiagrama)<a name="diagrama02"></a>
 
@@ -53,7 +53,7 @@ Visto que o Visitante possui um comportamento diferenciado no sistema, para não
 
 ![Imagem ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Tradicional/diagramaVisitante.png)
 
-[<--](#indicediagrama)
+[Retornar ao Índice](#indicediagrama)
 
 #### 1.2.3  [Visualizar disciplina](#tableDiagrama) <a name="diagrama03"></a>
 
@@ -63,7 +63,7 @@ Este diagrama se dedica à visualização das ações envolvidas pelo processo d
 
 ![Imagem ampliada](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
 
-[<--](#indicediagrama)
+[Retornar ao Índice](#indicediagrama)
 
 ## 2 Referências <a name="diagramasReferencias"></a>
 
