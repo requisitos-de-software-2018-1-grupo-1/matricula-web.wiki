@@ -15,8 +15,11 @@
       - 1.6.1 [Resultado Obtido](#resultado5story)
     - 1.7 [Visuaizar horário de uma disciplina](#storytelling06)
       - 1.7.1 [Resultado Obtido](#resultado6Story)
-  - 2 [Resultado](#resultadoStory)
-  - 3 [Referências](#storyReferencias)
+  - 2 [StoryBoard](#storyBoard)
+    - 2.1 [Visualizar Saldo RU](#saldoru)
+    - 2.2 [Visualizar IRA](#visualizarIra)
+  - 3 [Resultado](#resultadoStory)
+  - 4 [Referências](#storyReferencias)
 
 ## 1 Storytelling <a name = "storyTelling"></a>
 
@@ -156,7 +159,7 @@ Após fazer o que gostaria Ronaldo clica em sair para fazer o logout do sistema.
 
 #### 1.5.1 Resultado <a name="resultado4story"></a>
 
-Número | Requisito 
+Número | Requisito
 -- | --
 1 | O sistema deve ser capaz de autenticar o usuário
 2 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
@@ -227,7 +230,7 @@ procura o Campus Gama e logo percebe que tem 4 turmas.
 
 Ela tenta pegar todas as disciplinas e ver as diferentes turmas e montar alguns possíveis
 horários pra ver se faz realmente sentido o namorado dela chegar tarde em casa. Por fim ela percebe
-que o coitado está realmente falando a verdade pois ele sai todos os dias as 18hrs da Universidade. 
+que o coitado está realmente falando a verdade pois ele sai todos os dias as 18hrs da Universidade.
 
 #### 1.7.1 Resultado <a name="resultado6Story"></a>
 
@@ -247,7 +250,19 @@ Número | Requisito
 11 | O usuário deve ser capaz de visualizar as informações de um curso
 12 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 
-## 2 Resultado <a name="resultadoStory"></a>
+## 2 StoryBoard <a name="storyBoard"></a>
+
+## 2.1 Visualizar Saldo RU <a name="saldoru"></a>
+
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/SaldoRU.png)
+[Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/SaldoRU.png)
+
+## 2.2 Visualizar IRA <a name="visualizarIra"></a>
+
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/IRA.png)
+[Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/IRA.png)
+
+## 3 Resultado <a name="resultadoStory"></a>
 
 Número | Requisito
 -- | --
@@ -269,5 +284,5 @@ Número | Requisito
 16 | O usuário deve ser capaz de solicitar um diploma
 17 | O usuário deve ser capaz de visualizar a menção
 
-#### 3 Referências <a name="storyReferencias"></a>
+#### 4 Referências <a name="storyReferencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
