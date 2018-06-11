@@ -242,11 +242,10 @@ Número | Requisito
 7 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
 8 | O usuário deve ser capaz de pesquisar por um curso
 7 | O usuário deve ser capaz de selecionar um campus a qualquer momento
-8 | O usuário deve ser capaz de visualizar os cursos de um campus
-9 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
-10 | O usuário deve ser capaz de visualizar as informações de um curso
-14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
-14 | O usuário deve ser capaz de visualizar os horários das disciplinas
+9 | O usuário deve ser capaz de visualizar os cursos de um campus
+10 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
+11 | O usuário deve ser capaz de visualizar as informações de um curso
+12 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 
 ## 2 Resultado <a name="resultadoStory"></a>
 
