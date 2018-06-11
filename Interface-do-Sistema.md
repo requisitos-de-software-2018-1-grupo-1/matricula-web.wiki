@@ -32,7 +32,7 @@ Este documento reflete as funcionalidades do sistema após todas as elicitaçõe
 ![Imgur](https://i.imgur.com/6uUXIc1.png)
 #### US26 <a name="us26"></a>
 ![Imgur](https://i.imgur.com/bXionq0.png)
-#### US27 <a name="us27></a>
+#### US27 <a name="us27"></a>
 ![Imgur](https://i.imgur.com/j8SwxtQ.png)
 #### US28 <a name="us28"></a>
 ![Imgur](https://i.imgur.com/kppNa3K.png)
