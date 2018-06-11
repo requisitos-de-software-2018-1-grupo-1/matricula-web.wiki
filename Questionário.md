@@ -124,7 +124,7 @@ Questões:
 ---
 
 #### Resultados das pesquisas <a name="resultado01"></a>
-Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e foram obtidas 140 respostas apresentadas abaixo.
+Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e foram obtidas 140 respostas apresentadas abaixo. E com este resultado podemos notar que grande parte dos alunos que responderam o questionário utilizam o RU quase todos os dias da semana, mas ainda não tem o costume de verificar seu saldo através do Matricula Web, porém acham que recarregar o saldo do RU online facilitaria o seu dia a dia.
 
 #### [Validação da recarga do R.U através do matrícula Web](#table)
 
