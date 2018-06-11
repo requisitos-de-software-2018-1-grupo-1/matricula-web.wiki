@@ -4,8 +4,8 @@
   - 1 [Léxico](#lexico)
     - 1.1 [Metodologia](#metodologialexico)
       - 1.1.1 [Índice alfabético de Léxicos](#letras)
-    - 1.2 [Cenários](#cenarios)
-  - 2 [Referências](#cenariosReferencias)
+    - 1.2 [Léxicos](#lexicos)
+  - 2 [Referências](#lexicosReferencias)
 
 ## 1 Léxicos <a name="lexico"></a>
 
@@ -27,6 +27,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
 [<--](#indicelexicos)
+
+## 1.2 Léxicos <a name="lexicos"></a>
 
 ### [A](#letras)
 
@@ -1293,5 +1295,5 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 
 ***
 
-#### Referências <a name="referencias"></a>
+#### 2 Referências <a name="lexicosReferencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
