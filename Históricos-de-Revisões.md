@@ -90,6 +90,7 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.9 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 10/06/2018 | 0.10 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
 10/06/2018 | 0.11 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
+10/06/2018 | 0.12 | Adição de produção individual | Pedro Kelvin
 
 # Entrevista <a name="entrevista"></a>
 
