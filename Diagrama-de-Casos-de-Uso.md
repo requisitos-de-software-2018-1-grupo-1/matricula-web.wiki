@@ -20,6 +20,8 @@ Casos de uso, também conhecidos como diagramas comportamentais na notação UML
 * As relações entre as elipses se dão por setas de extend ou include
 * Pode ser representada cardinalidade nas relações
 
+[<--](#indicediagrama)
+
 ### 1.1 Metodologia <a name="metodologiadiagrama"></a>
 
 O desenvolvimento dessa atividade considerou a seguinte metodologia: Reunião primária para estabelecer os casos de uso necessários e desenvolvimento colaborativo por meio de ferramentas colaborativas como o drawio. Dessa maneira, a produção contou com toda a equipe nos diagramas desenvolvidos. O primeiro passo foi listar os casos de uso e os atores separadamente para ter uma visão geral.
@@ -32,12 +34,16 @@ ID<a name="tableDiagrama"></a> | Título
 [DCU02](#diagrama02) | Visitante matrícula web
 [DCU03](#diagrama03) | Visualizar disciplina
 
+[<--](#indicediagrama)
+
 ### 1.2 Diagramas <a name="diagramas"></a>
 #### 1.2.1 [Visão geral Matrícula Web](#tableDiagrama)<a name="diagrama01"></a>
 
 Consiste em um diagrama representando os casos de uso de  forma geral, considerando aqueles que são essenciais para as regras de negócio do sistema em questão.
 
 ![](http://i66.tinypic.com/282ds2e.png)
+
+[<--](#indicediagrama)
 
 #### 1.2.2 [Visitante matrícula web](#tableDiagrama)<a name="diagrama02"></a>
 
@@ -47,6 +53,8 @@ Visto que o Visitante possui um comportamento diferenciado no sistema, para não
 
 ![Imagem ampliada](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Modelagem%20de%20Requisitos/Tradicional/diagramaVisitante.png)
 
+[<--](#indicediagrama)
+
 #### 1.2.3  [Visualizar disciplina](#tableDiagrama) <a name="diagrama03"></a>
 
 Este diagrama se dedica à visualização das ações envolvidas pelo processo de visualização de uma disciplina, que é extremamente importante dentro do escopo das regras de negócio do sistema.
@@ -54,6 +62,8 @@ Este diagrama se dedica à visualização das ações envolvidas pelo processo d
 [](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
 
 ![Imagem ampliada](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Modelagem%20de%20Requisitos/Tradicional/visualizarDisciplina.png)
+
+[<--](#indicediagrama)
 
 ## 2 Referências <a name="diagramasReferencias"></a>
 
