@@ -387,6 +387,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Auxilia na decisão do [aluno](#aluno) na escolha de uma disciplina optativa.
 
 [<--](#indicelexicos)
+
 | EQ <a name="eq"></a> |
 | -- |
 | **Classificação**
@@ -399,6 +400,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | [Aluno](#aluno) visualiza informação de créditos por EQ na página de [quadro resumo](#quadroresumo).
 | [Coordenador](#coordenador) aprova ou não concessão créditos por EQ.
 
+[<--](#indicelexicos)
+
 | Equivalência de Disciplinas <a name="equivalenciadedisciplinas"></a> |
 | -- |
 | **Classificação**
@@ -409,6 +412,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | A [disciplina](#disciplina) que o [aluno](#aluno) obteve equivalência pode ser retirada da [lista de disciplinas](#curriculo) a serem cursadas pelo [aluno](#aluno) durante a [graduação](#graduacao).
 | A obtenção de equivalência das [matérias](#disciplina) cursadas são contabilizadas no [histórico escolar](#historicoescolar).
 | A obtenção de equivalência das [matérias](#disciplina) cursadas são contabilizadas no [quadro resumo](#quadroresumo).
+
+[<--](#indicelexicos)
 
 ### [F](#letras)
 
@@ -422,6 +427,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | [Aluno](#aluno) tem que permanecer na [lista de espera](#listadeespera) após a determinada turma não ter mais vaga.
 
+[<--](#indicelexicos)
+
 | Fluxo <a name="fluxo"></a>|
 | -- |
 | **Classificação**
@@ -432,6 +439,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Dá uma visão ao [aluno](#aluno) de quais matérias escolher em cada [semestre](#semestre), para conseguir sua formação em 5 anos
 
+[<--](#indicelexicos)
+
 | Formado <a name="formado"> |
 | -- |
 | **Classificação**
@@ -440,6 +449,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Ocorre após o [formando](#formando) cumprir todos os requisitos de sua graduação.
 | **Impacto**
 | Quando o Estudante se forma, o sistema bloqueia seu acesso ao matrícula web imediatamente
+
+[<--](#indicelexicos)
 
 | Formando <a name="formando"> |
 | -- |
@@ -451,6 +462,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Estuda
 | **Impacto**
 | Quando o Estudante se encontra em seu ultimo semestre, o sistema libera a opção de [solicitar diploma](#solicitardiploma): ESTADO - Formado.
+
+[<--](#indicelexicos)
 
 ### [G](#letras)
 
@@ -465,6 +478,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se uma [disciplina](#disciplina) possui choque de horário com outra [disciplina](#disciplina), pode ser verificado pelo [aluno](#aluno).
 | A grade horária auxilia o [aluno](#aluno) a encontrar a sala alocada para as [turmas](#turma) de suas [disciplinas](#disciplina) [matriculadas](#matriculanasdisciplinas).
 
+[<--](#indicelexicos)
+
 | Graduação <a name="graduacao"></a>|
 | -- |
 | **Classificação**
@@ -475,6 +490,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Ao escolher a opção graduação, o sistema irá apresentar [cursos](#curso)cursos e ofertas apenas do nível de graduação
 | É necessário para fazer a [pós-graduação](#pós-graduação)
+
+[<--](#indicelexicos)
 
 | Grau da formação <a name="graudeformacao"> |
 | -- |
@@ -490,6 +507,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Diferencia número de créditos obrigatórios para uma formação.
 | O grau da formação define áreas de concentração de estudo.
 
+[<--](#indicelexicos)
+
 ### [H](#letras)
 
 | Habilitação <a name="habilitacao"></a> |
@@ -502,6 +521,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | A habilitação restringe a área de atuação na vida profissional do [aluno](#aluno).
 | A habilitação influência na composição do [currículo](#curriculo) de um [curso](#curso).
 
+[<--](#indicelexicos)
+
 | Histórico Escolar <a name="historicoescolar"></a> |
 | -- |
 | **Classificação**
@@ -513,6 +534,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | O [aluno](#aluno) pode verificar rapidamente as [disciplinas](#disciplina) realizadas com suas [menções](#mencao) e em qual [período](#periodo).
 | O histórico escolar produz uma linha do tempo que relaciona o desempenho do [aluno](#aluno) ao longo dos semestres cursados.
 | Comprovação do conhecimento obtido em determinadas [matérias](#disciplina).
+
+[<--](#indicelexicos)
 
 ### [I](#letras)
 
@@ -528,6 +551,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Impossibilita cursar disciplinas que têm como pré-requisito a atual.
 | Diminui o [IRA](#IRA) do aluno.
 
+[<--](#indicelexicos)
+
 | Ingresso na Opção <a name="ingressonaopcao"></a>|
 | -- |
 | **Classificação**
@@ -540,6 +565,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 |[Aluno](#aluno) visita sua página de [quadro resumo](#quadroresumo) e visualiza a informação ingresso na opção.
 | Funcionário da [secretaria](#secretaria) insere a informação ingresso na opção no MW após o [aluno](#aluno) escolher sua opção de curso.
 
+[<--](#indicelexicos)
+
 | Ingresso na UnB <a name="ingressonaunb"></a>|
 | -- |
 | **Classificação**
@@ -550,6 +577,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 |[Aluno](#aluno) pode ver seu [semestre](#semestre) de ingresso na página de seu [histórico escolar](#historicoescolar).
 | O [Nr. Per. Opção](#nrperopcao) do [aluno](#aluno) é calculado levando-se em consideração a sua informação de ingresso na UnB.
 |[Alunos](#aluno) costumam chamar a informação Ingresso na UnB como "meu [semestre](#semestre)" na UnB.
+
+[<--](#indicelexicos)
 
 | IRA <a name="IRA"> |
 | -- |
@@ -569,6 +598,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se [aluno](#aluno) tiver menção MM terá a pontuação do seu [IRA](#IRA) reduzida.
 | Se [aluno](#aluno) obtiver menção MI sua pontuação será reduzida em uma grande porcentagem.
 
+[<--](#indicelexicos)
+
 | Índice de Rendimento Acadêmico <a name="indicerendimentoacademico"> |
 | -- |
 | **Classificação**
@@ -580,6 +611,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Caso seja zerado, indica que o [aluno](#aluno) será desligado da universidade.
 | Interfere na tentativa de conseguir bolsas de projetos, entre outros fatores.
 | É afetado pelas [menções](#menções) que o estudante obtém.
+
+[<--](#indicelexicos)
 
 ### [J](#letras)
 
@@ -596,6 +629,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | [Alunos](#aluno) são alocados em ordem de acordo com a prioridade de cada um e devem esperar até que surja uma vaga na disciplina
 
+[<--](#indicelexicos)
+
 | Login <a name="login"></a>|
 | -- |
 | **Classificação**
@@ -607,6 +642,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | O sistema identifica o usuário após o [login](#login)
 | O usuário entra no sistema tendo acesso a todas suas informações
 
+[<--](#indicelexicos)
+
 
 | Logout <a name="logout"></a>|
 | -- |
@@ -617,6 +654,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | O usuário não poderá ver os seus dados sem antes logar no sistema novamente
 | O usuário volta a ter as opções de um visitante no sistema
+
+[<--](#indicelexicos)
 
 ### [M](#letras)
 
@@ -633,6 +672,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | A matrícula é necessária para atribuir as menções para cada aluno
 | A matrícula é usada para fazer o [login](#login) no matrícula web
 
+[<--](#indicelexicos)
+
 | Matricular em uma Disciplina <a name="matriculanasdisciplinas"></a> |
 | -- |
 | **Classificação**
@@ -644,6 +685,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se o [aluno](#aluno) não está matriculado em uma [disciplina](#disciplina), não é possível cursa-la.
 | A matrícula em uma [disciplina](#disciplina) interfere na lista de resultados.
 
+[<--](#indicelexicos)
+
 | Máx. Créd. Período <a name="maxcredperiodo"> |
 | -- |
 | **Classificação**
@@ -652,6 +695,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Identifica a quantidade máxima de créditos que um [aluno](#aluno) pode pegar por [semestre](#semestre).
 | **Impacto**
 | O sistema impede de realizar a função de: [Matrícula em disciplina](#matricula), caso o estudante já tenha atingido o máximo.
+
+[<--](#indicelexicos)
 
 | Menção de aprovação <a name="mencao"> |
 | -- |
@@ -664,6 +709,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Aumenta ou diminui o [IRA](#IRA).
 | Caso o resultado seja[MM](#MM), [MS](#MS) ou [SS](#SS): A matéria entra como cursada, liberando outras que a tenham como [pré-requisito](#prerequisito), e também a quantidade de créditos da disciplina é adicionada ao total do aluno.
 
+[<--](#indicelexicos)
+
 | Min. Créd. Período <a name="maxcredperiodo"> |
 | -- |
 | **Classificação**
@@ -672,6 +719,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Identifica a quantidade mínima de créditos que um [aluno](#aluno) pode pegar por [semestre](#semestre).
 | **Impacto**
 | Caso o estudante não pegue pelo menos esta quantidade, entrará no ESTADO - condição por créditos.
+
+[<--](#indicelexicos)
 
 | MM <a name="mm"> |
 | -- |
@@ -683,6 +732,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Essa menção informa ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
 
+[<--](#indicelexicos)
+
 | Modulo Livre <a name="modulolivre"></a>|
 | -- |
 | **Classificação**
@@ -693,6 +744,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | O [aluno](#aluno) tem um limite de 24 créditos de disciplinas que ele pode cursar para que contabilize na [graduação](#graduação) dele
 | Possibilita que o [aluno](#aluno) possa cursar disciplinas que não são do seu curso e mesmo assim adquirir aqueles créditos para sua graduação
 
+[<--](#indicelexicos)
+
 | MS <a name="ms"> |
 | -- |
 | **Classificação**
@@ -702,6 +755,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Informar ao [aluno](#aluno) o seu rendimento final em determinada disciplina.
 |[Aluno](#aluno) é aprovado com esta nota e pode seguir e pegar outras disciplinas que são pré-requisito da atual.
+
+[<--](#indicelexicos)
 
 ### [N](#letras)
 
@@ -714,6 +769,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Observar caso esteja perto da [Permanência máxima](#permanenciamaxima) ou [Permanência mínima](#permanenciaminima) para se formar
 
+[<--](#indicelexicos)
+
 | Número de Vagas <a name="numerodevagas"> |
 | -- |
 | **Classificação**
@@ -722,6 +779,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Quantidade de vagas disponíveis em determinada [disciplina](#disciplinaobrigatorias)
 | **Impacto**
 | Restringe a quantidade de [alunos](#aluno) que podem cursar uma determinada disciplina, não podendo exceder aquele limite
+
+[<--](#indicelexicos)
 
 ### [O](#letras)
 
@@ -736,6 +795,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | [Aluno](#aluno) identifica a coluna de créditos cursados por [disciplinas](#disciplina) [obrigatórias](#obrigatorias) vendo a que contém a sigla OBR.
 | [Aluno](#aluno) visualiza as [disciplinas](#disciplina) obrigatórias cursadas e seus respectivos créditos na página de [quadro resumo](#quadroresumo).
 
+[<--](#indicelexicos)
+
 | Oferta de disciplina <a name="ofertadedisciplina"></a>|
 | -- |
 | **Classificação**
@@ -749,6 +810,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Permite que o [aluno](#aluno) tenha uma visão da possibilidade de pegar uma matéria
 | Permite ao [aluno](#aluno) acompanhar o número de vagas que estão sobrando na disciplina
 
+[<--](#indicelexicos)
+
 | OPT <a name="opt"></a>|
 | -- |
 | **Classificação**
@@ -761,6 +824,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | [Aluno](#aluno) identifica a coluna de créditos cursados por [disciplinas](#disciplina) [optativas](#optativa) vendo a que contém a sigla OPT.
 
+[<--](#indicelexicos)
+
 | OPT - Área Concentração <a name="optareaconcentracao"></a>|
 | -- |
 | **Classificação**
@@ -770,6 +835,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | [Aluno](#aluno) visualiza as informacoes da quantidade de créditos relativos às [disciplinas](#disciplina) [optativas](#optativas) da área de concentração na página de [quadro resumo](#quadroresumo)
 | [Aluno](#aluno) verifica que não há limites mínimos para a quantidade de créditos da categoria OPT - Área Concentração.
+
+[<--](#indicelexicos)
 
 | Órgão <a name="orgao"> |
 | -- |
@@ -782,6 +849,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | O [órgão](#orgao) determina uma área de conhecimento.
 | O [órgão](#orgao) permite a classificação de áreas de concentração das disciplinas.
+
+[<--](#indicelexicos)
 
 ### [P](#letras)
 
@@ -796,6 +865,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se o [aluno](#aluno) reprovar em uma [disciplina](#disciplina) em determinado período, o seu [IRA](#IRA) é reduzido.
 | O final de um período marca o lançamento de [menções](#mencao) por um [professor](#professor).
 
+[<--](#indicelexicos)
+
 | Período de Matrícula <a name="periododematricula"></a> |
 | -- |
 | **Classificação**
@@ -806,6 +877,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | O [aluno](#aluno) pode ou não conseguir as [matérias](#disciplina) desejadas.
 | O [aluno](#aluno) pode ter o tempo para se [formar](#formado) alterado.
 | O [aluno](#aluno) pode entrar em condição por [créditos](#creditosdadisciplina) se não atingir o número mínimo de créditos em dois [semestres](#semestre).
+
+[<--](#indicelexicos)
 
 | Permanência <a name="permanencia"></a> |
 | -- |
@@ -819,6 +892,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | A [permanência máxima](#permanenciamaxima) pode ser prolongada em no caso de uma [aluno](#aluno) precisar de poucos créditos para [obter o diploma](#solicitardiploma), por meio da abertura de um processo junto a [secretaria](#secretaria) ou [coordenador](#coordenador).
 | Em casos excepcionais, os [alunos](#aluno) que possuirem os créditos totais obrigatórios antes da [permanência mínima], conseguem por meio do [coordenador](#coordenador) do [curso](#curso) e/ou processos administrativos [obter o diploma](#solicitardiploma).
 
+[<--](#indicelexicos)
+
 | Permanência mínima <a name="permanenciaminima"> |
 | -- |
 | **Classificação**
@@ -828,6 +903,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | O [aluno](#aluno) precisa ter este mínimo para realizar a função: [Solicitar Diploma](#solicitardiploma).
 
+[<--](#indicelexicos)
+
 | Permanência máxima <a name="permanenciamaxima"> |
 | -- |
 | **Classificação**
@@ -836,6 +913,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Índica o máximo de [semestre](#semestre) que um [aluno](#aluno) pode permanecer em seu [curso](#curso).
 | **Impacto**
 | Caso o [aluno](#aluno) exceda este valor será desligado.
+
+[<--](#indicelexicos)
 
 | Posição de fluxo <a name="posicaodefluxo"> |
 | -- |
@@ -850,6 +929,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se [aluno](#aluno) cursa disciplinas de [semestres](#semestre) a frente, possui posição de fluxo superior ao número de [semestres](#semestre).
 | Se [aluno](#aluno) está no primeiro [semestre](#semestre) do [curso](#curso) não possui direito de escolher as disciplinas cursadas.
 
+[<--](#indicelexicos)
+
 | Prioridade da disciplina <a name="prioridadedadisciplina"> |
 | -- |
 | **Classificação**
@@ -858,6 +939,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Caso duas [disciplinas](#disciplina) sejam ofertadas no mesmo horário o [aluno](#aluno) pode definir uma lista de preferências no período de ajuste de qual deseja ser matriculado.
 | **Impacto**
 | O sistema tentará matricular o [aluno](#aluno) de acordo com sua preferência, e uma vez que matriculado na [disciplina](#disciplina) o sistema não tenta matricular na próxima.
+
+[<--](#indicelexicos)
 
 | Professor <a name="professor"> |
 | -- |
@@ -872,6 +955,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | [Aluno](#aluno) busca professor para solucionar dúvidas.
 | MW mostra informação de professor, [turma](#turma) e [sala](#sala) na oferta de [disciplinas](#disciplina).
 
+[<--](#indicelexicos)
+
 | Pós-Graduação <a name="posgraduacao"></a>|
 | -- |
 | **Classificação**
@@ -882,6 +967,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Ao escolher a opção pós-graduação o sistema irá apresentar [cursos](#curso) e ofertas apenas do nível de pós-graduação
 | Não é possível fazer uma pós-graduação sem antes fazer a [graduação](#graduação)
+
+[<--](#indicelexicos)
 
 ### [Q](#letras)
 
@@ -905,6 +992,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | O quadro resumo possibilita o [aluno](#aluno) saber a [permanência mínima](#permanenciaminima) e [máxima](#permanenciamaxima) que ele pode ficar no [curso](Léxico#curso).
 | O quadro resumo possibilita o [aluno](#aluno) saber a quantidade mínima e máxima de créditos a ser cursado por [semestre](#semestre).
 
+[<--](#indicelexicos)
+
 ### [R](#letras)
 
 | ReCAPTCHA <a name="recaptcha"></a>|
@@ -918,6 +1007,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Responsável por identificar se o usuário que está tentando acessar o sistema é um humano ou um robô
 | **Impacto**
 | O usuário precisa inserir o texto corretamente no reCAPTCHA para ter acesso a sua conta
+
+[<--](#indicelexicos)
 
 | Retirar disciplina <a name="retirardisciplina"> |
 | -- |
@@ -947,6 +1038,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | [Aluno](#aluno) vê a informação da sala de aula no MW na oferta da [disciplina](#disciplina).
 | [Professor](#professor) verifica quantos [alunos](#aluno) a sala de aula comporta.
 
+[<--](#indicelexicos)
+
 | Secretaria <a name="secretaria"> |
 | -- |
 | **Classificação**
@@ -971,6 +1064,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Monitores conseguem reservar salas para ministrar monitorias.
 | [Alunos](#aluno) tem acesso à informações e documentos importantes de maneira rápida.
 
+[<--](#indicelexicos)
+
 | Semestre <a name="semestre"></a>|
 | -- |
 | **Classificação**
@@ -980,6 +1075,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Cada semestre dura cerca de x meses
 | **Impacto**
 | Um [aluno](#aluno) pode ficar até 16 semestres na universidade
+
+[<--](#indicelexicos)
 
 | Senha <a name="senha"></a>|
 | -- |
@@ -993,6 +1090,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | **Impacto**
 | Se o usuário esquecer a senha, ele pode solicitar uma nova ao sistema
 | Sem a senha não é possível logar no sistema
+
+[<--](#indicelexicos)
 
 | Solicitar Diploma <a name="solicitardiploma"></a>|
 | -- |
@@ -1009,6 +1108,8 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Se [aluno](#aluno) não se encontra no limite de permanência, não é possível solicitar o diploma.
 | Se solicitação de diploma for concedida, [aluno](#aluno) se torna [aluno](#aluno) formado no sistema.
 
+[<--](#indicelexicos)
+
 | SR <a name="sr"></a>|
 | -- |
 | **Classificação**
@@ -1023,6 +1124,7 @@ A metodologia para desenvolvimento dos léxicos deu-se semelhantemente ao proces
 | Receber esta menção diminui o [IRA](#IRA) do aluno.
 
 [<--](#indicelexicos)
+
 | SS <a name="ss"></a>|
 | -- |
 | **Classificação**
