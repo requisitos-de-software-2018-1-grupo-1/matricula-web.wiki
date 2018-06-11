@@ -233,23 +233,23 @@ Data | Versão | Descrição | Autor
 07/05/2018 | 0.2 | Adição de identificador as histórias e aos épicos | Matheus Roberto
 08/05/2018 | 0.3 | Adição do índice e backlog 0.1 | Vinícius Cantuária
 06/06/2018 | 0.4 | Correção do US27 | Vinícius Cantuária
-08/06/2018 | 0.5 | Adição da versão 2.0 | Vinícius Cantuária
-10/06/2018 | 0.6 | Correção da versão 2.0 | Vinícius Cantuária
+08/06/2018 | 0.5 | Adição da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.6 | Correção da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Épico <a name = "epico">
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
-08/06/2018 | 0.1 | Adição da versão 1.0 | Vinícius Cantuária
+08/06/2018 | 0.1 | Adição da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # História de Usuário <a name = "historicoUsuario">
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
 08/06/2018 | 0.0 | Criação do documento | Vinícius Cantuária
-08/06/2018 | 0.1 | Adição da versão 1.0 | Vinícius Cantuária
-10/06/2018 | 0.2 | Correção da versão 1.0 | Vinícius Cantuária
+08/06/2018 | 0.1 | Adição da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.2 | Correção da versão 1.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 
 # Backlog da Sprint <a name = "backlogSprint">
 
