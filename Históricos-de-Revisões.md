@@ -124,6 +124,7 @@ Data | Versão | Descrição | Autor
 06/04/2018 | 0.4 | Versão do Moscow sem validação (funcionalidades por módulos) | Adrianne Alves
 12/04/2018 | 0.5 | Versão do Moscow sem validação (funcionalidades por abas do matrícula web) | Matheus Roberto
 12/04/2018 | 0.6 | Adição do Moscow individual | Vinícius Cantuária
+10/06/2018 | 0.7 | Adição do Moscow individual | Mateus de Oliveira
 
 # Cenário <a name="cenario"></a>
 
