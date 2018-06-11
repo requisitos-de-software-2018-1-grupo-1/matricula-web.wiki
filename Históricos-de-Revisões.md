@@ -12,10 +12,10 @@ Data | Versão | Descrição | Autor
 18/03/2018 | 0.7 | Adição e explicação do Rich Picture Coordenador | Adrianne Alves
 18/03/2018 | 0.8 | Adição e explicação do Rich Picture Aluno de Graduação | Adrianne Alves
 20/05/2018 | 0.9 | Adição de Rich Picture Ilustrativo de Geral do sistema | Adrianne Alves
-20/05/2018 | 1.0 | Adição de Rich Picture Ilustrativo de Aluno de Graduação | Adrianne Alves
-07/06/2018 | 1.1 | Adição de Rich Picture Geral do sistema | Matheus Roberto
-10/06/2018 | 1.2 | Adição do índice e melhora na navegabilidade | Matheus Roberto
-10/06/2018 | 1.3 | Adição da metodologia de desenvolvimento utilizada | Adrianne Alves
+20/05/2018 | 0.10 | Adição de Rich Picture Ilustrativo de Aluno de Graduação | Adrianne Alves
+07/06/2018 | 0.11 | Adição de Rich Picture Geral do sistema | Matheus Roberto
+10/06/2018 | 0.12 | Adição do índice e melhora na navegabilidade | Matheus Roberto
+10/06/2018 | 0.13 | Adição da metodologia de desenvolvimento utilizada | Adrianne Alves
 
 # Argumentação <a name="argumentacao"></a>
 
@@ -326,14 +326,14 @@ Data | Versão | Descrição | Autor |
 09/06/2018 | 0.7 | Correção do ponto de vista de Rich Picture, argumentação e moscow | Adrianne Alves
 09/06/2018 | 0.8 | Adição do colapso de pontos de vistas RichPicture, argumentação e moscow | Adrianne Alves
 10/06/2018 | 0.9 | Correção do ponto de vista de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
-10/06/2018 | 1.0 | Adição de novos pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
-10/06/2018 | 1.1 | Adição do colapso de pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
-10/06/2018 | 1.2 | Correção do ponto de vista de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
-10/06/2018 | 1.3 | Adição de novos pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
-10/06/2018 | 1.4 | Adição do colapso de pontos de vistas de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
-10/06/2018 | 1.5 | Adição de ponto de vista do iStar e NFR | Adrianne Alves
-10/06/2018 | 1.6 | Adição do colapso de pontos de vistas do backlog da sprint, iStar e NFR| Adrianne Alves
-10/06/2018 | 1.7 | Correção da metodologia | Adrianne Alves
+10/06/2018 | 0.10 | Adição de novos pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 0.11 | Adição do colapso de pontos de vistas de cenários, léxicos e diagrama de casos de uso | Adrianne Alves
+10/06/2018 | 0.12 | Correção do ponto de vista de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
+10/06/2018 | 0.13 | Adição de novos pontos de vistas de especificação de casos de uso e documentação suplementar | Adrianne Alves
+10/06/2018 | 0.14 | Adição do colapso de pontos de vistas de especificação de casos de uso, documentação suplementar e backlog do produto | Adrianne Alves
+10/06/2018 | 0.15 | Adição de ponto de vista do iStar e NFR | Adrianne Alves
+10/06/2018 | 0.16 | Adição do colapso de pontos de vistas do backlog da sprint, iStar e NFR| Adrianne Alves
+10/06/2018 | 0.17 | Correção da metodologia | Adrianne Alves
 
 # Backward From <a name = "bf">
 
