@@ -189,7 +189,7 @@ Número | Requisito
 
 [Retornar ao Índice](#indiceStorytelling)
 
-### 1.7 [Ver horário da disciplina](#table) <a name="horariodisciplina"><a> <a name="storytelling06"></a>
+### 1.7 [Visuaizar horário de uma disciplina](#table) <a name="horariodisciplina"><a> <a name="storytelling06"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Pedro Kelvin**. A persona dessa história é Joana.
 
