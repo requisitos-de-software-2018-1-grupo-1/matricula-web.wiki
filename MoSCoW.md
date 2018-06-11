@@ -16,8 +16,7 @@ Would | Menos crítico, com menos retorno sobre o investimento ou não adequados
 
 #### Aplicações Individuais
 * [Adrianne](#adrianne)
-* Mateus de Oliveira
-<!-- * [Mateus de Oliveira](#mateus) -->
+* [Mateus de Oliveira](#mateus)
 * [Matheus Roberto](#matheus)
 * Pedro
 <!-- * [Pedro](#pedro) -->
@@ -221,6 +220,23 @@ ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 34 | O usuário deve ser capaz de retirar disciplinas em que está matriculado | | X | |
 35 | O usuário deve ser capaz de trancar disciplinas em que está matriculado | | X | |
 36 | O usuário deve ser capaz de fazer o trancamento geral de sua matrícula | | X | |
+
+### MoSCoW produzido por Mateus <a name="mateus"></a>
+
+O integrante Mateus utilizou da técnica de voto sigiloso através do site: ​https://www.adoodle.org/index.php​ no qual permite definir as opções, participantes e também gera um ticket de voto e um identificador no qual o participante só pode visualizar os resultados da votação caso insira seu identificador, assim como delimitar uma data limite para envio. Esta plataforma foi utilizada para que as priorizações fossem feitas de maneira democrática, sem que houvesse interferências verbais de outros participantes como forma de convencer uma pessoa a mudar seu voto. Os participantes da votação foram estudantes da UnB de cursos distintos.
+
+**Tela de criação do voto**
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/Voto.JPG)
+
+
+**Tela de alternativas para votação**
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/escolhas.JPG)
+
+
+#### Resultado Obtido
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Prioriza-o/Tabela.JPG)
+
 
 ***
 
