@@ -13,6 +13,8 @@
       - 1.5.1 [Resultado Obtido](#resultado4analise)
     - 1.6 [Editar dados pessoais](#analiseprotocolo05)
       - 1.6.1 [Resultado Obtido](#resultado5analise)
+    - 1.7 [Visualizar Fluxo do Curso](#analiseprotocolo06)
+      - 1.7.1 [Resultado Obtido](#resultado6analise)
   - 7 [Referências](#inspecReferencias)
 
 ## 1 Análise de Protocolo <a name="analiseProtocolo"></a>
@@ -391,6 +393,70 @@ Número | Requisito
 5 | O usuário deve ser capaz de escolher uma opção de dados
 6 | O usuário deve ser capaz de visualizar os seus dados pessoais
 7 | O usuário deve ser capaz de editar os seus dados
+
+[<--](#indiceObservacao)
+
+### 1.7 [Visualizar Fluxo de um curso](#table) <a name="analiseprotocolo06">
+
+Abaixo, segue a aplicação da técnica por **Adrianne Alves** através da fala em alto tom enquanto utilizava o sistema e transcrição direta.
+
+* Passo 1: "Ao entrar no site preciso selecionar a modalidade graduação”
+
+![img](https://preview.ibb.co/bMdeMT/image.png)
+
+[<--](#indiceObservacao)
+
+* Passo 2: “Sou redirecionada à tela com mensagem da SAA e preciso agora clicar em
+‘Entrar’, no lado superior direito da tela”
+
+![img](https://preview.ibb.co/dp8JFo/image.png)
+
+[<--](#indiceObservacao)
+
+* Passo 3: “A tela aberta solicita a inserção da minha matrícula e senha, além disso,
+preciso selecionar a validação do recaptcha e clicar no botão ‘Entrar’”
+
+![img](https://preview.ibb.co/cS9sao/image.png)
+
+[<--](#indiceObservacao)
+
+* Passo 4: “Após clicar em ‘Entrar’ é aberta uma página personalizada e eu clico na seta à
+direita de ‘Curso’”
+
+![img](https://preview.ibb.co/bvQv58/image.png)
+
+[<--](#indiceObservacao)
+
+* Passo 5 : “É aberto um menu suspenso e eu clico no campus ‘Gama’”
+
+![img](https://preview.ibb.co/c19Nk8/image.png)
+
+[<--](#indiceObservacao)
+
+* Passo 6: "Depois de clicar nessa opção, sou redirecionado à uma página onde visualizo a lista de cursos existentes no campus escolhido, então, clico sobre o curso escolhido"
+
+![img](https://preview.ibb.co/bvjiso/image.png)
+
+[<--](#indiceObservacao)
+
+* Passo 7: “Logo no início vejo dois botões, clico sobre o que possui o nome fluxoe sou redirecionado para o conteúdo que desejo visualizar”
+
+![img](https://preview.ibb.co/kX3Xk8/image.png)
+
+[<--](#indiceObservacao)
+
+#### 1.7.1 Resultado Obtido <a name="resultado6analise"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer _login_ no sistema
+4 | O usuário deve ser capaz de fazer confirmação de _login_ por reCaptcha
+5 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial
+6 | O usuário deve ser capaz de escolher uma opção de campus
+7 | O usuário deve ser capaz de escolher uma opção de curso
+8 | O usuário deve ser capaz de escolher o a opção de fluxo
 
 [<--](#indiceObservacao)
 
