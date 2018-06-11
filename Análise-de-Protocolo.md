@@ -15,6 +15,7 @@
       - 1.6.1 [Resultado Obtido](#resultado5analise)
     - 1.7 [Visualizar Fluxo do Curso](#analiseprotocolo06)
       - 1.7.1 [Resultado Obtido](#resultado6analise)
+  - 2 [Resultado](#resultadoAnalise)
   - 3 [Referências](#inspecReferencias)
 
 ## 1 Análise de Protocolo <a name="analiseProtocolo"></a>
@@ -460,7 +461,29 @@ Número | Requisito
 
 [<--](#indiceObservacao)
 
+## Resultado <a name="resultadoAnalise"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de escolher o ensino superior
+2 | O sistema deve ser capaz de mostrar mensagens informativas da secretaria
+3 | O usuário deve ser capaz de fazer login no sistema
+4 | O usuário deve ser capaz de fazer confirmação de login por reCaptcha
+5 | O sistema deve ser capaz de mostrar mensagens informativas ao usuário na página inicial
+6 | O usuário deve ser capaz de escolher uma opção de dados
+7 | O usuário deve ser capaz de visualizar sua grade horária
+8 | O usuário deve ser capaz de imprimir sua grade horária
+9 | O usuário deve ser capaz de visualizar histórico escolar
+10 | O usuário deve ser capaz de imprimir o seu histórico escolar
+11 | O usuário deve ser capaz de visualizar saldo do RU
+12 | O usuário deve ser capaz de deslogar do sistema
+13 | O usuário deve ser capaz de visualizar os seus dados pessoais
+14 | O usuário deve ser capaz de editar os seus dados
+15 | O usuário deve ser capaz de escolher uma opção de campus
+16 | O usuário deve ser capaz de escolher uma opção de curso
+17 | O usuário deve ser capaz de escolher o a opção de fluxo
+
 ***
 
-#### Referências <a name="referencias"></a>
+#### 3 Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
