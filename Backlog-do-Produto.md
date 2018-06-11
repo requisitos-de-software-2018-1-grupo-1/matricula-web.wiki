@@ -133,7 +133,7 @@
 |--|--|--|--|--|--|--|--|
 | Média | US21 | Como usuário, gostaria de realizar login na plataforma para acessar as funcionalidades da minha categoria | Alto valor pois divide os ambientes para o usuário | 1 - Must Have | 1 - Small | 2 | Concluída |
 | Baixa | US34 | Como usuário, gostaria de visualizar os cursos presentes nos quatro campus da uiversidade para para saber dados como limite de permanência e relação de créditos | | 2 - Should have | 1 - Small | 9 | Concluída |
-| Baixa | US51 | Como usuário, gostaria de pesquisar por curso em um campus para agilizar o resgate das informações | Não é tão necessário assim, pois a universidade possui um número limitado de campus | 3 - Could have | 1 - Small | Concluída |
+| Baixa | US51 | Como usuário, gostaria de pesquisar por curso em um campus afim de agilizar o resgate das informações | Não é tão indispensável, pois a universidade possui um número limitado de campus | 3 - Could have | 1 - Small | Concluída |
 | Média | US36 | Como usuário, gostaria de visualizar o fluxo de um curso para acompanhar meu progresso dentro do curso e planejar meus semestres. | Alto valor para o cliente pois auxilia no planejamento da graduação | 2 - Should have | 1 - Small | 6 | Concluída |
 | Baixa | US15 | Como usuário, gostaria de visualizar a ementa e demais informações de uma disciplina para obter uma prévia a respeito da mesma | | 4 - Would have | 1 - Small | 6 | Concluída |
 | Alta | 6 | Como usuário, gostaria de ver a oferta de uma disciplina para programar a minha grade horária | | 1 - Must Have | 1 - Medium | 7 | Concluída |
