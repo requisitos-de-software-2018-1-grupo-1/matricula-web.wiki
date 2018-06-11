@@ -195,7 +195,7 @@ Questões:
 
 #### Resultados das pesquisas <a name="resultado02"></a>
 
-Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e com isso, foi possível coletar opiniões de um número razoável de pessoas.
+Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e com isso, foi possível coletar opiniões de um número razoável de pessoas. Com estas opiniões é possível notar que a grande maioria dos estudantes(92,4%) acha incomodo depender do coordenador para entrar e sair da fila de espera, e 94,2% gostaria que fosse possível candidatar a monitoria através do matricula web.
 
 #### [Validação de novas funcionalidades](#table)
 
