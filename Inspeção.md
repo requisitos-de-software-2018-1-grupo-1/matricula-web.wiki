@@ -143,7 +143,7 @@ Como dito anteriormente, a inspeção foi realizada por meio da aplicação de c
 
 - [x]  Contém todas os requisitos compatíveis com as histórias presentes no backlog do produto.
 - [x] Possui código de identificação de requisito.
-- [ ] Requisito possui referência para história do backlog de produto.
+- [x] Requisito possui referência para história do backlog de produto.[Corrigido](https://github.com/Requisitos-Grupo1/MatriculaWeb/wiki/MoSCoW/_compare/4d9bd200ead610b97d52ee0f3f6202fbda60b2fa)
 - [x] Todas as histórias possuem priorização.
 - [x] Cada história possui peso único de priorização.
 - [x] Toda história utiliza o mesmo padrão de priorização.
