@@ -189,28 +189,6 @@ Número | Requisito
 
 [Retornar ao Índice](#indiceStorytelling)
 
-## 2 Resultado <a name="resultado5Story"></a>
-
-Número | Requisito
--- | --
-1 | O usuário deve ser capaz de pesquisar matérias dos cursos
-2 | O usuário deve ser capaz de selecionar um curso ou uma oferta à qualquer momento
-3 | O sistema deve exibir a tabela com informações básicas/gerais do curso selecionado
-4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
-5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
-6 | O usuário deve ser capaz de pesquisar por um curso
-7 | O usuário deve ser capaz de selecionar um campus a qualquer momento
-8 | O usuário deve ser capaz de visualizar os cursos de um campus
-9 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
-10 | O usuário deve ser capaz de visualizar as informações de um curso
-11 | O sistema deve ser capaz de autenticar o usuário
-12 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
-13 | O usuário deve ser capaz de visualizar a sua grade horária
-14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
-15 | O usuário deve ser capaz de fazer o logout
-16 | O usuário deve ser capaz de solicitar um diploma
-17 | O usuário deve ser capaz de visualizar a menção
-
 ### 1.7 [Ver horário da disciplina](#table) <a name="horariodisciplina"><a> <a name="storytelling06"></a>
 
 Abaixo, segue o resultado da aplicação da técnica por **Pedro Kelvin**. A persona dessa história é Joana.
@@ -269,6 +247,28 @@ Número | Requisito
 10 | O usuário deve ser capaz de visualizar as informações de um curso
 14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
 14 | O usuário deve ser capaz de visualizar os horários das disciplinas
+
+## 2 Resultado <a name="resultado5Story"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar matérias dos cursos
+2 | O usuário deve ser capaz de selecionar um curso ou uma oferta à qualquer momento
+3 | O sistema deve exibir a tabela com informações básicas/gerais do curso selecionado
+4 | O usuário deve ser capaz de visualizar o fluxo do curso selecionado
+5 | O usuário deve ser capaz de visualizar o currículo do curso selecionado
+6 | O usuário deve ser capaz de pesquisar por um curso
+7 | O usuário deve ser capaz de selecionar um campus a qualquer momento
+8 | O usuário deve ser capaz de visualizar os cursos de um campus
+9 | O usuário deve ser capaz de visualizar a quantidade de cursos de um campus
+10 | O usuário deve ser capaz de visualizar as informações de um curso
+11 | O sistema deve ser capaz de autenticar o usuário
+12 | O usuário deve ser capaz de selecionar o nível (Graduação ou pós-graduação
+13 | O usuário deve ser capaz de visualizar a sua grade horária
+14 | O usuário deve ser capaz de visualizar a ementa das suas disciplinas
+15 | O usuário deve ser capaz de fazer o logout
+16 | O usuário deve ser capaz de solicitar um diploma
+17 | O usuário deve ser capaz de visualizar a menção
 
 #### 3 Referências <a name="referencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
