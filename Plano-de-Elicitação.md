@@ -33,3 +33,4 @@ Por fim, com os requisitos em mãos o sexto e último passo engloba a [verifica�
 
 ### 1.2 Representação Esquemática <a name="esquema"></a>
 
+![img](https://preview.ibb.co/eNM4yT/oioi.png)
