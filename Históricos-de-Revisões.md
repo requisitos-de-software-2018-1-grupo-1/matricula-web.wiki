@@ -40,6 +40,7 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.0 | Criação do Documento | Adrianne Alves
 10/06/2018 | 0.1 | Adição do plano de Elicitação de Requisitos | Adrianne Alves
 10/06/2018 | 0.2 | Adição da representação esquemática do plano de Elicitação | Adrianne Alves
+11/06/2018 | 1.0 | Correção da representação esquemática do plano de Elicitação | Adrianne Alves
 
 # Observação Participativa <a name="observacaoParticipativa"></a>
 
