@@ -92,6 +92,9 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.10 | Correção do índice analítico e adaptação da navegabilidade | Matheus Roberto
 10/06/2018 | 0.11 | Adição da metodologia e resultado final de requisitos| Adrianne Alves
 10/06/2018 | 0.12 | Adição de produção individual | Pedro Kelvin
+11/06/2018 | 0.13 | Adição do índice de Storyboard | Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.14 | Adição do Storyboard de Visualizar Saldo RU  | Matheus Roberto e Pedro Kelvin
+11/06/2018 | 0.15 | Adição do Storyboard de Visualizar IRA  | Matheus Roberto e Pedro Kelvin
 
 # Entrevista <a name="entrevista"></a>
 
