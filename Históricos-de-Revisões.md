@@ -49,6 +49,7 @@ Data | Versão | Descrição | Autor
 05/04/2018 | 0.2 | Adição e correção de Requisitos | Vinícius Cantuária
 05/04/2018 | 0.3 | Observação participativa comentada | Adrianne Alves da Silva
 20/05/2018 | 0.4 | Corrigindo algumas informações da Observação participativa comentada | Adrianne Alves
+10/06/2018 | 0.5 | Adicionando metodologia utilizada  | Adrianne Alves
 
 # Análise de Protocolo <a name="analiseDeProtocolo"></a>
 
