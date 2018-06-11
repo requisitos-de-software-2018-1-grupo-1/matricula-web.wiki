@@ -32,7 +32,7 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.8 | Adição de Índice | Adrianne Alves da Silva
 10/06/2018 | 0.9 | Adição de Argumentação individual | Matheus Roberto
 
-# plano de Elicitação de Requisitos <a name="planoElicitacao"></a>
+# Plano de Elicitação de Requisitos <a name="planoElicitacao"></a>
 
 Data | Versão | Descrição | Autor
 -- | -- | -- | --
@@ -253,6 +253,7 @@ Data | Versão | Descrição | Autor
 24/04/2018 | 0.3 | Planejamento da Sprint 2, 3 e 4 | Adrianne Alves
 10/06/2018 | 0.4 | Planejamento da Sprint 5, 6 e 7 | Adrianne Alves
 10/06/2018 | 0.5 | Planejamento da Sprint 8 | Adrianne Alves
+10/06/2018 | 0.6 | Adição do Roadmap | Mateus de Oliveira
 
 # NFR Framework <a name = "nfrFramework">
 
@@ -306,7 +307,7 @@ Data | Versão | Descrição | Autor |
 09/06/2018 | 0.10 | Correção do índice analítico, planejamento e preparação | Adrianne Alves
 09/06/2018 | 0.11 | Adição da visão geral e tópico de aplicação da inspeção | Adrianne Alves
 09/06/2018 | 0.12 | Conclusão da aplicação dos checklists (relação de correções a serem feitas) e correção ortográfica | Adrianne Alves
-25/05/2018 | 0.13 | Correção Verificação e Inspeção | Matheus Roberto
+10/06/2018 | 0.13 | Correção Verificação e Inspeção | Matheus Roberto
 
 # Validação <a name = "validacao">
 
