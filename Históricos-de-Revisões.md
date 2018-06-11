@@ -106,6 +106,16 @@ Data | Versão | Descrição | Autor
 10/06/2018 | 0.6 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 10/06/2018 | 0.7 | Adição do resultado da entrevista geral, ao cpd e à secretaria | Adrianne Alves
 10/06/2018 | 0.8 | Adição dos requisitos finais obtidos com as entrevistas | Adrianne Alves
+11/06/2018 | 0.9 | Adição da entrevista com a Aluna de Graduação - Elisa | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.10 | Adição dos resultados da entrevista com a Aluna de Graduação - Elisa | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.11 | Adição dos áudios da entrevista com a Aluna de Graduação - Elisa | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.12 | Adição da entrevista com o Aluno de Graduação - Matheus Nunes | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.13 | Adição dos resultados da entrevista com o Aluno de Graduação - Matheus Nunes | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.14 | Adição dos áudios da entrevista com o Aluno de Graduação - Matheus Nunes | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.15 | Adição da entrevista com a Aluna recém Formada - Jéssica de Oliveira | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.16 | Adição dos resultados da entrevista com a Aluna recém Formada - Jéssica de Oliveira | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 0.17 | Adição dos áudios da entrevista com a Aluna recém Formada - Jéssica de Oliveira | Mateus de Oliveira e Vinicius Cantuária
+11/06/2018 | 1.0 | Atualização dos requisitos finais obtidos com as entrevistas | Mateus de Oliveira e Vinicius Cantuária
 
 # Questionário <a name="questionario"></a>
 
