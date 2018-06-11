@@ -1,20 +1,28 @@
 [Histórico de Versões](Históricos-de-Revisões#observacaoParticipativa)
 
+## Matrícula WEB
+
+Para realizar a observação participativa com relação ao matrícula web, é necessário acessar o site [matriculaweb.unb.br](https://matriculaweb.unb.br/) e possuir acesso ao perfil de aluno disponibilizado pela plataforma. Entretanto, no perfil de visitante não é preciso nenhum dado de login. Abaixo segue o índice com o resultado de diferentes membros da equipe. 
+
+## Índice Analítico <a name = "indiceInspecao"></a>
+  - 1 [Observação Participativa](#observacaoParticipativa)
+    - 1.1 [Metodologia](#metodologiaObservacao)
+    - 1.2 [Versão catalogada 1](#versaoCatalogada1)
+    - 1.3 [Versão catalogada 2](#versaoCatalogada2)
+    - 1.4 [Resultado](#resultadoObservacao)
+  - 7 [Referências](#inspecReferencias)
+
 ## Observação Participativa
 
 <p align="justify"> Observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implementado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. Obtem-se, dessa forma, os requisitos com base nas tarefas realizadas pelos interessados.</p>
 
 Por fim, existe o conceito de Observação Participativa. Aqui, cabe interferência do Engenheiro de Software no ambiente em estudo[[1](#referencias)].
 
-## Matrícula WEB
-
-Para realizar a observação participativa com relação ao matrícula web, é necessário acessar o site [matriculaweb.unb.br](https://matriculaweb.unb.br/) e possuir acesso ao perfil de aluno disponibilizado pela plataforma. Entretanto, no perfil de visitante não é preciso nenhum dado de login. Abaixo segue a avaliação sob a perspectiva dos diferentes membros da equipe.
-
-## Metodologia 
+## Metodologia <a name="metodologiaObservacao"></a>
 
 A execução da observação observativa foi condicionada à todos os membros, a fim de adquirir uma primeira relação dos requisitos elicitados. Dessa maneira, não houve divisão de tarefas, os membros que se sentiram confortáveis para desempenhar essa atividade a fizeram e por fim, foi feita a condensação de ambos os resultados. Esse colapso deu origem à primeira lista de Requisitos.
 
-## Versão catalogada 1
+## Versão catalogada 1 <a name="versaoCatalogada1"></a>
 
 Esta versão é composta pela aplicação da observação participativa no Matrícula Web, pelo aluno **Vinícius Cantuária**, afim de obter os requisitos funcionais relacionados à plataforma.
 
