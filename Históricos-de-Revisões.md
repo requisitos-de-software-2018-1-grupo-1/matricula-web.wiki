@@ -16,6 +16,7 @@ Data | Versão | Descrição | Autor
 07/06/2018 | 0.11 | Adição de Rich Picture Geral do sistema | Matheus Roberto
 10/06/2018 | 0.12 | Adição do índice e melhora na navegabilidade | Matheus Roberto
 10/06/2018 | 0.13 | Adição da metodologia de desenvolvimento utilizada | Adrianne Alves
+10/06/2018 | 0.14 | Adição de Rich Picture individual | Pedro Kelvin
 
 # Argumentação <a name="argumentacao"></a>
 
