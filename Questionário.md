@@ -122,6 +122,17 @@ Questões:
 
 11. O que você gostaria de fazer/ver nessa funcionalidade?
 ---
+
+#### Resultados das pesquisas <a name="resultado01"></a>
+Os questionários foram feitos utilizando a ferramenta "Google Forms" e foram publicados nos principais grupos da UNB, no facebook. Pelo matricula web ser uma ferramenta exclusiva da UNB, a pesquisa foi publicada apenas em grupos da própria universidade e foram obtidas 140 respostas apresentadas abaixo.
+
+#### [Validação da recarga do R.U através do matrícula Web](#table)
+
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/RU.JPG)
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/Vale.JPG)
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/Cart%C3%A3o.JPG)
+![img](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Question%C3%A1rio/Compras.JPG)
+
 ---
 
 ### [Validação de novas funcionalidades](#table) <a name="questionario02"></a>
