@@ -9,17 +9,18 @@ Este documento reflete as funcionalidades do sistema após todas as elicitaçõe
 #### US05
 #### US06
 #### US07
-
 ![Imgur](https://i.imgur.com/beddbu4.png)
-
 #### US08
+![Imgur](https://i.imgur.com/AwipSQO.png)
 #### US09
+![Imgur](https://i.imgur.com/ATow4hp.png)
 #### US10
 #### US11
 #### US12
 #### US13
 #### US14
 #### US15
+![Imgur](https://i.imgur.com/mdVwRmA.png)
 #### US16
 #### US17
 #### US18
