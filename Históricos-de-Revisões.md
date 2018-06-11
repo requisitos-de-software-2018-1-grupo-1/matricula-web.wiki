@@ -267,10 +267,10 @@ Data | Versão | Descrição | Autor
 23/04/2018 | 0.0 | Criação do documento | Matheus Roberto
 25/04/2018 | 0.1 | Adição do Backlog do Produto | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin, Victor Leite, Vinícius Cantuária
 07/05/2018 | 0.2 | Adição de identificador as histórias e aos épicos | Matheus Roberto
-08/05/2018 | 0.3 | Adição do índice e backlog 0.1 | Vinícius Cantuária
-06/06/2018 | 0.4 | Correção do US27 | Vinícius Cantuária
-08/06/2018 | 0.5 | Adição da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-10/06/2018 | 0.6 | Correção da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+08/05/2018 | 0.3 | Adição do índice e backlog 0.1 e correção do US27 | Vinícius Cantuária
+08/06/2018 | 0.4 | Adição da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.5 | Correção da versão 2.0 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+11/06/2018 | 0.6 | Correção da US51 | Adrianne Alves
 
 # Épico <a name = "epico">
 
