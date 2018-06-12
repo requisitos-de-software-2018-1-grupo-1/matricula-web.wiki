@@ -253,21 +253,41 @@ Número | Requisito
 
 ## 2 StoryBoard <a name="storyBoard"></a>
 
+Os stories boards produzidos foram criados com o intuito de proporcionar um entendimento melhor das funcionalidades através de uma abordagem computacional intuitiva e criativa. A partir desses "quadrinhos" foi possível traçar alguns requisitos que estão mostrados nas tabelas a seguir.
+
 ## 2.1 Visualizar Saldo RU <a name="saldoru"></a>
 
 ![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/SaldoRU.png)
 [Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/SaldoRU.png)
+
+Número | Requisito
+-- | --
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O sistema deve ser capaz de disponibilizar o saldo do RU
+2 | O usuário deve ser capaz de visualizar seu saldo do RU
 
 ## 2.2 Visualizar IRA <a name="visualizarIra"></a>
 
 ![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/IRA.png)
 [Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/IRA.png)
 
+Número | Requisito
+-- | --
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O usuário deve ser capaz de selecionar os dados
+3 | O usuário deve ser capaz de selecionar o quadro resumo
+4 | O usuário deve ser capaz de ver seu IRA
+
 ## 2.3 Trancamento de Disciplina <a name="trancamentoDisciplina"></a>
 
 ![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/trancamento.jpg)
 [Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/trancamento.jpg)
 
+Número | Requisito
+-- | --
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O usuário deve ser capaz de selecionar o trancamento de disciplina
+3 | O usuário deve ser capaz de selecionar a opção de trancar uma disciplina
 
 ## 3 Resultado <a name="resultadoStory"></a>
 
@@ -290,6 +310,9 @@ Número | Requisito
 15 | O usuário deve ser capaz de fazer o logout
 16 | O usuário deve ser capaz de solicitar um diploma
 17 | O usuário deve ser capaz de visualizar a menção
+18 | O usuário deve ser capaz de selecionar o trancamento de disciplina
+19 | O usuário deve ser capaz de ver o IRA
+20 | O usuário deve ser capaz de visualizar seu saldo do RU
 
 #### 4 Referências <a name="storyReferencias"></a>
   * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2018. 50 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
