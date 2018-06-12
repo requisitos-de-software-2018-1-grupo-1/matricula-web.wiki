@@ -98,6 +98,7 @@ Data | Versão | Descrição | Autor
 11/06/2018 | 0.15 | Adição do Storyboard de Visualizar IRA  | Matheus Roberto e Pedro Kelvin
 11/06/2018 | 0.16 | Adição do Storyboard de Trancamento de Disciplina  | Mateus de Oliveira e Vinicius Cantuária
 11/06/2018 | 0.17 | Adição da tabela de requisitos nos Storyboards  | Pedro Kelvin e Matheus Roberto
+11/06/2018 | 0.18 | Adição do Storyboard de Pesquisar por Horário  | Mateus de Oliveira e Pedro Kelvin
 
 # Entrevista <a name="entrevista"></a>
 
