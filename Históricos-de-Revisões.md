@@ -324,6 +324,7 @@ Data | Versão | Descrição | Autor |
 08/06/2018 | 0.0 | Criação do Documento | Vinícius Cantuária
 15/05/2018 | 0.1 | Adição da Versão 1 SD | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 20/05/2018 | 0.2 | Adição do SD de Portal Aluno para Aluno | Victor Leite
+11/06/2018 | 0.3 | Adição de referências | Adrianne Alves
 
 # Strategic Rationale Model <a name = "sr">
 
@@ -333,11 +334,9 @@ Data | Versão | Descrição | Autor |
 15/05/2018 | 0.1 | Produção do SR de Aluno 0.1 | Adrianne Alves, Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
 15/05/2018 | 0.2 | Produção do SR de SIGRA 0.1, Professor 0.1, MençãoWeb 0.1 e Coordenador 0.1 | Adrianne Alves da Silva
 16/05/2018 | 0.3 | Adição do SR do SAA 0.1 e Matrícula Web 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.4 | Adição do SR do Aluno 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.5 | Adição do SR Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.6 | Adição do SD Completo 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.7 | Adição do SD Aluno Externo 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
-16/05/2018 | 0.8 | Adição do SD SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.4 | Adição do SR do Aluno 0.2, SR Completo 0.2 , SD Completo 0.2 e SD Aluno Externo 0.1 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+16/05/2018 | 0.5 | Adição do SD SAA 0.2 | Mateus de Oliveira, Matheus Roberto, Pedro Kelvin e Vinícius Cantuária
+10/06/2018 | 0.6 | Adição de referências | Adrianne Alves
 
 # Inspeção <a name = "inspecao">
 

@@ -8,3 +8,7 @@
 * v0.1
 
 ![img](https://preview.ibb.co/h5Z18y/goal_Model_7.png)
+
+####  Referências
+
+  * [1] SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 019. 2018. 55 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
