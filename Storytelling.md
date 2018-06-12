@@ -19,6 +19,7 @@
     - 2.1 [Visualizar Saldo RU](#saldoru)
     - 2.2 [Visualizar IRA](#visualizarIra)
     - 2.3 [Trancamento de Disciplina](#trancamentoDisciplina)
+    - 2.4 [Pesquisar por Horário](#pesquisarHorario)
   - 3 [Resultado](#resultadoStory)
   - 4 [Referências](#storyReferencias)
 
@@ -289,6 +290,16 @@ Número | Requisito
 2 | O usuário deve ser capaz de selecionar o trancamento de disciplina
 3 | O usuário deve ser capaz de selecionar a opção de trancar uma disciplina
 
+## 2.4 Pesquisar por Horário <a name="pesquisarHorario"></a>
+
+![](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/PesquisarPorHorario.JPG)
+[Clique para ampliar](https://raw.githubusercontent.com/Requisitos-Grupo1/MatriculaWeb/master/Elicita%C3%A7%C3%A3o%20de%20Requisitos/Storytelling/PesquisarPorHorario.JPG)
+
+Número | Requisito
+-- | --
+1 | O sistema deve ser capaz de autenticar o usuário
+2 | O usuário deve ser capaz de pesquisar uma disciplina por horário
+
 ## 3 Resultado <a name="resultadoStory"></a>
 
 Número | Requisito
@@ -313,6 +324,7 @@ Número | Requisito
 18 | O usuário deve ser capaz de selecionar o trancamento de disciplina
 19 | O usuário deve ser capaz de ver o IRA
 20 | O usuário deve ser capaz de visualizar seu saldo do RU
+21 | O usuário deve ser capaz de pesquisar uma disciplina por horário
 
 #### 4 Referências <a name="storyReferencias"></a>
 
