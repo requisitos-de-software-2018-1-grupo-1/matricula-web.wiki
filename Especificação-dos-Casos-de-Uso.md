@@ -123,7 +123,7 @@ ID <a name="table"></a>| Título
 
 [Retornar ao Índice](#indiceespecificacao)
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   6.1 FE01 <a name = "FE01"> - Erro ao solicitar Disciplina
 
@@ -173,7 +173,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   6.1 FE02 - Erro ao solicitar Diploma
 
@@ -221,7 +221,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -259,7 +259,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   6.1 FE03 - Erro ao tentar visualizar o saldo
 
@@ -327,7 +327,7 @@ ID <a name="table"></a>| Título
   5. Aluno visualiza disciplinas ofertadas.
   6. Caso de Uso se encerra.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -378,7 +378,7 @@ ID <a name="table"></a>| Título
 
 [Retornar ao Índice](#indiceespecificacao)
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -418,7 +418,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -462,7 +462,7 @@ ID <a name="table"></a>| Título
 
 [Retornar ao Índice](#indiceespecificacao)
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   6.1 FE04 - Erro ao tentar trancar disciplina
 
@@ -504,7 +504,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -575,7 +575,7 @@ ID <a name="table"></a>| Título
   6. Usuário aperta em "Currículo".
   7. O caso de uso retorna para o passo 4.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -614,7 +614,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -656,7 +656,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   6.1 FE05 - Sistema se encontra fora do período de retirada de matrícula
 
@@ -711,7 +711,7 @@ ID <a name="table"></a>| Título
 
   1. Clica em "IMPRIMIR", que se encontra no final da página
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -750,7 +750,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -789,7 +789,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -834,7 +834,7 @@ ID <a name="table"></a>| Título
   1. O nível superior selecionado foi pós-graduação.
   2. O caso de uso retorna para o passo 3.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -875,7 +875,7 @@ ID <a name="table"></a>| Título
 
   * Não se aplica.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   * Não se aplica.
 
@@ -922,7 +922,7 @@ ID <a name="table"></a>| Título
   2. Sistema informa senha cadastrada ao aluno.
   3. O caso de uso retorna para o passo 1.
 
-### 6. Fluxo de Excessão
+### 6. Fluxo de Exceção
 
   6.1. FE07 - _reCAPTCHA_ Inválido
 
